@@ -25,6 +25,7 @@ import json
 import math
 import re
 import sys
+import zlib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -77,20 +78,37 @@ def _lean_decl_exists(lean_path: Path, decl_spec: str) -> tuple[bool, str]:
     return True, "ok"
 
 
+def _pdf_page_count_stdlib(pdf_path: Path) -> int:
+    """Count PDF pages using only Python stdlib (`zlib` stream decompression for `/ObjStm`)."""
+    data = pdf_path.read_bytes()
+    blobs = [data]
+    for m in re.finditer(rb"stream\r?\n(.*?)\r?\nendstream", data, re.S):
+        try:
+            blobs.append(zlib.decompress(m.group(1)))
+        except Exception:
+            pass
+    return len(re.findall(rb"/Type\s*/Page\b(?!s)", b"\n".join(blobs)))
+
+
 def _pdf_page_count(pdf_path: Path) -> int:
+    n_std = _pdf_page_count_stdlib(pdf_path)
+    if n_std > 0:
+        return n_std
     try:
         from pypdf import PdfReader
         return len(PdfReader(str(pdf_path)).pages)
     except Exception:
         pass
-    import subprocess
-    out = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True)
-    if out.returncode == 0:
-        m = re.search(r"^Pages:\s+(\d+)", out.stdout, re.M)
-        if m:
-            return int(m.group(1))
-    data = pdf_path.read_bytes()
-    return len(re.findall(rb"/Type\s*/Page\b(?!s)", data))
+    try:
+        import subprocess
+        out = subprocess.run(["pdfinfo", str(pdf_path)], capture_output=True, text=True)
+        if out.returncode == 0:
+            m = re.search(r"^Pages:\s+(\d+)", out.stdout, re.M)
+            if m:
+                return int(m.group(1))
+    except FileNotFoundError:
+        pass
+    return 0
 
 
 def run_check() -> int:
