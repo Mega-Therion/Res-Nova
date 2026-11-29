@@ -1,78 +1,273 @@
 {
   "issue": 214,
-  "verdict": "PASS",
-  "runs": [
+  "date": "2026-11-28",
+  "source_revision": "7b65744b4e3b3a29761eccc302f60a1ece045296",
+  "epistemic_tag": "[D]",
+  "verdict": "NEGATIVE_CONDENSATE_OSCILLATION_CONFIRMED",
+  "branches_kept_separate": true,
+  "boundary_sensitivity_p_pm_0p02": [
     {
-      "profile": "point",
-      "bc_type": "dirichlet",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 83.40651522946615
+      "branch": "deep_mond_aa",
+      "p_star": 4.8196170861075585,
+      "p_minus_0p02": {
+        "branch": "deep_mond_aa",
+        "profile": "point",
+        "p_star": 4.8196170861075585,
+        "p_used": 4.799617086107559,
+        "first_rho_cond_zero_kpc": 225.25214614790644,
+        "r_nominal_5pct_lower_kpc": 329.45276783998224,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1125293972248647
+      },
+      "p_fiducial": {
+        "branch": "deep_mond_aa",
+        "profile": "point",
+        "p_star": 4.8196170861075585,
+        "p_used": 4.8196170861075585,
+        "first_rho_cond_zero_kpc": 228.91364772533078,
+        "r_nominal_5pct_lower_kpc": 333.23634489286337,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1182595619825544
+      },
+      "p_plus_0p02": {
+        "branch": "deep_mond_aa",
+        "profile": "point",
+        "p_star": 4.8196170861075585,
+        "p_used": 4.839617086107558,
+        "first_rho_cond_zero_kpc": 232.5964396875904,
+        "r_nominal_5pct_lower_kpc": 338.9933391132267,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.124225343909351
+      },
+      "zero_crossing_range_kpc": [
+        225.25214614790644,
+        232.5964396875904
+      ],
+      "all_enter_negative_condensate_before_5pct": true
     },
     {
-      "profile": "point",
-      "bc_type": "neumann",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 90.42482892835972
+      "branch": "J_D9",
+      "p_star": 3.030506019370024,
+      "p_minus_0p02": {
+        "branch": "J_D9",
+        "profile": "point",
+        "p_star": 3.030506019370024,
+        "p_used": 3.010506019370024,
+        "first_rho_cond_zero_kpc": 224.85321737435547,
+        "r_nominal_5pct_lower_kpc": 328.71711881606814,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1051922500808276
+      },
+      "p_fiducial": {
+        "branch": "J_D9",
+        "profile": "point",
+        "p_star": 3.030506019370024,
+        "p_used": 3.030506019370024,
+        "first_rho_cond_zero_kpc": 228.6101726856613,
+        "r_nominal_5pct_lower_kpc": 334.95683998684376,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1108160668802864
+      },
+      "p_plus_0p02": {
+        "branch": "J_D9",
+        "profile": "point",
+        "p_star": 3.030506019370024,
+        "p_used": 3.050506019370024,
+        "first_rho_cond_zero_kpc": 232.38716050858056,
+        "r_nominal_5pct_lower_kpc": 338.1209770319096,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1166839123726975
+      },
+      "zero_crossing_range_kpc": [
+        224.85321737435547,
+        232.38716050858056
+      ],
+      "all_enter_negative_condensate_before_5pct": true
     },
     {
-      "profile": "point",
-      "bc_type": "robin",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 83.40651522946615
-    },
-    {
-      "profile": "plummer",
-      "bc_type": "dirichlet",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 83.40651522960175
-    },
-    {
-      "profile": "plummer",
-      "bc_type": "neumann",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 90.42482892849533
-    },
-    {
-      "profile": "plummer",
-      "bc_type": "robin",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 83.40651522960175
-    },
-    {
-      "profile": "hernquist",
-      "bc_type": "dirichlet",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 83.4066888941959
-    },
-    {
-      "profile": "hernquist",
-      "bc_type": "neumann",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 90.4250097510397
-    },
-    {
-      "profile": "hernquist",
-      "bc_type": "robin",
-      "n_r": 400,
-      "has_negative_condensate": false,
-      "min_rho_c": 0.0,
-      "max_g_ratio": 83.4066888941959
+      "branch": "J_total",
+      "p_star": 2.3581145110109047,
+      "p_minus_0p02": {
+        "branch": "J_total",
+        "profile": "point",
+        "p_star": 2.3581145110109047,
+        "p_used": 2.3381145110109047,
+        "first_rho_cond_zero_kpc": 225.81738175324972,
+        "r_nominal_5pct_lower_kpc": 331.82231294506124,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.0992622154293494
+      },
+      "p_fiducial": {
+        "branch": "J_total",
+        "profile": "point",
+        "p_star": 2.3581145110109047,
+        "p_used": 2.3581145110109047,
+        "first_rho_cond_zero_kpc": 229.73857027689425,
+        "r_nominal_5pct_lower_kpc": 334.95683998684376,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1048756075545532
+      },
+      "p_plus_0p02": {
+        "branch": "J_total",
+        "profile": "point",
+        "p_star": 2.3581145110109047,
+        "p_used": 2.3781145110109048,
+        "first_rho_cond_zero_kpc": 233.68349540758916,
+        "r_nominal_5pct_lower_kpc": 341.3150037882595,
+        "has_negative_condensate": true,
+        "sign_change_precedes_5pct_radius": true,
+        "g_over_gMOND_max_outer": 1.1107537870614823
+      },
+      "zero_crossing_range_kpc": [
+        225.81738175324972,
+        233.68349540758916
+      ],
+      "all_enter_negative_condensate_before_5pct": true
     }
-  ]
+  ],
+  "verwayen_2024_delta_sweep": [
+    {
+      "abs_Delta": 0.0,
+      "estimated_rC_kpc": 156.9
+    },
+    {
+      "abs_Delta": 0.25,
+      "estimated_rC_kpc": 130.2
+    },
+    {
+      "abs_Delta": 0.5,
+      "estimated_rC_kpc": 115.61
+    },
+    {
+      "abs_Delta": 1.0,
+      "estimated_rC_kpc": 98.84
+    },
+    {
+      "abs_Delta": 2.0,
+      "estimated_rC_kpc": 82.02
+    },
+    {
+      "abs_Delta": 5.0,
+      "estimated_rC_kpc": 62.27
+    },
+    {
+      "abs_Delta": 10.0,
+      "estimated_rC_kpc": 49.95
+    },
+    {
+      "abs_Delta": 20.0,
+      "estimated_rC_kpc": 39.86
+    }
+  ],
+  "baryonic_profile_sweep": [
+    {
+      "branch": "J_D9",
+      "profile": "point",
+      "p_star": 3.030506019370024,
+      "p_used": 3.030506019370024,
+      "first_rho_cond_zero_kpc": 228.6101726856613,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.1108160668802864
+    },
+    {
+      "branch": "J_D9",
+      "profile": "top_hat",
+      "p_star": 3.0697637525058328,
+      "p_used": 3.0697637525058328,
+      "first_rho_cond_zero_kpc": 228.60752994170468,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.1108109377896371
+    },
+    {
+      "branch": "J_D9",
+      "profile": "hernquist",
+      "p_star": 3.03075878925481,
+      "p_used": 3.03075878925481,
+      "first_rho_cond_zero_kpc": 228.41052433754862,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.111172099040016
+    },
+    {
+      "branch": "J_D9",
+      "profile": "plummer",
+      "p_star": 3.109102175147527,
+      "p_used": 3.109102175147527,
+      "first_rho_cond_zero_kpc": 228.64042574452623,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.1108602683552793
+    },
+    {
+      "branch": "J_total",
+      "profile": "point",
+      "p_star": 2.3581145110109047,
+      "p_used": 2.3581145110109047,
+      "first_rho_cond_zero_kpc": 229.73857027689425,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.1048756075545532
+    },
+    {
+      "branch": "J_total",
+      "profile": "top_hat",
+      "p_star": 2.3654637450154357,
+      "p_used": 2.3654637450154357,
+      "first_rho_cond_zero_kpc": 229.7104545807482,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.1048339099020872
+    },
+    {
+      "branch": "J_total",
+      "profile": "hernquist",
+      "p_star": 2.3647292783573204,
+      "p_used": 2.3647292783573204,
+      "first_rho_cond_zero_kpc": 229.54665595944866,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.105318393362445
+    },
+    {
+      "branch": "J_total",
+      "profile": "plummer",
+      "p_star": 2.379093978443338,
+      "p_used": 2.379093978443338,
+      "first_rho_cond_zero_kpc": 229.75563898556243,
+      "r_nominal_5pct_lower_kpc": 334.95683998684376,
+      "has_negative_condensate": true,
+      "sign_change_precedes_5pct_radius": true,
+      "g_over_gMOND_max_outer": 1.1049006135101236
+    }
+  ],
+  "mass_scaling_check": {
+    "rC_at_1e10_Msun_kpc": 104.34380111542731,
+    "rC_at_6p4e11_Msun_kpc": 208.6876022308546,
+    "measured_log_slope_dlnrC_dlnM": 0.16666666666666666,
+    "theoretical_leading_slope": 0.16666666666666666
+  },
+  "covariant_variation_companion": "02_galaxy_dynamics/AEST_COVARIANT_VARIATION_214.json",
+  "lean_companions": [
+    "05_lean_formalization/AeSTWeakFieldCondensate.lean",
+    "05_lean_formalization/AeSTParameterizedNormalization.lean",
+    "05_lean_formalization/AeSTDiffeomorphismNoether.lean"
+  ],
+  "runtime_seconds": 22.66
 }

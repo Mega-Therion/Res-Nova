@@ -1,0 +1,64 @@
+{
+  "issue": 214,
+  "part": "covariant_spherical_and_metric_basis_variation",
+  "date": "2026-11-28",
+  "source_revision": "7b65744b4e3b3a29761eccc302f60a1ece045296",
+  "verdict": "PASS",
+  "epistemic_tier": "[D]",
+  "static_spherical_4d": {
+    "A_t": "-exp(Phi(r))",
+    "A_norm": -1,
+    "F_rt": "-exp(Phi(r))*Derivative(Phi(r), r)",
+    "F_up_rt": "exp(-2*Lambda(r) - Phi(r))*Derivative(Phi(r), r)",
+    "F_mn_F_mn": "-2*exp(-2*Lambda(r))*Derivative(Phi(r), r)**2",
+    "J_up_r": "exp(-2*Lambda(r))*Derivative(Phi(r), r)",
+    "Y": "exp(-2*Lambda(r))*Derivative(phi(r), r)**2",
+    "Q": 0,
+    "S_up_r": "2*(-(K_B - 2)*Derivative(Phi(r), r) + (K_B + (K_B - 2)*Jp(exp(-2*Lambda(r))*Derivative(phi(r), r)**2) - 2)*Derivative(phi(r), r))*exp(-2*Lambda(r))",
+    "conserved_radial_flux": "r**2*(4 - 2*K_B)*(-(Jp(exp(-2*Lambda(r))*Derivative(phi(r), r)**2) + 1)*Derivative(phi(r), r) + Derivative(Phi(r), r))*exp(-Lambda(r) + Phi(r))",
+    "scalar_conservation_verified": true,
+    "maxwell_div_t": "(-r*Derivative(Lambda(r), r)*Derivative(Phi(r), r) + r*Derivative(Phi(r), (r, 2)) + 2*Derivative(Phi(r), r))*exp(-2*Lambda(r) - Phi(r))/r",
+    "maxwell_div_spatial": [
+      0,
+      0,
+      0
+    ],
+    "B_up_t": "-2*exp(-2*Lambda(r) - Phi(r))*Derivative(Phi(r), r)*Derivative(phi(r), r)",
+    "B_up_r": 0,
+    "E_cov_r": "-F_Q0*Derivative(phi(r), r)",
+    "lambda_multiplier_on_Et_eq_0": "(2*K_B*Derivative(Phi(r), r) - r*(K_B*Derivative(Lambda(r), r)*Derivative(Phi(r), r) - 2*K_B*Derivative(Phi(r), r)*Derivative(phi(r), r) - K_B*Derivative(Phi(r), (r, 2)) + 4*Derivative(Phi(r), r)*Derivative(phi(r), r)))*exp(-2*Lambda(r))/r"
+  },
+  "offshell_metric_basis_1p1d": {
+    "basis_chain_rule_formula": "(1/sqrt(-g)) dS/dg^{mu nu}|_{A^a} = (1/sqrt(-g)) dS/dg^{mu nu}|_{A_a} - A_{(mu} E_{nu)}",
+    "stress_tensor_chain_rule_formula": "T_{mu nu}|_{A^a} = T_{mu nu}|_{A_a} + 2 A_{(mu} E_{nu)}  [with T_{mu nu} := -(2/sqrt(-g)) dS/dg^{mu nu}]",
+    "sectors_verified_tt_tr_rr": {
+      "Maxwell_LF": {
+        "chain_rule_tt_residual": 0,
+        "chain_rule_tr_residual": 0,
+        "chain_rule_rr_residual": 0,
+        "stress_tensor_shift_verified": true
+      },
+      "Coupling_LJ": {
+        "chain_rule_tt_residual": 0,
+        "chain_rule_tr_residual": 0,
+        "chain_rule_rr_residual": 0,
+        "stress_tensor_shift_verified": true
+      },
+      "Algebraic_Lrest": {
+        "chain_rule_tt_residual": 0,
+        "chain_rule_tr_residual": 0,
+        "chain_rule_rr_residual": 0,
+        "stress_tensor_shift_verified": true
+      }
+    },
+    "maxwell_raw_vector_euler_factor": "2*K_B",
+    "maxwell_fixed_contra_shift_note": "Raw delta(int sqrt(-g) L_F)/delta A^nu = +2 K_B nabla_alpha F^alpha{}_nu, while normalized E_F^nu_norm = K_B nabla_alpha F^{alpha nu}. Under S = (1/(16 pi G_tilde)) int sqrt(-g) L and G_{mu nu} = 8 pi G_tilde T_{mu nu} (so 8 pi G_tilde T_{mu nu} = -(1/sqrt(-g)) d(int sqrt(-g) L)/dg^{mu nu}), Delta(8 pi G_tilde T^{(F)}_{mu nu}) = +A_{(mu} E^{(F),raw}_{nu)} = +2 K_B A_{(mu} nabla_alpha F^alpha{}_{nu)} (i.e. Delta T^{(F)}_{mu nu} = [K_B / (4 pi G_tilde)] A_{(mu} nabla_alpha F^alpha{}_{nu)}, or [K_B / (8 pi G_tilde)] A_{(mu} nabla_alpha F^alpha{}_{nu)} if E_F is defined without the factor of 2).",
+    "Delta_TF_tt_symbolic": "K_B*(-r*(2*Ar(t, r)*Derivative(v(t, r), r, t) + 2*Derivative(Ar(t, r), r)*Derivative(v(t, r), t) + Derivative(Ar(t, r), t)*Derivative(v(t, r), r))*u(t, r)**3*v(t, r) + r*(2*v(t, r)*Derivative(At(t, r), (r, 2)) + Derivative(Ar(t, r), t)*Derivative(u(t, r), r) + Derivative(At(t, r), r)*Derivative(v(t, r), r))*u(t, r)**2*v(t, r)**2 - r*(2*At(t, r)*v(t, r)*Derivative(u(t, r), (r, 2)) + At(t, r)*Derivative(u(t, r), r)*Derivative(v(t, r), r) + 3*v(t, r)*Derivative(At(t, r), r)*Derivative(u(t, r), r))*u(t, r)*v(t, r)**2 + 3*r*Ar(t, r)*u(t, r)**3*Derivative(v(t, r), r)*Derivative(v(t, r), t) - r*Ar(t, r)*u(t, r)**2*v(t, r)*Derivative(u(t, r), r)*Derivative(v(t, r), t) + 3*r*At(t, r)*v(t, r)**3*Derivative(u(t, r), r)**2 + 2*r*u(t, r)**3*v(t, r)**2*Derivative(Ar(t, r), r, t) - 4*Ar(t, r)*u(t, r)**3*v(t, r)*Derivative(v(t, r), t) - 4*At(t, r)*u(t, r)*v(t, r)**3*Derivative(u(t, r), r) + 4*u(t, r)**3*v(t, r)**2*Derivative(Ar(t, r), t) + 4*u(t, r)**2*v(t, r)**3*Derivative(At(t, r), r))*At(t, r)/(8*pi*G_tilde*r*u(t, r)**4*v(t, r)**2)",
+    "connection_tensor_fixed_cov_A_mu": "-C nabla_alpha(A_mu A_nu nabla^alpha phi) in (1/sqrt(-g)) dL_J/dg^{mu nu}",
+    "connection_tensor_fixed_contra_A_up_mu": "C_{mu nu} = -2 C nabla_alpha(A^alpha A_{(mu} nabla_{nu)} phi) + C nabla_alpha(A_mu A_nu nabla^alpha phi) in 8 pi G_tilde T^{(J)}_{mu nu}|_{A^alpha}",
+    "both_connection_tensors_reconciled_exact": true,
+    "matter_sign_plus_Sm_gives": "Eq(G_munu, 8*pi*G_tilde*T_m_munu)",
+    "matter_sign_minus_Sm_gives_wrong_sign": "Eq(G_munu, -8*pi*G_tilde*T_m_munu)"
+  },
+  "runtime_seconds": 247.496
+}

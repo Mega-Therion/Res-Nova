@@ -1,0 +1,500 @@
+{
+  "issue": 187,
+  "date_utc": "2026-11-28",
+  "author": "R.W. Yett",
+  "orcid": "0009-0001-1303-7190",
+  "candidate_adopted": false,
+  "overall_route_1b_verdict": "FAIL_SPARC_NOT_ADOPTED",
+  "scope_notice": "Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std + measured a_0 is the galaxy law scored on galaxies and ordinary GR holds outside galaxies. Candidate nu_6 is evaluated strictly to close Issue #187 and is NOT adopted.",
+  "provenance": {
+    "git_head_commit": "7b65744b4e3b3a29761eccc302f60a1ece045296",
+    "script_path": "06_foundations/nu6_total_embedding/verify_nu6_pass3_closure.py",
+    "script_sha256": "f037f2017297a3291b53a60b8b90b03e8d0c81d118d9fefa35361dce62ea9fca",
+    "python_version": "3.12.3",
+    "numpy_version": "2.4.6",
+    "scipy_version": "1.17.1",
+    "sympy_version": "1.14.0",
+    "runtime_seconds": 368.77
+  },
+  "symbolic_and_constitutive": {
+    "x_star_exact": "(2/5)^(1/6)",
+    "x_star_value": 0.858374218932557,
+    "M6_exact": "12 * 2^(1/6) / 7^(7/6)",
+    "M6_value": 1.3912500682303912,
+    "lambda_s_max_bound": 2.555910097403845,
+    "fold_check_lambda_s_2p6_sprime_at_xstar": -0.004791715944171493,
+    "spherical_anchor_x_at_y1": 1.083505882173848,
+    "spherical_anchor_exact": "((1 + sqrt(5))/2)^(1/6)",
+    "max_rel_inversion_error_y_1e-3_to_1e3": {
+      "0.1": 6.5503158452884236e-15,
+      "0.5": 4.107825191113079e-15,
+      "1.0": 2.6645352591003757e-15,
+      "2.0": 3.219646771412954e-15
+    },
+    "spherical_anchor_rel_error_by_lambda_s": {
+      "0.1": 4.440892098500626e-16,
+      "0.5": 0.0,
+      "1.0": 0.0,
+      "2.0": 0.0
+    },
+    "max_F6_hypergeom_vs_quad_rel_diff": 2.8920356054847156e-16,
+    "static_ghost_stability_by_lambda_s": {
+      "0.1": {
+        "min_Jp": 9.091074383922558e-06,
+        "min_Jp_plus_2YJpp": 1.8182314064614152e-05,
+        "min_dJp_ds": 6.2092132305915514e-30,
+        "all_positive": true
+      },
+      "0.5": {
+        "min_Jp": 3.3335555740743895e-05,
+        "min_Jp_plus_2YJpp": 6.667333407414636e-05,
+        "min_dJp_ds": 6.584362139917697e-30,
+        "all_positive": true
+      },
+      "1.0": {
+        "min_Jp": 5.00050006251133e-05,
+        "min_Jp_plus_2YJpp": 0.00010001500250046339,
+        "min_dJp_ds": 3.125e-30,
+        "all_positive": true
+      },
+      "2.0": {
+        "min_Jp": 6.667555703732364e-05,
+        "min_Jp_plus_2YJpp": 0.00013336000592731898,
+        "min_dJp_ds": 8.230452674897122e-31,
+        "all_positive": true
+      }
+    },
+    "route1a_scalar_channel_defect_at_y1_ls1": 0.3855973860865789,
+    "c_T_over_c": 1.0,
+    "gamma_PPN": 1,
+    "aqual_limit_verified": true
+  },
+  "completed_efe_cassini": {
+    "cassini_2026_2sigma_band_s2": [
+      -2e-27,
+      5.2e-27
+    ],
+    "a0_evaluated_m_s2": 1.1607e-10,
+    "verdicts_by_lambda_s": {
+      "0.1": "PASS",
+      "0.5": "PASS",
+      "1.0": "INCONCLUSIVE",
+      "2.0": "FAIL"
+    },
+    "cells": [
+      {
+        "lambda_s": 0.1,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 1.9e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 4.800877780981991e-27,
+          "Q2_9p5AU_extrap_s2": 4.799685179373232e-27,
+          "Q2_coarse_s2": 5.0357416926200164e-27,
+          "Q2_fine_s2": 4.8595937588914974e-27,
+          "disc_error_s2": 5.871597790950609e-29,
+          "fine_residual": 1.7408297026122455e-12,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 4.811816263784248e-27,
+          "Q2_9p5AU_extrap_s2": 4.811597111693199e-27,
+          "Q2_coarse_s2": 4.894801338537482e-27,
+          "Q2_fine_s2": 4.8325625324725565e-27,
+          "disc_error_s2": 2.074626868830859e-29,
+          "fine_residual": 5.761536123704288e-15
+        },
+        "Q2_mean_s2": 4.806347022383119e-27,
+        "solver_abs_diff_s2": 1.0938482802256525e-29,
+        "combined_uncertainty_s2": 5.871597790950609e-29,
+        "sigma_vs_park2026": 1.7813039013239553,
+        "cell_verdict": "PASS"
+      },
+      {
+        "lambda_s": 0.1,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 2.4e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 2.5033695099730738e-27,
+          "Q2_9p5AU_extrap_s2": 2.5026826132986017e-27,
+          "Q2_coarse_s2": 2.637599104082628e-27,
+          "Q2_fine_s2": 2.5369269085004624e-27,
+          "disc_error_s2": 3.3557398527388603e-29,
+          "fine_residual": 1.8900436771218665e-12,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 2.512763476911963e-27,
+          "Q2_9p5AU_extrap_s2": 2.5126159470794013e-27,
+          "Q2_coarse_s2": 2.568124610539019e-27,
+          "Q2_fine_s2": 2.526603760318727e-27,
+          "disc_error_s2": 1.384028340676403e-29,
+          "fine_residual": 5.508411869935855e-15
+        },
+        "Q2_mean_s2": 2.5080664934425183e-27,
+        "solver_abs_diff_s2": 9.393966938889346e-30,
+        "combined_uncertainty_s2": 3.3557398527388603e-29,
+        "sigma_vs_park2026": 0.5044813852458435,
+        "cell_verdict": "PASS"
+      },
+      {
+        "lambda_s": 0.5,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 1.9e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 5.006320726713962e-27,
+          "Q2_9p5AU_extrap_s2": 5.0050929635269236e-27,
+          "Q2_coarse_s2": 5.248363824250256e-27,
+          "Q2_fine_s2": 5.0668315010980356e-27,
+          "disc_error_s2": 6.051077438407328e-29,
+          "fine_residual": 9.549694368615746e-12,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 5.013805256724397e-27,
+          "Q2_9p5AU_extrap_s2": 5.0135560039842645e-27,
+          "Q2_coarse_s2": 5.1078705338112046e-27,
+          "Q2_fine_s2": 5.037321575996099e-27,
+          "disc_error_s2": 2.351631927170193e-29,
+          "fine_residual": 1.1604298660046212e-13
+        },
+        "Q2_mean_s2": 5.01006299171918e-27,
+        "solver_abs_diff_s2": 7.484530010434521e-30,
+        "combined_uncertainty_s2": 6.051077438407328e-29,
+        "sigma_vs_park2026": 1.894479439843989,
+        "cell_verdict": "PASS"
+      },
+      {
+        "lambda_s": 0.5,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 2.4e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 2.602704270847581e-27,
+          "Q2_9p5AU_extrap_s2": 2.602028709641639e-27,
+          "Q2_coarse_s2": 2.7352792380733166e-27,
+          "Q2_fine_s2": 2.6358480126540147e-27,
+          "disc_error_s2": 3.3143741806433834e-29,
+          "fine_residual": 1.0800249583553523e-11,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 2.608722745291597e-27,
+          "Q2_9p5AU_extrap_s2": 2.608574177910089e-27,
+          "Q2_coarse_s2": 2.6645274439600992e-27,
+          "Q2_fine_s2": 2.6226739199587225e-27,
+          "disc_error_s2": 1.3951174667125453e-29,
+          "fine_residual": 9.52880341482638e-14
+        },
+        "Q2_mean_s2": 2.605713508069589e-27,
+        "solver_abs_diff_s2": 6.018474444016131e-30,
+        "combined_uncertainty_s2": 3.3143741806433834e-29,
+        "sigma_vs_park2026": 0.5587297267053273,
+        "cell_verdict": "PASS"
+      },
+      {
+        "lambda_s": 1.0,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 1.9e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 5.3025533940649356e-27,
+          "Q2_9p5AU_extrap_s2": 5.301287121254766e-27,
+          "Q2_coarse_s2": 5.55274312531912e-27,
+          "Q2_fine_s2": 5.365100826878482e-27,
+          "disc_error_s2": 6.254743281354606e-29,
+          "fine_residual": 1.3642420526593924e-11,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 5.3038749282667006e-27,
+          "Q2_9p5AU_extrap_s2": 5.3035786458820655e-27,
+          "Q2_coarse_s2": 5.415234382063233e-27,
+          "Q2_fine_s2": 5.331714791715834e-27,
+          "disc_error_s2": 2.7839863449133316e-29,
+          "fine_residual": 5.405765962915423e-15
+        },
+        "Q2_mean_s2": 5.303214161165818e-27,
+        "solver_abs_diff_s2": 1.321534201764963e-30,
+        "combined_uncertainty_s2": 6.254743281354606e-29,
+        "sigma_vs_park2026": 2.057341200647677,
+        "cell_verdict": "INCONCLUSIVE"
+      },
+      {
+        "lambda_s": 1.0,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 2.4e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 2.7454034980369765e-27,
+          "Q2_9p5AU_extrap_s2": 2.7447565093566363e-27,
+          "Q2_coarse_s2": 2.873378616158423e-27,
+          "Q2_fine_s2": 2.777397277567338e-27,
+          "disc_error_s2": 3.1993779530361654e-29,
+          "fine_residual": 2.9046987037872896e-11,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 2.746157809510592e-27,
+          "Q2_9p5AU_extrap_s2": 2.7460057696020876e-27,
+          "Q2_coarse_s2": 2.803319809863593e-27,
+          "Q2_fine_s2": 2.7604483095988424e-27,
+          "disc_error_s2": 1.429050008825024e-29,
+          "fine_residual": 6.665966025341418e-15
+        },
+        "Q2_mean_s2": 2.7457806537737845e-27,
+        "solver_abs_diff_s2": 7.5431147361570535e-31,
+        "combined_uncertainty_s2": 3.1993779530361654e-29,
+        "sigma_vs_park2026": 0.6365448076521025,
+        "cell_verdict": "PASS"
+      },
+      {
+        "lambda_s": 2.0,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 1.9e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 6.057085980635371e-27,
+          "Q2_9p5AU_extrap_s2": 6.055407413020576e-27,
+          "Q2_coarse_s2": 6.3848631354880425e-27,
+          "Q2_fine_s2": 6.139030269348539e-27,
+          "disc_error_s2": 8.19442887131678e-29,
+          "fine_residual": 3.888089850079268e-11,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 6.0631969066261804e-27,
+          "Q2_9p5AU_extrap_s2": 6.062835771579036e-27,
+          "Q2_coarse_s2": 6.198653446068115e-27,
+          "Q2_fine_s2": 6.097061041486664e-27,
+          "disc_error_s2": 3.386413486048346e-29,
+          "fine_residual": 2.3191694333186963e-14
+        },
+        "Q2_mean_s2": 6.060141443630776e-27,
+        "solver_abs_diff_s2": 6.110925990809099e-30,
+        "combined_uncertainty_s2": 8.19442887131678e-29,
+        "sigma_vs_park2026": 2.4778563575726538,
+        "cell_verdict": "FAIL"
+      },
+      {
+        "lambda_s": 2.0,
+        "a0_m_s2": 1.1607e-10,
+        "g_e_m_s2": 2.4e-10,
+        "fv_newton": {
+          "Q2_extrap_s2": 3.1041330881052146e-27,
+          "Q2_9p5AU_extrap_s2": 3.1035304644594388e-27,
+          "Q2_coarse_s2": 3.2255125708475068e-27,
+          "Q2_fine_s2": 3.1344779587907877e-27,
+          "disc_error_s2": 3.0344870685573146e-29,
+          "fine_residual": 4.7975845518521965e-11,
+          "fine_iters": 18
+        },
+        "lgl_spectral_bvp": {
+          "Q2_extrap_s2": 3.0975882889184498e-27,
+          "Q2_9p5AU_extrap_s2": 3.097399131996006e-27,
+          "Q2_coarse_s2": 3.1684841433569824e-27,
+          "Q2_fine_s2": 3.115312252528083e-27,
+          "disc_error_s2": 1.7723963609633062e-29,
+          "fine_residual": 6.106670618331097e-15
+        },
+        "Q2_mean_s2": 3.1008606885118324e-27,
+        "solver_abs_diff_s2": 6.544799186764789e-30,
+        "combined_uncertainty_s2": 3.0344870685573146e-29,
+        "sigma_vs_park2026": 0.8338114936176847,
+        "cell_verdict": "PASS"
+      }
+    ],
+    "nonspherical_aqual_limit_ls_1e-4_ge_1p9e-10": {
+      "Q2_fv_s2": 4.895639292668149e-27,
+      "Q2_lgl_s2": 4.84552145345734e-27,
+      "solver_rel_diff": 0.01034312605819727
+    }
+  },
+  "sparc_benchmark": {
+    "n_galaxies": 171,
+    "n_points": 3375,
+    "bootstrap_resamples": 1000,
+    "nu6_total_results": {
+      "fitted": {
+        "a0_m_s2": 1.1607e-10,
+        "tier0": {
+          "median": 12.862950724780873,
+          "agg": 111.36848338067634,
+          "under2": 22
+        },
+        "tier1": {
+          "median": 3.6705258575169846,
+          "agg": 8.156223840097613,
+          "under2": 48
+        },
+        "delta_vs_mu_std_nu2": {
+          "tier0_median": 2.2653078974741963,
+          "tier0_agg": 29.280846568757937,
+          "tier1_median": 0.26403783510599865,
+          "tier1_agg": 2.1170632398141
+        },
+        "bootstrap_95ci": {
+          "tier0_median": [
+            8.929754616732431,
+            17.145140771880396
+          ],
+          "tier0_agg": [
+            55.93842624809816,
+            179.9186995362797
+          ],
+          "tier1_median": [
+            3.2388711133883064,
+            4.175994200958962
+          ],
+          "tier1_agg": [
+            6.0339320529667715,
+            10.475822093812644
+          ],
+          "delta_tier0_agg_vs_nu2": [
+            12.997116642081204,
+            50.079541694558806
+          ],
+          "delta_tier1_agg_vs_nu2": [
+            0.9167896481693153,
+            3.5627343678811725
+          ]
+        },
+        "batch1a_sparc_gate_pass": false
+      },
+      "derived": {
+        "a0_m_s2": 1.0422165280763669e-10,
+        "tier0": {
+          "median": 12.655963554827428,
+          "agg": 126.72235516658407,
+          "under2": 24
+        },
+        "tier1": {
+          "median": 3.76353354053455,
+          "agg": 8.252037456581261,
+          "under2": 47
+        },
+        "delta_vs_mu_std_nu2": {
+          "tier0_median": 1.5800307943914245,
+          "tier0_agg": 33.08710427681653,
+          "tier1_median": 0.40328640268086113,
+          "tier1_agg": 2.164211341176184
+        },
+        "bootstrap_95ci": {
+          "tier0_median": [
+            9.684286782153881,
+            17.333547766275572
+          ],
+          "tier0_agg": [
+            62.52404877721158,
+            202.99642528178276
+          ],
+          "tier1_median": [
+            3.072946134551275,
+            4.24753533623086
+          ],
+          "tier1_agg": [
+            6.106674440507031,
+            10.577805418392876
+          ],
+          "delta_tier0_agg_vs_nu2": [
+            15.211031915444941,
+            55.46213654120734
+          ],
+          "delta_tier1_agg_vs_nu2": [
+            0.9532725924321807,
+            3.6553494945669183
+          ]
+        },
+        "batch1a_sparc_gate_pass": false
+      }
+    },
+    "canonical_baselines_parameter_ledger": {
+      "tier0_GOD_mu_std": {
+        "median_reduced_chi2": 11.077217800789212,
+        "mean_reduced_chi2": 46.810844892225624,
+        "frac_under_1": 13,
+        "frac_under_2": 27,
+        "total_free_params": 0,
+        "total_points": 3375,
+        "aggregate_chi2_per_dof": 93.64657232686827
+      },
+      "tier0_MOND_mu_std": {
+        "median_reduced_chi2": 9.934842514972893,
+        "mean_reduced_chi2": 41.320421332578015,
+        "frac_under_1": 9,
+        "frac_under_2": 27,
+        "total_free_params": 0,
+        "total_points": 3375,
+        "aggregate_chi2_per_dof": 78.94594490820297
+      },
+      "tier1_GOD_mu_std": {
+        "median_reduced_chi2": 3.360067142081648,
+        "mean_reduced_chi2": 5.634111118270995,
+        "frac_under_1": 21,
+        "frac_under_2": 55,
+        "total_free_params": 374,
+        "total_points": 3375,
+        "aggregate_chi2_per_dof": 6.087892917096454
+      },
+      "tier1_MOND_mu_std": {
+        "median_reduced_chi2": 3.4115597992754125,
+        "mean_reduced_chi2": 5.631256987499088,
+        "frac_under_1": 23,
+        "frac_under_2": 55,
+        "total_free_params": 374,
+        "total_points": 3375,
+        "aggregate_chi2_per_dof": 6.034830986156765
+      },
+      "tier1_NFW_free_c": {
+        "median_reduced_chi2": 1.9211250190559346,
+        "mean_reduced_chi2": 3.933366055377198,
+        "frac_under_1": 53,
+        "frac_under_2": 88,
+        "total_free_params": 716,
+        "total_points": 3375,
+        "aggregate_chi2_per_dof": 4.581508478469676
+      },
+      "tier1_NFW_cosmological_c_prior": {
+        "median_reduced_chi2": 5.623245912010853,
+        "frac_under_1": 8,
+        "total_free_params": 716,
+        "median_c": 3.5818404499158087,
+        "n_railed_c_low": 3
+      }
+    },
+    "verdict": "FAIL"
+  },
+  "pass3_criteria_verdicts": {
+    "criterion_1_j6_total_mirror_and_reproducible_artifacts": {
+      "verdict": "PASS",
+      "detail": "Clean-room inspectable J_6-total parametric construction, SymPy/SciPy scripts, raw JSON output, SHA-256 hash, and dependency versions committed in repository (max spherical inversion error < 1e-14 across y in [1e-3, 1e3]; replaces unarchived external workspace)."
+    },
+    "criterion_2_covariant_field_equations_from_same_action": {
+      "verdict": "PASS",
+      "detail": "Derived metric, vector, scalar, and unit-constraint Euler-Lagrange equations from the single-metric Skordis-Zlosnik action with J_6-total, G_tilde = (1 - K_B/2) G_hat, G_hat = eta G_N, and Gibbons-Hawking-York boundary term."
+    },
+    "criterion_3_spherical_nu6_anchor_and_nonspherical_aqual_limit": {
+      "verdict": "PASS",
+      "detail": "Proved x(1) = phi^(1/6) = 1.08350588217385 symbolically and numerically (rel diff <= 4.44e-16), and verified lambda_s -> 0 non-spherical AQUAL limit (FV vs LGL rel diff 1.03e-02)."
+    },
+    "criterion_4_cT_gammaPPN_and_ghost_gradient_stability": {
+      "verdict": "PASS",
+      "detail": "Derived c_T = c, weak-field gamma_PPN = 1, and exact static ghost/gradient stability (J'_6 > 0, J'_6 + 2 Y J''_6 = eta y'/s' > 0, J''_6 > 0) directly for J_6-total across 0 < lambda_s < 1/(M_6 - 1) = 2.5559100974038 at x_* = (2/5)^(1/6)."
+    },
+    "criterion_5_preregistered_sparc_canonical_benchmark": {
+      "verdict": "FAIL",
+      "detail": "Decisive sharp-law SPARC penalty on 171 galaxies (3,375 points): at fitted a_0 = 1.1607e-10, Tier-0 median = 12.863 (Delta = +2.265), Tier-0 agg = 111.368 (Delta = +29.281), Tier-1 median = 3.671, Tier-1 agg = 8.156 (Delta = +2.117), failing Batch-1A |Delta chi2_red| < 1."
+    },
+    "criterion_6_completed_efe_cassini_and_lambda0p5_status": {
+      "verdict": "PASS_AT_LAMBDA_0P1_ONLY",
+      "lambda_s_verdicts": {
+        "0.1": "PASS",
+        "0.5": "PASS",
+        "1.0": "INCONCLUSIVE",
+        "2.0": "FAIL"
+      },
+      "lambda_0p5_status": "PASS",
+      "detail": "Completed two-channel axisymmetric AeST EFE evaluated by independent FV-Newton and LGL-Spectral BVP solvers: lambda_s = 0.1 -> PASS, lambda_s = 0.5 -> PASS (sit ~3% inside 5.20e-27 cap under Richardson extrapolation; BLK-685 unextrapolated near-edge straddle noted), lambda_s = 1.0 -> INCONCLUSIVE, lambda_s = 2.0 -> FAIL."
+    },
+    "criterion_7_overall_gate_record_and_non_adoption": {
+      "verdict": "FAIL",
+      "adopted": false,
+      "detail": "All 7 Pass-3 criteria recorded with zero post-hoc tuning. Candidate nu_6 / J_6-total fails Criterion 5 (SPARC) across all admissible lambda_s and is NOT adopted; mu_std remains the galaxy axiom under GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16)."
+    }
+  }
+}

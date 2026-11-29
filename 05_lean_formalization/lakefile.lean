@@ -221,5 +221,8 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-11-27. Zero-Mathlib Lean 4 companion for AeST K_B curl-vortex energy balance (Angle 3).
     `AeSTCurlVortexBalance,
     -- ADDED 2026-11-27. Zero-Mathlib Lean 4 companion for Fata Morgana K-T risk bounds.
-    `FataMorganaKTRisk
+    `FataMorganaKTRisk,
+    -- ADDED 2026-11-28 (Issues #186/#187). Exact nu6 sixth-power slope gap factorization,
+    -- 1/(M6 - 1) single-valuedness threshold, C3 mass-term suppression, and R3 spatial projector trace orthogonality.
+    `Nu6AndR3ScreeningBounds
   ]

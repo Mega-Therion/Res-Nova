@@ -138,6 +138,7 @@ TARGETS=(
   ToeplitzYWRDual.lean
   AeSTCurlVortexBalance.lean
   FataMorganaKTRisk.lean
+  Nu6AndR3ScreeningBounds.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
