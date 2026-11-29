@@ -98,6 +98,12 @@ AeSTParameterizedNormalization.lean  # Issue #217 / BLK-1443 (Muse): arbitrary-l
                                  # and a_tilde > 0 scalar-channel calculus
                                  # derivative J'(Y) = lam mu_std(sqrt Y / a).
                                  # Calculus/normalization only; not cited by the manuscript.
+Nu6AndR3ScreeningBounds.lean     # Issues #186/#187 (2026-11-28): candidate nu6
+                                 # sixth-power slope ceiling factorization,
+                                 # 1/(M6 - 1) single-valuedness threshold, C3
+                                 # mass-term suppression, and R3 spatial projector
+                                 # trace orthogonality. Candidate/audit bounds only;
+                                 # not cited as a core MOND manuscript result.
 AeSTDiffeomorphismNoether.lean   # Issue #217 obligations 3-4: arbitrary-dim
                                  # diffeomorphism Noether identity, minimal-
                                  # coupling matter conservation, Levi-Civita C1,
