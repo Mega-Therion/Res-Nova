@@ -1,39 +1,33 @@
-# Cherry pick
+# Where the older work sits
 
-Date: 2026-11-30. The assembled line is [`THROUGH_LINE.md`](THROUGH_LINE.md).
+Date: 2026-11-30. The line is [`THROUGH_LINE.md`](THROUGH_LINE.md). This page places the prior strands on that line. A strand enters only where it bears on a neighbor. It does not set a row it does not touch.
 
-G.O.D. is the theory. It is the closest thing to a why. Everything comes from it. It is not a phase and not a transition. It does the classifying.
+G.O.D. classifies. It is not a row. The withdrawn \(T^7/\mathbb{Z}_3^2\) construction stays withdrawn.
 
-I.T.T. is a band. The floor is \(1/\sqrt{2}=0.70710678\). The ceiling is \(\sqrt{\theta(2-\theta)}\) at \(\theta=0.7\), which is \(0.953939\). The measured ceiling on the engineering loops is \(0.9539\). They are not the same number. The record is [`ALIGNMENT_CEILING_ONE_RELATION.md`](ALIGNMENT_CEILING_ONE_RELATION.md). A single \(\kappa=0.9539\) is not I.T.T.
+## On the light
 
-\(\mu(x)=x/\sqrt{1+x^2}\) is a law about the geometry, the way \(a^2+b^2=c^2\) is a law about a triangle and not a force. It is why the outer disks look the way they look through a telescope. It is not a force. The action does not produce it. Tag `[A]`. Einstein's rules stop at the handoff. The I.T.T. band runs that phase.
+`SU2CarrierRungs.lean`, `FiniteSU2Envelope.lean`, and `BinaryTetrahedral.lean` are the spin carrier. `StringTheoryBridge.lean` is the two E8 factors, 480 roots. `E8Branching.lean` opens one factor as E6 × SU(3). `SovereignConstants.lean` holds the trits \(q\in\{-1,0,+1\}\) and the indices \(-3,0,+3\). `UnifiedSpineGaps.lean` holds the 27, the six anomaly sums, and the arithmetic \(\mathrm{II}_{25,1}=E_8^{\oplus 3}\oplus\mathrm{II}_{1,1}\). `CP2SpincIndex.lean` evaluates the index at the electron hypercharge \(+1\) and gets 3.
 
-## Where the kept work sits
+The imported Standard Model in [`UNIDEX.md`](UNIDEX.md) is the target list those slots match. `derived_from_geometry` stays false. The branching does not derive the measured couplings. `koide_self_mirror_two_thirds` in `BandCircle.lean` proves the ratio \(2/3\) for three numbers at \(45^\circ\) to the diagonal. The file marks the reading of those numbers as lepton masses open. That is the mass gap.
 
-Newton. Finished. Stays in the slow, weak regime. Stops.
+## On the seam
 
-Einstein. Finished. Stays in the relativistic high-acceleration regime. Stops.
+[`SEAM.md`](SEAM.md) is the geometry: \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\), \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), \(\gamma=m C\). The Yukawa alternative is dropped. The never-reheated root is the evaluation under \(\rho=mn\), \(g_*=2\), dilution \(1\). It is not a seam theorem. The textbook \(g_*=106.75\) does not enter. The seam does not select \(\mu\), and \(\mu\) does not set \(I\).
 
-I.T.T. Keep the law and the Lean checks of its algebra: `05_lean_formalization/MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. Keep the SPARC catalog as the measurement. Do not keep the whole-curve chi-squared as the result. The score is the low-acceleration points.
+The shadow strand in [`UNIDEX.md`](UNIDEX.md) may be read as the two sides of that seam, the 27 and the \(\overline{27}\). It does not calculate a baryon asymmetry, and it does not name the produced mass.
 
-Keep the 25 November lensing re-test, `03_observer_jwst/POM1V2_MASS_SYSTEM_RECORD_2026-11-25.md`. With early-type stars scaled by 1.4 and hot gas included, early and late types sit on the same \(\mu\) at the same \(a_0\). Joint \(\chi^2 = 17.8/14\). The early-minus-late difference is not a split (\(p = 0.28\)). It is a re-test on data already seen. The first version, stars and cold gas only, stays failed.
+## On the gravitation, which stops
 
-Keep the 27 November dispersion endpoints, `02_galaxy_dynamics/DISPERSION_QUADRATURE_AUDIT_2026-11-27.md` and `05_lean_formalization/DispersionQuadrature.lean`. A cold spiral barely moves, factor about 1.01. A pure elliptical is \(\sqrt{2}\). On 5,418 elliptical lenses that factor takes the weak-lensing \(\chi^2\) from 22.3/7 to 12.8/7. The 39,632 cold spirals are unchanged. Do not keep the claim that this factor is already the physical coupling to the baryons. That identification is open.
+Newton stays in the slow weak regime. Einstein stays in the relativistic high-acceleration regime. Neither produces the light, the seam, or the particles.
 
-Geometry. The seam is the geometry. Keep the mode metric \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\) and the yield in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), with \(\gamma=m C\). This is not the cosmic phase and it is not I.T.T.
+## On the outer disk
 
-## Not kept
+\(\mu(x)=x/\sqrt{1+x^2}\) is the geometric law, tag `[A]`. The I.T.T. band is the algebra in `PillarIV_AntiDriftGate.lean`, from \(1/\sqrt{2}\) to \(\sqrt{0.7\times 1.3}\). Whether that two-channel algebra is the physical bath is the open identification left in `FIG_TREE_MONOGRAPH.md`. The algebra is proved. The identification is not.
 
-The screen. The \(S=1\) Cassini run as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." The loop-quantum-gravity area spectrum in the 13 August paper. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result. The deleted monograph. Any page that files G.O.D. as one transition among others.
+The SPARC split, the 25 November lensing re-test, and the 27 November dispersion endpoints stay on this row. The elliptical factor \(\sqrt{2}\) is algebra. Its physical coupling to the baryons is open. \(a_0=c H_0/2\pi\) stays a declared anchor, not a theorem.
 
-## The light
+## Stays off
 
-The light is the SU work and the E8×E8×E8 work. It is not an empty phase.
+The screen. The \(S=1\) Cassini run as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." Quantum gravity. The loop-quantum-gravity area spectrum. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result. The AeST background as a replacement for the seam yield. The bulk drag phases. Any page that files G.O.D. as a transition, or that files I.T.T. as \(\mu\), as a single \(\kappa\), or as the seam tensor.
 
-Kept there: `05_lean_formalization/SU2CarrierRungs.lean`, `FiniteSU2Envelope.lean`, `BinaryTetrahedral.lean`, the SU(3) anomaly checks in `UnifiedSpineGaps.lean`, and the E8×E8 root count in `StringTheoryBridge.lean` (480 roots, two factors). The triple product was examined on 1 November 2026 in the synthesis thread G-199c3. That note stopped it as a seat in 3+1. Under this board it is the light, not a seat in spacetime.
-
-## Left
-
-Particles, forces, and matter. The Standard Model is the target. Not produced.
-
-\(\gamma\) is not adopted. The receipt still allows \(m C\) or \(y\, m C\). The conditional shot is not the value.
+[`UNIDEX.md`](UNIDEX.md) still says the galaxy law stops at the unscreened \(S=1\) run, and [`SEAM.md`](SEAM.md) still says \(\gamma\) is not fixed. Those sentences are older than this page. This page and [`THROUGH_LINE.md`](THROUGH_LINE.md) are the board.
