@@ -1,6 +1,6 @@
 # Through line
 
-Date: 2026-11-30. G.O.D. classifies this. G.O.D. is not a row in it.
+Date: 2026-11-30. G.O.D. classifies this. G.O.D. is not a row in it. Where the older strands sit on these rows is [`CHERRY.md`](CHERRY.md).
 
 The direction is from the light to the geometry to the particles. Quantum mechanics is reached from that side. It is not reached from gravity. A later phase keeps the information of the earlier ones and does not run their rules.
 
