@@ -70,6 +70,6 @@ SPARC, 175 galaxies, 3,391 points, catalog Υ = 1, a₀ = 1.1607×10⁻¹⁰ m s
 
 Space is a superfluid. Light travels differently through each phase, as through ice, liquid, gas, and plasma. Crossing is a change in the propagation, not an extension of the previous equation.
 
-## Not on the line
+## Not a result until it is redone from the light
 
-A screen. The \(S=1\) Cassini run used as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." Quantum gravity. Deriving quantum mechanics from gravity. The loop-quantum-gravity area spectrum. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result.
+The older pages were sorted while the arrow ran from gravity toward the quantum. A page thrown out for that direction comes back and is redone from the light. The list and the split are in [`CHERRY.md`](CHERRY.md). What stays out are the three uniqueness proofs that force \(\mu=x/(1+x)\), the screen and the joint Cassini×SPARC gate, and any sentence that states the seam mass or \(\Omega_\Lambda=\ln 2\) as a theorem. The count 240 stays, as the roots of one E8. The substrate that used to wear that count does not.

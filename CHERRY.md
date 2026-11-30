@@ -26,8 +26,25 @@ Newton stays in the slow weak regime. Einstein stays in the relativistic high-ac
 
 The SPARC split, the 25 November lensing re-test, and the 27 November dispersion endpoints stay on this row. The elliptical factor \(\sqrt{2}\) is algebra. Its physical coupling to the baryons is open. \(a_0=c H_0/2\pi\) stays a declared anchor, not a theorem.
 
-## Stays off
+## Thrown out for the wrong reason
 
-The screen. The \(S=1\) Cassini run as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." Quantum gravity. The loop-quantum-gravity area spectrum. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result. The AeST background as a replacement for the seam yield. The bulk drag phases. Any page that files G.O.D. as a transition, or that files I.T.T. as \(\mu\), as a single \(\kappa\), or as the seam tensor.
+Up through the first cherry pick, the work was run from gravity toward the quantum. A page killed for that direction is not a failed number. It comes back, and it is redone from the light. A page killed because a proof forces the wrong function, or because a stated margin is false, stays out. Reframing does not flip those.
+
+Comes back, to be redone from the light:
+
+- The quantum-gravity notes, and the loop-quantum-gravity area spectrum. They were asked to come out of gravity. On this line the light is the start. They are reread from that end. The spectrum is not restored as a result of the old paper.
+- \(V_{240}\) as a gravitational substrate. The count 240 is already the root count of one E8. The substrate use stays retired. The count stays.
+- \(\Omega_\Lambda=\ln 2\). It was asked of a horizon story running from gravity. The only object allowed to be asked now is the seam yield, \(I=1/(8\pi^{3/2})\). That yield is not \(\ln 2\). The Pantheon+ test stays a test. The conjecture is back on the bench. It is not a result, and the seam has not produced it.
+- The deleted monograph. It defended the backwards story. Its light, its SU carrier, and its E8 roots are the spine of [`THROUGH_LINE.md`](THROUGH_LINE.md). The monograph is not restored.
+- Pages that filed G.O.D. as a transition, or I.T.T. as \(\mu\), as a single \(\kappa\), or as the seam tensor. The classification and the band are on the line. Those three identifications stay retracted (`CLM-Z-R1`, `CLM-Z-R2`, `CLM-Z-R3`).
+- "GR outside galaxies." The domain sentence was inverted. The outer-disk law is \(\mu\), and it is already on the line. The sentence stays false.
+- The mass modules named in `CLM-19`. They fit measured masses. They come back as the target the trits have not ordered. They do not predict the masses.
+- The AeST background and the bulk drag phases, where they were asked to replace the seam or to extend \(\mu\) into the solar system. The quasistatic galaxy content can be reread against the outer disk. It does not replace \(I\).
+
+Stays out, because the proof or the margin is wrong:
+
+- The three uniqueness routes in [`FALSIFICATION_AND_QUARANTINE_LEDGER.md`](FALSIFICATION_AND_QUARANTINE_LEDGER.md). Each theorem is correct, and each one forces \(\mu=x/(1+x)\). That is the retired branch. They cannot be repaired.
+- The screen, the \(S=1\) Cassini run used as a boundary, and the joint Cassini×SPARC gate. Those jobs asked the galaxy law to govern the high-acceleration regime. Newton and Einstein already govern it. The joint gate is not redone.
+- A numerical mass for the seam. The relation \(\gamma=m C\) stays. The GeV evaluation stays conditional.
 
 [`UNIDEX.md`](UNIDEX.md) still says the galaxy law stops at the unscreened \(S=1\) run, and [`SEAM.md`](SEAM.md) still says \(\gamma\) is not fixed. Those sentences are older than this page. This page and [`THROUGH_LINE.md`](THROUGH_LINE.md) are the board.
