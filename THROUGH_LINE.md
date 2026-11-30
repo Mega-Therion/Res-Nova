@@ -54,6 +54,10 @@ The 22 November 2026 film on dimensions 8 and 24 is the packing fact under the r
 
 Three copies of that 8 are 24. Gap 2 in `UnifiedSpineGaps.lean` writes the lattice as \(\mathrm{II}_{25,1}=E_8^{\oplus 3}\oplus\mathrm{II}_{1,1}\), which is 24 plus a 2-plane. The three E8's sit in the 24. The remaining 2 is the light-cone pair. That is the seat of the third factor. It is not a 3+1 glued on afterwards. The 1 November reading that said "two E6's plus 3+1" was looking at this split and naming the 2-plane as spacetime. The lattice says the 2-plane is \(\mathrm{II}_{1,1}\).
 
+## The bundle chamber
+
+The Schoen charge matrix in `PancharatnamWindow.lean` is the heterotic chamber, not another opening of the 27. `SchoenBundle.lean` reads its columns as five line bundles. Each column sums to 0. The combination of columns 1, 2, and 5 is the zero charge, with integer vector \((1,1,0,0,1)\). Five labels, rank 4. The slopes need the triple intersections, and those numbers are not in the source, so the slopes stay unevaluated.
+
 ## Newton
 
 Newton got as far as the solar system. Those rules stop there. They do not produce Einstein, and they do not produce quantum mechanics.
