@@ -6,7 +6,7 @@ G.O.D. is the theory. It is the closest thing to a why. Everything comes from it
 
 I.T.T. is a band. The floor is \(1/\sqrt{2}=0.70710678\). The ceiling is \(\sqrt{\theta(2-\theta)}\) at \(\theta=0.7\), which is \(0.953939\). The measured ceiling on the engineering loops is \(0.9539\). They are not the same number. The record is [`ALIGNMENT_CEILING_ONE_RELATION.md`](ALIGNMENT_CEILING_ONE_RELATION.md). A single \(\kappa=0.9539\) is not I.T.T.
 
-The outer-disk law \(\mu(x)=x/\sqrt{1+x^2}\) sits in that phase. It is not the band. Einstein's rules stop at the handoff. The band's rules run the outer disk.
+\(\mu(x)=x/\sqrt{1+x^2}\) sits in that phase. It is an axiom, tag `[A]`. The action does not produce it. It is not a law. Einstein's rules stop at the handoff. The band runs the outer disk.
 
 ## Where the kept work sits
 
@@ -20,7 +20,7 @@ Keep the 25 November lensing re-test, `03_observer_jwst/POM1V2_MASS_SYSTEM_RECOR
 
 Keep the 27 November dispersion endpoints, `02_galaxy_dynamics/DISPERSION_QUADRATURE_AUDIT_2026-11-27.md` and `05_lean_formalization/DispersionQuadrature.lean`. A cold spiral barely moves, factor about 1.01. A pure elliptical is \(\sqrt{2}\). On 5,418 elliptical lenses that factor takes the weak-lensing \(\chi^2\) from 22.3/7 to 12.8/7. The 39,632 cold spirals are unchanged. Do not keep the claim that this factor is already the physical coupling to the baryons. That identification is open.
 
-Cosmos. Keep the null-seam calculation in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\). \(\gamma\) is not a known number. This phase is not I.T.T. and it is not Einstein.
+Geometry. The seam is the geometry. Keep the mode metric \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\) and the yield in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), with \(\gamma=m C\). This is not the cosmic phase and it is not I.T.T.
 
 ## Not kept
 
