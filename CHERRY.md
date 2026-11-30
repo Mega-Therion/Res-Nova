@@ -4,7 +4,9 @@ Date: 2026-11-30. The assembled line is [`THROUGH_LINE.md`](THROUGH_LINE.md).
 
 G.O.D. is the theory. It is the closest thing to a why. Everything comes from it. It is not a phase and not a transition. It does the classifying.
 
-I.T.T. is the handoff out of Einstein. It is the outer-disk law, \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\). Einstein's rules produce that handoff and then stop. I.T.T.'s rules run the outer disk.
+I.T.T. is a band. The floor is \(1/\sqrt{2}=0.70710678\). The ceiling is \(\sqrt{\theta(2-\theta)}\) at \(\theta=0.7\), which is \(0.953939\). The measured ceiling on the engineering loops is \(0.9539\). They are not the same number. The record is [`ALIGNMENT_CEILING_ONE_RELATION.md`](ALIGNMENT_CEILING_ONE_RELATION.md). A single \(\kappa=0.9539\) is not I.T.T.
+
+The outer-disk law \(\mu(x)=x/\sqrt{1+x^2}\) sits in that phase. It is not the band. Einstein's rules stop at the handoff. The band's rules run the outer disk.
 
 ## Where the kept work sits
 

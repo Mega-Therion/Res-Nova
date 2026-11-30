@@ -26,7 +26,7 @@ Finished. Relativistic high acceleration, inner galaxy included. Stops. Newton's
 
 ## D to E. I.T.T.
 
-I.T.T. is this handoff and it is the law of the next phase. Einstein's rules produce the transition when the acceleration falls. Then Einstein stops.
+I.T.T. is the band from \(1/\sqrt{2}\approx 0.7071\) to \(\sqrt{0.7\times 1.3}\approx 0.9539\). Einstein's rules produce the transition when the acceleration falls. Then Einstein stops. The outer-disk law is what this phase does. The band is not a single \(\kappa\).
 
 The law is \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\).
 
@@ -54,4 +54,4 @@ A screen. The \(S=1\) Cassini run used as a boundary. The joint Cassini×SPARC g
 
 The charge Q = 1 is an input to the index. The mass hierarchy is not in it.
 
-\(\gamma\) in \(|\beta|^2=\exp(-\pi k^2/\gamma)\) is not adopted. Advanced modus on 2026-11-30 keeps that decision. The mode receipt leaves it as either \(m C\) or \(y\, m C\). A conditional shot in `02_galaxy_dynamics/seam_open_bridges_shot.json` evaluates \(\gamma=m C\) on a never-reheated photon bath and records \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^2\), tier `[O]`. That shot does not edit the receipt and does not produce \(\eta\). The identification is \(\gamma=m C\). The I.T.T. tensor is the stress-energy of that field. In the cosmic phase its density is \(\rho=m n\), the cold dark matter. One positive root on the never-reheated bath: \(m=5.166\times 10^{8}\,\mathrm{GeV}\), \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^{2}\). The receipt is [`02_galaxy_dynamics/COSMIC_PHASE_GAMMA_RULE.md`](02_galaxy_dynamics/COSMIC_PHASE_GAMMA_RULE.md). The dossier is on Chyren `main` at `9c9ae5822`.
+\(\gamma\) in \(|\beta|^2=\exp(-\pi k^2/\gamma)\) is not adopted. Advanced modus on 2026-11-30 keeps that decision. The mode receipt leaves it as either \(m C\) or \(y\, m C\). A conditional shot in `02_galaxy_dynamics/seam_open_bridges_shot.json` evaluates \(\gamma=m C\) on a never-reheated photon bath and records \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^2\), tier `[O]`. That shot does not edit the receipt and does not produce \(\eta\). The identification is \(\gamma=m C\). The seam field's cosmic density is \(\rho=m n\), the cold dark matter. That density is not I.T.T. One positive root on the never-reheated bath: \(m=5.166\times 10^{8}\,\mathrm{GeV}\), \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^{2}\). The receipt is [`02_galaxy_dynamics/COSMIC_PHASE_GAMMA_RULE.md`](02_galaxy_dynamics/COSMIC_PHASE_GAMMA_RULE.md). The dossier is on Chyren `main` at `9c9ae5822`.
