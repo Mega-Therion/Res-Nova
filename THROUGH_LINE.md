@@ -44,6 +44,12 @@ When only light remains, a photon carries no clock and no ruler, and the vast an
 
 Two loops close and repeat when their rates form a simple ratio. Detune one by a hair and the curve never repeats. The trits \(-1,0,+1\) are a simple ratio, so they close. A mass hierarchy would be that hair of detuning. It is not in the branching.
 
+## Eight and twenty-four
+
+The 22 November 2026 film on dimensions 8 and 24 is the packing fact under the roots already counted. In almost every dimension the densest packing of spheres is not known. In dimension 8 it is the E8 lattice, and each sphere meets 240 others. That 240 is `e8xE8` waiting on one factor: the root count in `E8Branching.lean`. In dimension 24 the packing is the Leech lattice. The papers are Viazovska (2016) for 8, and Cohn, Kumar, Miller, Radchenko, and Viazovska (2016) for 24. The film records the uniqueness of those two answers. It does not derive a mass.
+
+Three copies of that 8 are 24. Gap 2 in `UnifiedSpineGaps.lean` writes the lattice as \(\mathrm{II}_{25,1}=E_8^{\oplus 3}\oplus\mathrm{II}_{1,1}\), which is 24 plus a 2-plane. The three E8's sit in the 24. The remaining 2 is the light-cone pair. That is the seat of the third factor. It is not a 3+1 glued on afterwards. The 1 November reading that said "two E6's plus 3+1" was looking at this split and naming the 2-plane as spacetime. The lattice says the 2-plane is \(\mathrm{II}_{1,1}\).
+
 ## Newton
 
 Newton got as far as the solar system. Those rules stop there. They do not produce Einstein, and they do not produce quantum mechanics.
