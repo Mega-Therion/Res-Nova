@@ -1,29 +1,37 @@
-# Start from light
+# Phases
 
-Date: 2026-11-30. This replaces the deleted monograph as the starting page. Quantum gravity is not a postulate here.
+Date: 2026-11-30. Each phase has its own rules. A later phase carries the information of the earlier ones and is not governed by their rules. The only requirement is that one phase produce the transition into the next.
 
-## Primitive
+Quantum gravity is not a phase.
 
-At the bottom there is no gravity and no matter. There is information carried as light. The light contains geometry. Particles, forces, and matter are what that geometry does.
+## The regimes
 
-## What has to come out
+A. Light. Information only. No gravity, no matter. Rules of the light.
 
-One structure, four limits. Each limit is a separate job. None of them is a license to use the formula of another limit.
+B. Geometry, then particles, forces, and matter. Their own rules. The Standard Model numbers are the record this phase has to match.
 
-1. Geometry from the light.
-2. High acceleration, local and solar-system and inner galaxy: Newton and Einstein GR.
-3. Low acceleration, outer disk and rotation curves: \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\).
-4. The particle content. The textbook Standard Model is the target the geometry has to hit. It is not inserted by hand and called a derivation.
-5. Cosmology is a solution of the same light. The null-seam yield already calculated, \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), is a candidate solution with \(\gamma\) still unset. It does not choose \(\mu\), and it does not set a particle mass.
+C. Newton. Slow, weak, high acceleration. Newton's rules, and no further.
 
-## What is already solid enough to keep
+D. Einstein. Relativistic high acceleration, inner galaxy included. Einstein's rules, and no further. Newton is not the law here. Newton's phase produced the transition, and its information is still in the room.
 
-The \(\mu\) algebra and its Lean checks. The SPARC catalog, to be scored on the low-acceleration points. The seam calculation under the premises written in `SEAM.md`. The Standard Model numbers, as a target.
+E. Outer disk. Low acceleration. Rules: \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\). Einstein's equation is not the law here.
 
-## What is the wrong job
+F. Cosmos. Its own rules. The null-seam yield is a calculation sitting in this phase, with \(\gamma\) unset. It does not get to rewrite E or D.
 
-A graviton. A screen that pushes \(\mu\) into the solar system. One formula for every regime. Scoring the whole rotation curve and calling that a test of the outer disk.
+## The transitions
 
-## First construction
+G.O.D. and I.T.T. are not extra regimes. They are the transitions.
 
-Derive a geometry from light whose high-acceleration limit is Newton/GR and whose low-acceleration limit is \(\mu\). Particles come after that geometry exists. Not before.
+G.O.D. is the transition out of the light. The light's rules produce geometry. G.O.D. is that handoff. After it, geometry and particles run on their own rules, with the light's information kept and the light's rules left behind.
+
+I.T.T. is the transition out of Einstein. Einstein's rules produce the handoff when the acceleration falls. I.T.T. is that handoff. After it, the outer disk runs on \(\mu\), with Einstein's information kept and Einstein's equation left behind.
+
+Newton sits in its own place the same way. Einstein does not extend Newton. I.T.T. does not extend Einstein. The next phase handles the rest.
+
+## Solid pieces that already belong to a phase
+
+\(\mu\) and its Lean checks belong to E. SPARC, scored on the low-acceleration points, is the measurement of E. The seam calculation belongs to F. The Standard Model numbers belong to B, as the target, not as a block pasted into every later phase.
+
+## Wrong job
+
+Making Einstein's rules govern E. Making \(\mu\) govern C or D. A screen is that mistake. One ruleset stretched across A through F is that mistake.
