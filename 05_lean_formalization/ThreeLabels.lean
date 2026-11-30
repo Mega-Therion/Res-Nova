@@ -25,4 +25,4 @@ theorem nonzero_labels_are_one_generation :
 theorem three_families_of_the_light_generation : 3 * lightGeneration = 45 := by native_decide
 
 theorem opposite_label_flips_the_sign (q : Int) : netIndex (-q) = -netIndex q := by
-  simp [netIndex, Int.mul_neg, Int.neg_mul]
+  simp [netIndex, Int.mul_neg]
