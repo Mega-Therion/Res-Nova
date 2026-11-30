@@ -77,7 +77,7 @@
   "entries": [
     {
       "id": "EQ-01",
-      "equation_or_claim": "Frozen four-block program scope: Block 1 imported Standard Model, Block 2 ordinary GR outside galaxies, Block 3 galaxy axiom mu_std(x) = x/sqrt(1+x^2), Block 4 null-seam radiation yield I = 1/(8*pi^(3/2))",
+      "equation_or_claim": "Frozen four-block program scope: Block 1 imported Standard Model, Block 2 ordinary GR/Newton in the high-acceleration regime, Block 3 galaxy axiom mu_std(x) = x/sqrt(1+x^2), Block 4 null-seam radiation yield I = 1/(8*pi^(3/2))",
       "manuscript_ref": "Sec. 1.1, Table 1",
       "epistemic_tag": "[A]",
       "lean_module_and_theorem": null,
@@ -85,7 +85,7 @@
       "source_commit": "7b65744b4e3b3a29761eccc302f60a1ece045296",
       "reproduction_command": "python3 scripts/tier_legend_check.py --check",
       "output_artifact": "OUTSIDE_GALAXIES.md",
-      "caveats": "Block 1 is [C] textbook import; Block 2 keeps ordinary GR outside galaxies; Block 3 is [A] galaxy axiom; Block 4 seam mass remains symbolic and unfixed."
+      "caveats": "Block 1 is [C] textbook import; Block 2 keeps ordinary GR/Newton in the high-acceleration interior regime; Block 3 is [A] galaxy axiom; Block 4 seam mass remains symbolic and unfixed."
     },
     {
       "id": "EQ-02",

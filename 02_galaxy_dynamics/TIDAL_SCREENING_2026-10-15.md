@@ -1,6 +1,6 @@
 # Screening on the tidal coordinate: GW speed, well-posedness, SPARC and Cassini
 
-> **SCOPE NOTICE (2026-11-21):** Solar-system tidal screening as a required gate for `μ_std` is **withdrawn** under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) and [`../OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (Erratum `E-16`). `μ_std` is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies; computed numbers below remain archived as historical exploratory records only.
+> **SCOPE NOTICE (2026-11-21):** Solar-system tidal screening as a required gate for `μ_std` is **withdrawn** under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) and [`../OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (Erratum `E-16`). `μ_std` is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior); computed numbers below remain archived as historical exploratory records only.
 
 **Tier:**  `[D]` for §1–§2.  `[E]` for §3  (SPARC,  Cassini).  `[X]` for the curvature-built coordinate, the linear-onset form S1, and the AeST single-scalar form. `[O]` for the new constant x*, which RY admitted on 2026-10-15 under a refined rule (§5). **`[X]` since 2026-10-16 for the surviving form as built** (QUMOND, Φ_N's tidal tensor, S2, with the Lagrangian's zero C = 0): its shell term empties the observed Oort peak (`OORT_TORQUE_2026-10-16.md`). A variant with C ≠ 0 is `[O]` and untested.
 

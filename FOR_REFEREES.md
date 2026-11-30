@@ -2,13 +2,13 @@
 
 Read  this  first, then  the  ledger, then  the  manuscript.  The quotable  readiness score is the 2026-10-09 line at the top of `PEER_REVIEW_READINESS.md`. The in/out cut for a deposit is `publication/jewel_scope.tex`, printed before the title.
 
-**What this repository is:** a galactic interpolating law `μ_std(x) = x/√(1+x²)` scored on galaxies (`FRONT.md` Block 3; [`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md)), ordinary general relativity outside galaxies (`OUTSIDE_GALAXIES.md` Block 2), Lean-checked identities (98 targets), a Skordis–Złośnik AeST embedding, and a SPARC measurement with a systematic budget.
+**What this repository is:** a galactic interpolating law `μ_std(x) = x/√(1+x²)` scored on galaxies (`FRONT.md` Block 3; [`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md)), ordinary general relativity in the high-acceleration regime (`OUTSIDE_GALAXIES.md` Block 2), Lean-checked identities (98 targets), a Skordis–Złośnik AeST embedding, and a SPARC measurement with a systematic budget.
 
 **What this repository is not:** a completed derivation of `a0` from cosmology, a replacement for `Λ`CDM in the CMB, a theory without inputs (it carries two irreducible ones, the `a0` scale and the choice of μ), or a solar-system modification of `μ_std` (the agent-written joint `Cassini × SPARC` gate is withdrawn, Erratum `E-16`).
 
 ## Audit order
 
-1. `02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`, `FRONT.md`, and `OUTSIDE_GALAXIES.md` — domain split (galaxies vs. outside galaxies).
+1. `02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`, `FRONT.md`, and `OUTSIDE_GALAXIES.md` — domain split (high-acceleration interior vs. low-acceleration outer disk).
 2. `CURRENT_STATE_READ_THIS_FIRST.md` — live claim state & audits.
 3. `EPISTEMIC_BOUNDARY_v1.5.0.md` — historical v1.5.0 baseline, tagged.
 4. `AGENT_COVENANT.md` — what the authors forbid themselves to say.

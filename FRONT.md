@@ -8,9 +8,9 @@ The picture this page follows is the checked drawing in BLK-939. Two passes, wou
 
 1. **Standard Model, imported.** See [`IMPORTED_STANDARD_MODEL.md`](IMPORTED_STANDARD_MODEL.md). The gauge group, the fermion representations, the Higgs sector, and the measured couplings and mixing angles are taken from the textbook theory and tagged `[C]`. The anomaly check records that the textbook generation cancels, that `corpus_proposal` is null, and that `derived_from_geometry` is false. Passing that control does not create a geometric assignment, and it does not set the seam mass.
 
-2. **General relativity outside galaxies.** See [`OUTSIDE_GALAXIES.md`](OUTSIDE_GALAXIES.md). Unless a new screen is the explicit task, the solar system and the vacuum light cones stay on ordinary general relativity. The unscreened galaxy law is not promoted into those regimes.
+2. **Newtonian gravity and GR in the high-acceleration regime.** See [`OUTSIDE_GALAXIES.md`](OUTSIDE_GALAXIES.md). Standard Newtonian gravity and Einstein GR govern the local, solar-system, and intra-galactic interior scales, including local vacuum light cones, unless a new screen is the explicit task. The galaxy law is not promoted into that high-acceleration regime.
 
-3. **Galaxy law, an axiom.** On galaxies the interpolating function is \(\mu(x)=x/\sqrt{1+x^2}\), with one acceleration scale. Tag `[A]`. The action does not force it. It stays an axiom until a derivation exists outside the closed channels below. The Fisher identity that selects it is an input, not that derivation.
+3. **Galaxy law, an axiom, on the low-acceleration outer disk.** The interpolating function is \(\mu(x)=x/\sqrt{1+x^2}\), with one acceleration scale, governing the outer disk and the galactic rotation-curve scale. Tag `[A]`. The action does not force it. It stays an axiom until a derivation exists outside the closed channels below. The Fisher identity that selects it is an input, not that derivation.
 
 4. **Null-seam yield, calculated.** See [`SEAM.md`](SEAM.md). A radiation cosmology through a null seam has \(|\beta|^2=\exp(-\pi k^2/\gamma)\) and direct yield \(I=1/(8\pi^{3/2})\). \(\gamma\) is not fixed, and the mass is symbolic. The receipts live in `Chyren/state/` and in The Hood under BLK-936. They are not copied into this repository. The yield does not select the galaxy axiom and does not set a neutrino mass.
 

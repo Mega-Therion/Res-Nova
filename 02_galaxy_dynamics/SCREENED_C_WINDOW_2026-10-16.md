@@ -1,6 +1,6 @@
 # Working solution: C inside the Oort window
 
-> **SCOPE NOTICE (2026-11-21):** The solar-system screening / `working-C` track recorded here is **withdrawn as a gate on `μ_std`** under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) and [`../OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (Erratum `E-16`). `μ_std` is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies; computed numbers below remain archived as historical exploratory records only.
+> **SCOPE NOTICE (2026-11-21):** The solar-system screening / `working-C` track recorded here is **withdrawn as a gate on `μ_std`** under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) and [`../OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (Erratum `E-16`). `μ_std` is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior); computed numbers below remain archived as historical exploratory records only.
 
 **Choice:** RY, 2026-10-16. Use the closed form below. `C = 0` stays the failed pre-registered case `[X]`. This note does not retune `a₀`, `μ_std`, or `x*`.
 

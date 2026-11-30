@@ -49,8 +49,8 @@ Project: Res Nova Monograph / Chyren Autonomous Verification Pipeline
    shift and is not comparable to the Cassini bound on `γ − 1` (a light-propagation
    parameter), with which it was previously compared. Under
    `02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md` and `OUTSIDE_GALAXIES.md`,
-   `μ_std` with measured `a₀` is the galaxy law scored on galaxies, while ordinary GR
-   holds outside galaxies; the Cassini external-field quadrupole `Q₂`
+   `μ_std` with measured `a₀` is the galaxy law on the low-acceleration outer disk,
+   while ordinary GR/Newton governs the high-acceleration interior; the Cassini external-field quadrupole `Q₂`
    (`02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md`;
    `audits/2026-11-21/HILL_SPHERE_EFE_BVP.json`) is an out-of-domain solar-system
    extrapolation measurement, not a gate on or failure of `μ_std`.
@@ -132,7 +132,7 @@ theorem deviation_le_inv_two_sq {x : ℝ} (hx : 1 ≤ x) :
 /-- **Theorem 1.4 (Saturn-orbit monopole deviation).** For `x ≥ 5·10⁵`,
 `1 - μ_std(x) ≤ 2·10⁻¹²`. Monopole algebra only; see the module docstring for why
 this is not a Cassini clearance and why `μ_std` is scored on galaxies under
-`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md` while ordinary GR holds outside galaxies. -/
+`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md` while ordinary GR/Newton governs the high-acceleration interior regime. -/
 theorem saturn_monopole_deviation_le {x : ℝ} (hx : (500000 : ℝ) ≤ x) :
     1 - mu_std x ≤ 2 / 10 ^ 12 := by
   have hx1 : (1 : ℝ) ≤ x := by linarith

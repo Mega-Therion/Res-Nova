@@ -7,7 +7,7 @@ status: "completed"
 
 # Covariant Screening Gate After the C3 Mass-Term No-Go (`Issue #186`)
 
-**Governing Scope (`2026-11-21`):** Under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) (Erratum `E-16`) and [`OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md), `μ_std(x) = x/√(1+x²)` with measured `a₀` is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies. The calculations below evaluate specific covariant AeST screening mechanisms without post-hoc tuning and without treating solar-system extrapolations as failures of `μ_std`.
+**Governing Scope (`2026-11-21`):** Under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) (Erratum `E-16`) and [`OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md), `μ_std(x) = x/√(1+x²)` with measured `a₀` is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior). The calculations below evaluate specific covariant AeST screening mechanisms without post-hoc tuning and without treating solar-system extrapolations as failures of `μ_std`.
 
 ## 1. C3 Ghost-Condensate Mass-Term Arithmetic No-Go (`[X]` / `[P]`)
 

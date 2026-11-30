@@ -58,7 +58,7 @@ The lesson is structural, not incidental: **a uniqueness theorem that returns th
 | `c_s^2 <= 1` | satisfied for `K2 >~ 60` | no |
 | k-essence `C^AB -> 0` | discharged: excludes k-essence, not AeST | no |
 | BBN 5% on `G_cosmo/G_N` | cleared by `Q^4` radiation tracker (`eps_Q = 0.0363`, `1.35 sigma` in `Q4_BOLTZMANN_CMB_PK_FIT.json`) | resolved |
-| Cassini `Q2` (solar system) | out-of-domain extrapolation only; ordinary GR holds outside galaxies (`OUTSIDE_GALAXIES.md`, `GALAXY_LAW_SCOPE_2026-11-21.md`); joint `Cassini x SPARC` gate withdrawn | **no** (not a gate on galaxy law) |
+| Cassini `Q2` (solar system) | out-of-domain extrapolation only; ordinary GR/Newton governs the high-acceleration interior regime (`OUTSIDE_GALAXIES.md`, `GALAXY_LAW_SCOPE_2026-11-21.md`); joint `Cassini x SPARC` gate withdrawn | **no** (not a gate on galaxy law) |
 
 ## 4. Reproduce every verdict
 

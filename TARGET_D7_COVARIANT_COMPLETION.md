@@ -6,8 +6,8 @@ action (free function of the *vector* kinetic scalar `K` + disformal matter coup
 retracted **[X]**, and with it the cosmological-screening chain that rested on it.
 A new, sharper obstruction is derived in §4: the `x/(1+x)` interpolation tail leaves a
 **constant anomalous acceleration ≈ a₀** if it is used in the solar system. That extension
-is not the live law. Outside galaxies the law is general relativity
-(`OUTSIDE_GALAXIES.md`). On galaxies `μ_std` is an axiom (`FRONT.md`).
+is not the live law. In the high-acceleration regime the law is Newtonian gravity and GR
+(`OUTSIDE_GALAXIES.md`). On the low-acceleration outer disk `μ_std` is an axiom (`FRONT.md`).
 **Last updated:** 2026-10-31 (§4 domain)
 **Author:** R.W. Yett / Sovereign Architecture Group
 **Tags:** `[P]` proved · `[D]` derived here · `[C]` cited · `[O]` open · `[X]` killed
@@ -196,8 +196,8 @@ $106.75$ is not a result of this file. The index of the neighboring strands is `
 ## 4. What the galaxy tails do if they are extended into the solar system **[D]** **[X]** for that extension
 
 This section computes the residual of using a galactic interpolating function at solar-system
-accelerations. It is not a prediction of the live theory. Outside galaxies the gravitational
-law is general relativity (`OUTSIDE_GALAXIES.md`). The unscreened case $S=1$ in
+accelerations. It is not a prediction of the live theory. In the high-acceleration regime the gravitational
+law is Newtonian gravity and GR (`OUTSIDE_GALAXIES.md`). The unscreened case $S=1$ in
 `02_galaxy_dynamics/screen_mass_cassini.json` is why $\mu_{\rm std}$ stops at galaxies: the
 keys `unscreened_S_eq_1_sigma_2014` are `5.3666…` and `5.7`, and
 `unscreened_S_eq_1_sigma_2026` are `9.7222…` and `10.2777…`. $\lambda$ and $M$ are not fitted
@@ -313,7 +313,7 @@ weak_field_balance : ∀ (x : ℝ), x > 0 → μ x = x / (1 + x) ∨ μ x = x / 
 **§4.2 excludes the left branch from the solar system.** The $1/x^2$ tail removes that
 constant residual. It does not admit the right branch to the solar system. The isolated-Sun
 monopole being far below a bound is not the test in `screen_mass_cassini.json`, and that
-file's unscreened $S=1$ run fails. Neither branch is the gravitational law outside galaxies.
+file's unscreened $S=1$ run fails. Neither branch is the gravitational law of the high-acceleration interior.
 $\mu_{\rm std}$ remains the galaxy axiom (`FRONT.md`). Deriving which branch a dual-channel
 construction produces is closed as a route (2026-10-31). It is not reopened here.
 

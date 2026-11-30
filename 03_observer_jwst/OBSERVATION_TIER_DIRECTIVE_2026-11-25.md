@@ -10,7 +10,7 @@
 
 ## The two tiers
 
-1. **Dynamics tier: a galaxy as a system.** The ITT action is applied at the galaxy's own level. This is the galaxy law (FRONT Block 3), scored on galaxies (`GALAXY_LAW_SCOPE_2026-11-21.md`). Ordinary GR holds outside galaxies (`OUTSIDE_GALAXIES.md`).
+1. **Dynamics tier: a galaxy as a system.** The ITT action is applied at the galaxy's own level. This is the galaxy law (FRONT Block 3), scored on galaxies (`GALAXY_LAW_SCOPE_2026-11-21.md`). Ordinary GR/Newton governs the high-acceleration interior (`OUTSIDE_GALAXIES.md`).
 2. **Observation tier: how we see galaxies.** A **geometric optical effect** acts on the light that reaches us from galaxies. In RY's reading, it is what science has called dark matter. The JWST "impossible" early galaxies and other galactic anomalies are to be addressed at this tier, not by modifying dynamics at another scale.
 
 ## Consequences for current work

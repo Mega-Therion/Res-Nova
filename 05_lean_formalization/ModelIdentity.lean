@@ -190,7 +190,7 @@ def canonical : ModelIdentity where
     "What independent mechanism, if any, yields the 1/(2 pi) in a0? (O1; audit §7)"
   irreducibleParameters := [.a0Scale, .interpolationChoice]
   singleBranchAllRegimes := .open
-    "Outside galaxies, ordinary GR holds (FRONT.md Block 2, OUTSIDE_GALAXIES.md); mu_std is the galaxy law scored on galaxies (GALAXY_LAW_SCOPE_2026-11-21.md). Open: whether one covariant completion also resolves X-COP cluster outskirts and D7 branch selection without ad-hoc solar-system screens (audit §7)."
+    "In the high-acceleration interior, ordinary GR/Newton holds (FRONT.md Block 2, OUTSIDE_GALAXIES.md); mu_std is the galaxy law scored on galaxies (GALAXY_LAW_SCOPE_2026-11-21.md). Open: whether one covariant completion also resolves X-COP cluster outskirts and D7 branch selection without ad-hoc solar-system screens (audit §7)."
 
 /-! ## Bookkeeping checks on the record (`[arith]`) -/
 
