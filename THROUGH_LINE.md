@@ -40,7 +40,7 @@ I.T.T. runs here. SPARC, 175 galaxies, 3,391 points, catalog Υ = 1, a₀ = 1.16
 
 Space is a superfluid. Light travels differently through each phase of it, the way light travels differently through ice, liquid water, gas, and plasma. Newton, Einstein, I.T.T., and the cosmos are phases of that superfluid. Crossing from one to the next is a change in how the light propagates, not an extension of the previous equation.
 
-The Hood manuscript `2026-11-04__antigravity_cli__holographic-non-metric-superfluid-manuscript-cam` writes a condensate in galaxies and an evaporated gas in clusters. Muse's audit withheld the seal. The phase picture above does not depend on that paper's Cassini number.
+The Hood manuscript `2026-11-04__antigravity_cli__holographic-non-metric-superfluid-manuscript-cam` adds a cluster phase between the outer disk and the cosmos: below a critical temperature the vacuum is a condensate and the phonon law is \(\mu\); above it the condensate evaporates into a collisionless gas. Muse's audit withheld the seal. The paper's Cassini \(1/r^4\) number does not follow from the potential printed in it, and its derivation of \(a_0=cH_0/2\pi\) from the de Sitter temperature is the matching the horizon algebra already says cancels. Neither of those claims is on this line. The manuscript does not mention \(\gamma\).
 
 ## F. Cosmos
 
@@ -52,4 +52,6 @@ A screen. The \(S=1\) Cassini run used as a boundary. The joint Cassini×SPARC g
 
 ## Still unset
 
-The charge Q = 1 is an input to the index. The mass hierarchy is not in it. \(\gamma\) in the seam is unset.
+The charge Q = 1 is an input to the index. The mass hierarchy is not in it.
+
+\(\gamma\) in \(|\beta|^2=\exp(-\pi k^2/\gamma)\) has not been adopted. The mode receipt leaves it as either \(m C\) or \(y\, m C\). A conditional shot in `02_galaxy_dynamics/seam_open_bridges_shot.json` evaluates \(\gamma=m C\) on a never-reheated photon bath and records \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^2\), tier `[O]`. That shot does not edit the receipt, does not produce \(\eta\), and is not a result. Nothing measured forces one value. It can be set later by choosing the identification. It is not required to stay unset.
