@@ -34,6 +34,16 @@ The reading that joins them to the light is the vacuum one. A calm vacuum is alr
 
 Three incoming beams producing one new beam in the dark between them (vacuum four-wave mixing) is the picture of three labels meeting in the vacuum and one new mode coming out. It is a picture. It is not a mass ratio, and the mass hierarchy is still not in this branching.
 
+## The point
+
+The 24 November 2026 film states the same object from the point. A point has no size from outside and no edge from inside. Send it around and it returns. From above, the loop goes nowhere. From the side, it never repeats a moment. Edge-on, it is a wave: a loop unrolled through time. That edge-on reading is the light.
+
+The circles are the SU(2) carrier. Hopf fills the three-sphere with circles, every one linked with every other once, and the circle through the point at infinity looks like a straight line. A turn through the fourth dimension hands that role to the next circle. Penrose found the same linked circles in rays of light. The film records that. It does not add a new root count.
+
+When only light remains, a photon carries no clock and no ruler, and the vast and the tiny are the same shape. The next step in the film is a rescaling. On this line that rescaling is the seam, \(\gamma=m C\): the scale puts a clock back, and a clock is a mass. The film then follows Penrose's proposal that one eon's edge is the next eon's beginning. That proposal is not a result here.
+
+Two loops close and repeat when their rates form a simple ratio. Detune one by a hair and the curve never repeats. The trits \(-1,0,+1\) are a simple ratio, so they close. A mass hierarchy would be that hair of detuning. It is not in the branching.
+
 ## Newton
 
 Newton got as far as the solar system. Those rules stop there. They do not produce Einstein, and they do not produce quantum mechanics.
