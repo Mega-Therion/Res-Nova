@@ -56,7 +56,7 @@ Three copies of that 8 are 24. Gap 2 in `UnifiedSpineGaps.lean` writes the latti
 
 ## The bundle chamber
 
-The Schoen charge matrix in `PancharatnamWindow.lean` is the heterotic chamber, not another opening of the 27. `SchoenBundle.lean` reads its columns as five line bundles. Each column sums to 0. The combination of columns 1, 2, and 5 is the zero charge, with integer vector \((1,1,0,0,1)\). Five labels, rank 4. The slopes need the triple intersections, and those numbers are not in the source, so the slopes stay unevaluated.
+The heterotic chamber is not another opening of the 27. `SchoenBundle.lean` uses the five line bundles in Anderson, Gray, Lukas, and Palti, arXiv:1106.4804, equation (5.14), on their \(h^{1,1}=5\) complete intersection. The five charge vectors sum to zero, so \(c_1(V)=0\). Every slope vanishes when the slope vector \(\kappa\) lies along \((1,2,2,1,5)\). The paper states that this happens inside the Kähler cone. The triple intersections that produce \(\kappa\) are their equation (5.12). The matrix in `PancharatnamWindow.lean` is the earlier posted one, and it is not this bundle.
 
 ## Newton
 
