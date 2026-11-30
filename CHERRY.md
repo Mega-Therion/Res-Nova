@@ -20,9 +20,13 @@ Cosmos. Keep the null-seam calculation in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\
 
 The screen. The \(S=1\) Cassini run as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." The loop-quantum-gravity area spectrum in the 13 August paper. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result. The deleted monograph. Any page that files G.O.D. as one transition among others.
 
-## Left
+## The light
 
-The rules of the light, classified by G.O.D., not written.
+The light is the SU work and the E8×E8×E8 work. It is not an empty phase.
+
+Kept there: `05_lean_formalization/SU2CarrierRungs.lean`, `FiniteSU2Envelope.lean`, `BinaryTetrahedral.lean`, the SU(3) anomaly checks in `UnifiedSpineGaps.lean`, and the E8×E8 root count in `StringTheoryBridge.lean` (480 roots, two factors). The triple product was examined on 1 November 2026 in the synthesis thread G-199c3. That note stopped it as a seat in 3+1. Under this board it is the light, not a seat in spacetime.
+
+## Left
 
 Particles, forces, and matter. The Standard Model is the target. Not produced.
 

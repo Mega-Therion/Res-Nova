@@ -10,7 +10,7 @@ Quantum gravity is not a phase.
 
 ## The regimes
 
-A. Light. Information only. No gravity, no matter.
+A. Light. The SU work and the E8×E8×E8 work. Information and symmetry group structure. No gravity, no matter.
 
 B. Geometry, then particles, forces, and matter. The Standard Model numbers are the target.
 
