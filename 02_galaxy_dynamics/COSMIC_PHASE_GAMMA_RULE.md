@@ -12,4 +12,6 @@ A fermion of constant physical mass \(m\) on the odd tetrad \(e^a{}_\mu=C\tau\,\
 
 So the identification is \(\gamma=m C\). The option \(y\, m C\) does not survive unless a new premise is added.
 
-The value is not derived. \(m\) and \(C\) are still open. The shot \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^2\) uses an adopted mass and a never-reheated photon bath. It is not this identification's number.
+The I.T.T. tensor is that field's stress-energy. In the May 2026 definition it is the stress-energy of \(\Phi\). On the outer disk its rule is \(\mu\). In the cosmic phase its energy density is \(\rho=m n\), the yield of the produced quanta. That density is the cold dark matter density. This is the identification, not an extra premise pasted on afterwards.
+
+The yield scales as \(m^{3/2}\), so \(\rho\) scales as \(m^{5/2}\). One positive root. The seam has no thermal epoch, so the bath is the never-reheated photon gas, not the heated cosmic-microwave temperature. The root is \(m=5.166\times 10^{8}\,\mathrm{GeV}\). With \(C=5.404\times 10^{-45}\,\mathrm{GeV}\) on that bath, \(\gamma=m C=2.792\times 10^{-36}\,\mathrm{GeV}^{2}\). Both numbers are the evaluated root in `seam_open_bridges_shot.json`. The May draft's \(\kappa=0.9539\) is not this derivation.
