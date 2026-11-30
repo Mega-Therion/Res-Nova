@@ -1,6 +1,6 @@
 # Cherry pick
 
-Date: 2026-11-30.
+Date: 2026-11-30. The assembled line is [`THROUGH_LINE.md`](THROUGH_LINE.md).
 
 G.O.D. is the theory. It is the closest thing to a why. Everything comes from it. It is not a phase and not a transition. It does the classifying.
 
