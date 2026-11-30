@@ -33,7 +33,7 @@ Up through the first cherry pick, the work was run from gravity toward the quant
 Comes back, to be redone from the light:
 
 - The quantum-gravity notes, and the loop-quantum-gravity area spectrum. They were asked to come out of gravity. On this line the light is the start. They are reread from that end. The spectrum is not restored as a result of the old paper.
-- \(V_{240}\) as a gravitational substrate. The count 240 is already the root count of one E8. The substrate use stays retired. The count stays.
+- \(V_{240}\) as a gravitational substrate. Pass 1 of [`REWORK_FROM_THE_LIGHT.md`](REWORK_FROM_THE_LIGHT.md) rereads it. The count 240 is the root count of one E8, the pairs are \(240^2=57600\), and the old ambient 58,000 is larger by \(400=20^2\). The substrate use stays retired.
 - \(\Omega_\Lambda=\ln 2\). It was asked of a horizon story running from gravity. The only object allowed to be asked now is the seam yield, \(I=1/(8\pi^{3/2})\). That yield is not \(\ln 2\). The Pantheon+ test stays a test. The conjecture is back on the bench. It is not a result, and the seam has not produced it.
 - The deleted monograph. It defended the backwards story. Its light, its SU carrier, and its E8 roots are the spine of [`THROUGH_LINE.md`](THROUGH_LINE.md). The monograph is not restored.
 - Pages that filed G.O.D. as a transition, or I.T.T. as \(\mu\), as a single \(\kappa\), or as the seam tensor. The classification and the band are on the line. Those three identifications stay retracted (`CLM-Z-R1`, `CLM-Z-R2`, `CLM-Z-R3`).
