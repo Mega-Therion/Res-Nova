@@ -14,6 +14,10 @@ Einstein. Finished. Stays in the relativistic high-acceleration regime. Stops.
 
 I.T.T. Keep the law and the Lean checks of its algebra: `05_lean_formalization/MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. Keep the SPARC catalog as the measurement. Do not keep the whole-curve chi-squared as the result. The score is the low-acceleration points.
 
+Keep the 25 November lensing re-test, `03_observer_jwst/POM1V2_MASS_SYSTEM_RECORD_2026-11-25.md`. With early-type stars scaled by 1.4 and hot gas included, early and late types sit on the same \(\mu\) at the same \(a_0\). Joint \(\chi^2 = 17.8/14\). The early-minus-late difference is not a split (\(p = 0.28\)). It is a re-test on data already seen. The first version, stars and cold gas only, stays failed.
+
+Keep the 27 November dispersion endpoints, `02_galaxy_dynamics/DISPERSION_QUADRATURE_AUDIT_2026-11-27.md` and `05_lean_formalization/DispersionQuadrature.lean`. A cold spiral barely moves, factor about 1.01. A pure elliptical is \(\sqrt{2}\). On 5,418 elliptical lenses that factor takes the weak-lensing \(\chi^2\) from 22.3/7 to 12.8/7. The 39,632 cold spirals are unchanged. Do not keep the claim that this factor is already the physical coupling to the baryons. That identification is open.
+
 Cosmos. Keep the null-seam calculation in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\). \(\gamma\) is not a known number. This phase is not I.T.T. and it is not Einstein.
 
 ## Not kept
@@ -30,6 +34,4 @@ Kept there: `05_lean_formalization/SU2CarrierRungs.lean`, `FiniteSU2Envelope.lea
 
 Particles, forces, and matter. The Standard Model is the target. Not produced.
 
-The SPARC rescore on the low-acceleration points only.
-
-The cosmic phase closed: \(\gamma\) fixed from the previous phase, or left open on purpose.
+\(\gamma\) is not adopted. The receipt still allows \(m C\) or \(y\, m C\). The conditional shot is not the value.
