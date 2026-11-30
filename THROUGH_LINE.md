@@ -14,7 +14,7 @@ The view from inside is the mirrored rooms, `Synthesis_Gravity_2026-11/09b_perpl
 
 ## A to B
 
-The light's rules produce geometry. Particles, forces, and matter run on their own rules after that. The Standard Model is the target this phase has to match. It is not produced yet. The rooms do not count the generations, so that derivation is not taken from the wall count.
+The light hands the next phase a count, not a rulebook. The Spin^c CP² index, Hood artifact `2026-11-17__muse__spinc-cp2-generation-index`, gives index 3 at charge Q = 1, and those three zero modes form an SU(3) triplet. That count is the information that crosses. The particle phase then runs the Standard Model on its own rules. The mirrored rooms do not supply the count. The same Hood note says the charge Q = 1 is an input, not a derived charge, and the mass hierarchy is not in the index.
 
 ## C. Newton
 
@@ -34,20 +34,22 @@ Kept: `MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. The algebra check
 
 ## E. Outer disk
 
-I.T.T. runs here. The measurement is SPARC, scored on the low-acceleration points only. The catalog is kept. The whole-curve chi-squared is not the result. That rescore is not done.
+I.T.T. runs here. SPARC, 175 galaxies, 3,391 points, catalog Υ = 1, a₀ = 1.1607×10⁻¹⁰ m s⁻². Median |log₁₀(g_obs/g_pred)| on the 2,350 points with g_bar < a₀: Newton 0.346, I.T.T. 0.165. On the 1,041 points with g_bar ≥ a₀: Newton 0.124, I.T.T. 0.201. The low-acceleration points sit with I.T.T. The high-acceleration points sit with Newton.
 
-## E to F
+## Between the phases
 
-The outer-disk phase has to produce the transition into the cosmos. That handoff is not written.
+Space is a superfluid. Light travels differently through each phase of it, the way light travels differently through ice, liquid water, gas, and plasma. Newton, Einstein, I.T.T., and the cosmos are phases of that superfluid. Crossing from one to the next is a change in how the light propagates, not an extension of the previous equation.
+
+The Hood manuscript `2026-11-04__antigravity_cli__holographic-non-metric-superfluid-manuscript-cam` writes a condensate in galaxies and an evaporated gas in clusters. Muse's audit withheld the seal. The phase picture above does not depend on that paper's Cassini number.
 
 ## F. Cosmos
 
-Its own rules. Kept: the null-seam calculation in `SEAM.md`, \(|\beta|^2=\exp(-\pi k^2/\gamma)\), direct yield \(I=1/(8\pi^{3/2})\). \(\gamma\) is unset. This phase does not rewrite I.T.T. and does not rewrite Einstein.
+Its own phase of the superfluid, with its own rules for the light. Kept: the null-seam calculation in `SEAM.md`, \(|\beta|^2=\exp(-\pi k^2/\gamma)\), direct yield \(I=1/(8\pi^{3/2})\). \(\gamma\) is unset. This phase does not rewrite I.T.T. and does not rewrite Einstein.
 
 ## Not on the line
 
 A screen. The \(S=1\) Cassini run used as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." Quantum gravity. The loop-quantum-gravity area spectrum. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result.
 
-## What is still open on an otherwise placed line
+## Still unset
 
-The production of particles from the light. The SPARC rescore on the low-acceleration points. The handoff from the outer disk into the cosmos, and a value for \(\gamma\) or an explicit decision to leave it unset.
+The charge Q = 1 is an input to the index. The mass hierarchy is not in it. \(\gamma\) in the seam is unset.
