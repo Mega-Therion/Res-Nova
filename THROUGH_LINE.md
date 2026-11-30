@@ -26,7 +26,9 @@ Opening one E8 is the particle content. `E8Branching.lean` partitions the 240 ro
 
 The SU(3) in that product is the family symmetry. The SU(2) of the carrier meets it inside the 27. `e6_27_multiplets` in `UnifiedSpineGaps.lean` lists the eleven slots of \(27=16+10+1\), and the six anomaly theorems on that list are zero: gravitational, cubic hypercharge, SU(3)×Y, SU(2)×Y, cubic color, and an even number of SU(2) doublets (Witten). The doublets in the list are \(Q_L\), \(L_L\), \(H_u\), and \(H_d\). `step2_branching_27` is \(16+10+1=27\), and `step3_dimension` puts the SU(3) copies, the SU(3) adjoint, and the SO(10)×U(1) pieces back together as 248.
 
-The right-handed electron slot is \((1,0,1,6)\), so \(Y=+1\). `index_Q1_three_generations` in `CP2SpincIndex.lean` evaluates the Spin^c CP² index at that charge and gets 3. The charge is that slot. It is no longer a free dial. The three copies are equal under SU(3). The index counts them. It does not order their masses. The mass hierarchy is not in the branching, and this work does not contain it.
+The right-handed electron slot is \((1,0,1,6)\), so \(Y=+1\). `index_Q1_three_generations` in `CP2SpincIndex.lean` evaluates the Spin^c CP² index at that charge and gets 3. The charge is that slot. It is no longer a free dial.
+
+The three labels on the family symmetry are the \(\mathbb{Z}_3\) trits \(q\in\{-1,0,+1\}\) (`trits` in `SovereignConstants.lean`). `open3_folio43_chirality_selection` sends them to net chiral indices \(3q\), which are \(-3,0,+3\). The trit \(0\) is vector-like. Each nonzero trit has absolute index 3, and \(q\mapsto -q\) swaps the two signs. These are the three labels. They are not three equal copies, and they are not mass ratios. The mass hierarchy is still not in this branching.
 
 ## Newton
 
