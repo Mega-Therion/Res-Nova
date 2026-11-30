@@ -6,7 +6,7 @@
 
 ## Decision
 
-Do not import the shared memo into Res Nova's live claim registry or promote its `[P]`, `[O]`, or `[X]` labels. The memo is a separate speculative architecture built around a finite-thickness superfluid bubble wall, nonlocal symmetric teleparallel gravity, AQUAL/BEC wave mechanics, and a dark-bubble embedding. Res Nova's current live seat is narrower: the galaxy law `μ_std` on galaxies, ordinary GR outside galaxies, and the corrected AeST cosmological sector. The memo does not supply repository-mirrored action files, frozen gate protocols, source-data manifests, code, hashes, independent implementations, or receipts that satisfy Res Nova's evidence rules.
+Do not import the shared memo into Res Nova's live claim registry or promote its `[P]`, `[O]`, or `[X]` labels. The memo is a separate speculative architecture built around a finite-thickness superfluid bubble wall, nonlocal symmetric teleparallel gravity, AQUAL/BEC wave mechanics, and a dark-bubble embedding. Res Nova's current live seat is narrower: the galaxy law `μ_std` on galaxies, ordinary GR/Newton in the high-acceleration regime, and the corrected AeST cosmological sector. The memo does not supply repository-mirrored action files, frozen gate protocols, source-data manifests, code, hashes, independent implementations, or receipts that satisfy Res Nova's evidence rules.
 
 The memo is still useful as a lead sheet. It contains several potentially testable mathematical or numerical ideas, and some of its negative conclusions independently point in the same direction as existing Res Nova exclusions. Those points should remain external leads until reconstructed under a named model and frozen protocol.
 

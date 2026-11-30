@@ -1,6 +1,6 @@
 # Hill-Sphere Barycentric Matching BVP Extrapolation ($Q_2$ at $9.5\,\mathrm{AU}$)
 
-> **SCOPE NOTICE (2026-11-21):** Under [`../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md) and [`../../OUTSIDE_GALAXIES.md`](../../OUTSIDE_GALAXIES.md) (Erratum `E-16`), `μ_std` with measured `a₀` is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies. The Cassini external-field quadrupole `Q₂` is **not** a gate on `μ_std`, `a₀`, or SPARC. All computed numbers below remain archived strictly as **out-of-domain extrapolation measurements** — not a failure of the galaxy law.
+> **SCOPE NOTICE (2026-11-21):** Under [`../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md) and [`../../OUTSIDE_GALAXIES.md`](../../OUTSIDE_GALAXIES.md) (Erratum `E-16`), `μ_std` with measured `a₀` is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior). The Cassini external-field quadrupole `Q₂` is **not** a gate on `μ_std`, `a₀`, or SPARC. All computed numbers below remain archived strictly as **out-of-domain extrapolation measurements** — not a failure of the galaxy law.
 
 - **Date:** 2026-11-21
 - **Epistemic Tag:** `[D]` (out-of-domain extrapolation measurement)

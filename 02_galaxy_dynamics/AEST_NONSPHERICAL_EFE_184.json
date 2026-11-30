@@ -2,7 +2,7 @@
   "issue": 184,
   "date": "2026-11-28",
   "source_revision": "7b65744b4e3b3a29761eccc302f60a1ece045296",
-  "scope_note": "Per 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std is the galaxy law scored on galaxies and ordinary GR holds outside galaxies. Solar-system Cassini Q_2 numbers are out-of-domain extrapolations / specific two-derivative AeST ansatz measurements, NOT a gate on or failure of mu_std.",
+  "scope_note": "Per 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std is the galaxy law scored on galaxies and ordinary GR/Newton governs the high-acceleration interior regime. Solar-system Cassini Q_2 numbers are out-of-domain extrapolations / specific two-derivative AeST ansatz measurements, NOT a gate on or failure of mu_std.",
   "constants": {
     "GM_sun_m3_s2": 1.32712e+20,
     "a0_fitted_m_s2": 1.1607e-10,

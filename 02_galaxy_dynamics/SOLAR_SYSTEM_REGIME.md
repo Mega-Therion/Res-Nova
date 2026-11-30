@@ -1,6 +1,6 @@
 # Solar-system regime, galaxy scale held fixed
 
-> **SCOPE NOTICE (2026-11-21):** Under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) and [`../OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (Erratum `E-16`), `μ_std` with measured `a₀` is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies. The Cassini `Q₂` values computed below and stored in `SOLAR_SYSTEM_REGIME.json` are preserved strictly as **measurements of an out-of-domain extrapolation** — they are **not** a gate on or failure of `μ_std`, `a₀`, or SPARC, and `μ_std` does not require a solar-system screen.
+> **SCOPE NOTICE (2026-11-21):** Under [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) and [`../OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (Erratum `E-16`), `μ_std` with measured `a₀` is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior). The Cassini `Q₂` values computed below and stored in `SOLAR_SYSTEM_REGIME.json` are preserved strictly as **measurements of an out-of-domain extrapolation** — they are **not** a gate on or failure of `μ_std`, `a₀`, or SPARC, and `μ_std` does not require a solar-system screen.
 
 **Date:** 2026-10-04 (scope notice added 2026-11-21)
 
@@ -27,4 +27,4 @@ The external field is \(g_e = 1.9\) to \(2.4\times 10^{-10}\,\mathrm{m\,s^{-2}}\
 
 ## What the extrapolation records
 
-Extrapolated unscreened into the solar system, the dual channel leaves a constant acceleration offset \(\approx a_0\), while `μ_std` leaves a tiny isolated-Sun monopole and an external-field quadrupole `Q₂`. Under [`OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (`FRONT.md` Block 2) and [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md), ordinary general relativity holds outside galaxies; the galaxy law `μ_std` stops at galaxies and is **not** retuned or screened to fit Saturn extrapolation numbers.
+Extrapolated unscreened into the solar system, the dual channel leaves a constant acceleration offset \(\approx a_0\), while `μ_std` leaves a tiny isolated-Sun monopole and an external-field quadrupole `Q₂`. Under [`OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md) (`FRONT.md` Block 2) and [`GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md), ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior); the galaxy law `μ_std` stops at galaxies and is **not** retuned or screened to fit Saturn extrapolation numbers.

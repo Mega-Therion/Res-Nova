@@ -5,7 +5,7 @@
   "orcid": "0009-0001-1303-7190",
   "candidate_adopted": false,
   "overall_route_1b_verdict": "FAIL_SPARC_NOT_ADOPTED",
-  "scope_notice": "Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std + measured a_0 is the galaxy law scored on galaxies and ordinary GR holds outside galaxies. Candidate nu_6 is evaluated strictly to close Issue #187 and is NOT adopted.",
+  "scope_notice": "Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std + measured a_0 is the galaxy law scored on galaxies and ordinary GR/Newton governs the high-acceleration interior regime. Candidate nu_6 is evaluated strictly to close Issue #187 and is NOT adopted.",
   "provenance": {
     "git_head_commit": "7b65744b4e3b3a29761eccc302f60a1ece045296",
     "script_path": "06_foundations/nu6_total_embedding/verify_nu6_pass3_closure.py",

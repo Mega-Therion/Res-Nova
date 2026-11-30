@@ -2,7 +2,7 @@
   "issue": 186,
   "date": "2026-11-28",
   "source_revision": "7b65744b4e3b3a29761eccc302f60a1ece045296",
-  "scope_note": "Per 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std is the galaxy law scored on galaxies and ordinary GR holds outside galaxies. This gate tests whether first-order spatial-gradient R3 operators L_R3(Y) screen the solar-system EFE quadrupole without suppressing galactic MOND.",
+  "scope_note": "Per 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md, mu_std is the galaxy law scored on galaxies and ordinary GR/Newton governs the high-acceleration interior regime. This gate tests whether first-order spatial-gradient R3 operators L_R3(Y) screen the solar-system EFE quadrupole without suppressing galactic MOND.",
   "c3_ghost_condensate_mass_nogo": {
     "r_M_meters": 1069289013987233.5,
     "r_M_pc": 0.03465329690960212,

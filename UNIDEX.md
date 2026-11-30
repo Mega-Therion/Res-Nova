@@ -17,7 +17,7 @@ The seam's letters are CPT. Boyle–Finn–Turok cosmology is a different theory
 | Strand | What is solid | Tag | What it may bear on | What it must not set |
 | :--- | :--- | :--- | :--- | :--- |
 | Standard Model | Textbook gauge group, one-generation Weyl list, Higgs, measured couplings. Anomaly control cancels. `derived_from_geometry` is false. | `[C]` | The metric it is coupled to. A dilution ratio, not yet written, against the adopted photon ruler. | Hypercharges. The seam mass. The galaxy axiom. |
-| General relativity outside galaxies | Solar system and vacuum light cones, unless a new screen is the explicit task. | `[C]` | The metric of the import. The metric of the seam. | A promotion of \(\mu_{\rm std}\) into those regimes. |
+| General relativity in the high-acceleration regime | Solar system and vacuum light cones, unless a new screen is the explicit task. | `[C]` | The metric of the import. The metric of the seam. | A promotion of \(\mu_{\rm std}\) into those regimes. |
 | Galaxy law | \(\mu(x)=x/\sqrt{1+x^2}\) on galaxies. Fisher identity is an input. | `[A]` | Galactic phenomenology already computed under that axiom. | The solar system. The seam yield. A neutrino mass. |
 | Null seam | \(\|\beta\|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\). | `[D]` | Which cosmological integral is calculated. | \(\mu_{\rm std}\). A numerical mass. A derived \(g_\star\). \(g_\star=106.75\). A right-handed neutrino. |
 | Shadow | A boundary-induced second copy. Matter and antimatter are an orientation on that copy, not a second substance. | interpretation | The two sides of the seam, as a reading only. | The baryon-to-photon ratio. The cosmic baryon fraction. The seam mass. |
@@ -28,7 +28,7 @@ The seam's letters are CPT. Boyle–Finn–Turok cosmology is a different theory
 
 1. The seam does not select the galaxy axiom. The axiom does not set \(I\).
 2. The seam receipt does not evaluate \(g_\star\). The entropy ruler in the mass root is an adopted declaration, tier `[O]`, dated 2026-10-31: the photon gas, two helicities, \(g_\star=2\). The imported Weyl list may enter only as a later dilution ratio, and that ratio is not written. The textbook \(106.75\) is not a result. Job B's seam row stays null.
-3. The import is consistent on the general-relativistic metric outside galaxies. Pasted onto a modified metric, the same Lagrangian is a new theory: orbits, light bending, and gravitational-wave speed become predictions.
+3. The import is consistent on the general-relativistic metric in the high-acceleration regime. Pasted onto a modified metric, the same Lagrangian is a new theory: orbits, light bending, and gravitational-wave speed become predictions.
 4. The shadow reading may sit on the two sides of the seam. The mode receipt does not turn the odd tetrad into a bounce, and it does not pick a unique vacuum. The reading does not calculate the matter–antimatter imbalance.
 5. \(a_0=cH_0/2\pi\) is a declared anchor. `HorizonScale.lean` gives \(a=cH\) with the \(2\pi\) cancelling. The anchor is not a theorem. It is not reinserted here.
 6. \(\lambda\) and \(M\) are not fitted to move the galaxy law across the \(S=1\) boundary.

@@ -8,7 +8,7 @@ status: "completed"
 # Axisymmetric Two-Derivative AeST & AQUAL External-Field Closure Record (`Issue #184`)
 
 **Epistemic Status:** `[D]` (independent two-solver axisymmetric BVP convergence + scaling diagnostics).
-**Governing Scope (`2026-11-21`):** Under [`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) (Erratum `E-16`) and [`OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md), `μ_std(x) = x/√(1+x²)` with measured `a₀` is the galaxy law (Block 3) scored on galaxies, and ordinary general relativity holds outside galaxies (Block 2). Solar-system Cassini `Q₂` values computed below are out-of-domain extrapolations / specific two-derivative, mass-term-negligible AeST constitutive ansatz measurements (`J_D9`, `J_total`) and pure non-relativistic AQUAL `ν_6` checks; they are **NOT** a gate on or failure of `μ_std`, and all inputs are fixed in advance without post-hoc retuning.
+**Governing Scope (`2026-11-21`):** Under [`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](GALAXY_LAW_SCOPE_2026-11-21.md) (Erratum `E-16`) and [`OUTSIDE_GALAXIES.md`](../OUTSIDE_GALAXIES.md), `μ_std(x) = x/√(1+x²)` with measured `a₀` is the galaxy law (Block 3) scored on galaxies, and ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior) (Block 2). Solar-system Cassini `Q₂` values computed below are out-of-domain extrapolations / specific two-derivative, mass-term-negligible AeST constitutive ansatz measurements (`J_D9`, `J_total`) and pure non-relativistic AQUAL `ν_6` checks; they are **NOT** a gate on or failure of `μ_std`, and all inputs are fixed in advance without post-hoc retuning.
 
 ---
 

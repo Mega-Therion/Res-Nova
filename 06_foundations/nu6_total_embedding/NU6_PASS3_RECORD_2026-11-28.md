@@ -8,7 +8,7 @@ status: "completed-not-adopted"
 # Candidate `ν_6` Total-Law Covariant Pass-3 Closure Record (`Issue #187`)
 
 **Overall Route 1B Verdict:** `FAIL` (Criterion 5 SPARC sharp-law penalty decisive across all admissible `0 < λ_s < 2.5559`; candidate `ν_6` / `𝒥_{6,\mathrm{tot}}` is **NOT adopted**).
-**Governing Scope (`2026-11-21`):** Under [`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md) (Erratum `E-16`) and [`OUTSIDE_GALAXIES.md`](../../OUTSIDE_GALAXIES.md), `μ_std(x) = x/√(1+x²)` with measured `a₀` remains the canonical galaxy law scored on galaxies, and ordinary general relativity holds outside galaxies. Candidate `ν_6(y) = (1 + y⁻³)^{1/6}` is evaluated here strictly to close all 7 Pass-3 criteria of Issue `#187` with reproducible repository code and zero post-hoc tuning.
+**Governing Scope (`2026-11-21`):** Under [`02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`](../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md) (Erratum `E-16`) and [`OUTSIDE_GALAXIES.md`](../../OUTSIDE_GALAXIES.md), `μ_std(x) = x/√(1+x²)` with measured `a₀` remains the canonical galaxy law scored on galaxies, and ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior). Candidate `ν_6(y) = (1 + y⁻³)^{1/6}` is evaluated here strictly to close all 7 Pass-3 criteria of Issue `#187` with reproducible repository code and zero post-hoc tuning.
 
 ---
 
