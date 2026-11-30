@@ -35,7 +35,7 @@ its theorems are bookkeeping checks on the record (`[arith]`).
 | geometry-to-spectrum route | Route (a) `V₂(ℝ³)`/triality action on bundles and modes, or (b) a heterotic `(X, V)` compactification and its index. Not chosen. |
 | chirality sign rule | What dynamical rule selects the sign/orientation of the chiral spectrum? |
 | 1/2π in a₀ | What independent mechanism, if any, yields it? (O1) |
-| one branch, all regimes | In the high-acceleration interior, ordinary GR/Newton holds (`FRONT.md` Block 2, `OUTSIDE_GALAXIES.md`); `μ_std` is the galaxy law scored on galaxies (`GALAXY_LAW_SCOPE_2026-11-21.md`). Open: whether one covariant completion also resolves X-COP cluster outskirts and D7 branch selection without ad-hoc solar-system screens (audit §7). |
+| regime split | High acceleration (local, solar system, inner galaxy): Newton/GR. Low acceleration (outer disk, rotation curves): `μ_std`. Not one law for every regime. Solar-system screens are the wrong job. |
 
 ## Bindings
 
