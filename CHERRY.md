@@ -1,33 +1,31 @@
 # Cherry pick
 
-Date: 2026-11-30. Fresh board. A later phase keeps earlier information and does not run earlier rules. Newton and Einstein stay where they are and stop.
+Date: 2026-11-30.
 
-## Kept, and where it sits
+G.O.D. is the theory. It is the closest thing to a why. Everything comes from it. It is not a phase and not a transition. It does the classifying.
 
-C. Newton. Finished regime. Nothing of ours to add.
+I.T.T. is the handoff out of Einstein. It is the outer-disk law, \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\). Einstein's rules produce that handoff and then stop. I.T.T.'s rules run the outer disk.
 
-D. Einstein. Finished regime. Nothing of ours to add.
+## Where the kept work sits
 
-E. Outer disk. Keep \(\mu(x)=x/\sqrt{1+x^2}\) as the rules of this phase, and the Lean checks of that algebra: `05_lean_formalization/MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. Keep the SPARC catalog as the measurement. Do not keep the whole-curve chi-squared as the result. The score has to be the low-acceleration points.
+Newton. Finished. Stays in the slow, weak regime. Stops.
 
-F. Cosmos. Keep the null-seam calculation in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\). \(\gamma\) is not kept as a known number.
+Einstein. Finished. Stays in the relativistic high-acceleration regime. Stops.
+
+I.T.T. Keep the law and the Lean checks of its algebra: `05_lean_formalization/MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. Keep the SPARC catalog as the measurement. Do not keep the whole-curve chi-squared as the result. The score is the low-acceleration points.
+
+Cosmos. Keep the null-seam calculation in `SEAM.md`: \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\). \(\gamma\) is not a known number. This phase is not I.T.T. and it is not Einstein.
 
 ## Not kept
 
-The screen. The \(S=1\) Cassini run as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." The loop-quantum-gravity area spectrum in the 13 August paper. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result. The deleted monograph.
+The screen. The \(S=1\) Cassini run as a boundary. The joint Cassini×SPARC gate. "GR outside galaxies." The loop-quantum-gravity area spectrum in the 13 August paper. The retired \(V_{240}\) substrate. \(\Omega_\Lambda=\ln 2\) as a result. The deleted monograph. Any page that files G.O.D. as one transition among others.
 
-## Left to do
+## Left
 
-A. Light. The rules are not written.
+The rules of the light, classified by G.O.D., not written.
 
-G.O.D. The transition from A into geometry. Not written.
+Particles, forces, and matter. The Standard Model is the target. Not produced.
 
-B. Particles, forces, matter. The Standard Model is the target. It has not been produced.
+The SPARC rescore on the low-acceleration points only.
 
-The handoff from Newton into Einstein. Theirs, not ours. Nothing to build.
-
-I.T.T. The transition from Einstein into E. Not written as a handoff. \(\mu\) is sitting in E without the step that produces the transition.
-
-E, the measurement. Rescore SPARC on the low-acceleration points only.
-
-F, the close. Show E producing the transition, and fix \(\gamma\) from that transition or leave it open on purpose.
+The cosmic phase closed: \(\gamma\) fixed from the previous phase, or left open on purpose.
