@@ -4,21 +4,29 @@ Date: 2026-11-30. G.O.D. classifies this. G.O.D. is not a row in it.
 
 The direction is from the light to the geometry to the particles. Quantum mechanics is reached from that side. It is not reached from gravity. A later phase keeps the information of the earlier ones and does not run their rules.
 
-## Light
+## Light, one object
 
-The SU work and the E8×E8×E8 work. No gravity and no matter here.
+The light is one object with an SU side and an E8 side. No gravity and no matter here.
 
-On disk: `SU2CarrierRungs.lean`, `FiniteSU2Envelope.lean`, `BinaryTetrahedral.lean`, the SU(3) anomaly checks in `UnifiedSpineGaps.lean`, and `StringTheoryBridge.lean` (E8×E8, 480 roots, two factors). The triple E8×E8×E8 is the 1 November 2026 thread G-199c3. It is not a seat in 3+1.
+The SU side is the spin carrier. `BinaryTetrahedral.lean` builds the finite group \(Q_8\rtimes C_3\). `FiniteSU2Envelope.lean` sends that group into the unit quaternions, every image of norm one. `SU2CarrierRungs.lean` names the \(2\times 2\) determinant-one carrier those quaternions sit in. That file is an algebraic closure, not a Lie group and not a gauge field.
 
-The view from inside is the mirrored rooms, `Synthesis_Gravity_2026-11/09b_perplexity_turning_6_4_rooms.md`. A 4-wall room shows one image and one hand. A 6-wall room shows six images, three right and three left. A second mirror shows the back of the head. What the room holds is more than the count from inside. That count is not three Standard Model generations.
+The E8 side is the same light's root system. `StringTheoryBridge.lean` has two factors: `e8Factor_card` is 2, `e8xE8_root_count` is 480, and the two ranks sum to 16. `heterotic_e8_x_e8_496` is \(248+248=496\).
+
+The triple E8×E8×E8 is the 1 November 2026 thread G-199c3, read there as two E6's plus 3+1. It is not a proved identity, and it is not a seat in 3+1. The lattice line in `UnifiedSpineGaps.lean` (Gap 2) only checks the arithmetic of \(\mathrm{II}_{25,1}=E_8^{\oplus 3}\oplus\mathrm{II}_{1,1}\). It does not reduce the third factor to spacetime.
+
+The view from inside is the mirrored rooms, `Synthesis_Gravity_2026-11/09b_perplexity_turning_6_4_rooms.md`. A 4-wall room shows one image and one hand. A 6-wall room shows six images, three right and three left. A second mirror shows the back of the head. That inside count is not three Standard Model generations.
 
 ## Light to the seam
 
-The seam is the geometry the light is carrying. The mode metric is \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\). The yield on it is \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), \(\gamma=m C\). The Yukawa option is an extra premise and is dropped. On the never-reheated bath the root is \(m=5.166\times 10^{8}\,\mathrm{GeV}\) and \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^{2}\). This geometry is not produced by Newton and not produced by Einstein.
+The seam is the geometry this light is carrying. The mode metric is \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\). The yield on it is \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), \(\gamma=m C\). The Yukawa option is an extra premise and is dropped. On the never-reheated bath the root is \(m=5.166\times 10^{8}\,\mathrm{GeV}\) and \(\gamma=2.792\times 10^{-36}\,\mathrm{GeV}^{2}\). This geometry is not produced by Newton and not produced by Einstein.
 
-## Seam to particles
+## The same object, opened as particles
 
-The geometry hands the particle phase a count. The Spin^c CP² index gives 3 at charge Q = 1, and those three zero modes form an SU(3) triplet. The particle phase then runs the Standard Model on its own rules. The rooms do not supply the count. Q = 1 is an input to the index. The mass hierarchy is not in the index.
+Opening one E8 is the particle content. `E8Branching.lean` partitions the 240 roots into 72 E6 roots, 6 SU(3) roots, 81 weights of \((27,3)\), and 81 weights of \((\overline{27},\overline{3})\). `e8_branching_e6_su3` writes the adjoint the same way: \(78+8+27\cdot 3+27\cdot 3=248\). `branch27_three_to_one` is the three-to-one projection of those 81 roots onto 27 weights. The two chiral pieces inside this one E8 are the 27 and the \(\overline{27}\). That is the "two E6's" of the 1 November reading, as far as the roots go. The second E8 is the heterotic partner and branches the same way. The third factor stays the reading above.
+
+The SU(3) in that product is the family symmetry. The SU(2) of the carrier meets it inside the 27. `e6_27_multiplets` in `UnifiedSpineGaps.lean` lists the eleven slots of \(27=16+10+1\), and the six anomaly theorems on that list are zero: gravitational, cubic hypercharge, SU(3)×Y, SU(2)×Y, cubic color, and an even number of SU(2) doublets (Witten). The doublets in the list are \(Q_L\), \(L_L\), \(H_u\), and \(H_d\). `step2_branching_27` is \(16+10+1=27\), and `step3_dimension` puts the SU(3) copies, the SU(3) adjoint, and the SO(10)×U(1) pieces back together as 248.
+
+The right-handed electron slot is \((1,0,1,6)\), so \(Y=+1\). `index_Q1_three_generations` in `CP2SpincIndex.lean` evaluates the Spin^c CP² index at that charge and gets 3. The charge is that slot. It is no longer a free dial. The three copies are equal under SU(3). The index counts them. It does not order their masses. The mass hierarchy is not in the branching, and this work does not contain it.
 
 ## Newton
 
