@@ -28,7 +28,7 @@ Finished. Relativistic high acceleration, inner galaxy included. Stops. Newton's
 
 I.T.T. is the band from \(1/\sqrt{2}\approx 0.7071\) to \(\sqrt{0.7\times 1.3}\approx 0.9539\). Einstein's rules produce the transition when the acceleration falls. Then Einstein stops. The outer-disk law is what this phase does. The band is not a single \(\kappa\).
 
-The law is \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\).
+The scored function is \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\). It is an axiom. It is not a law. The action does not produce it.
 
 Kept: `MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. The algebra checks. It does not extend Einstein's equation into the outer disk.
 
@@ -42,9 +42,9 @@ Space is a superfluid. Light travels differently through each phase of it, the w
 
 The Hood manuscript `2026-11-04__antigravity_cli__holographic-non-metric-superfluid-manuscript-cam` adds a cluster phase between the outer disk and the cosmos: below a critical temperature the vacuum is a condensate and the phonon law is \(\mu\); above it the condensate evaporates into a collisionless gas. Muse's audit withheld the seal. The paper's Cassini \(1/r^4\) number does not follow from the potential printed in it, and its derivation of \(a_0=cH_0/2\pi\) from the de Sitter temperature is the matching the horizon algebra already says cancels. Neither of those claims is on this line. The manuscript does not mention \(\gamma\).
 
-## F. Cosmos
+## Geometry
 
-Its own phase of the superfluid, with its own rules for the light. Kept: the null-seam calculation in `SEAM.md`, \(|\beta|^2=\exp(-\pi k^2/\gamma)\), direct yield \(I=1/(8\pi^{3/2})\). \(\gamma\) is unset. This phase does not rewrite I.T.T. and does not rewrite Einstein.
+The seam is the geometry. Kept: the mode metric \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\) and the yield in `SEAM.md`, \(|\beta|^2=\exp(-\pi k^2/\gamma)\), \(I=1/(8\pi^{3/2})\), \(\gamma=m C\). It is not a later cosmic phase and it does not rewrite the band.
 
 ## Not on the line
 
