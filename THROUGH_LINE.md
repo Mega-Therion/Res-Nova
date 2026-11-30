@@ -28,7 +28,11 @@ The SU(3) in that product is the family symmetry. The SU(2) of the carrier meets
 
 The right-handed electron slot is \((1,0,1,6)\), so \(Y=+1\). `index_Q1_three_generations` in `CP2SpincIndex.lean` evaluates the Spin^c CP² index at that charge and gets 3. The charge is that slot. It is no longer a free dial.
 
-The three labels on the family symmetry are the \(\mathbb{Z}_3\) trits \(q\in\{-1,0,+1\}\) (`trits` in `SovereignConstants.lean`). `open3_folio43_chirality_selection` sends them to net chiral indices \(3q\), which are \(-3,0,+3\). The trit \(0\) is vector-like. Each nonzero trit has absolute index 3, and \(q\mapsto -q\) swaps the two signs. These are the three labels. They are not three equal copies, and they are not mass ratios. The mass hierarchy is still not in this branching.
+The three labels on the family symmetry are the \(\mathbb{Z}_3\) trits \(q\in\{-1,0,+1\}\) (`trits` in `SovereignConstants.lean`). `open3_folio43_chirality_selection` sends them to net chiral indices \(3q\), which are \(-3,0,+3\). The trit \(0\) is vector-like. Each nonzero trit has absolute index 3, and \(q\mapsto -q\) swaps the two signs. These are the three labels. They are not three equal copies, and they are not mass ratios.
+
+The reading that joins them to the light is the vacuum one. A calm vacuum is already the lowest state. It does not hand over real quanta, and the trit \(0\) does not hand over a net chirality. Real photons appear when a boundary moves through that vacuum (Moore's mirror, and the 2011 circuit that imitates one). Real pairs appear when the field reaches the Schwinger scale. The energy in both cases is the disturbance, not a fuel stored in the empty state. On this line that disturbance is the seam, \(g_{\mu\nu}=C^2\tau^2\eta_{\mu\nu}\), and the yield \(|\beta|^2=\exp(-\pi k^2/\gamma)\) is the count of modes that disturbance makes real. The trit \(\pm 1\) is the same kind of step on the family side: a nontrivial holonomy, and the net index becomes 3. The sign is which way the disturbance runs.
+
+Three incoming beams producing one new beam in the dark between them (vacuum four-wave mixing) is the picture of three labels meeting in the vacuum and one new mode coming out. It is a picture. It is not a mass ratio, and the mass hierarchy is still not in this branching.
 
 ## Newton
 
