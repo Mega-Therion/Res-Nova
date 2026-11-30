@@ -6,7 +6,7 @@ G.O.D. is the theory. It is the closest thing to a why. Everything comes from it
 
 I.T.T. is a band. The floor is \(1/\sqrt{2}=0.70710678\). The ceiling is \(\sqrt{\theta(2-\theta)}\) at \(\theta=0.7\), which is \(0.953939\). The measured ceiling on the engineering loops is \(0.9539\). They are not the same number. The record is [`ALIGNMENT_CEILING_ONE_RELATION.md`](ALIGNMENT_CEILING_ONE_RELATION.md). A single \(\kappa=0.9539\) is not I.T.T.
 
-\(\mu(x)=x/\sqrt{1+x^2}\) sits in that phase. It is an axiom, tag `[A]`. The action does not produce it. It is not a law. Einstein's rules stop at the handoff. The band runs the outer disk.
+\(\mu(x)=x/\sqrt{1+x^2}\) is a law about the geometry, the way \(a^2+b^2=c^2\) is a law about a triangle and not a force. It is why the outer disks look the way they look through a telescope. It is not a force. The action does not produce it. Tag `[A]`. Einstein's rules stop at the handoff. The I.T.T. band runs that phase.
 
 ## Where the kept work sits
 

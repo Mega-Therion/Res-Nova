@@ -28,7 +28,7 @@ Finished. Relativistic high acceleration, inner galaxy included. Stops. Newton's
 
 I.T.T. is the band from \(1/\sqrt{2}\approx 0.7071\) to \(\sqrt{0.7\times 1.3}\approx 0.9539\). Einstein's rules produce the transition when the acceleration falls. Then Einstein stops. The outer-disk law is what this phase does. The band is not a single \(\kappa\).
 
-The scored function is \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\). It is an axiom. It is not a law. The action does not produce it.
+The scored function is \(\mu(x)=x/\sqrt{1+x^2}\), one scale \(a_0\). It is a geometric law, the relation the outer disks present to a telescope, as \(a^2+b^2=c^2\) is the relation a right triangle presents. It is not a force. The action does not produce it. Tag `[A]`.
 
 Kept: `MuStdFoundations.lean`, `SkordisZlosnikEmbedding.lean`. The algebra checks. It does not extend Einstein's equation into the outer disk.
 
