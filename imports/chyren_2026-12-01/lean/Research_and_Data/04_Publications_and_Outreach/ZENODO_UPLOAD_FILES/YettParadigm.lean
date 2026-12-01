@@ -1,3 +1,6 @@
+/- NOT A PROOF. This file assumes an open problem as an axiom (see ASSERTION_CENSUS.md).
+   It is retained as a conditional scaffold only. Do not cite it as a result.
+   Restores the intent of Chyren-legacy-private commit a3976a5069 (2026-06-07). -/
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Basic
