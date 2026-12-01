@@ -18,7 +18,7 @@ sorries = {m: len(re.findall(r'\bsorry\b', strip_comments(t))) for m, t in mods.
 docs = [p for p in paths if p.endswith('.md') and not any(x in p for x in ('node_modules/', 'research-hub/client/', 'legacy/', 'notes/', 'drafts/', 'seeds/', 'scratch/', 'ideas/', 'imports/'))]
 errs, checked, phantom = [], 0, False
 for p in docs:
-    txt = git('show', 'origin/main:' + p)
+    txt = git('show', REF + ':' + p)
     for i, line in enumerate(txt.splitlines(), 1):
         if 'phantom' in line.lower():
             phantom = True
