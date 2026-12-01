@@ -628,7 +628,6 @@ MasterEquationSpec.lean          # master-equation spec scaffold (was imported M
 MuProjectionCapacity.lean        # MuProjection variant: log-capacity, Born-weight selection of p1
 
 # --- Triage batch 2 (promoted from Chyren import 2026-12-01; adjacent, not Table 2) ---
-Wave3BBNAndSpinCCP2Bounds.lean   # imported physics module; build-tested 2026-12-01
 AqualDispersionLandmarks.lean    # imported physics module; build-tested 2026-12-01
 CovariantDualScalarSeesaw.lean   # imported physics module; build-tested 2026-12-01
 ITT_Definitions.lean             # imported physics module; build-tested 2026-12-01

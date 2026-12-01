@@ -231,7 +231,6 @@ lean_lib «ResNovaFormal» where
     `MasterEquationSpec,
     `MuProjectionCapacity,
     -- Triage batch 2 from imports/chyren_2026-12-01 (2026-12-01): physics modules, build test.
-    `Wave3BBNAndSpinCCP2Bounds,
     `AqualDispersionLandmarks,
     `CovariantDualScalarSeesaw,
     `ITT_Definitions,

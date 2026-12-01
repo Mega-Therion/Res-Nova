@@ -33,7 +33,6 @@ STD_AXIOMS='propext|Classical.choice|Quot.sound'
 
 # Explicit target list. Must equal the `roots` in lakefile.lean.
 TARGETS=(
-  Wave3BBNAndSpinCCP2Bounds.lean \
   AqualDispersionLandmarks.lean \
   CovariantDualScalarSeesaw.lean \
   ITT_Definitions.lean \
