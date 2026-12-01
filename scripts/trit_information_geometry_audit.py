@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import itertools
 import json
+import mpmath as mp
 import sympy as sp
 
 RESULTS: dict[str, object] = {
@@ -325,7 +326,36 @@ check(
     "varphi=sqrt(2) atan(2 sqrt(2)x), so F_Q dx^2=dvarphi^2",
 )
 
-# 8. Three-family Koide geometry and S3 singlet/doublet equipartition.
+# 8. Explicit orientation convention for the S3 doublet plane.
+# Family order for this extracted coordinate is (tau, muon, electron).
+ec = sp.Matrix([sp.sqrt(sp.Rational(2, 3)), -1 / sp.sqrt(6), -1 / sp.sqrt(6)])
+es = sp.Matrix([0, 1 / sp.sqrt(2), -1 / sp.sqrt(2)])
+delta_sym = sp.symbols("delta", real=True)
+w_from_basis = ec * sp.cos(delta_sym) + es * sp.sin(delta_sym)
+w_from_cosines = sp.Matrix([
+    sp.sqrt(sp.Rational(2, 3)) * sp.cos(delta_sym),
+    sp.sqrt(sp.Rational(2, 3)) * sp.cos(delta_sym - 2 * sp.pi / 3),
+    sp.sqrt(sp.Rational(2, 3)) * sp.cos(delta_sym - 4 * sp.pi / 3),
+])
+check(
+    "S3_doublet_phase_basis_orthonormal",
+    sp.simplify(ec.dot(ec) - 1) == 0
+    and sp.simplify(es.dot(es) - 1) == 0
+    and sp.simplify(ec.dot(es)) == 0,
+    "e_c and e_s are an orthonormal basis for the sum-zero S3 doublet plane",
+)
+check(
+    "S3_doublet_phase_cosine_parameterization",
+    all(sp.trigsimp(sp.expand_trig(w_from_basis[i] - w_from_cosines[i])) == 0 for i in range(3)),
+    "w_i=sqrt(2/3) cos(delta-2 pi i/3) in the declared (tau,mu,electron) basis",
+)
+check(
+    "S3_doublet_phase_unit_norm",
+    sp.trigsimp(sp.expand_trig(w_from_basis.dot(w_from_basis) - 1)) == 0,
+    "a unit angle parameterizes a unit vector in the S3 doublet plane",
+)
+
+# 9. Three-family Koide geometry and S3 singlet/doublet equipartition.
 me = sp.Float("0.51099895069", 50)  # PDG 2026 central value, MeV
 mmu = sp.Float("105.6583755", 50)
 mtau = sp.Float("1776.93", 50)
@@ -338,6 +368,45 @@ vv = sp.Matrix(root_m)
 cos2 = sp.N((democratic.dot(vv)) ** 2 / vv.dot(vv), 40)
 H2 = sp.N(-sp.log(prob_collision, 2), 40)
 max_deficit = sp.N(sp.log(3 * prob_collision, 2), 40)
+
+# Extract the S3 doublet angle from measured charged-lepton masses.
+# This is a coordinate extracted from data, never a prediction.
+mp.mp.dps = 60
+
+
+def s3_doublet_phase(mass_triplet):
+    """Phase for the fixed family ordering (tau, muon, electron)."""
+    roots = [mp.sqrt(z) for z in mass_triplet]
+    total_norm = mp.sqrt(sum(z * z for z in roots))
+    vhat = [z / total_norm for z in roots]
+    u = [1 / mp.sqrt(3)] * 3
+    overlap = sum(vhat[i] * u[i] for i in range(3))
+    d = [vhat[i] - overlap * u[i] for i in range(3)]
+    dnorm = mp.sqrt(sum(z * z for z in d))
+    w = [z / dnorm for z in d]
+    e_c = [mp.sqrt(mp.mpf(2) / 3), -1 / mp.sqrt(6), -1 / mp.sqrt(6)]
+    e_s = [0, 1 / mp.sqrt(2), -1 / mp.sqrt(2)]
+    cos_delta = sum(w[i] * e_c[i] for i in range(3))
+    sin_delta = sum(w[i] * e_s[i] for i in range(3))
+    return mp.atan2(sin_delta, cos_delta)
+
+
+phase_masses = [mp.mpf(str(mtau)), mp.mpf(str(mmu)), mp.mpf(str(me))]
+phase_sigmas = [mp.mpf("0.09"), mp.mpf("0.0000023"), mp.mpf("0.00000000016")]
+delta_pdg = s3_doublet_phase(phase_masses)
+delta_target = mp.mpf(2) / 9
+delta_derivatives = []
+for i, mass_value in enumerate(phase_masses):
+    def varied_mass(z, index=i):
+        varied = list(phase_masses)
+        varied[index] = z
+        return s3_doublet_phase(varied)
+    delta_derivatives.append(mp.diff(varied_mass, mass_value))
+delta_sigma = mp.sqrt(sum(
+    (delta_derivatives[i] * phase_sigmas[i]) ** 2 for i in range(3)
+))
+delta_difference = delta_pdg - delta_target
+delta_pull = delta_difference / delta_sigma
 # Verify the structural identities symbolically for arbitrary positive masses;
 # the PDG numbers below are a separate numerical evaluation of these identities.
 m1, m2, m3 = sp.symbols("m1 m2 m3", positive=True)
@@ -402,6 +471,13 @@ RESULTS["numeric_summary"] = {
     "Renyi2_entropy_bits": str(H2),
     "Renyi2_deficit_from_uniform_three_outcomes_bits": str(max_deficit),
     "normalized_root_mass_overlap_squared": str(cos2),
+    "S3_doublet_phase_convention": "family order (tau, muon, electron); w_i=sqrt(2/3) cos(delta-2*pi*i/3)",
+    "PDG_2026_extracted_S3_doublet_phase_rad": mp.nstr(delta_pdg, 24),
+    "S3_doublet_phase_target_2_over_9_rad": mp.nstr(delta_target, 24),
+    "S3_doublet_phase_difference_from_2_over_9_rad": mp.nstr(delta_difference, 18),
+    "S3_doublet_phase_sigma_independent_mass_errors_rad": mp.nstr(delta_sigma, 18),
+    "S3_doublet_phase_pull_from_2_over_9_sigma": mp.nstr(delta_pull, 12),
+    "S3_doublet_phase_is_extracted_not_predicted": True,
     "mu_std_Fisher_metric_symmetric_pm_readout": str(sp.simplify(g_std)),
     "mu_std_Fisher_metric_hold_drift_readout": str(sp.simplify(g_hold)),
     "live_F_std": str(F_std),
