@@ -15,6 +15,7 @@ any pre-2026-09-16 substrate claim not updated by it.
 - The μ_std selection is exactly Postulate R ([P]). It equals the Minkowski/de Sitter Unruh temperature ratio (algebra [P], physics [O]).
 - "Koide phase = weight ÷ 3" is [X] in the quark sectors.
 - None of the pre-registered ITT bundle selectors selects a model ([X]).
+- **Correction (second pass, 2026-12-01):** the first pass named Z3^R as the smallest μ-forbidding symmetry. With Green–Schwarz anomaly universality, Z3^R is anomalous and the minimal one is Z4^R ([P], `MuTermDiscreteSymmetry`; Lee et al. Table 2.1 reproduced). None of the five survivor quotients has a generic symmetry (Lukas–Mishra 1708.08943), so a Z4^R would have to be a special-locus symmetry. Geometric screen pre-registered in `PREREG_Z4R.md`.
 
 **2026-12-01 — Navier–Stokes lane removed from Res-Nova (R.W. Yett ruling; no tier change):** Navier–Stokes is a Millennium problem, not part of the empirical/theoretical gravity program, and the lane made no progress on the open steps (L3b, L4, L5). Removed:
 - the 7 `NavierStokes*` modules and `SovereignRegularity`

@@ -25,6 +25,6 @@ Tiers: **[P]** = kernel-checked Lean, **[D]** = reproducible computation in this
 - Those three postulates are the precise targets for ITT.
 - Item 6's rank-2 textures and item 9's α_s are real, model-level predictions to test further.
 
-**Follow-up (same day):** the three postulates were attacked in `RESULTS_POSTULATES.md`. C turned out to be the same postulate as R. B is lepton-only (the quark test fails at 5.4σ and 40.8σ). A is still open, and the lead is a μ-term symmetry of Z3^R or Z4.
+**Follow-up (same day):** the three postulates were attacked in `RESULTS_POSTULATES.md`. C turned out to be the same postulate as R. B is lepton-only (the quark test fails at 5.4σ and 40.8σ). A is still open, and the lead is a μ-term symmetry. With anomaly universality the minimal one is Z4^R; Z3^R is anomalous (second pass).
 
 Data provenance: AGLP database `sms202.m` (www-thphys.physics.ox.ac.uk/projects/CalabiYau/linebundlemodels), parsed by `parse_aglp.py` into `aglp_models.json`. Lepton masses and couplings are from PDG 2024.
