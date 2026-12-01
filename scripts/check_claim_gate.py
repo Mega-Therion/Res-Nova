@@ -9,7 +9,7 @@ Env: RES_NOVA (default /tmp/res-nova). Exit 1 on any unresolved [P].
 """
 import re, sys, json, pathlib, os, subprocess
 
-RN = pathlib.Path(os.environ.get('RES_NOVA', '/tmp/res-nova'))
+RN = pathlib.Path(os.environ.get('RES_NOVA', str(pathlib.Path(__file__).resolve().parent.parent)))
 mods = {}
 if (RN / '.git').exists():
     paths = [l for l in subprocess.run(['git', '-C', str(RN), 'ls-tree', '-r', '--name-only', 'HEAD'],
