@@ -610,3 +610,13 @@ ToeplitzYWRDual.lean             # Zero-Mathlib Lean 4 companion for 02_galaxy_d
                                  # Toeplitz V_0 Hermitian signature bounds, Fejer-Riesz V_1 bounded winding window
                                  # (arXiv:2609.40028), Fredholm index cancellation Ind(T_f + T_fbar) = 0, single-channel
                                  # odd-holonomy Q_3D^2 inflation, and two-ended YWR DispersionQuadrature preservation. Not Table 2.
+
+# --- SU(5) / heterotic lane (2026-11-30; registered as targets 2026-12-01) ---
+DoubletTripletSplit.lean         # SU(5)/heterotic lane
+E6LightSlots.lean                # SU(5)/heterotic lane
+E6TwentySevenSU5.lean            # SU(5)/heterotic lane
+HyperchargeMatch.lean            # SU(5)/heterotic lane
+KahlerPoint.lean                 # SU(5)/heterotic lane
+PancharatnamWindow.lean          # SU(5)/heterotic lane: earlier posted matrix; NOT the AGLP bundle (see THROUGH_LINE)
+SchoenBundle.lean                # SU(5)/heterotic lane: AGLP arXiv:1106.4804 eq (5.14) h11=5 CICY line bundles; name is historical, not the Schoen manifold
+ThreeLabels.lean                 # SU(5)/heterotic lane
