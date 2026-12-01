@@ -92,7 +92,7 @@ jobs:
   d9-sparc-profile:
     # Only the explicitly labelled D9/SPARC model-comparison PR pays the
     # cost of downloading and profiling the full pinned 175-galaxy dataset.
-    if: github.event_name == 'pull_request' && contains(github.event.pull_request.labels.*.name, 'd9-sparc-profile')
+    if: github.event_name == 'pull_request' && contains(github.event.pull_request.title, 'D9 scalar-channel')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
