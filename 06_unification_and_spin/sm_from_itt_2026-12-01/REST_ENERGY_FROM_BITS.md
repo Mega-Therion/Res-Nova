@@ -23,3 +23,12 @@ Multiplying out, every factor of ħ, 2π and r cancels: **E = M c²**, exactly.
 
 ## Link to the galaxy work
 The same Unruh temperature controls the boost ν(g/a₀) (`TEMPERATURE_BAND_TEST.md`, `SPACETIME_TEMPERATURE_MAP.png`). Where a galaxy's surface temperature falls to the de Sitter floor, the thermal energy per bit reaches the cosmic minimum. That is a natural candidate for where the "stickiness" switches on [O].
+
+## The same chain on the cosmic horizon (`horizon_equipartition`, same Lean module)
+Apply the three steps to the cosmological event horizon: radius R = c/H, and the Gibbons–Hawking temperature k_B T = ħH/2π (≈ 2.2–2.7 × 10⁻³⁰ K today, the coldest temperature in the universe).
+
+½ N k_B T = c⁵/(G H) = **2 × M_crit c²**. Here M_crit = H²R³/(2G) is the mass of the critical-density sphere inside the horizon [P, algebra].
+
+**Where the factor 2 comes from.** It is the magnitude of the active (Komar) mass of vacuum energy, ρ + 3p = −2ρ. In a pure de Sitter universe the horizon bits and the bulk are therefore in "holographic equipartition" (Padmanabhan 2012, arXiv:1206.4916). His law dV/dt ∝ (N_surface − N_bulk) makes cosmic expansion the approach to that balance [C], which connects to the "expansion slows as space cools" idea [O].
+
+**What an observer sees.** Light emitted at the horizon never reaches the observer. Sources approaching it redshift without limit and appear frozen, then fade, the same as an object falling toward a black-hole horizon. Both are Killing horizons with T = ħκ/(2π c k_B).

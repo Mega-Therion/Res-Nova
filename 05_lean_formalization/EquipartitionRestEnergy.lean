@@ -29,4 +29,21 @@ theorem equipartition_eq_rest_energy (G ħ c M r : ℝ)
   field_simp
   ring
 
+/-- The de Sitter (cosmological event) horizon: radius `c / H`, surface gravity `c H`. Equipartition of its
+holographic bits at the Gibbons–Hawking temperature gives `c⁵ / (G H)`. That is exactly twice the mass-energy
+`M_crit c²` of the critical-density sphere inside, where `M_crit = H² R³ / (2 G)`. The factor 2 is the magnitude
+of the Komar (active) mass of vacuum energy, `ρ + 3p = -2ρ` (Padmanabhan's holographic equipartition). -/
+theorem horizon_equipartition (G ħ c H : ℝ)
+    (hG : G ≠ 0) (hħ : ħ ≠ 0) (hc : c ≠ 0) (hH : H ≠ 0) :
+    (1 / 2 : ℝ) * bits G ħ c (c / H) * unruhEnergy ħ c (c * H) = c ^ 5 / (G * H) ∧
+    (1 / 2 : ℝ) * bits G ħ c (c / H) * unruhEnergy ħ c (c * H)
+      = 2 * (H ^ 2 * (c / H) ^ 3 / (2 * G)) * c ^ 2 := by
+  have hπ : Real.pi ≠ 0 := Real.pi_ne_zero
+  unfold bits unruhEnergy
+  constructor
+  · field_simp
+    ring
+  · field_simp
+    ring
+
 end EquipartitionRestEnergy
