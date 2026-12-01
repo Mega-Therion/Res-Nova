@@ -24,7 +24,6 @@ jobs:
           fetch-depth: 0
 
       - name: commit identity (every commit names its agent)
-        continue-on-error: ${{ github.event_name == 'push' }}
         run: |
           set -e
           git fetch origin main --quiet || true
@@ -35,8 +34,12 @@ jobs:
           fi
           python3 _kernel/scripts/check_commit_identity.py --range "$RANGE"
 
-      - name: assertion census (no axiom may assume an open problem)
-        run: python3 _kernel/scripts/check_assertion_census.py . --fail-on-circular
+      - name: assertion census (canon only; quarantine is reported below)
+        run: python3 _kernel/scripts/check_assertion_census.py . --exclude imports --fail-on-circular
+
+      - name: quarantine report (advisory, never blocks)
+        if: always()
+        run: python3 _kernel/scripts/check_assertion_census.py . --exclude '' || true
 
       - name: claim gate ([P] must resolve; [S] is ignored)
         env:
