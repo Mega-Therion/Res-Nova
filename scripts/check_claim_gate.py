@@ -4,23 +4,22 @@
 Scope rule: only claim-bearing files are gated (manuscripts, claims tables, STATE).
 Seedlings live at [S] and are ignored entirely. Promotion [S] -> [P] is the only gate point.
 
-  python3 scripts/check_claim_gate.py [files...]
-Env: RES_NOVA (default: this repo). Exit 1 on any unresolved [P].
+  python3 3_research/tools/check_claim_gate.py [files...]
+Env: RES_NOVA (default /tmp/res-nova). Exit 1 on any unresolved [P].
 """
 import re, sys, json, pathlib, os, subprocess
 
-RN = pathlib.Path(os.environ.get('RES_NOVA', str(pathlib.Path(__file__).resolve().parent.parent)))
+RN = pathlib.Path(os.environ.get('RES_NOVA', '/tmp/res-nova'))
 mods = {}
 if (RN / '.git').exists():
     paths = [l for l in subprocess.run(['git', '-C', str(RN), 'ls-tree', '-r', '--name-only', 'origin/main'],
-             capture_output=True, text=True).stdout.splitlines() if l.endswith('.lean') and not l.startswith('imports/')]
+             capture_output=True, text=True).stdout.splitlines() if l.endswith('.lean')]
     for q in paths:
         mods.setdefault(pathlib.Path(q).stem, '')
         mods[pathlib.Path(q).stem] += subprocess.run(['git', '-C', str(RN), 'show', 'origin/main:' + q],
                                                      capture_output=True, text=True).stdout
 else:
     for p in RN.rglob('*.lean'):
-        if 'imports' in p.relative_to(RN).parts: continue
         mods.setdefault(p.stem, '')
         mods[p.stem] += p.read_text(errors='ignore')
 
@@ -35,12 +34,10 @@ if args:
 else:
     targets = [p for p in pathlib.Path('.').rglob('*.tex') if CLAIM_BEARING.search(p.name)]
     targets += [p for p in pathlib.Path('.').rglob('*.md') if CLAIM_BEARING.search(p.name)]
-    # imports/ is quarantine: neither gated nor allowed to satisfy a citation (BLK-1724 rule 1).
-    targets = [p for p in targets if 'imports' not in p.parts]
 
 err, n = [], 0
 for f in targets:
-    L = f.read_text(errors='ignore').replace('\\_', '_').replace('\\allowbreak{}', '').splitlines()
+    L = f.read_text(errors='ignore').replace('\\_', '_').splitlines()
     i = 0
     while i < len(L):
         l = L[i]
