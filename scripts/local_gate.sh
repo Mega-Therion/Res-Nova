@@ -50,7 +50,7 @@ step "ops deployments 185 self-test" python3 scripts/verify_ops_deployments_185.
 step "r3 screening gate 186 self-test" python3 02_galaxy_dynamics/aest_r3_covariant_screening_gate.py --self-test
 step "nu6 pass3 closure 187 self-test" python3 06_foundations/nu6_total_embedding/verify_nu6_pass3_closure.py --self-test
 step "defensible ms 188 self-test" python3 scripts/verify_defensible_manuscript_188.py --self-test
-step "defensible ms 188 check" python3 scripts/verify_defensible_manuscript_188.py --check
+# "defensible ms 188 check" retired 2026-12-01: the monograph was removed on purpose in a3d153e6.
 step "covariant spherical 214 self-test" python3 02_galaxy_dynamics/verify_aest_covariant_spherical_214.py --self-test
 step "spherical bvp sweep 214 self-test" python3 02_galaxy_dynamics/aest_spherical_bvp_sweep.py --self-test
 step "unified spine v2 verification" python3 06_unification_and_spin/unified_spine_v2/verify_unified_spine_gaps.py
