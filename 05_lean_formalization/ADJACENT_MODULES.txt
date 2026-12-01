@@ -626,3 +626,20 @@ AQUALWeakForm.lean               # weak-form AQUAL: kinetic density derivative, 
 GalaxyLawInverse.lean            # galaxy law g = mu_std(g/a0) g ... inverse: existence + uniqueness
 MasterEquationSpec.lean          # master-equation spec scaffold (was imported MasterEquationCore; canon core unchanged)
 MuProjectionCapacity.lean        # MuProjection variant: log-capacity, Born-weight selection of p1
+
+# --- Triage batch 2 (promoted from Chyren import 2026-12-01; adjacent, not Table 2) ---
+Wave3BBNAndSpinCCP2Bounds.lean   # imported physics module; build-tested 2026-12-01
+AqualDispersionLandmarks.lean    # imported physics module; build-tested 2026-12-01
+CovariantDualScalarSeesaw.lean   # imported physics module; build-tested 2026-12-01
+ITT_Definitions.lean             # imported physics module; build-tested 2026-12-01
+ITT_Lensing.lean                 # imported physics module; build-tested 2026-12-01
+RebuildSheet01.lean              # imported physics module; build-tested 2026-12-01
+ShadowLadderStreams.lean         # imported physics module; build-tested 2026-12-01
+TraceWindowChirality.lean        # imported physics module; build-tested 2026-12-01
+ThreeBridges.lean                # imported physics module; build-tested 2026-12-01
+SON_Casimir.lean                 # imported physics module; build-tested 2026-12-01
+GeometrodynamicaFormal.lean      # imported physics module; build-tested 2026-12-01
+ThetaFixedPoint.lean             # imported physics module; build-tested 2026-12-01
+ChiralMirror.lean                # imported physics module; build-tested 2026-12-01
+UnifiedInvariants.lean           # imported physics module; build-tested 2026-12-01
+TriScaleDynamicalFractal.lean    # imported physics module; build-tested 2026-12-01
