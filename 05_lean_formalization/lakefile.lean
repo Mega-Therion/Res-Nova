@@ -239,6 +239,9 @@ lean_lib «ResNovaFormal» where
     `SMGaugeFromSU5,
     `AGLPIndex,
     `ITTProgramLemmas,
+    -- Three-postulate attack P4-P6 (2026-12-01).
+    `PostulateReduction,
+    `MuTermDiscreteSymmetry,
     -- SU(5) / heterotic lane (2026-11-30); adjacent, not Table 2. Registered 2026-12-01.
     `DoubletTripletSplit,
     `E6LightSlots,

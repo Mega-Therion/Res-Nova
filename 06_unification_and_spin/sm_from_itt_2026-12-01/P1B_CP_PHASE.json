@@ -1,0 +1,10 @@
+{
+ "critical_points": [
+  "phi/3",
+  "phi/3 + pi/3"
+ ],
+ "minimum_condition": "3*delta = phi + pi (R>0)",
+ "phase_needed_for_delta=2/9": "2/3 - pi",
+ "phase_needed_numeric_mod_2pi": 3.80825932025646,
+ "interpretation": "Postulate B <=> one CP-odd flavon phase arg c = 2/3 - pi; lepton-only per P1"
+}

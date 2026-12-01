@@ -11,9 +11,10 @@ F=[('F1 IsSM',lambda r:r['IsSM']=='True'),
    ('F5 dim-4 proton operators absent',lambda r:'False' not in (r['Dim4ProtonQ'] or 'False')),
    ('F6 dim-5 proton operators absent',lambda r:'False' not in (r['Dim5ProtonQ'] or 'False')),
    ('F7 perturbative mu-term forbidden',lambda r:ints(r['MuTerm'])==[0])]
-alive=[r for r in rows]; log=[('start',len(alive))]
+alive=[r for r in rows]; log=[('start',len(alive))]; f1to6=None
 for name,f in F:
     alive=[r for r in alive if f(r)]; log.append((name,len(alive)))
+    if name.startswith('F6'): f1to6=list(alive)
 for n,c in log: print(f"{c:5d}  {n}")
 print('survivors:',[ (r['num'],r['model'],r['YuRank'],r['YdRank']) for r in alive][:20])
-json.dump({'funnel':log,'survivors':alive},open('AGLP_SELECTION.json','w'),indent=1)
+json.dump({'funnel':log,'survivors_F1_F6':f1to6,'survivors':alive},open('AGLP_SELECTION.json','w'),indent=1)

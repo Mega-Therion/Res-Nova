@@ -10,6 +10,12 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-01 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-01 — SM-from-ITT program, first pass (no tier change):** the nine roadmap items and the three selection postulates are in `06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md` and `RESULTS_POSTULATES.md`, with the pre-registration at a8026eda. New Lean modules: `SMGaugeFromSU5`, `AGLPIndex`, `ITTProgramLemmas`, `PostulateReduction`, `MuTermDiscreteSymmetry`. They are adjacent targets, not Table 2. Headlines:
+- The SM gauge group with its Z6 quotient, the hypercharges, the anomaly cancellation and 3 families follow from AGLP plus a Z2 Wilson line ([P]).
+- The μ_std selection is exactly Postulate R ([P]). It equals the Minkowski/de Sitter Unruh temperature ratio (algebra [P], physics [O]).
+- "Koide phase = weight ÷ 3" is [X] in the quark sectors.
+- None of the pre-registered ITT bundle selectors selects a model ([X]).
+
 **2026-12-01 — Navier–Stokes lane removed from Res-Nova (R.W. Yett ruling; no tier change):** Navier–Stokes is a Millennium problem, not part of the empirical/theoretical gravity program, and the lane made no progress on the open steps (L3b, L4, L5). Removed:
 - the 7 `NavierStokes*` modules and `SovereignRegularity`
 - the NS docs and the NS verification runs

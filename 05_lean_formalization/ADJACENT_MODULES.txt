@@ -635,3 +635,5 @@ TriScaleDynamicalFractal.lean    # imported physics module; build-tested 2026-12
 SMGaugeFromSU5.lean              # SU(5)+Z2 Wilson line -> SM algebra (dim 12), hypercharges, 4 anomalies, Z6 quotient
 AGLPIndex.lean                   # AGLP index -6 (3 families downstairs), chiral spectrum by HRR
 ITTProgramLemmas.lean            # CP2 HRR polynomial, two-channel = independence, trit no-go, mu_std Fisher angle = arctan x
+PostulateReduction.lean          # Gudermannian: Fisher-angle postulate <=> celerity <=> Postulate R; mu_std = T_Minkowski/T_deSitter
+MuTermDiscreteSymmetry.lean      # exhaustive: no Z2 (ordinary or R) forbids mu; smallest working is Z3^R; Z4/Z4^R work

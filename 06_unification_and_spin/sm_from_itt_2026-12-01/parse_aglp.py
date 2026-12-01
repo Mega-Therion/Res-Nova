@@ -20,7 +20,7 @@ for a,b in zip(starts,starts[1:]+[len(t)]):
     r={'num':grab(blk,'Num'),'model':grab(blk,'ModelNumber'),'IsSM':grab(blk,'IsSM'),'HPairs':grab(blk,'HPairs'),
        'MasslessU1':grab(blk,'MasslessU1'),'YuRank':grab(blk,'YuRank'),'YdRank':grab(blk,'YdRank'),
        'Dim4ProtonQ':grab(blk,'Dim4ProtonQ'),'Dim5ProtonQ':grab(blk,'Dim5ProtonQ'),'MuTerm':grab(blk,'MuTerm'),
-       'RParVio':(grab(blk,'RParVio') or '')[:40],'WLine':grab(blk,'WLine')}
+       'RParVio':(grab(blk,'RParVio') or '')[:40],'WLine':grab(blk,'WLine'),'FITerms':grab(blk,'FITerms')}
     rows.append(r)
 json.dump(rows,open(sys.argv[2],'w'))
 print(len(rows)); print(rows[0])
