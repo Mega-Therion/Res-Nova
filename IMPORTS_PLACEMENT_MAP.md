@@ -17,3 +17,11 @@ Rule (Vesper, BLK-1723): papers go to res-extensa. Lean modules, preregistration
 | 4leibniz, RYTT proofs, MVPC-X fixtures | own repos | stay | separate projects |
 
 Promotion path: quarantine → candidate (builds) → `[D]` → one theorem at a time to `[P]` in `05_lean_formalization/`, with its provenance line retained.
+
+## Triage outcome (2026-12-01)
+
+- **Promoted** into `05_lean_formalization/` (adjacent, not Table 2) after a clean CI build against the pinned Mathlib (verify run 46609251671). The four master-equation-spine modules are AQUALWeakForm, GalaxyLawInverse and MasterEquationSpec (formerly the imported MasterEquationCore). The rest are AqualDispersionLandmarks, CovariantDualScalarSeesaw, ITT_Definitions, ITT_Lensing, RebuildSheet01, ShadowLadderStreams, TraceWindowChirality, ThreeBridges, SON_Casimir, GeometrodynamicaFormal, ThetaFixedPoint, ChiralMirror and TriScaleDynamicalFractal. That makes 16 in total.
+- **Failed to build** on the pinned Mathlib and were dropped: MuProjectionCapacity and UnifiedInvariants.
+- **Dropped** from the quarantine. That covers 9 name-collisions with canon (canon kept: the imported copies were older forks or Millennium-claim variants), 52 files with `sorry`, files with axioms, the Zenodo-upload duplicates, Millennium/RH/P-vs-NP/Yang-Mills/BSD material, AI-architecture and Chyren-system modules, and scaffolding (lakefiles, Main, test stubs). Every dropped file remains in Chyren history.
+- **Kept in quarantine, awaiting a decision:** `Navier_Stokes_2026-11` (4 modules, 0 sorry). Res-Nova already carries an NS lane (`NAVIER_STOKES_SOURCE_STATEMENTS.md`).
+- **Records** (`imports/chyren_2026-12-01/records/`) stay as provenance.
