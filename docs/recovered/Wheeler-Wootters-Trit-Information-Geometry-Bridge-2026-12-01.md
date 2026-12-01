@@ -146,6 +146,27 @@ Gleason's theorem is conditional: given an already-defined Hilbert space of dime
 
 The SU(2)/SO(3) relationship must also be stated accurately. SU(2) is the double cover of SO(3); their Lie algebras are isomorphic, but the groups and their representations are not identical. A rotation eigenvalue pair is not by itself a spinor representation or a physical amplitude.
 
+### 4.1 A concrete phase-information deficit
+
+This can be made explicit rather than left as a verbal caveat. Inside the *already-assumed* standard complex qutrit model, take
+\[
+|\psi_a\rangle=\frac{1}{\sqrt3}(1,1,1)^T,\qquad
+|\psi_b\rangle=\frac{1}{\sqrt3}(1,1,-1)^T.
+\]
+A measurement in the computational basis gives the same trit distribution for both:
+\[
+p^{(Z)}_a=p^{(Z)}_b=(1/3,1/3,1/3).
+\]
+Now define the qutrit Fourier matrix \(F_{jk}=\omega^{jk}/\sqrt3\), with \(\omega=e^{2\pi i/3}\). A measurement in that second basis gives
+\[
+p^{(F)}_a=(1,0,0),\qquad
+p^{(F)}_b=(1/9,4/9,4/9).
+\]
+So one three-outcome readout cannot determine the relative phases of a qutrit state. A single PVM gives only two independent real probabilities, while a general qutrit density matrix has eight real parameters (a pure qutrit ray has four). The second, phase-sensitive context recovers information the first readout discards.
+
+This is a *counterexample to sufficiency of one trit measurement*, not a derivation of the Fourier context from balanced ternary. It tells us exactly what the Trit-to-Born program must add: a physical rule selecting phase-sensitive transformations/measurement contexts and their composition. The updated SymPy audit includes this example and checks its two outcome tables.
+
+
 ## 5. Wheeler, Wootters, and the proper information-geometry connection
 
 Wheeler's “it from bit” is about elementary, apparatus-mediated yes/no physical questions and their registered answers. It is not a claim that subjective consciousness creates reality. The research value of the Trit program is to make the “question” and “answer” operational: name the device, the possible outcomes, the state preparations, and the distinguishability metric.
