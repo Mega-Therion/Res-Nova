@@ -18,6 +18,8 @@ The central missing result is still the difficult one: **derive an operational c
 
 A second important repair emerged from the audit: the old derivation of theta = 0.70 used 40,600/58,000. The current Chyren/Res-Nova records explicitly retire 58,000 as an incorrect substrate count; 57,600 is the corrected ordered-pair count 240², and even that count is not a live physical substrate. The old theta derivation therefore cannot be treated as current physical evidence without rebuilding the operational dimension model. A sensitivity calculation with n fixed at 40,600 and N changed to 57,600 gives theta = 203/288 ≈ 0.704861 and kappa ≈ 0.955454, but this is **not** a replacement physical result; it only shows how the old number moves under that conditional substitution.
 
+**Canon note (added when this audit landed, 2026-12-01):** the chiral band is settled. Its floor is θ = 1/√2 ≈ 0.7071 and its ceiling is κ = √0.91 = 0.9539 (canonical references in `02_galaxy_dynamics/joint_n_likelihood.py`). The sensitivity values in this note (0.704861, 0.955454) are not canon and change neither endpoint.
+
 ## 1. Provenance and source triage
 
 ### 1.1 The new collection
@@ -283,6 +285,8 @@ The D25/D26/D27 sequence in the Second-Brain records is valuable because D27 cor
 Chiral representation assignments do not automatically imply statistically independent random holonomies. The coherence field is not established to be the electroweak connection. Parity violation in the Standard Model is context, not proof of this separate connection's chirality. The formula is exact conditional probability; the physical premises remain open.
 
 ### 7.1 The old theta value needs a fresh derivation
+
+(The settled band is unaffected; see the canon note under *Executive decision*.)
 
 D13 defined θ as a normalized mutual-information ratio and then equated it to n/N = 40,600/58,000 = 0.70 in a projection model. The current corpus later corrected the large count: 58,000 was 400 too large; 57,600 = 240² is the exact ordered-pair count. The same current rework says that count is not itself a metric, force, or mass, and retires the old V₂₄₀ substrate use.
 
