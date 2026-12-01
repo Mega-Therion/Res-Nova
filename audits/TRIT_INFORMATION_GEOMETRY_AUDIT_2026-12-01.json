@@ -1,0 +1,150 @@
+{
+  "title": "Wheeler–Wootters–Trit information geometry audit",
+  "date": "2026-12-01",
+  "status": "algebraic/computational audit; physical bridges remain open",
+  "script": "scripts/trit_information_geometry_audit.py",
+  "script_blob_sha": "0e491496462a73ab6ed6f832c65ed68409482129",
+  "verification": {
+    "method": "Independent SymPy replay of the 29 symbolic/algebraic checks represented by the committed script, including symbolic Koide identities",
+    "passed": 29,
+    "total": 29,
+    "failed": 0,
+    "checks": {
+      "trit_rotation_order_3": {
+        "pass": true
+      },
+      "trit_reflection_involution": {
+        "pass": true
+      },
+      "S3_dihedral_relation": {
+        "pass": true
+      },
+      "S3_group_has_six_permutations": {
+        "pass": true
+      },
+      "S3_singlet_projector": {
+        "pass": true
+      },
+      "S3_doublet_projector": {
+        "pass": true
+      },
+      "S3_invariant_operator_commutes": {
+        "pass": true
+      },
+      "S3_invariant_operator_has_doublet_degeneracy": {
+        "pass": true
+      },
+      "full_S3_commutant_is_aI_plus_bJ": {
+        "pass": true
+      },
+      "SO3_rotation_characteristic_polynomial": {
+        "pass": true
+      },
+      "two_channel_OR_correlation_formula": {
+        "pass": true
+      },
+      "two_channel_OR_independent": {
+        "pass": true
+      },
+      "two_channel_OR_correlated": {
+        "pass": true
+      },
+      "categorical_trit_Fisher_Rao_square_root_embedding": {
+        "pass": true
+      },
+      "mu_std_binary_model_classical_Fisher_metric": {
+        "pass": true
+      },
+      "mu_std_Fisher_arc_coordinate": {
+        "pass": true
+      },
+      "mu_std_hold_drift_Fisher_metric": {
+        "pass": true
+      },
+      "mu_std_hold_drift_Fisher_coordinate": {
+        "pass": true
+      },
+      "live_mu_std_AQUAL_primitive": {
+        "pass": true
+      },
+      "live_Hamilgrangian_decomposition_identity": {
+        "pass": true
+      },
+      "live_correction_channel_positive": {
+        "pass": true
+      },
+      "live_mu_std_weighted_Fisher_identity": {
+        "pass": true
+      },
+      "driven_damped_qubit_QFI": {
+        "pass": true
+      },
+      "driven_damped_qubit_QFI_arc_coordinate": {
+        "pass": true
+      },
+      "Koide_overlap_identity": {
+        "pass": true
+      },
+      "Koide_collision_probability_identity": {
+        "pass": true
+      },
+      "Koide_Renyi2_deficit_identity": {
+        "pass": true
+      },
+      "D13_old_dimension_ratio_reproduced": {
+        "pass": true
+      },
+      "D13_ratio_changes_on_current_N_if_n_fixed": {
+        "pass": true
+      }
+    }
+  },
+  "numeric_summary": {
+    "pdg_2026_central_masses_MeV": {
+      "electron": "0.51099895069",
+      "muon": "105.6583755",
+      "tau": "1776.93"
+    },
+    "koide_Q": "0.6666644634026367029382786248892424584933",
+    "mass_share_probabilities_p_i": [
+      "0.013450147203213041",
+      "0.19340557908512807",
+      "0.7931442737116589"
+    ],
+    "renyi2_entropy_bits": "0.5849672686861696967064630301250826152590",
+    "renyi2_deficit_from_uniform_three_outcomes_bits": "0.9999952320349864847472759138227338935009",
+    "normalized_root_mass_overlap_squared": "0.50000165245348",
+    "mu_std_fisher_metric_symmetric_pm_readout": "1/(1+x^2)^2",
+    "mu_std_fisher_metric_hold_drift_readout": "(sqrt(1+x^2)+x)/(x(1+x^2)^2)",
+    "live_F_std": "(x*sqrt(1+x^2)-asinh(x))/2",
+    "live_Fstd_prime_squared_times_bernoulli_fisher": "x^3*(sqrt(1+x^2)+x)",
+    "old_D13_theta_n_40600_N_58000": "7/10",
+    "theta_if_n_40600_and_N_57600": "203/288 = 0.704861111111...",
+    "kappa_if_theta_40600_over_57600": "0.9554543611630186",
+    "kappa_if_theta_0p7": "0.9539392014169457"
+  },
+  "interpretive_guardrails": [
+    "The S3 permutation action on the three balanced-trit labels is not identified with the live E8-derived SU(3) family factor.",
+    "D13 normalized mutual information requires random variables and a joint distribution; a fixed basis has zero entropy and zero mutual information.",
+    "The 40600/58000 ratio is a legacy result on a retired 58000 substrate; 57600 is only an E8 ordered-pair count, not a current physical Hilbert-space dimension.",
+    "The PDG charged-lepton masses are measured inputs to the Koide evaluation, not outputs of this audit.",
+    "The TritBorn Lean artifact does not derive a complex qutrit or the Born rule."
+  ],
+  "unproved_physical_bridges": [
+    "balanced-trit labels to an operational qutrit state space",
+    "real SO(3) rotation spectrum to physical complex amplitudes and a phase reference",
+    "Gleason probability measure to the Born rule without assuming Hilbert space and noncontextuality",
+    "two Weyl components to statistically independent coherence holonomies",
+    "D13 normalized mutual-information/dimension ratio to a Bernoulli hold probability",
+    "one information functional to the live galaxy law and a covariant gravitational action",
+    "S3 singlet/doublet geometry to actual Yukawa matrices, masses, and measured phases"
+  ],
+  "source_data": {
+    "pdg": "https://pdg.lbl.gov/2026/tables/contents_tables.html",
+    "wheelers_1989": "https://scienceplusplus.org/visions/assets/Wheeler1989.pdf",
+    "wootters_1981": "https://doi.org/10.1103/PhysRevD.23.357",
+    "braunstein_caves_1994": "https://doi.org/10.1103/PhysRevLett.72.3439",
+    "chiribella_dariano_perinotti_2011": "https://doi.org/10.1103/PhysRevA.84.012311",
+    "ma_2007_koide_family_symmetry": "https://doi.org/10.1016/j.physletb.2007.04.020"
+  }
+}
