@@ -5,47 +5,47 @@ import Mathlib.Topology.Order.IntermediateValue
 /-!
 # Conditional screening selector: mathematical theorem, historical physical premise
 
-`AXIOMS_V2.Axiom_A4_VariationalClosure` supplies a mathematical disjunction
+AXIOMS_V2.Axiom_A4_VariationalClosure supplies a mathematical disjunction
 between the two candidate functions
 
-    mu x = x / (1 + x)   ∨   mu x = x / sqrt (1 + x ^ 2).
+    mu x = x / (1 + x)   OR   mu x = x / sqrt (1 + x ^ 2).
 
 This file proves conditional consequences of that disjunction plus
-`ScreenedTail`, and (for the global branch result) continuity. It does not
+ScreenedTail, and (for the global branch result) continuity. It does not
 derive either premise from the current canonical action.
 
 ## Current scope correction (2026-12-01)
 
-The original physical motivation for `ScreenedTail` was an inverse-square
+The original physical motivation for ScreenedTail was an inverse-square
 solar-system screening requirement motivated by Cassini/Mercury. That use is
-superseded by the 2026-11-21 galaxy-law scope ruling (E-16), `OUTSIDE_GALAXIES.md`,
-and the 2026-11-25 observation-tier directive:
+superseded by the 2026-11-21 galaxy-law scope ruling (E-16),
+OUTSIDE_GALAXIES.md, and the 2026-11-25 observation-tier directive:
 
-- `mu_std` is applied to low-acceleration outer-galaxy dynamics and is scored
+- mu_std is applied to low-acceleration outer-galaxy dynamics and is scored
   on galaxies.
 - Ordinary Newtonian gravity/GR governs the high-acceleration interior,
   including the solar system.
 - Cassini's external-field quadrupole is not a gate on the galaxy law.
 
-Therefore the theorems below remain valid **conditional mathematics**, but
-`ScreenedTail` is not a current physical premise for selecting the galaxy
+Therefore the theorems below remain valid conditional mathematics, but
+ScreenedTail is not a current physical premise for selecting the galaxy
 interpolation law. Do not cite this module as a present-day derivation or
-physical selection of `mu_std`.
+physical selection of mu_std.
 
 ## Mathematical content
 
 The module proves:
-- `mu_std_screened` and `mu_dual_not_screened` for the stated inverse-square
+- mu_std_screened and mu_dual_not_screened for the stated inverse-square
   tail property;
 - under an explicit A4 disjunction, this tail can exclude the dual branch;
-- continuity on ((0,\infty)) prevents pointwise switching between the two
-  branches, so the conditional selector can be made global.
+- continuity on the positive real interval prevents pointwise switching
+  between the two branches, so the conditional selector can be made global.
 
 All these results are conditional on the formal hypotheses shown in the
-theorem statements. The current theory's independent selection of
-`mu_std` remains open: `q3_action_forces_mu.json` records that the admitted
-covariant action and current health/boundary conditions allow an
-infinite-dimensional family of interpolation functions.
+theorem statements. The current theory's independent selection of mu_std
+remains open: q3_action_forces_mu.json records that the admitted covariant
+action and current health/boundary conditions allow an infinite-dimensional
+family of interpolation functions.
 
 No theorem below is deleted or weakened. Only the physical scope statement is
 corrected.
