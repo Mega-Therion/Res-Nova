@@ -9,27 +9,32 @@ import Mathlib.Tactic
 (the numerical check is in `02_galaxy_dynamics/mu_n_duality_band.py`). `μ₂` is `μ_std`,
 and `μ₁` is the retired `μ_dual`.
 
-## Creation frame — read before citing
+## Current scope ruling (2026-12-01)
 
-**Why this file exists (2026-09-27).** The Cassini external-field quadrupole
-(`02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md`) excludes `μ_std = μ₂` at the
-derived `a₀` and admits only sharper members of this family. The 2026 bound at 2σ needs
-`n ≥ 4.36`. This file asks what structure survives the move from `n = 2` to general `n`.
+The 2026-09-27 creation note below was written while the Cassini external-field
+quadrupole was being treated as a possible gate on the galaxy interpolation
+function. That physical premise was superseded by the 2026-11-21 scope ruling
+(E-16), `GALAXY_LAW_SCOPE_2026-11-21.md`, `OUTSIDE_GALAXIES.md`, and the
+2026-11-25 observation-tier directive.
 
-**What is proved.**
-1. `muN_pow`: `μₙ(x)ⁿ = xⁿ / (1 + xⁿ)` for `x ≥ 0`.
-2. `muN_dual`: `μₙ(x)ⁿ + μₙ(1/x)ⁿ = 1` for `x > 0`, **every** `n ≥ 1`. `MuStdDuality.lean`'s
-   `μ_std(1/x)² + μ_std(x)² = 1` is the `n = 2` member. The `x ↦ 1/x` duality does not
-   select `n = 2`.
-3. `muN_one_pow`: `μₙ(1)ⁿ = 1/2`, so `μₙ(1) = 2^(-1/n)`. `muN_two_one`: `μ₂(1) = 1/√2`, the
-   chiral floor `θ`.
+**Current application:** `mu_std) is the galaxy-domain constitutive law, scored
+on galaxies. Ordinary Newtonian gravity and GR govern the high-acceleration
+interior, including the solar system. Cassini (Q_2) is an out-of-domain
+solar-system measurement and is not a selection gate on the galaxy law.
+Do not cite the old Cassini (n\ge4.36) result as a rejection of `mu_std).
 
-**Inputs NOT derived here.** Nothing selects `n`. That the transition value `μₙ(1)` should
-equal a canonical constant (`θ` gives `n = 2`; `κ = 0.9539` gives `n ≈ 14.69`) is a
-hypothesis `[conj]`, not a theorem. Cassini excludes the `θ` reading and admits the `κ`
-reading; that is an empirical statement made outside this file.
+**What is proved here (mathematics only):**
+1. `muN_pow`: (mu_n(x)^n=x^n/(1+x^n)) for (x\ge0).
+2. `muN_dual`: (mu_n(x)^n+mu_n(1/x)^n=1) for every integer (n\ge1).
+3. `muN_one_pow`: (mu_n(1)^n=1/2); in particular (mu_2(1)=1/\sqrt2).
 
-**Non-claims.** No field equation, no empirical content, no selection principle.
+These identities do **not** select (n=2). They contain no field equation,
+data likelihood, or physical selection principle. The live (mu_{m std})
+law remains the galaxy-domain axiom in `FRONT.md); the full covariant action
+does not currently force it. The selection question remains open.
+
+The September Cassini narrative is retained only as historical provenance and
+is not part of the current interpretation.
 -/
 
 noncomputable section
