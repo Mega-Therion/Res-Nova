@@ -37,7 +37,10 @@ else:
 
 err, n = [], 0
 for f in targets:
-    L = f.read_text(errors='ignore').replace('\\_', '_').splitlines()
+    raw = f.read_text(errors='ignore')
+    bs = chr(92)
+    raw = raw.replace(bs + 'allowbreak{}', '').replace(bs + 'allowbreak', '')
+    L = raw.replace(bs + '_', '_').splitlines()
     i = 0
     while i < len(L):
         l = L[i]
