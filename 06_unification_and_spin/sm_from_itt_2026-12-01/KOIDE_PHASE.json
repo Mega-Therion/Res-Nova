@@ -1,0 +1,12 @@
+{
+ "Q_koide": 0.6666644634145,
+ "Q_minus_2/3": -2.2032521665993343e-06,
+ "delta_empirical": 0.22222170877231148,
+ "delta_target": 0.2222222222222222,
+ "symmetry_protected": false,
+ "single_harmonic_sin3delta": 0.618369803069737,
+ "two_harmonic_required_a1_over_a2": -3.143549043107792,
+ "minus_pi": -3.141592653589793,
+ "ratio_vs_minus_pi_rel": -0.0006227381248053478,
+ "verdict": "2/9 is NOT symmetry-protected. One harmonic cannot reach it. Two harmonics reach it only with a1/a2 tuned to -4cos(2/3)."
+}

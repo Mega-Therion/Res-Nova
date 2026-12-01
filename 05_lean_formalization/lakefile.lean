@@ -235,6 +235,10 @@ lean_lib «ResNovaFormal» where
     `ThetaFixedPoint,
     `ChiralMirror,
     `TriScaleDynamicalFractal,
+    -- SM-from-ITT program items 1-4, 6, 7 (2026-12-01).
+    `SMGaugeFromSU5,
+    `AGLPIndex,
+    `ITTProgramLemmas,
     -- SU(5) / heterotic lane (2026-11-30); adjacent, not Table 2. Registered 2026-12-01.
     `DoubletTripletSplit,
     `E6LightSlots,

@@ -630,3 +630,8 @@ GeometrodynamicaFormal.lean      # imported physics module; build-tested 2026-12
 ThetaFixedPoint.lean             # imported physics module; build-tested 2026-12-01
 ChiralMirror.lean                # imported physics module; build-tested 2026-12-01
 TriScaleDynamicalFractal.lean    # imported physics module; build-tested 2026-12-01
+
+# --- SM-from-ITT program (2026-12-01; see 06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md) ---
+SMGaugeFromSU5.lean              # SU(5)+Z2 Wilson line -> SM algebra (dim 12), hypercharges, 4 anomalies, Z6 quotient
+AGLPIndex.lean                   # AGLP index -6 (3 families downstairs), chiral spectrum by HRR
+ITTProgramLemmas.lean            # CP2 HRR polynomial, two-channel = independence, trit no-go, mu_std Fisher angle = arctan x

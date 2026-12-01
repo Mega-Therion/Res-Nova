@@ -1,0 +1,37 @@
+{
+ "funnel": [
+  [
+   "start",
+   2113
+  ],
+  [
+   "F1 IsSM",
+   2110
+  ],
+  [
+   "F2 no massless extra U(1)",
+   1124
+  ],
+  [
+   "F3 exactly one Higgs pair",
+   888
+  ],
+  [
+   "F4 perturbative top Yukawa (rank Yu>=1)",
+   403
+  ],
+  [
+   "F5 dim-4 proton operators absent",
+   91
+  ],
+  [
+   "F6 dim-5 proton operators absent",
+   88
+  ],
+  [
+   "F7 perturbative mu-term forbidden",
+   0
+  ]
+ ],
+ "survivors": []
+}
