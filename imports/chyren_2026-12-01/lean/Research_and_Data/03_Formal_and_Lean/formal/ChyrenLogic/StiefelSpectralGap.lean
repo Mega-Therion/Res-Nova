@@ -1,3 +1,6 @@
+/- NOT A PROOF. This file assumes an open problem as an axiom (see ASSERTION_CENSUS.md).
+   It is retained as a conditional scaffold only. Do not cite it as a result.
+   Restores the intent of Chyren-legacy-private commit a3976a5069 (2026-06-07). -/
 /- SUPERSEDED 2026-11-24: this file is INCONSISTENT. Axiom `yang_mills_gap_equals_stiefel_gap` is false at N=2 (division by zero gives Delta=0 > 0 contradiction), so anything follows from it. Superseded by 3_research/REBUILD_SHEET_01_2026-11-24 (SHEET_01_RESULT.pdf, Sheet01.lean). Kept as a historical record; do not import or cite. -/
 import Mathlib.LinearAlgebra.Matrix.Hermitian
 import Mathlib.LinearAlgebra.Matrix.PosDef
