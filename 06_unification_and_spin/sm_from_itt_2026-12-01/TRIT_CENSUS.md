@@ -27,3 +27,22 @@
 2. then the geometric μ-symmetry screen.
 
 The engines handle Z_N, so the main new piece is Z3 Wilson-line bookkeeping.
+
+## Stage 1 of the trit pipeline: can the bundle be quotiented? (`trit_parse.py`, with Braun's actions from `cicylist.m`)
+For V to descend to X/Γ it must be Γ-equivariant. If Γ permutes P² factors, a necessary condition is that the set of line bundles maps to itself under that permutation.
+
+| CICY | Free Z3 action (Braun) | Models | V invariant as a set |
+|---|---|---|---|
+| 3413 | cycles three P² factors | 1,737 | 0 |
+| 6024 | cycles three P² factors | 509 | 0 |
+| 7247 | cycles three P² factors | 59 | 0 |
+| 7669, (P²)³ | block-diagonal Heisenberg group: Z3 phases (1, ω, ω²) and the cyclic coordinate shift on every P² at once; Z3 or Z3×Z3 | 3 | 3 |
+
+**Result.** Under the published free actions, the trit models that can actually be quotiented are the 3 on CICY 7669, the "three trits" manifold. Every symmetry there is Z3 or Z3×Z3. The larger trit manifolds' models fail at the first step, because their bundles break the factor-cycling Z3.
+
+**Next stage.** Build these 3 models fully:
+1. the Z3 equivariant structures;
+2. the Wilson-line projection to the exact MSSM;
+3. the geometric μ-symmetry screen.
+
+The Heisenberg action is a monomial matrix group, which `nd_screen.py` already handles.
