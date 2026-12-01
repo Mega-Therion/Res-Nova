@@ -11,27 +11,27 @@ and `μ₁` is the retired `μ_dual`.
 
 ## Current scope ruling (2026-12-01)
 
-The 2026-09-27 creation note below was written while the Cassini external-field
+The 2026-09-27 creation note was written while the Cassini external-field
 quadrupole was being treated as a possible gate on the galaxy interpolation
 function. That physical premise was superseded by the 2026-11-21 scope ruling
-(E-16), `GALAXY_LAW_SCOPE_2026-11-21.md`, `OUTSIDE_GALAXIES.md`, and the
+(E-16), GALAXY_LAW_SCOPE_2026-11-21.md, OUTSIDE_GALAXIES.md, and the
 2026-11-25 observation-tier directive.
 
-**Current application:** `mu_std) is the galaxy-domain constitutive law, scored
-on galaxies. Ordinary Newtonian gravity and GR govern the high-acceleration
-interior, including the solar system. Cassini (Q_2) is an out-of-domain
+Current application: mu_std is the galaxy-domain constitutive law, scored on
+galaxies. Ordinary Newtonian gravity and GR govern the high-acceleration
+interior, including the solar system. Cassini Q2 is an out-of-domain
 solar-system measurement and is not a selection gate on the galaxy law.
-Do not cite the old Cassini (n\ge4.36) result as a rejection of `mu_std).
+Do not cite the old Cassini n >= 4.36 result as a rejection of mu_std.
 
-**What is proved here (mathematics only):**
-1. `muN_pow`: (mu_n(x)^n=x^n/(1+x^n)) for (x\ge0).
-2. `muN_dual`: (mu_n(x)^n+mu_n(1/x)^n=1) for every integer (n\ge1).
-3. `muN_one_pow`: (mu_n(1)^n=1/2); in particular (mu_2(1)=1/\sqrt2).
+What is proved here (mathematics only):
+1. muN_pow: mu_n(x)^n = x^n/(1+x^n) for x >= 0.
+2. muN_dual: mu_n(x)^n + mu_n(1/x)^n = 1 for every integer n >= 1.
+3. muN_one_pow: mu_n(1)^n = 1/2; in particular mu_2(1) = 1/sqrt(2).
 
-These identities do **not** select (n=2). They contain no field equation,
-data likelihood, or physical selection principle. The live (mu_{m std})
-law remains the galaxy-domain axiom in `FRONT.md); the full covariant action
-does not currently force it. The selection question remains open.
+These identities do not select n=2. They contain no field equation, data
+likelihood, or physical selection principle. The live mu_std law remains the
+galaxy-domain axiom in FRONT.md; the full covariant action does not currently
+force it. The selection question remains open.
 
 The September Cassini narrative is retained only as historical provenance and
 is not part of the current interpretation.
