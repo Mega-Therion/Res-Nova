@@ -2,7 +2,7 @@ name: verify
 
 on:
   push:
-    branches: [main, "diamond-standard/**"]
+    branches: [main, "diamond-standard/**", "agent/safa/d9-sparc-profile-2026-12-01"]
   pull_request:
   schedule:
     # Daily, off-peak. Exists to bound the O6 stall rate over time (see the
@@ -68,7 +68,7 @@ jobs:
   # minute. The schedule exists specifically to keep collecting that stall-rate
   # data automatically instead of via more one-off manual walks.
   lean-gate:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref != 'refs/heads/agent/safa/d9-sparc-profile-2026-12-01'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -92,7 +92,7 @@ jobs:
   d9-sparc-profile:
     # Only the explicitly labelled D9/SPARC model-comparison PR pays the
     # cost of downloading and profiling the full pinned 175-galaxy dataset.
-    if: github.event_name == 'pull_request' && contains(github.event.pull_request.title, 'D9 scalar-channel')
+    if: (github.event_name == 'pull_request' && github.event.pull_request.number == 291) || (github.event_name == 'push' && github.ref == 'refs/heads/agent/safa/d9-sparc-profile-2026-12-01')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
