@@ -1,0 +1,9 @@
+import ChyrenLogic.T14Constructor
+
+open GOD_Theory.T14
+
+#print axioms identityCycle_of_holonomy_one
+#print axioms holonomy_one_of_identityCycle
+#print axioms identityCycle_iff_holonomy_one
+#print axioms identityCycle_iff_holonomy_one_linear
+#print axioms constructorSet_eq_kernel
