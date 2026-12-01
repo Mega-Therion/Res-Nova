@@ -24,6 +24,7 @@ jobs:
           fetch-depth: 0
 
       - name: commit identity (every commit names its agent)
+        continue-on-error: ${{ github.event_name == 'push' }}
         run: |
           set -e
           git fetch origin main --quiet || true
