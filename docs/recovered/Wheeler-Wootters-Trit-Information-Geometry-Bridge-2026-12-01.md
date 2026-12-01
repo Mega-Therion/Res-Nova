@@ -369,7 +369,7 @@ Run from the Res-Nova root:
 ```
 python3 scripts/trit_information_geometry_audit.py
 ```
-The script performs 29 SymPy checks. These are exact/algebraic or numerical-input checks, not Lean kernel proofs and not physical tests. The machine-readable output is in audits/TRIT_INFORMATION_GEOMETRY_AUDIT_2026-12-01.json.
+The script performs 32 SymPy checks. These are exact/algebraic or numerical-input checks, not Lean kernel proofs and not physical tests. The machine-readable output is in audits/TRIT_INFORMATION_GEOMETRY_AUDIT_2026-12-01.json. The new qutrit counterexample checks that one three-outcome basis gives the same probabilities for two states with different relative phases, while a Fourier measurement context distinguishes them.
 
 The checks include:
 - Z₃⋊Z₂ ≅ S₃; S₃ singlet/doublet projectors and invariant-operator commutant;
@@ -380,6 +380,7 @@ The checks include:
 - live μ_std AQUAL primitive and Hamilgrangian-style decomposition;
 - exact qubit QFI and its arc coordinate;
 - Koide overlap, collision-probability, and Rényi-2 identities;
+- a qutrit single-context phase-information counterexample and parameter-count check;
 - the retired D13 dimension-ratio sensitivity check.
 
 ## 12. Claim ledger
@@ -390,6 +391,7 @@ The checks include:
 | R³ = singlet ⊕ doublet under S₃ | Algebraically proved in the audit | Explicit projectors |
 | S₃-invariant real symmetric 3×3 operator has a degenerate doublet | Algebraically proved in the audit | Commutant calculation |
 | A three-outcome distribution has a Fisher–Rao metric | Standard math; checked here | Requires specified outcome probabilities |
+| One three-outcome measurement is insufficient to recover general qutrit phase information | Explicit standard-qutrit counterexample checked here | The phase-sensitive Fourier context is assumed, not derived from trits |
 | QFI of the specified qubit family | Exact symbolic derivation, independently checked | Depends on the specified GKSL model |
 | Koide Q=2/3 ↔ 45° singlet overlap | Exact algebra | Does not derive masses |
 | 2026 PDG charged-lepton values are near Q=2/3 | Computed from measured inputs | Not a parameter-free prediction |
