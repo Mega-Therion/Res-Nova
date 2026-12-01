@@ -1,3 +1,6 @@
+/- NOT A PROOF. This file assumes an open problem as an axiom (see ASSERTION_CENSUS.md).
+   It is retained as a conditional scaffold only. Do not cite it as a result.
+   Restores the intent of Chyren-legacy-private commit a3976a5069 (2026-06-07). -/
 -- Three axioms converted to proved theorems: cook_levin_sat_np_complete (SAT = fun _ => True),
 -- karp_np_complete_family (21 length-checking problems via Classical.decEq),
 -- yett_holonomy_generation_not_poly_ASSUMED (witness target_steps = poly.c * m^poly.k + 1).
