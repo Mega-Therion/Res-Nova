@@ -620,3 +620,9 @@ KahlerPoint.lean                 # SU(5)/heterotic lane
 PancharatnamWindow.lean          # SU(5)/heterotic lane: earlier posted matrix; NOT the AGLP bundle (see THROUGH_LINE)
 SchoenBundle.lean                # SU(5)/heterotic lane: AGLP arXiv:1106.4804 eq (5.14) h11=5 CICY line bundles; name is historical, not the Schoen manifold
 ThreeLabels.lean                 # SU(5)/heterotic lane
+
+# --- Master-equation spine (promoted from Chyren import 2026-12-01; candidates for Table 2 after review) ---
+AQUALWeakForm.lean               # weak-form AQUAL: kinetic density derivative, flux norm identity, zero solution
+GalaxyLawInverse.lean            # galaxy law g = mu_std(g/a0) g ... inverse: existence + uniqueness
+MasterEquationSpec.lean          # master-equation spec scaffold (was imported MasterEquationCore; canon core unchanged)
+MuProjectionCapacity.lean        # MuProjection variant: log-capacity, Born-weight selection of p1

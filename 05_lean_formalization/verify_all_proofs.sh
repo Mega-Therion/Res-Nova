@@ -33,6 +33,10 @@ STD_AXIOMS='propext|Classical.choice|Quot.sound'
 
 # Explicit target list. Must equal the `roots` in lakefile.lean.
 TARGETS=(
+  AQUALWeakForm.lean \
+  GalaxyLawInverse.lean \
+  MasterEquationSpec.lean \
+  MuProjectionCapacity.lean \
   DoubletTripletSplit.lean \
   E6LightSlots.lean \
   E6TwentySevenSU5.lean \
