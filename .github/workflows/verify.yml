@@ -89,24 +89,3 @@ jobs:
       - name: ModelIdentity sabotage gate
         run: cd 05_lean_formalization && bash sabotage_model_identity.sh
 
-  # Quarantine candidate build (2026-12-01, BLK-1725). Non-blocking: it reports
-  # whether RH_P4 (40 modules imported from Chyren) compiles against the pinned
-  # Mathlib. A failure here never makes main red. Only a clean build lets triage proceed.
-  rh-p4-candidate:
-    if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    continue-on-error: true
-    steps:
-      - uses: actions/checkout@v4
-      - name: Set up Lean toolchain and fetch Mathlib cache
-        uses: leanprover/lean-action@50fcf42d2e460296f1a34b402e990d1b24f8b596 # v1.6.0
-        with:
-          lake-package-directory: 05_lean_formalization
-          auto-config: false
-          build: false
-          test: false
-          lint: false
-          use-mathlib-cache: true
-      - name: Build RH_P4 candidate
-        run: cd 05_lean_formalization && lake build RHP4Candidate
