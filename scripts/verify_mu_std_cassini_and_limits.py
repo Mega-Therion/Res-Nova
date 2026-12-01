@@ -321,7 +321,7 @@ def run_cassini_and_solar_system():
     assert saturn_entry["delta_std"] <= 2e-12, "Saturn monopole deviation exceeds the Lean bound"
     print("    SCOPE: isolated-Sun monopole only. Not a Cassini clearance.")
     print("    Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md and OUTSIDE_GALAXIES.md, mu_std")
-    print("    is the galaxy law scored on galaxies and ordinary GR holds outside galaxies; the Cassini EFE")
+    print("    is the galaxy law scored on galaxies and ordinary GR/Newton governs the high-acceleration interior regime; the Cassini EFE")
     print("    quadrupole Q2 (Park et al. 2026, arXiv:2602.17884; 15.40-19.89e-27 s^-2 in")
     print("    audits/2026-11-19/CASSINI_GE_UNCERTAINTY_BAND.json & audits/2026-11-21/HILL_SPHERE_EFE_BVP.json)")
     print("    is an out-of-domain extrapolation measurement, not a gate on or failure of the galaxy law.")
@@ -361,7 +361,7 @@ def main():
             "a0_mps2": 1.1607e-10,
             "delta_std": next(e["delta_std"] for e in res_4 if "Saturn" in e["target"]),
             "lean_bound": "1 - mu_std(x) <= 2e-12 for x >= 5e5 (saturn_monopole_deviation_le)",
-            "scope": "Isolated-Sun monopole only. Not a Cassini clearance. Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md and OUTSIDE_GALAXIES.md, mu_std is the galaxy law scored on galaxies and ordinary GR holds outside galaxies; the Cassini EFE quadrupole Q2 (Park et al. 2026, arXiv:2602.17884; extrapolation values 15.40-19.89e-27 s^-2 in audits/2026-11-19/CASSINI_GE_UNCERTAINTY_BAND.json and audits/2026-11-21/HILL_SPHERE_EFE_BVP.json) is an out-of-domain solar-system extrapolation measurement, not a gate on or failure of the galaxy law."
+            "scope": "Isolated-Sun monopole only. Not a Cassini clearance. Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md and OUTSIDE_GALAXIES.md, mu_std is the galaxy law scored on galaxies and ordinary GR/Newton governs the high-acceleration interior regime; the Cassini EFE quadrupole Q2 (Park et al. 2026, arXiv:2602.17884; extrapolation values 15.40-19.89e-27 s^-2 in audits/2026-11-19/CASSINI_GE_UNCERTAINTY_BAND.json and audits/2026-11-21/HILL_SPHERE_EFE_BVP.json) is an out-of-domain solar-system extrapolation measurement, not a gate on or failure of the galaxy law."
         },
         "planetary_monopole_table": res_4,
         "overall_status": "CALCULUS_VERIFIED; P(X)_COMPLETION_SUPERLUMINAL; MONOPOLE_ONLY_NOT_CASSINI"

@@ -1,3 +1,6 @@
+/-! [X] AS A PROOF (triage 2026-12-01, BLK-1725). This file ASSUMES its headline result as an
+  `axiom` and is circular as a proof. It is kept only as a CONDITIONAL derivation
+  ("if the conjecture holds, then ..."). Renamed from *_Complete.lean. Never cite it as a result. -/
 /-
 # Hodge Conjecture — Formal Proof Architecture
 ## Chyren Sovereign Verification Layer | Classical Problem Q4

@@ -342,11 +342,11 @@ def check_screened_c_and_scope(
         if ge19.get("C_zero", {}).get("sign_change_outward") is not True:
             errors.append("SCREENED_C_SOLUTIONS.json C_zero.sign_change_outward must be true")
 
-    for phrase in ("R.W. Yett", "2026-11-21", "It is scored on galaxies", "withdrawn"):
+    for phrase in ("R.W. Yett", "2026-11-21", "scored on galaxy catalogs", "withdrawn"):
         if phrase not in galaxy_scope_md:
             errors.append(f"GALAXY_LAW_SCOPE_2026-11-21.md missing {phrase!r}")
 
-    for phrase in ("GALAXY_LAW_SCOPE_2026-11-21.md", "screen_mass_cassini.json", "ordinary general relativity"):
+    for phrase in ("GALAXY_LAW_SCOPE_2026-11-21.md", "screen_mass_cassini.json", "ordinary Newtonian gravity and GR"):
         if phrase not in outside_galaxies_md:
             errors.append(f"OUTSIDE_GALAXIES.md missing {phrase!r}")
 

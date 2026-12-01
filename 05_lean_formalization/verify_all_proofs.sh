@@ -33,6 +33,14 @@ STD_AXIOMS='propext|Classical.choice|Quot.sound'
 
 # Explicit target list. Must equal the `roots` in lakefile.lean.
 TARGETS=(
+  DoubletTripletSplit.lean \
+  E6LightSlots.lean \
+  E6TwentySevenSU5.lean \
+  HyperchargeMatch.lean \
+  KahlerPoint.lean \
+  PancharatnamWindow.lean \
+  SchoenBundle.lean \
+  ThreeLabels.lean \
   BinaryTetrahedral.lean \
   TetrahedralQuotient.lean \
   TetrahedralAction.lean \

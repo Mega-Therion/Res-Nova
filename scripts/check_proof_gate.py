@@ -1,11 +1,11 @@
-import re, sys, json, subprocess, pathlib
-R = '/tmp/res-nova'
+import re, sys, json, subprocess, pathlib, os
+R = os.environ.get('RES_NOVA', '/tmp/res-nova')
 def git(*a):
     return subprocess.run(['git', '-C', R] + list(a), capture_output=True, text=True).stdout
 paths = [l for l in git('ls-tree', '-r', '--name-only', 'origin/main').splitlines() if l]
 mods = {}
 for p in paths:
-    if p.endswith('.lean'):
+    if p.endswith('.lean') and not p.startswith('imports/'):  # quarantine never satisfies a citation
         stem = pathlib.Path(p).stem
         mods.setdefault(stem, '')
         mods[stem] += git('show', 'origin/main:' + p)

@@ -34,7 +34,7 @@ OWN_DOI_RE = re.compile(r"10\.5281/zenodo\.[0-9]+")
 LIVE_SURFACES = ("README.md", "CITATION.cff", ".zenodo.json",
                  "FIG_TREE_ARCHITECTURE_MAP.md")
 # Paths that record history and may legitimately cite superseded DOIs.
-HISTORICAL = ("archive/", "docs/recovered/", "/old_", "verification_runs/",
+HISTORICAL = ("archive/", "imports/", "docs/recovered/", "/old_", "verification_runs/",
               "CHANGELOG", "_previous_", "archive_previous_iterations/")
 
 # First cells that name a metadata field rather than a work.

@@ -65,7 +65,7 @@ def scan(files: list[Path], allowed: set[str]) -> list[str]:
 def tracked_md() -> list[Path]:
     out = subprocess.run(["git", "-C", str(ROOT), "ls-files", "*.md"],
                          capture_output=True, text=True).stdout.splitlines()
-    skip = ("raw/", "80_Archive/", "docs/recovered/", "archive")
+    skip = ("raw/", "imports/", "80_Archive/", "docs/recovered/", "archive")
     return [ROOT / f for f in out if not any(s in f for s in skip)]
 
 

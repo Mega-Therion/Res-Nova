@@ -224,5 +224,63 @@ lean_lib «ResNovaFormal» where
     `FataMorganaKTRisk,
     -- ADDED 2026-11-28 (Issues #186/#187). Exact nu6 sixth-power slope gap factorization,
     -- 1/(M6 - 1) single-valuedness threshold, C3 mass-term suppression, and R3 spatial projector trace orthogonality.
-    `Nu6AndR3ScreeningBounds
+    `Nu6AndR3ScreeningBounds,
+    -- SU(5) / heterotic lane (2026-11-30); adjacent, not Table 2. Registered 2026-12-01.
+    `DoubletTripletSplit,
+    `E6LightSlots,
+    `E6TwentySevenSU5,
+    `HyperchargeMatch,
+    `KahlerPoint,
+    `PancharatnamWindow,
+    `SchoenBundle,
+    `ThreeLabels
+  ]
+
+/-! Quarantine candidate (triage 2026-12-01, BLK-1725): RH_P4 imported from Chyren.
+  NOT a default target and NOT canon. It is built only so the candidate can be
+  checked by CI (`lake build RHP4Candidate`). A clean build makes it [D] at most;
+  promotion to [P] happens one theorem at a time after review. -/
+lean_lib «RHP4Candidate» where
+  srcDir := "../imports/chyren_2026-12-01/lean/RH_P4_FORMALIZATION"
+  roots := #[
+    `Admissible,
+    `Archimedean,
+    `BorelStep,
+    `DigammaGrowth,
+    `DigammaReflect,
+    `DigammaReTwo,
+    `DiskMajorant,
+    `DivisorIntegral,
+    `DivisorSign,
+    `EntireXi,
+    `ExplicitRemainder,
+    `FiniteHeight,
+    `FourierSide,
+    `FunctionalLogDeriv,
+    `GoodHeights,
+    `HorizontalBand,
+    `HorizontalVanish,
+    `LeftEdge,
+    `LeftEdgeReflect,
+    `LeftHorizontal,
+    `LeftVerticalTerm,
+    `LiTaylor,
+    `NearbyZero,
+    `OffLineSign,
+    `OnePointCauchy,
+    `PrimeDiagonal,
+    `PrimeSide,
+    `Rectangle,
+    `ReGtOne,
+    `RightEdge,
+    `RightVerticalTerm,
+    `StripBound,
+    `StripGap,
+    `StripLogDeriv,
+    `StripZeros,
+    `VerticalTails,
+    `XiDivisor,
+    `XiLogDeriv,
+    `XiReflection,
+    `ZetaLogBound
   ]
