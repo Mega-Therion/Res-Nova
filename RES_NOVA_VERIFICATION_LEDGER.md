@@ -149,7 +149,7 @@ not $a_0 = \frac{cH_0}{2\pi}$. The additional $1/(2\pi)$ divisor is an open boun
 * **Epistemic Classification:** `[P]` Proved / Diagnostic / Assumption
 * **Target Directory:** [`05_lean_formalization/`](05_lean_formalization/)
 * **Status:** O6 — closed 2026-09-08. Cold machine: VERIFICATION_RUN_008 fetched all 8678 cache files from origin with no Mathlib cache on disk and the gate passed. CI release gate: the `lean-gate` job in `.github/workflows/verify.yml` runs `verify_all_proofs.sh` on push, schedule, and dispatch — green at `d130413`, 43/43 targets, gate list set-identical to `lakefile.lean` roots.
-* **Kernel Axiom Footprint:** Exclusively standard foundational axioms `[propext, Classical.choice, Quot.sound]`. (Documented structural/typeclass vacuity in `YettParadigm.lean` and `SovereignRegularity.lean` recorded in `THEORY_ASSUMPTION_AUDIT.md`).
+* **Kernel Axiom Footprint:** Exclusively standard foundational axioms `[propext, Classical.choice, Quot.sound]`. (Documented structural/typeclass vacuity in `YettParadigm.lean` and the historical regularity scaffold recorded in `THEORY_ASSUMPTION_AUDIT.md`).
 
 | Lean 4 File | Headline Theorems / Scope Verified on Disk | Axiom Footprint | Role / Status |
 |---|---|---|---|
