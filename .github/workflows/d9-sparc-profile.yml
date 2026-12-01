@@ -1,0 +1,56 @@
+name: D9 SPARC scalar-channel profile
+
+on:
+  pull_request:
+    paths:
+      - '02_galaxy_dynamics/d9_sparc_profile.py'
+      - '02_galaxy_dynamics/parameter_ledger.py'
+      - 'scripts/fetch_sparc.sh'
+      - 'VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256'
+      - '.github/workflows/d9-sparc-profile.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SPARC_DATA_DIR: ${{ runner.temp }}/sparc_data
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install numerical dependencies
+        run: python -m pip install --disable-pip-version-check numpy scipy
+
+      - name: Fetch and verify pinned CWRU SPARC data
+        run: bash scripts/fetch_sparc.sh
+
+      - name: Run D9 scalar-channel profile
+        run: |
+          python 02_galaxy_dynamics/d9_sparc_profile.py \
+            --data-dir "$SPARC_DATA_DIR" \
+            --repo-root "$GITHUB_WORKSPACE" \
+            --out-dir "$RUNNER_TEMP/d9-sparc-report"
+
+      - name: Add report to job summary
+        run: cat "$RUNNER_TEMP/d9-sparc-report/d9_sparc_profile.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload machine-readable profile
+        uses: actions/upload-artifact@v4
+        with:
+          name: d9-sparc-profile
+          path: "$RUNNER_TEMP/d9-sparc-report/"
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Verify report files
+        run: test -s "$RUNNER_TEMP/d9-sparc-report/d9_sparc_profile.json"
