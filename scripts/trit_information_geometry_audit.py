@@ -302,20 +302,34 @@ vv = sp.Matrix(root_m)
 cos2 = sp.N((democratic.dot(vv)) ** 2 / vv.dot(vv), 40)
 H2 = sp.N(-sp.log(prob_collision, 2), 40)
 max_deficit = sp.N(sp.log(3 * prob_collision, 2), 40)
+# Verify the structural identities symbolically for arbitrary positive masses;
+# the PDG numbers below are a separate numerical evaluation of these identities.
+m1, m2, m3 = sp.symbols("m1 m2 m3", positive=True)
+root_m_sym = [sp.sqrt(m1), sp.sqrt(m2), sp.sqrt(m3)]
+root_sum_sym = sum(root_m_sym)
+mass_sum_sym = m1 + m2 + m3
+Q_sym = sp.simplify(mass_sum_sym / root_sum_sym**2)
+p_sym = [z / root_sum_sym for z in root_m_sym]
+collision_sym = sp.simplify(sum(z**2 for z in p_sym))
+u_sym = sp.Matrix([1, 1, 1]) / sp.sqrt(3)
+v_sym = sp.Matrix(root_m_sym)
+overlap_sym = sp.simplify((u_sym.dot(v_sym))**2 / v_sym.dot(v_sym))
+H2_sym = -sp.log(Q_sym, 2)
+deficit_sym = sp.log(3, 2) - H2_sym
 check(
     "Koide_overlap_identity",
-    abs(float(cos2 - 1 / (3 * Q_koide))) < 1e-30,
+    sp.simplify(overlap_sym - 1 / (3 * Q_sym)) == 0,
     "|<u|v_hat>|^2=1/(3Q); Q=2/3 iff the square-root mass vector is at 45 degrees to (1,1,1)",
 )
 check(
     "Koide_collision_probability_identity",
-    abs(float(prob_collision - Q_koide)) < 1e-30,
+    sp.simplify(collision_sym - Q_sym) == 0,
     "p_i=sqrt(m_i)/sum_j sqrt(m_j), Q=sum_i p_i^2 (collision probability)",
 )
 check(
     "Koide_Renyi2_deficit_identity",
-    abs(float(max_deficit - sp.log(3 * Q_koide, 2))) < 1e-30,
-    "log2(3Q)=H2,max-H2; it equals exactly 1 bit if Q=2/3",
+    sp.simplify(deficit_sym - sp.log(3 * Q_sym, 2)) == 0,
+    "H2,max-H2=log2(3Q); it equals exactly 1 bit if Q=2/3",
 )
 
 # 9. Audit the old theta dimension-ratio claim against the later corrected substrate size.
@@ -364,6 +378,12 @@ RESULTS["numeric_summary"] = {
     ),
     "kappa_if_theta_0p7": str(sp.N(sp.sqrt(sp.Rational(91, 100)), 18)),
 }
+RESULTS["interpretive_guardrails"] = [
+    "The S3 permutation action on three balanced-trit labels is not identified with the live E8-derived SU(3) family factor.",
+    "D13 normalized mutual information requires random variables and a joint distribution; a fixed basis has zero entropy and zero mutual information.",
+    "The 40600/58000 ratio is a legacy result on a retired 58000 substrate; 57600 is only an E8 ordered-pair count, not a current physical Hilbert-space dimension.",
+    "The PDG charged-lepton masses are inputs to the Koide evaluation, not outputs of this audit.",
+]
 RESULTS["unproved_physical_bridges"] = [
     "balanced-trit labels -> operational qutrit state space",
     "real SO(3) rotation spectrum -> physical complex amplitudes / phase reference",
