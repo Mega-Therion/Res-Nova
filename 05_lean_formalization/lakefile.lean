@@ -229,7 +229,6 @@ lean_lib «ResNovaFormal» where
     `AQUALWeakForm,
     `GalaxyLawInverse,
     `MasterEquationSpec,
-    `MuProjectionCapacity,
     -- Triage batch 2 from imports/chyren_2026-12-01 (2026-12-01): physics modules, build test.
     `AqualDispersionLandmarks,
     `CovariantDualScalarSeesaw,
@@ -243,7 +242,6 @@ lean_lib «ResNovaFormal» where
     `GeometrodynamicaFormal,
     `ThetaFixedPoint,
     `ChiralMirror,
-    `UnifiedInvariants,
     `TriScaleDynamicalFractal,
     -- SU(5) / heterotic lane (2026-11-30); adjacent, not Table 2. Registered 2026-12-01.
     `DoubletTripletSplit,

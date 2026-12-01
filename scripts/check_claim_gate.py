@@ -12,11 +12,11 @@ import re, sys, json, pathlib, os, subprocess
 RN = pathlib.Path(os.environ.get('RES_NOVA', '/tmp/res-nova'))
 mods = {}
 if (RN / '.git').exists():
-    paths = [l for l in subprocess.run(['git', '-C', str(RN), 'ls-tree', '-r', '--name-only', 'origin/main'],
+    paths = [l for l in subprocess.run(['git', '-C', str(RN), 'ls-tree', '-r', '--name-only', 'HEAD'],
              capture_output=True, text=True).stdout.splitlines() if l.endswith('.lean')]
     for q in paths:
         mods.setdefault(pathlib.Path(q).stem, '')
-        mods[pathlib.Path(q).stem] += subprocess.run(['git', '-C', str(RN), 'show', 'origin/main:' + q],
+        mods[pathlib.Path(q).stem] += subprocess.run(['git', '-C', str(RN), 'show', 'HEAD:' + q],
                                                      capture_output=True, text=True).stdout
 else:
     for p in RN.rglob('*.lean'):

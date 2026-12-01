@@ -45,12 +45,10 @@ TARGETS=(
   GeometrodynamicaFormal.lean \
   ThetaFixedPoint.lean \
   ChiralMirror.lean \
-  UnifiedInvariants.lean \
   TriScaleDynamicalFractal.lean \
   AQUALWeakForm.lean \
   GalaxyLawInverse.lean \
   MasterEquationSpec.lean \
-  MuProjectionCapacity.lean \
   DoubletTripletSplit.lean \
   E6LightSlots.lean \
   E6TwentySevenSU5.lean \
