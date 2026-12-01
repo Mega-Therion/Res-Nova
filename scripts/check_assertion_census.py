@@ -27,12 +27,16 @@ AXIOM = re.compile(r'^\s*axiom\s+([A-Za-z0-9_\'.]+)', re.M)
 THEOREM = re.compile(r'^\s*(?:theorem|lemma)\s+([A-Za-z0-9_\'.]+)', re.M)
 
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
+EXCL = []
+if '--exclude' in sys.argv:
+    EXCL = [x for x in sys.argv[sys.argv.index('--exclude') + 1].split(',') if x]
 fail_on = '--fail-on-circular' in sys.argv
 roots = [pathlib.Path(a) for a in args] or [pathlib.Path('.')]
 
 rows, tally = [], {'CLEAN': 0, 'CIRCULAR': 0, 'HOLLOW': 0, 'SCAFFOLD': 0}
 for root in roots:
-    files = [root] if root.is_file() else [p for p in root.rglob('*.lean') if '.git' not in p.parts]
+    files = [root] if root.is_file() else [p for p in root.rglob('*.lean')
+             if '.git' not in p.parts and not any(e in str(p) for e in EXCL)]
     for p in files:
         try:
             src = p.read_text(errors='ignore')
