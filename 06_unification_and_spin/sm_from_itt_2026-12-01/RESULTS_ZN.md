@@ -16,6 +16,23 @@ This extends `RESULTS_Z4R.md`.
 | `ND_SCREEN.json` | Non-diagonal output, slimmed: stats, the need set, every certified entry, and the passes. |
 | `zn_validation/` | Gates and cross-checks. They read the run outputs from `$ZN_SCRATCH`. |
 
+## Update, same day: the top Yukawa computed (`top_yukawa.py`)
+**Method.** When the Koszul types sum to dim 𝒜, the holomorphic coupling is the ambient cup product of the three top chain elements. The normal-bundle indices are contracted with ε (Blesneag–Buchbinder–Lukas, arXiv:1607.03461, eq. 4.11: only the term a_i = τ_i survives). It does not depend on the complex structure.
+
+**Result for Bundle I: the renormalizable top Yukawa vanishes identically**, in both descriptions and on both quotients. Two things kill it:
+- P¹₄ receives no top-degree class, so the Künneth degrees cannot add up;
+- the N* indices of u^c and H_u overlap, so the ε contraction is zero.
+
+**Bundle II vanishes too**, by the inequality. In fact the same holds for every one of the 84 in-class models.
+
+**Engine check.** A constructed control triple gives a nonzero coupling, so the zeros are not an engine artifact.
+
+**Consequence.**
+- The "top Yukawa not identically zero" check, item 2 below, does not separate Bundle I from Bundle II. Both have a zero renormalizable top Yukawa.
+- In this survivor set the top mass has to come from singlet-dressed operators, such as the database's YukawaUp entries S₅₄ Q u H. That is the same mechanism μ needs.
+- **The selection therefore stands at two bundles, I and II, under the pre-registered criterion** (symmetry-allowed top Yukawa).
+- The next discriminator is the dressed top coupling: which g-even singlet combinations multiply QuH_u, and with what suppression.
+
 ## Bottom line
 **The criterion selects one bundle.** The criterion is a geometric symmetry that forbids μ, keeps a nonvanishing top Yukawa, and is anomaly-free on a smooth member with Γ free.
 

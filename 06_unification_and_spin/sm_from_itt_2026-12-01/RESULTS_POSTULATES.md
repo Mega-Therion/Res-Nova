@@ -6,7 +6,7 @@ Tiers: [P] Lean-checked, [D] reproducible computation, [O] open, [X] tested and 
 ## Bottom line
 - **Postulate C (why μ_std) is gone as a separate postulate.** It is exactly Postulate R ([P]). It also has a physical reading: μ_std is the ratio of the Minkowski Unruh temperature to the de Sitter one. The algebra is [P]; the physics is [O].
 - **Postulate B (the Koide phase) is lepton-only.** "Phase = weight ÷ 3" fails for both quark sectors, by 5.4σ and 40.8σ ([X]). What remains of B is one CP-odd flavon phase.
-- **Postulate A (which bundle): the criterion now picks one bundle (P9).**
+- **Postulate A (which bundle): the criterion narrows 88 survivors to two bundles (P9).** *Update, same day:* the renormalizable top Yukawa computes to zero for every in-class model, Bundle I included (`top_yukawa.py`). So the type-theorem cut no longer separates I from II, and the top mass needs singlet-dressed operators, the same mechanism as μ. Earlier wording, kept for the record:
   - **The criterion.** A geometric symmetry that forbids μ, keeps a top Yukawa that is not identically zero, and is anomaly-free on a smooth member with Γ free.
   - **The bundle.** It lives on the h¹¹ = 5, h²¹ = 37 threefold that the database lists as CICY 6890, 6732 and 6777. The database carries it as 16 survivor entries, and the screen detects the symmetry on 6890 #14 and 6732 #18 and #29. CICY 7487 (4 models) is closed: no element of its class passes.
   - **The symmetry** is an ordinary Z2 reflection. This answers P6's question, whether ITT's Z2 ("two hands") can forbid μ:
