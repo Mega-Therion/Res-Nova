@@ -3,11 +3,11 @@
   "date": "2026-12-01",
   "status": "algebraic/computational audit; physical bridges remain open",
   "script": "scripts/trit_information_geometry_audit.py",
-  "script_blob_sha": "6393429a4a55a85ba64b7123c020a9aaae42df08",
+  "script_blob_sha": "ae79dd5b97d8ab3ac0c2d920c12c3c2c01282ed1",
   "verification": {
-    "method": "Independent SymPy replay of the 32 symbolic/algebraic checks represented by the committed script, including symbolic Koide identities and an explicit phase-sensitive qutrit counterexample",
-    "passed": 32,
-    "total": 32,
+    "method": "Independent SymPy replay of the 35 symbolic/algebraic checks represented by the committed script, including symbolic Koide identities, an explicit qutrit relative-phase counterexample, and the orthonormal S3 doublet phase parameterization.",
+    "passed": 35,
+    "total": 35,
     "failed": 0,
     "checks": {
       "trit_rotation_order_3": {
@@ -105,6 +105,18 @@
       },
       "D13_ratio_changes_on_current_N_if_n_fixed": {
         "pass": true
+      },
+      "S3_doublet_phase_basis_orthonormal": {
+        "pass": true,
+        "detail": "Exact symbolic identity in the explicitly declared family ordering and orientation."
+      },
+      "S3_doublet_phase_cosine_parameterization": {
+        "pass": true,
+        "detail": "Exact symbolic identity in the explicitly declared family ordering and orientation."
+      },
+      "S3_doublet_phase_unit_norm": {
+        "pass": true,
+        "detail": "Exact symbolic identity in the explicitly declared family ordering and orientation."
       }
     }
   },
@@ -152,7 +164,14 @@
     "old_D13_theta_n_40600_N_58000": "7/10",
     "theta_if_n_40600_and_N_57600": "203/288 = 0.704861111111...",
     "kappa_if_theta_40600_over_57600": "0.9554543611630186",
-    "kappa_if_theta_0p7": "0.9539392014169457"
+    "kappa_if_theta_0p7": "0.9539392014169457",
+    "S3_doublet_phase_convention": "family order (tau, muon, electron); w_i=sqrt(2/3) cos(delta-2*pi*i/3)",
+    "PDG_2026_extracted_S3_doublet_phase_rad": "0.22222476189459259753524",
+    "S3_doublet_phase_target_2_over_9_rad": "0.22222222222222222222222",
+    "S3_doublet_phase_difference_from_2_over_9_rad": "+2.5396723703753130e-6",
+    "S3_doublet_phase_sigma_independent_mass_errors_rad": "6.26069994780159252e-6",
+    "S3_doublet_phase_pull_from_2_over_9_sigma": "+0.405653104533",
+    "S3_doublet_phase_is_extracted_not_predicted": true
   },
   "interpretive_guardrails": [
     "The S3 permutation action on three balanced-trit labels is not identified with the live E8-derived SU(3) family factor.",
@@ -160,7 +179,8 @@
     "The 40600/58000 ratio is a legacy result on a retired 58000 substrate; 57600 is only an E8 ordered-pair count, not a current physical Hilbert-space dimension.",
     "The PDG charged-lepton masses are measured inputs to the Koide evaluation, not outputs of this audit.",
     "The TritBorn Lean artifact does not derive a complex qutrit or the Born rule.",
-    "The Fourier qutrit example assumes standard complex quantum mechanics and only demonstrates why one three-outcome measurement cannot recover relative phases."
+    "The Fourier qutrit example assumes standard complex quantum mechanics and only demonstrates why one three-outcome measurement cannot recover relative phases.",
+    "The Koide doublet phase delta is basis/order/orientation-dependent; the reported 0.22222476 rad uses (tau, muon, electron) and a specified S3 basis. It is extracted from masses, not predicted."
   ],
   "unproved_physical_bridges": [
     "balanced-trit labels to an operational qutrit state space",
