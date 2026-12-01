@@ -319,7 +319,32 @@ Using the 2026 PDG central values (MeV): m_e = 0.51099895069, m_μ = 105.6583755
 - H₂,max − H₂ = 0.99999523203499 bits.
 - The squared overlap with the democratic direction is 0.50000165245348.
 
-This is an impressive numerical/geometric relation, but it is not a first-principles mass prediction. The scale and the angle within the two-dimensional doublet plane are still supplied by measured masses. The next model must derive both rather than fitting them. In particular, exact unbroken S₃ symmetry produces a degenerate doublet; a realistic hierarchy needs a specified symmetry-breaking structure and a vacuum-selection mechanism.
+### 8.1 Extracting the S₃ doublet phase (measured, not predicted)
+
+The remaining two-dimensional component has an angular coordinate once a basis and family ordering are fixed. To make that convention explicit, order the square-root mass vector as \((\sqrt{m_\tau},\sqrt{m_\mu},\sqrt{m_e})\). Let \(\hat v\) be its unit normalization, \(u=(1,1,1)/\sqrt3\), and define the unit doublet direction
+\[
+w=\frac{\hat v-(u\cdot\hat v)u}{\|\hat v-(u\cdot\hat v)u\|}.
+\]
+Choose the orthonormal basis in the sum-zero plane
+\[
+e_c=(\sqrt{2/3},-1/\sqrt6,-1/\sqrt6),\qquad
+e_s=(0,1/\sqrt2,-1/\sqrt2).
+\]
+Then \(w=e_c\cos\delta+e_s\sin\delta\), or componentwise
+\[
+w_i=\sqrt{2/3}\cos(\delta-2\pi i/3),\quad i=0,1,2.
+\]
+This is a coordinate convention, not a physical selection rule.
+
+For the PDG 2026 central masses, the extracted phase is
+\[
+\delta=0.2222247618946\;\mathrm{rad}.
+\]
+Compared with \(2/9=0.2222222222222\), the difference is \(+2.53967\times10^{-6}\) rad. Propagating the quoted electron, muon, and tau mass uncertainties as independent gives \(\sigma_\delta\approx6.26070\times10^{-6}\) rad, so the offset is about \(+0.406\sigma\). The tau uncertainty dominates this propagated error.
+
+This is an **extraction from measured masses**, not a prediction. The phase changes under a reordering or reflection of the family basis; the convention above is fixed only for this calculation. A physical theory must select the basis/order and derive the vacuum angle from its own symmetry-breaking dynamics. The numerical proximity to \(2/9\) is therefore a target to explain, not evidence that the trit or S₃ has already predicted it.
+
+This is an impressive numerical/geometric relation, but it is not a first-principles mass prediction. The scale and the doublet phase are still supplied by measured masses. The next model must derive both rather than fitting them. In particular, exact unbroken S₃ symmetry produces a degenerate doublet; a realistic hierarchy needs a specified symmetry-breaking structure and a vacuum-selection mechanism.
 
 ## 9. Candidate covariant information action — blueprint, not result
 
@@ -357,7 +382,7 @@ This would test a channel model in the laboratory. It would not, by itself, esta
 
 ### Gate C — S₃ flavor dynamics
 
-Construct a mass operator with a clear S₃ representation and an explicit symmetry-breaking field. Derive the singlet/doublet eigenvalues and the doublet orientation from one potential or spectral operator. Do not insert the PDG masses into the coefficients. The first decisive result is a parameter budget and a predicted Koide phase, then an independent comparison with PDG data.
+Construct a mass operator with a clear S₃ representation and an explicit symmetry-breaking field. Derive the singlet/doublet eigenvalues and the doublet orientation from one potential or spectral operator. Do not insert the PDG masses into the coefficients. The first decisive result is a parameter budget and a predicted Koide phase, then an independent comparison with PDG data, paying particular attention to the extracted \(\delta\approx2/9\) target and the convention needed to make it physical.
 
 ### Gate D — gravity
 
