@@ -205,8 +205,32 @@ def basis_to_fp(basis, P, w8):
     return out
 
 # ---------------- physics on one candidate ----------------
+def inverse(h):
+    n = len(h.pi); pi = [0] * n
+    for r in range(n): pi[h.pi[r]] = r
+    return Elem(pi, [-h.e[pi[s]] for s in range(n)], [-k for k in h.k])
+
+def v_parity(A, g, gens, kvecs):
+    """g must commute with every Gamma generator on every line bundle of V. The group commutator g gam g^-1 gam^-1
+    is a scalar on each factor (Pauli-type), so it acts on sections of O(k) by zeta8^{sum_i c_i k_i}. Integrality of
+    the Fourier multiplicities is NOT a sufficient test: for anticommuting operators tr(g gam) = 0 and the transform can
+    still come out integral (caught on 6770, 2026-12-01). Returns the list of offending (generator, bundle) pairs."""
+    bad = []
+    for t, gam in enumerate(gens):
+        c = g * gam * inverse(g) * inverse(gam)
+        assert all(c.pi[x] == x for x in range(len(c.pi))), 'commutator not diagonal'
+        per = []
+        for sl in A.slices:
+            es = {c.e[x] for x in sl}
+            assert len(es) == 1, 'commutator not scalar on a factor'
+            per.append(es.pop())
+        for a_, k in enumerate(kvecs):
+            if sum(e * kk for e, kk in zip(per, k)) % 8: bad.append((t, a_))
+    return bad
+
 def physics(A, g, gens, rec, Ng):
     L = zs.model_bundles(rec); r = len(gens)
+    if v_parity(A, g, gens, L): raise ValueError('V-parity')
     chi3 = tuple(x % 2 for x in rec['WLine'][0]); chi2 = tuple(x % 2 for x in rec['WLine'][1])
     es = rec['EquivStr'] or [[0] * r] * 5
     tw = [tuple(x % 2 for x in es[a]) for a in range(5)]

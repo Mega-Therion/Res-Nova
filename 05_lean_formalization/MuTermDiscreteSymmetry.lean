@@ -31,7 +31,10 @@ odd N, N/2 for even N): Lee, Raby, Ratz, Ross, Schieren, Schmidt-Hoberg and Vaud
 arXiv:1102.3595, eqs. (2.4)–(2.11). Complete SU(5) multiplets drop out of the differences, so only the
 gauginos and the Higgs pair matter:
 * ordinary Z_N: q_Hu + q_Hd ≡ 0 mod N (their eq. 2.5), so the μ-term is allowed. No ordinary symmetry
-  survives (`ordinary_never_anomaly_free`);
+  survives (`ordinary_never_anomaly_free`). This holds within the family-universal SU(5) charge model
+  above. A Wilson line that gives Q, u^c and e^c different charges inside one 10 breaks the cancellation of
+  complete multiplets and evades it: on CICY 6890 a geometric non-R Z2 does exactly that
+  (`06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_ZN.md`);
 * Z_N^R: N divides 24 and q_Hu + q_Hd ≡ 4 mod N (their eqs. 2.8a, 2.8b and 2.11).
   Equivalently, the phase of H_u H_d is the square of the phase of W.
 
@@ -84,7 +87,8 @@ def anomOrd (N : Nat) (c : Charges N) : Bool := (val c.u + val c.d) % N == 0
 N divides 24 and q_Hu + q_Hd ≡ 4 mod N. -/
 def anomR (N : Nat) (c : Charges N) : Bool := (val c.u + val c.d) % N == 4 % N && 24 % N == 0
 
-/-- No ordinary discrete symmetry forbids μ and is anomaly-free: the μ clause of `ok` contradicts `anomOrd`. -/
+/-- With family-universal SU(5) charges, no ordinary discrete symmetry forbids μ and is anomaly-free: the μ clause
+of `ok` contradicts `anomOrd`. Wilson-line-split charges are outside this model (see the module docstring). -/
 theorem ordinary_never_anomaly_free (N : Nat) (c : Charges N) (h : ok N 0 c = true) :
     anomOrd N c = false := by
   simp only [ok, Nat.zero_mod, Bool.and_eq_true, Bool.not_eq_true'] at h

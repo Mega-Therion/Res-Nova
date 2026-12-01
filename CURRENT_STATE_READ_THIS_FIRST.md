@@ -17,6 +17,14 @@ any pre-2026-09-16 substrate claim not updated by it.
 - None of the pre-registered ITT bundle selectors selects a model ([X]).
 - **Correction (second pass, 2026-12-01):** the first pass named Z3^R as the smallest μ-forbidding symmetry. With Green–Schwarz anomaly universality, Z3^R is anomalous and the minimal one is Z4^R ([P], `MuTermDiscreteSymmetry`; Lee et al. Table 2.1 reproduced). None of the five survivor quotients has a generic symmetry (Lukas–Mishra 1708.08943), so a Z4^R would have to be a special-locus symmetry. Geometric screen pre-registered in `PREREG_Z4R.md`.
 - **Z4^R geometric screen, result (2026-12-01, no tier change):** [X] within the pre-registered class. None of the 84 in-class survivors has a diagonal geometric R-symmetry that forbids μ, keeps the top Yukawa and is anomaly-universal on a smooth member with Γ acting freely. In every case, forbidding μ also forbade the top Yukawa. Anomaly universality held on all 216 smooth, jump-free cases, an internal check. Postulate A stays open. See `RESULTS_Z4R.md`.
+- **Geometric μ-symmetry screen, extended (2026-12-01; `PREREG_ZN.md`, `PREREG_ND.md`): [D] within the screened classes. Postulate A now selects one bundle.**
+  - **The criterion.** A geometric symmetry that forbids μ, keeps a top Yukawa that is not identically zero, and is anomaly-free on a smooth member with Γ free.
+  - **The bundle (Bundle I).** It lives on the h¹¹ = 5, h²¹ = 37 threefold: CICY 6890 = 6732 = 6777, 16 database entries. The symmetry is detected on 6890 #14 and 6732 #18 and #29. CICY 7487 is closed.
+  - **The symmetry** is an ordinary Z2. The Wilson line splits each 10, which evades the family-universal no-go (P6b).
+  - **Bundle II drops out.** CICY 6770 models 5 and 6 also have such a symmetry, but their top Yukawa vanishes identically (type theorem, arXiv:1607.03461).
+  - **R-symmetries.** None of Lee et al.'s list is realized.
+  - **Next:** Bundle I's top-Yukawa value, μ from g-odd singlets, matter parity.
+  - See `06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_ZN.md`.
 
 **2026-12-01 — Navier–Stokes lane removed from Res-Nova (R.W. Yett ruling; no tier change):** Navier–Stokes is a Millennium problem, not part of the empirical/theoretical gravity program, and the lane made no progress on the open steps (L3b, L4, L5). Removed:
 - the 7 `NavierStokes*` modules and `SovereignRegularity`

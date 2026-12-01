@@ -1,12 +1,16 @@
-"""Usage: python3 z4r_validate.py sms202.m CICY SYM NSAMPLE
+"""Usage: python3 z4r_validate.py sms202.m CICY SYM NSAMPLE [--random] [--N n] [--nonR]
 Part 1 (controls): known-answer controls for the certificate on CICY 6770.
 Part 2 (witnesses): numerical witnesses for certificate rejections (CICY 6777, Gamma sym 1): for sampled rejected candidates,
 find an explicit point of X fixed by Gamma, or an explicit singular point of X, with random complex coefficients."""
 import sys, random
 from z4r_screen import *
+import z4r_screen as zs
+if '--N' in sys.argv: set_mod(int(sys.argv[sys.argv.index('--N') + 1]))
+NONR = '--nonR' in sys.argv   # witnesses for all non-identity rejections, not only R-candidates
 from scipy.optimize import least_squares
 cicys, models = load(sys.argv[1])
-# ---- Part 1: known-answer controls ----
+# ---- Part 1: known-answer controls (the u vectors below are mu_4 phases, so run them at N = 4) ----
+_N = zs.MOD; set_mod(4)
 G0 = Geom(cicys[6770], cicys[6770]['syms'][0]); orb0 = sorted(all_orbits(G0), key=len)
 p1, p2 = G0.monos
 cases = {
@@ -20,6 +24,7 @@ cases = {
 for k, fam in cases.items():
     print(f'{k:75s} sizes {[len(f) for f in fam]} -> {certificate(G0, fam, orb0)}')
 
+set_mod(_N)
 # ---- Part 2: witnesses ----
 cy, sy = int(sys.argv[2]), int(sys.argv[3]); nsample = int(sys.argv[4])
 G = Geom(cicys[cy], cicys[cy]['syms'][sy-1]); orb = sorted(all_orbits(G), key=len)
@@ -27,15 +32,16 @@ if '--random' in sys.argv:
     # draw random candidates instead of enumerating (large quotients): keep valid R-candidates only
     pts = coordinate_points(G); rs = np.random.default_rng(7); rows = []
     while len(rows) < 4000:
-        u = rs.integers(0, 4, size=G.nU)
+        u = rs.integers(0, zs.MOD, size=G.nU)
         fam = families(G, u)
-        if any(not f for f in fam) or (np.dot(u, G.omega_form()) % 4) == 0: continue
+        if any(not f for f in fam) or (not NONR and (np.dot(u, G.omega_form()) % zs.MOD) == 0) or not np.any(u): continue
         e = u[:G.nE]; kap = u[G.nE:]
-        if all(any(f is not None and (np.dot(f, e) - kap[j]) % 4 == 0 for j, f in enumerate(row)) for row in pts):
+        if all(any(f is not None and (np.dot(f, e) - kap[j]) % zs.MOD == 0 for j, f in enumerate(row)) for row in pts):
             rows.append(u)
     R = np.array(rows)
 else:
-    U = enumerate_candidates(G); om = (U @ np.array(G.omega_form())) % 4; R = U[om != 0]
+    U = enumerate_candidates(G); om = (U @ np.array(G.omega_form())) % zs.MOD
+    R = U[np.any(U != 0, axis=1)] if NONR else U[om != 0]
 rng = np.random.default_rng(1)
 def evalpoly(coef, monos, x):
     return sum(c * np.prod([x[v] ** a for v, a in enumerate(m) if a]) for c, m in zip(coef, monos))
