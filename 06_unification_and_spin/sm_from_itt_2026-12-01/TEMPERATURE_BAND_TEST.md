@@ -28,3 +28,19 @@ Here a₀ = 1.1607e-10 m/s² (corpus value).
 | 3 | 4.57 | 5.30e-10 |
 
 So high-redshift disc galaxies should show the MOND-like transition at larger accelerations, which means less apparent dark matter inside a fixed radius. This is testable against z ≈ 1–2 rotation-curve samples, such as Genzel et al. 2017 and Nestor Shachar et al. 2023.
+
+## High-redshift test, run (RC100: Nestor Shachar et al. 2023, 100 galaxies, z = 0.6–2.5)
+**Method.** For each galaxy, solve for the a₀ that reproduces its g_obs under ν_std. Then fit ln a₀ = c + n ln E(z), with and without a turbulence term ln(σ₀/V_c). The temperature-band prediction is n = +1 (a₀ ∝ H(z)).
+
+| Baryon-mass method | N | median a₀/a₀(SPARC) | n (redshift only) | n (plus turbulence) |
+|---|---|---|---|---|
+| gbar_a | 100 | 1.04 | −0.49 ± 0.36 | −0.43 ± 0.43 |
+| gbar_b | 87 | 1.85 | −0.36 ± 0.40 | −0.35 ± 0.46 |
+
+**Result.**
+- Inside this sample, a₀ does not grow with H(z). The full-tracking prediction n = 1 is disfavored at 2.9–4.1σ, while a constant a₀ (n = 0) sits within 1.4σ [D].
+- The overall high-z level relative to SPARC depends on the baryon-mass method (1.04× or 1.85×), as the corpus's earlier audits found. A partial evolution (0 < n < 1), or a one-time step between z ≈ 0 and z ≈ 1, is still open.
+- Turbulence (σ/V) does not rescue n = 1.
+- This agrees with the corpus's earlier runs: the 2026-09-17 shape test favoured constancy; the 2026-11-19 run was inconclusive.
+
+**Script:** an inline fit on `02_galaxy_dynamics/highz_a0_method.load_rc100()`, recorded here.
