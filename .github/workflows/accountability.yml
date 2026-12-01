@@ -1,0 +1,54 @@
+name: accountability
+
+# No agent lands work that cannot be attributed, and none lands an overclaim.
+# Res-Nova is the tooling kernel: every gate is checked out from it, so there is one copy to fix.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  accountability:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: checkout tooling kernel
+        uses: actions/checkout@v4
+        with:
+          repository: Mega-Therion/Res-Nova
+          path: _kernel
+          fetch-depth: 0
+
+      - name: commit identity (every commit names its agent)
+        run: |
+          set -e
+          git fetch origin main --quiet || true
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            RANGE="origin/${{ github.base_ref }}..HEAD"
+          else
+            RANGE="HEAD~1..HEAD"
+          fi
+          python3 _kernel/scripts/check_commit_identity.py --range "$RANGE"
+
+      - name: assertion census (no axiom may assume an open problem)
+        run: python3 _kernel/scripts/check_assertion_census.py . --fail-on-circular
+
+      - name: claim gate ([P] must resolve; [S] is ignored)
+        env:
+          RES_NOVA: ${{ github.workspace }}/_kernel
+        run: |
+          if [ -f _kernel/scripts/check_claim_gate.py ]; then
+            python3 _kernel/scripts/check_claim_gate.py
+          else
+            echo "claim gate not found in kernel"; exit 1
+          fi
+
+      - name: proof gate (Res-Nova only)
+        if: github.repository == 'Mega-Therion/Res-Nova'
+        env:
+          RES_NOVA: ${{ github.workspace }}
+        run: python3 scripts/check_proof_gate.py
