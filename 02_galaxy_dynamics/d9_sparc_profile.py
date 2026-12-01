@@ -281,7 +281,7 @@ def main() -> None:
     n_points = sum(g["n_points"] for g in galaxies)
     train, heldout = deterministic_split(galaxies)
 
-    lambda_grid = np.concatenate(([0.0], np.geomspace(1e-4, 100.0, 121)))
+    lambda_grid = np.concatenate(([0.0], np.geomspace(1e-4, 1000.0, 141)))
     profiles = {}
     best_lambdas = {}
     for label, a0 in (("horizon_a0", A0_HORIZON), ("empirical_a0_sensitivity", A0_MOND)):
@@ -294,6 +294,8 @@ def main() -> None:
             "lambda_zero_heldout": fixed_ml_metrics(heldout, a0, 0.0),
             "lambda_zero_full": fixed_ml_metrics(galaxies, a0, 0.0),
             "selected_lambda_full": fixed_ml_metrics(galaxies, a0, best["lambda_s"]),
+            "lambda_zero_unit_mlr_full": fixed_ml_metrics(galaxies, a0, 0.0, yd=1.0, yb=1.0),
+            "selected_lambda_unit_mlr_full": fixed_ml_metrics(galaxies, a0, best["lambda_s"], yd=1.0, yb=1.0),
             "profile": profile,
         }
         best_lambdas[label] = float(best["lambda_s"])
@@ -301,10 +303,45 @@ def main() -> None:
     lambda_best = best_lambdas["horizon_a0"]
     nuisance = {
         "lambda_zero_total_law_reference": nuisance_metrics(galaxies, A0_HORIZON, 0.0, 0),
-        "selected_d9_scalar_channel": nuisance_metrics(
+        "selected_d9_scalar_channel_full_sample": nuisance_metrics(
             galaxies, A0_HORIZON, lambda_best, 1 if lambda_best > 0 else 0
         ),
+        "selected_d9_scalar_channel_heldout": nuisance_metrics(
+            heldout, A0_HORIZON, lambda_best, 0
+        ),
+        "lambda_zero_total_law_heldout": nuisance_metrics(heldout, A0_HORIZON, 0.0, 0),
     }
+
+    # Regression gate against the repository's established matched SPARC ledger.
+    # At lambda_s=0 the D9 scalar-channel formula must be the exact total-law
+    # mu_std reference, both at fixed prior-mean M/L and with fitted nuisances.
+    ledger_path = args.repo_root / "02_galaxy_dynamics/PARAMETER_LEDGER.json"
+    expected_ledger = json.loads(ledger_path.read_text())
+    tier0_expected = expected_ledger["tier0_GOD"]
+    tier0_observed = profiles["horizon_a0"]["lambda_zero_full"]
+    tier1_expected = expected_ledger["tier1_GOD"]
+    tier1_observed = nuisance["lambda_zero_total_law_reference"]
+    ledger_regression = {
+        "tier0": {
+            "expected": tier0_expected,
+            "observed": tier0_observed,
+            "median_abs_delta": abs(tier0_observed["median_reduced_chi2"] - tier0_expected["median_reduced_chi2"]),
+            "aggregate_abs_delta": abs(tier0_observed["aggregate_chi2_per_point"] - tier0_expected["aggregate_chi2_per_dof"]),
+        },
+        "tier1": {
+            "expected": tier1_expected,
+            "observed": tier1_observed,
+            "median_abs_delta": abs(tier1_observed["median_reduced_chi2"] - tier1_expected["median_reduced_chi2"]),
+            "aggregate_abs_delta": abs(tier1_observed["aggregate_reduced_chi2_including_priors"] - tier1_expected["aggregate_chi2_per_dof"]),
+            "parameter_count_matches": tier1_observed["total_local_nuisance_parameters"] == tier1_expected["total_free_params"],
+        },
+    }
+    if (ledger_regression["tier0"]["median_abs_delta"] > 0.05
+            or ledger_regression["tier0"]["aggregate_abs_delta"] > 0.10
+            or ledger_regression["tier1"]["median_abs_delta"] > 0.05
+            or ledger_regression["tier1"]["aggregate_abs_delta"] > 0.10
+            or not ledger_regression["tier1"]["parameter_count_matches"]):
+        raise AssertionError("lambda_s=0 does not reproduce PARAMETER_LEDGER.json: " + json.dumps(ledger_regression))
 
     # Exact algebraic regression: lambda_s=0 must reduce to total-law mu_std.
     test_g = galaxies[0]
@@ -343,6 +380,7 @@ def main() -> None:
         },
         "profiles": profiles,
         "matched_nuisance_comparison": nuisance,
+        "parameter_ledger_regression": ledger_regression,
         "regression": {
             "lambda_zero_matches_total_law_mu_std": True,
             "max_relative_identity_error": max_identity_error,
