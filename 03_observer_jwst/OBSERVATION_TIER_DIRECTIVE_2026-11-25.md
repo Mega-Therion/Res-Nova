@@ -2,11 +2,9 @@
 
 **Kind:** a ruling on how the theory is applied, like `02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`. No tier change. Nothing below promotes any claim.
 
-## RY's words (verbatim)
+## The ruling
 
-> [quote removed]
-
-> [quote removed]
+R.W. Yett ruled that (1) for other galaxies, the ITT action is applied at the galaxy's own level, while a geometric optical effect governs how we observe those galaxies; (2) the JWST "impossible" observables and other galactic anomalies are to be addressed at that observation tier, not by restating MOND completions at the wrong tiers; and (3) in his reading, that optical effect is what science has called dark matter.
 
 ## The two tiers
 
