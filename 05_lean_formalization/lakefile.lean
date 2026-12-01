@@ -226,3 +226,52 @@ lean_lib «ResNovaFormal» where
     -- 1/(M6 - 1) single-valuedness threshold, C3 mass-term suppression, and R3 spatial projector trace orthogonality.
     `Nu6AndR3ScreeningBounds
   ]
+
+/-! Quarantine candidate (triage 2026-12-01, BLK-1725): RH_P4 imported from Chyren.
+  NOT a default target and NOT canon. It is built only so the candidate can be
+  checked by CI (`lake build RHP4Candidate`). A clean build makes it [D] at most;
+  promotion to [P] happens one theorem at a time after review. -/
+lean_lib «RHP4Candidate» where
+  srcDir := "../imports/chyren_2026-12-01/lean/RH_P4_FORMALIZATION"
+  roots := #[
+    `Admissible,
+    `Archimedean,
+    `BorelStep,
+    `DigammaGrowth,
+    `DigammaReflect,
+    `DigammaReTwo,
+    `DiskMajorant,
+    `DivisorIntegral,
+    `DivisorSign,
+    `EntireXi,
+    `ExplicitRemainder,
+    `FiniteHeight,
+    `FourierSide,
+    `FunctionalLogDeriv,
+    `GoodHeights,
+    `HorizontalBand,
+    `HorizontalVanish,
+    `LeftEdge,
+    `LeftEdgeReflect,
+    `LeftHorizontal,
+    `LeftVerticalTerm,
+    `LiTaylor,
+    `NearbyZero,
+    `OffLineSign,
+    `OnePointCauchy,
+    `PrimeDiagonal,
+    `PrimeSide,
+    `Rectangle,
+    `ReGtOne,
+    `RightEdge,
+    `RightVerticalTerm,
+    `StripBound,
+    `StripGap,
+    `StripLogDeriv,
+    `StripZeros,
+    `VerticalTails,
+    `XiDivisor,
+    `XiLogDeriv,
+    `XiReflection,
+    `ZetaLogBound
+  ]

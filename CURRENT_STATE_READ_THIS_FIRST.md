@@ -7,8 +7,10 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-11-29 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-01 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
+
+**2026-12-01 — Repo consolidation, quarantine triage, claim gate (no tier change):** All Chyren Lean modules and records now sit in `imports/chyren_2026-12-01/` (Vesper, BLK-1724). Auroboryai papers went to res-extensa. Everything under `imports/` is **quarantine, not canon**. It is never a gate target, and a quarantined module can never satisfy a `[P]` citation (`scripts/check_proof_gate.py`, `scripts/check_claim_gate.py`). The six ars_magna `*_Complete.lean` files and one duplicate assume their own headline conjecture as an `axiom`, so they are `[X]` as proofs. They are renamed `*_Conditional.lean`. `RH_P4_FORMALIZATION` (40 modules, 0 sorry, 0 axiom) is `[O]` candidate. A non-blocking CI job (`rh-p4-candidate`, `lake build RHP4Candidate`) builds it against the pinned Mathlib. Map: `IMPORTS_PLACEMENT_MAP.md`.
 
 **2026-11-29 — Covariant AeST / provenance / manuscript verification suite (`#183–#188, #214`; no tier change):**
 - **Provenance & ops alignment (`#183`, `#185`):** `scripts/verify_primary_source_provenance_183.py` (`02_galaxy_dynamics/PRIMARY_SOURCE_PROVENANCE_AUDIT_183_2026-11-28.md`) locks input-specific provenance across `SECOND_FIELD_GATES.json` (`g_e = 1.90e-10` vs `2.40e-10`), `175`-galaxy `a₀` calibration vs `171`-galaxy `PARAMETER_LEDGER.json`, named `ν_6` proxy scopes, and the withdrawn `C = 0` `[X]` / `C = 0.579125` `[O]` tidal-screen record. `scripts/verify_ops_deployments_185.py` (`docs/VERCEL_DEPLOYMENT_ALIGNMENT_185_2026-11-28.md`) verifies `res-nova-atlas` single-project Vercel routing and shallow-clone `ignoreCommand` safety.
