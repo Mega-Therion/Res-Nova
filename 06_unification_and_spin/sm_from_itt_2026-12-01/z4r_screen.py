@@ -1,6 +1,7 @@
 """Geometric Z4^R screen of the AGLP survivors (pre-registered in PREREG_Z4R.md, commit d83bcbf3).
 
-Usage:  python3 z4r_screen.py /path/to/sms202.m OUT.json [--only CICY]
+Usage:  python3 z4r_screen.py /path/to/sms202.m OUT.json [--only CICY] [--syms S] [--N n] [--exhaustive] [--nonR]
+        Defaults reproduce the committed Z4^R run. --N 3 --exhaustive --nonR is the PREREG_ZN.md stage-1 run.
 Database: AGLP heterotic line-bundle standard models, sms202.m, from
 http://www-thphys.physics.ox.ac.uk/projects/CalabiYau/linebundlemodels (arXiv:1106.4804, 1202.1757). Not committed (56 MB).
 
@@ -14,11 +15,18 @@ Bott on each P^n:
 Omega (residue formula): g*Omega = i^{w} Omega, w = Sum_v e_v - Sum_j k_j. Superpotential phase:
 lambda_W = i^{-w}. A coupling of zero modes is allowed iff its total phase equals lambda_W. Every phase is a
 LINEAR FORM in the unknowns u = (e_v for non-first coordinates, k_j) mod 4, so the whole screen is
-congruence arithmetic over Z4.
+congruence arithmetic over Z4. The same holds for any mu_N (module constant MOD; "i" becomes exp(2 pi i/N)).
 """
 import sys, re, json, itertools, collections
 import numpy as np
 import time
+
+# Order of the phase group mu_N. 4 = the pre-registered Z4^R screen; set_mod(3) etc. for PREREG_ZN.md.
+MOD = 4
+
+def set_mod(n):
+    global MOD
+    MOD = n
 
 # ---------------- Mathematica parsing ----------------
 def split_top(s):
@@ -169,7 +177,7 @@ class Geom:
         for v, av in enumerate(a):
             if av and v in self.col: f[self.col[v]] += av
         for j in S: f[self.nE + j] += 1
-        return tuple(x % 4 for x in f)
+        return tuple(x % MOD for x in f)
 
     def gchar(self, a, S):
         return tuple((sum(x * y for x, y in zip(a, gg)) + sum(self.kgam[j][t] for j in S)) % 2
@@ -178,7 +186,7 @@ class Geom:
     def omega_form(self):
         f = [0] * self.nU
         for c in range(self.nE): f[c] = 1
-        for j in range(self.K): f[self.nE + j] = -1 % 4
+        for j in range(self.K): f[self.nE + j] = -1 % MOD
         return tuple(f)
 
 def compositions(total, parts, lo):
@@ -285,16 +293,16 @@ def physics_forms(G, C, H):
     sDc = sum((lin(c, -1, nU) for c in C['Dc'].values()), np.zeros(nU, dtype=np.int64))
     sDn = sum((lin(c, -1, nU) for ab, c in C['D'].items() if ab != H), np.zeros(nU, dtype=np.int64))
     vHD = lin(C['D'][H], +1, nU)
-    Fc = (w - sQ + sU + sDc - sDn + vHD) % 4
-    return om % 4, Fc
+    Fc = (w - sQ + sU + sDc - sDn + vHD) % MOD
+    return om % MOD, Fc
 
 def eval_counter(cf, U):
     """Evaluate a Counter(form->mult) at candidate rows U (n x nU): returns list of (phase array, mult)."""
-    return [((U @ np.array(f, dtype=np.int64)) % 4, m) for f, m in cf.items()]
+    return [((U @ np.array(f, dtype=np.int64)) % MOD, m) for f, m in cf.items()]
 
 def net_masses(terms, n):
-    """Per candidate: net multiplicity per phase (n x 4) from evaluated terms."""
-    net = np.zeros((n, 4), dtype=np.int64)
+    """Per candidate: net multiplicity per phase (n x MOD) from evaluated terms."""
+    net = np.zeros((n, MOD), dtype=np.int64)
     for ph, m in terms:
         np.add.at(net, (np.arange(n), ph), m)
     return net
@@ -324,19 +332,19 @@ def coordinate_points(G):
 def enumerate_candidates(G, log=None):
     """All (e, kappa) with every covariant family nonempty and no torus-fixed point on X (Gamma-freeness at
     coordinate points). Returns array U (n x nU)."""
-    E = np.array(list(itertools.product(range(4), repeat=G.nE)), dtype=np.int64)
+    E = np.array(list(itertools.product(range(MOD), repeat=G.nE)), dtype=np.int64)
     mats = gamma_monomial_matrices(G)
     masks = []
     for M in mats:
-        ph = (E @ M.T) % 4
+        ph = (E @ M.T) % MOD
         mk = np.zeros(len(E), dtype=np.int64)
-        for c in range(4): mk |= (np.any(ph == c, axis=1).astype(np.int64) << c)
+        for c in range(MOD): mk |= (np.any(ph == c, axis=1).astype(np.int64) << c)
         masks.append(mk)
     pts = coordinate_points(G)
-    phiP = [[(E @ f) % 4 if f is not None else None for f in row] for row in pts]
+    phiP = [[(E @ f) % MOD if f is not None else None for f in row] for row in pts]
     out = []
     for ie in range(len(E)):
-        allowed = [[c for c in range(4) if masks[j][ie] >> c & 1] for j in range(G.K)]
+        allowed = [[c for c in range(MOD) if masks[j][ie] >> c & 1] for j in range(G.K)]
         if any(not a for a in allowed): continue
         combos = np.array(list(itertools.product(*allowed)), dtype=np.int64)
         ok = np.ones(len(combos), dtype=bool)
@@ -353,7 +361,7 @@ def families(G, u):
     e = u[:G.nE]; kap = u[G.nE:]
     fam = []
     for j in range(G.K):
-        fam.append([m for m in G.monos[j] if (sum(m[v] * e[c] for c, v in enumerate(G.evars)) - kap[j]) % 4 == 0])
+        fam.append([m for m in G.monos[j] if (sum(m[v] * e[c] for c, v in enumerate(G.evars)) - kap[j]) % MOD == 0])
     return fam
 
 # ---------------- smoothness / freeness certificate ----------------
@@ -452,72 +460,99 @@ def physics_labels(G, C, H, info, R):
     net = net_masses(eval_counter(C['D'][H], R), n)
     pb = ((-np.clip(net, None, 0)).sum(1) == info['h1_HD']) & (np.clip(net, 0, None).sum(1) == info['h2_HD'])
     h2ph = np.argmax(np.clip(net, 0, None), axis=1)
-    omf, Fc = physics_forms(G, C, H); pc = (R @ Fc) % 4 == 0
+    omf, Fc = physics_forms(G, C, H); pc = (R @ Fc) % MOD == 0
     a, b = H; pd = np.zeros(n, dtype=bool)
     for x, y in ((a, b), (b, a)):
         if x in C['Q'] and y in C['U']:
             Qs = -np.clip(net_masses(eval_counter(C['Q'][x], R), n), None, 0)
             Us = -np.clip(net_masses(eval_counter(C['U'][y], R), n), None, 0)
-            for q in range(4):
-                for t in range(4):
-                    pd |= (Qs[:, q] > 0) & (Us[:, t] > 0) & (((q + t - h2ph) % 4) == 0)
+            for q in range(MOD):
+                for t in range(MOD):
+                    pd |= (Qs[:, q] > 0) & (Us[:, t] > 0) & (((q + t - h2ph) % MOD) == 0)
     return fam_jump, pb, pc, pd
 
-def run_pair(cicys, models_here, cy, sy, log, sample=600, seed=0):
-    """Physics first, then certify. Certified exhaustively: every R-candidate that is jump-free, mu-forbidding and
-    top-Yukawa-allowing for at least one model (the only ones that could pass). Certified for statistics only: a
-    seeded random sample of R-candidates."""
+def orders(G, u, om):
+    """(order of g on the ambient space, order of lambda_Omega) for candidate row u with Omega exponent om."""
+    from math import gcd
+    g0 = MOD
+    for x in u[:G.nE]: g0 = gcd(g0, int(x))
+    return MOD // g0, MOD // gcd(MOD, int(om))
+
+def run_pair(cicys, models_here, cy, sy, log, sample=600, seed=0, exhaustive=False, nonR=False):
+    """Default (the committed Z4^R run, PREREG_Z4R.md): physics first, then certify. Certified: every R-candidate
+    that is jump-free, mu-forbidding and top-Yukawa-allowing for at least one model (the only ones that could pass),
+    plus a seeded random sample of R-candidates for statistics.
+    exhaustive=True (PREREG_ZN.md): certify every screened candidate, because products g2*g3 can pass where neither
+    factor does, so a physics-first subset is not enough. nonR=True: also screen lambda_Omega = 1 (identity excluded)."""
     G = Geom(cicys[cy], cicys[cy]['syms'][sy - 1])
     orb = sorted(all_orbits(G), key=len)
     t = time.time(); U = enumerate_candidates(G)
-    om = (U @ np.array(G.omega_form(), dtype=np.int64)) % 4
-    R = U[om != 0]
+    omv = (U @ np.array(G.omega_form(), dtype=np.int64)) % MOD
+    nonid = np.any(U != 0, axis=1)
+    keep = (omv != 0) | (nonR & nonid)
+    R = U[keep]; om = omv[keep]
     mats = gamma_monomial_matrices(G)
-    gen = [u for u in U if all(len(set(((M @ u[:G.nE]) % 4).tolist())) == 1 for M in mats)]
-    log(f'{cy}/{sy}: valid={len(U)} R={len(R)} [{time.time()-t:.0f}s]')
+    gen = [u for u in U if all(len(set(((M @ u[:G.nE]) % MOD).tolist())) == 1 for M in mats)]
+    log(f'{cy}/{sy} [mu_{MOD}]: valid={len(U)} R={int((omv != 0).sum())} nonR(non-identity)={int(((omv == 0) & nonid).sum())} '
+        f'screened={len(R)} [{time.time()-t:.0f}s]')
     comps = {rec['model']: model_components(G, rec) for rec in models_here}
     labs = {mn: physics_labels(G, C, H, info, R) for mn, (C, H, info) in comps.items()}
     need = np.zeros(len(R), dtype=bool)
     for mn, (fj, pb, pc, pd) in labs.items(): need |= ~fj & pb & pd
-    rng = np.random.default_rng(seed)
     samp = np.zeros(len(R), dtype=bool)
-    if len(R): samp[rng.choice(len(R), min(sample, len(R)), replace=False)] = True
-    todo = np.where(need | samp)[0]
-    cache = {}; cert = np.zeros(len(R), dtype=bool); checked = np.zeros(len(R), dtype=bool); why = {}
+    if exhaustive:
+        todo = np.arange(len(R))
+    else:
+        rng = np.random.default_rng(seed)
+        if len(R): samp[rng.choice(len(R), min(sample, len(R)), replace=False)] = True
+        todo = np.where(need | samp)[0]
+    cache = {}; cert = np.zeros(len(R), dtype=bool); why = {}
     for i in todo:
         fam = families(G, R[i]); sig = tuple(frozenset(f) for f in fam)
         if sig not in cache: cache[sig] = certificate(G, fam, orb)
-        cert[i] = cache[sig][0]; checked[i] = True
+        cert[i] = cache[sig][0]
         if not cert[i]: why[cache[sig][1][0]] = why.get(cache[sig][1][0], 0) + 1
-    log(f'  certified among need={int((cert & need).sum())}/{int(need.sum())}, among random sample={int((cert & samp).sum())}/{int(samp.sum())} '
+    isR = om != 0
+    log(f'  certified: R {int((cert & isR).sum())}, nonR {int((cert & ~isR).sum())} of {len(todo)} checked '
+        f'(need-set certified {int((cert & need).sum())}/{int(need.sum())}); distinct families {len(cache)}; '
         f'fail reasons {why} [{time.time()-t:.0f}s]')
-    res = {'pair': [cy, sy], 'n_valid': int(len(U)), 'n_R': int(len(R)), 'mode': 'physics-first',
+    res = {'pair': [cy, sy], 'mod': MOD, 'mode': 'exhaustive' if exhaustive else 'physics-first',
+           'n_valid': int(len(U)), 'n_R': int((omv != 0).sum()), 'n_nonR_nonidentity': int(((omv == 0) & nonid).sum()),
+           'n_screened': int(len(R)), 'n_checked': int(len(todo)), 'n_distinct_families': len(cache),
            'n_need': int(need.sum()), 'n_need_certified': int((cert & need).sum()),
            'n_sample': int(samp.sum()), 'n_sample_certified': int((cert & samp).sum()),
-           'n_R_certified': int(cert.sum()),
-           'certified_R': [[int(x) for x in R[i]] for i in np.where(cert)[0]], 'cert_fail_reasons': why,
+           'n_R_certified': int((cert & isR).sum()),
+           'certified_R': [[int(x) for x in R[i]] for i in np.where(cert & isR)[0]],
+           'certified_nonR': [[int(x) for x in R[i]] for i in np.where(cert & ~isR)[0]],
+           'certified_orders': {'R': [list(orders(G, R[i], om[i])) for i in np.where(cert & isR)[0]],
+                                'nonR': [list(orders(G, R[i], om[i])) for i in np.where(cert & ~isR)[0]]},
+           'cert_fail_reasons': why,
            'generic_diagonal': [[int(x) for x in g] for g in gen],
-           'generic_diagonal_R': [[int(x) for x in g] for g in gen if (np.dot(g, G.omega_form()) % 4) != 0],
+           'generic_diagonal_R': [[int(x) for x in g] for g in gen if (np.dot(g, G.omega_form()) % MOD) != 0],
            'models': {}}
     for rec in models_here:
         mn = rec['model']; C, H, info = comps[mn]; fj, pb, pc, pd = labs[mn]
         ok = cert & ~fj & pb & pc & pd
         jf = cert & ~fj
+        tally = {}
+        for kind, msk in (('R', isR), ('nonR', ~isR)):
+            for i in np.where(cert & msk)[0]:
+                key = 'family jump' if fj[i] else f'mu_forbidden={bool(pb[i])} top_yukawa={bool(pd[i])}'
+                tally.setdefault(kind, {})[key] = tally.get(kind, {}).get(key, 0) + 1
         entry = {'clean': clean_flags(C, H, info), 'higgs_pair': [H[0] + 1, H[1] + 1],
                  'n_R_phys_pass_uncertified': int((~fj & pb & pc & pd).sum()),
                  'certified_jumpfree': int(jf.sum()), 'anomaly_consistency': f'{int((jf & pc).sum())}/{int(jf.sum())}',
                  'certified_jumpfree_mu_forbidden': int((jf & pb).sum()),
                  'certified_jumpfree_mu_forbidden_and_yukawa': int((jf & pb & pd).sum()),
-                 'pass': [[int(x) for x in R[i]] for i in np.where(ok)[0]]}
+                 'tally': tally,
+                 'pass': [[int(x) for x in R[i]] for i in np.where(ok)[0]],
+                 'pass_orders': [list(orders(G, R[i], om[i])) for i in np.where(ok)[0]]}
         res['models'][str(mn)] = entry
-        log(f"  model {mn}: clean={entry['clean']} phys-pass(uncertified)={entry['n_R_phys_pass_uncertified']} "
-            f"certified jump-free={entry['certified_jumpfree']} anomaly={entry['anomaly_consistency']} PASS={len(entry['pass'])}")
+        log(f"  model {mn}: clean={entry['clean']} certified jump-free={entry['certified_jumpfree']} "
+            f"anomaly={entry['anomaly_consistency']} tally={tally} PASS={len(entry['pass'])}")
     return res
 
-def main(dbpath, outpath, only=None, syms=None):
-    import time as _t
-    global time
-    time = _t
+def main(dbpath, outpath, only=None, syms=None, exhaustive=False, nonR=False):
     cicys, models = load(dbpath)
     sel = json.load(open('AGLP_SELECTION.json'))['survivors_F1_F6']
     keys = {(tuple(int(x) for x in re.findall(r'\d+', r['num'])), int(r['model'])) for r in sel}
@@ -525,12 +560,13 @@ def main(dbpath, outpath, only=None, syms=None):
     pairs = sorted({(m['cicy'], m['sym']) for m in surv}, key=lambda p: (len(cicys[p[0]]['conf'][0]), p))
     if only: pairs = [p for p in pairs if p[0] in only]
     if syms: pairs = [p for p in pairs if p[1] in syms]
-    out = {'prereg': 'PREREG_Z4R.md', 'results': []}
+    prereg = 'PREREG_Z4R.md' if (MOD == 4 and not exhaustive and not nonR) else 'PREREG_ZN.md'
+    out = {'prereg': prereg, 'mod': MOD, 'exhaustive': exhaustive, 'nonR': nonR, 'results': []}
     def log(msg):
         print(msg, flush=True)
     for cy, sy in pairs:
         here = [m for m in surv if (m['cicy'], m['sym']) == (cy, sy)]
-        out['results'].append(run_pair(cicys, here, cy, sy, log))
+        out['results'].append(run_pair(cicys, here, cy, sy, log, exhaustive=exhaustive, nonR=nonR))
         json.dump(out, open(outpath, 'w'), indent=1)
     return out
 
@@ -539,4 +575,5 @@ if __name__ == '__main__':
     if '--only' in sys.argv: only = [int(x) for x in sys.argv[sys.argv.index('--only') + 1].split(',')]
     syms = None
     if '--syms' in sys.argv: syms = [int(x) for x in sys.argv[sys.argv.index('--syms') + 1].split(',')]
-    main(sys.argv[1], sys.argv[2], only, syms)
+    if '--N' in sys.argv: set_mod(int(sys.argv[sys.argv.index('--N') + 1]))
+    main(sys.argv[1], sys.argv[2], only, syms, exhaustive='--exhaustive' in sys.argv, nonR='--nonR' in sys.argv)
