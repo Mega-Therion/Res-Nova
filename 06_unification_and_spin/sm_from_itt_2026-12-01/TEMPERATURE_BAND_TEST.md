@@ -44,3 +44,16 @@ So high-redshift disc galaxies should show the MOND-like transition at larger ac
 - This agrees with the corpus's earlier runs: the 2026-09-17 shape test favoured constancy; the 2026-11-19 run was inconclusive.
 
 **Script:** an inline fit on `02_galaxy_dynamics/highz_a0_method.load_rc100()`, recorded here.
+
+## JWST extension (`o4_jwst_a0z_run` builders; same per-galaxy a₀ solve)
+| Sample | N usable | median z | prediction if a₀ ∝ H(z) | measured median a₀/a₀(SPARC) |
+|---|---|---|---|---|
+| RC100 (Hα/CO) | 100/100 | 1.53 | 2.41 | 1.04 |
+| JWST NIRSpec MSA-3D | 20/20 | 1.05 | 1.85 | 3.97 |
+| ALPINE-CRISTAL (JWST+ALMA [C II]) | 2/5 | 5.61 | 9.57 | 13.4 (13.8 and 13.1) |
+
+A combined slope fit over the three samples gives n = −0.20 ± 0.33, but the samples disagree with one another at a fixed redshift (RC100 against MSA-3D at z ≈ 1–1.5). So survey calibration dominates, not z.
+
+**Result: inconclusive [O].**
+- The two z ≈ 5.6 galaxies sit at about 13× the SPARC value, even above the full-tracking prediction of 9.6×. That points toward strong early evolution, but N = 2, and the other three fail the g_obs > g_bar cut.
+- The deciding test needs one survey with one consistent mass method spanning z = 1–6. JWST-era resolved [C II] and Hα kinematics, such as the CRISTAL and ALPINE extensions, are the target.
