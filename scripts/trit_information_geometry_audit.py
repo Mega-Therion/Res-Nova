@@ -195,6 +195,42 @@ check(
     "sum_i dp_i^2/p_i = sum_i d(2 sqrt(p_i))^2; positive simplex maps to positive octant of S^2 radius 2",
 )
 
+# 4b. A single trit measurement cannot reveal qutrit relative phases.
+# This is an example inside standard complex qutrit quantum mechanics; it
+# demonstrates the information deficit of one context, not a derivation of QM.
+omega = (-1 + sp.sqrt(3) * sp.I) / 2
+F3 = sp.Matrix(
+    [[1, 1, 1], [1, omega, omega**2], [1, omega**2, omega]]
+) / sp.sqrt(3)
+psi_a = sp.Matrix([1, 1, 1]) / sp.sqrt(3)
+psi_b = sp.Matrix([1, 1, -1]) / sp.sqrt(3)
+p_comp_a = [sp.simplify(sp.expand_complex(z * sp.conjugate(z))) for z in psi_a]
+p_comp_b = [sp.simplify(sp.expand_complex(z * sp.conjugate(z))) for z in psi_b]
+p_fourier_a = [
+    sp.simplify(sp.expand_complex(z * sp.conjugate(z)))
+    for z in F3.conjugate().T * psi_a
+]
+p_fourier_b = [
+    sp.simplify(sp.expand_complex(z * sp.conjugate(z)))
+    for z in F3.conjugate().T * psi_b
+]
+check(
+    "qutrit_single_trit_context_cannot_resolve_phase",
+    p_comp_a == p_comp_b == [sp.Rational(1, 3)] * 3,
+    "distinct pure states (1,1,1)/sqrt(3) and (1,1,-1)/sqrt(3) have the same one-context trit probabilities",
+)
+check(
+    "qutrit_phase_sensitive_fourier_context_distinguishes",
+    p_fourier_a == [sp.Integer(1), sp.Integer(0), sp.Integer(0)]
+    and p_fourier_b == [sp.Rational(1, 9), sp.Rational(4, 9), sp.Rational(4, 9)],
+    "a second, phase-sensitive Fourier context distinguishes the states; that context must itself be physically specified or derived",
+)
+check(
+    "qutrit_state_space_parameter_count",
+    (3**2 - 1) == 8 and (2 * 3 - 2) == 4,
+    "a qutrit density matrix has 8 real parameters; pure rays CP^2 have 4; one three-outcome PVM gives only 2 independent probabilities",
+)
+
 # 5. Two different binary observation models built from live mu_std(x).
 x = sp.symbols("x", real=True)
 mu_std = x / sp.sqrt(1 + x**2)
