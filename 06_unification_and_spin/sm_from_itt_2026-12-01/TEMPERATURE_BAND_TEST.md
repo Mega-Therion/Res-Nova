@@ -57,3 +57,19 @@ A combined slope fit over the three samples gives n = −0.20 ± 0.33, but the s
 **Result: inconclusive [O].**
 - The two z ≈ 5.6 galaxies sit at about 13× the SPARC value, even above the full-tracking prediction of 9.6×. That points toward strong early evolution, but N = 2, and the other three fail the g_obs > g_bar cut.
 - The deciding test needs one survey with one consistent mass method spanning z = 1–6. JWST-era resolved [C II] and Hα kinematics, such as the CRISTAL and ALPINE extensions, are the target.
+
+## Stickiness test: does the boost depend on the environment at fixed acceleration? (RC100, N = 100)
+**Fit.** The residual ln[g_obs / (g_bar ν_std(g_bar/a₀))] is regressed on ln g_bar, ln E(z) and one environment variable.
+
+| Environment variable | coefficient at fixed g_bar and z | partial Spearman |
+|---|---|---|
+| stellar surface density (dense, bright) | −0.146 ± 0.046 (−3.2σ) | −0.20 (p = 0.044) |
+| gas velocity dispersion σ₀ | +0.203 ± 0.061 (+3.3σ) | +0.27 (p = 0.007) |
+
+**Result: denser, brighter galaxies get less boost than the acceleration-only law predicts (3.2σ)**, as the "hotter dense space is less sticky" picture expects [D on this sample].
+
+**Caveats.**
+- The σ₀ signal carries a known systematic: g_obs comes from V_c, which includes the pressure-support correction built from σ₀. Do not read it as physics yet.
+- Next: rerun the density test on local SPARC galaxies with resolved surface brightness, and on resolved regions within galaxies.
+
+**Visualization.** `spacetime_temperature_map.py` produces `SPACETIME_TEMPERATURE_MAP.png`: the local Unruh temperature of a model disk as a rainbow overlay, beside the rotation curve that the temperature-gated boost produces.
