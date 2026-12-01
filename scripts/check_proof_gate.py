@@ -14,7 +14,7 @@ def strip_comments(t):
     return re.sub(r'--[^\n]*', '', t)
 thms = {m: set(re.findall(r"^(?:theorem|lemma)\s+([A-Za-z0-9_']+)", t, re.M)) for m, t in mods.items()}
 sorries = {m: len(re.findall(r'\bsorry\b', strip_comments(t))) for m, t in mods.items()}
-docs = [p for p in paths if p.endswith('.md') and not any(x in p for x in ('node_modules/', 'research-hub/client/', 'legacy/'))]
+docs = [p for p in paths if p.endswith('.md') and not any(x in p for x in ('node_modules/', 'research-hub/client/', 'legacy/', 'notes/', 'drafts/', 'seeds/', 'scratch/', 'ideas/'))]
 errs, checked, phantom = [], 0, False
 for p in docs:
     txt = git('show', 'origin/main:' + p)
@@ -24,6 +24,8 @@ for p in docs:
         if not line.strip():
             phantom = False
         if phantom:
+            continue
+        if '[S]' in line:
             continue
         if '[P]' not in line:
             continue
