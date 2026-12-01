@@ -49,16 +49,10 @@ lean_lib «ResNovaFormal» where
     `DeSitterExtremal,
     `DualChannelDerivation,
     `GODActionKinematics,
-    `NavierStokesGeometry,
-    `NavierStokesScope,
-    `NavierStokesSpec,
     -- ADDED 2026-10-12. Periodic-domain types (T3 = (R/Z)^3) and the alignment-along-velocity
     -- interface. Interfaces only; no persistence theorem.
-    `NavierStokesDomain,
-    `NavierStokesSpacetimeBridge,
     -- ADDED 2026-10-08. The periodic target (Fefferman's statement B) as a Prop, the
     -- alignment obligation over genuine solutions, and four sanity theorems. No proof of B.
-    `NavierStokesTarget,
     -- AUDITED VACUOUS 2026-08-29 (D47_generation_index_audit.md). Compiles and is
     -- sorry-free, which is why it is gated -- but `z3NetChirality` returns 3/-3/0
     -- because those literals are written into its if-then-else, and the theorem
@@ -116,7 +110,6 @@ lean_lib «ResNovaFormal» where
     `SOCasimirGenuine,
     `SovereignSpinCeiling,
     `SkordisZlosnikEmbedding,
-    `SovereignRegularity,
     `SovereignSemiotics,
     `TensorSpeed,
     `TrialityG2,
@@ -124,7 +117,6 @@ lean_lib «ResNovaFormal» where
     `YettParadigm,
     `RamanujanGapDerivation,
     `LeptonMassCollar,
-    `NavierStokesCorticalBound,
     `YangMillsCasimirBound,
     `RiemannSpectralExpander,
     `StiefelLaplaceEigenvalue,

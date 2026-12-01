@@ -199,16 +199,6 @@ LeptonMassCollar.lean
 # --- 2D Cortical Riemannian Manifold Enstrophy Program ---
 # Vanishing vortex stretching and monotonic enstrophy dissipation on (C, g)
 # with Re_c = sqrt(2) algebraic duality with theta_geom = 1/sqrt(2).
-NavierStokesCorticalBound.lean
-
-# --- 3D periodic Navier-Stokes conditional-regularity program (added 2026-10-08) ---
-# The periodic target (Fefferman's statement B) as a Prop, the alignment obligation over
-# genuine solutions, and sanity theorems about those definitions. It proves no
-# regularity result. NavierStokesGeometry/Scope/Spec predate this list and are counted
-# in the manuscript's module total.
-NavierStokesTarget.lean
-NavierStokesDomain.lean
-NavierStokesSpacetimeBridge.lean
 
 # --- Yang-Mills Gauge Theory & Casimir Mass Gap Program ---
 # Positive spectral mass gap Delta_YM(N) = (kappa / theta) * (N - 1),
