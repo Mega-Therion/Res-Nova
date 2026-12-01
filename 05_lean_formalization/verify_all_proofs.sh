@@ -35,6 +35,7 @@ STD_AXIOMS='propext|Classical.choice|Quot.sound'
 TARGETS=(
   PostulateReduction.lean \
   MuTermDiscreteSymmetry.lean \
+  EquipartitionRestEnergy.lean \
   SMGaugeFromSU5.lean \
   AGLPIndex.lean \
   ITTProgramLemmas.lean \

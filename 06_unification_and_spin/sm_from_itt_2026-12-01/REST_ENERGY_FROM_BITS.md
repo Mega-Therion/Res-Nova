@@ -1,0 +1,25 @@
+# Rest energy from bits: E = Mc² as equipartition at the Unruh temperature (2026-12-01)
+
+## The derivation
+Take a sphere of radius r around a mass M.
+1. **Bits on the sphere** (holographic count): N = 4π r² c³ / (G ħ).
+2. **Temperature of the sphere** (Unruh, at the Newtonian acceleration g = GM/r²): k_B T = ħ g / (2π c).
+3. **Equipartition** over the bits: E = ½ N k_B T.
+
+Multiplying out, every factor of ħ, 2π and r cancels: **E = M c²**, exactly.
+
+**Lean.** `05_lean_formalization/EquipartitionRestEnergy.lean`, theorem `equipartition_eq_rest_energy` [P, algebra only]. The three physical inputs are definitions. Lean checks that they combine to M c² with no leftover factors.
+
+## Status
+- **[P]** The algebraic identity.
+- **[C]** The three inputs, each standard in its own field: the holographic bound ('t Hooft, Susskind), the Unruh temperature (Unruh 1976), and equipartition.
+- **[I]/[O]** The reading "rest energy is the thermal energy of the information on any surface enclosing the mass, at the temperature the mass's gravity gives that surface". Verlinde (2010) ran this chain forward, taking E = Mc² as input to obtain Newton's law. Here it runs backward and yields E = Mc² as output. Which direction is fundamental is open.
+
+## The thermodynamics-of-information line
+- **Szilard (1929):** one bit of information about a system is worth k_B T ln 2 of work.
+- **Shannon (1948):** information entropy H = −Σ p log p, the same form as Gibbs's thermodynamic entropy. (Von Neumann reportedly suggested the name.)
+- **Landauer (1961):** erasing one bit must dissipate at least k_B T ln 2 of heat. "Information is physical."
+- **Jacobson (1995):** Einstein's equations follow from δQ = T dS on local horizons at the Unruh temperature.
+
+## Link to the galaxy work
+The same Unruh temperature controls the boost ν(g/a₀) (`TEMPERATURE_BAND_TEST.md`, `SPACETIME_TEMPERATURE_MAP.png`). Where a galaxy's surface temperature falls to the de Sitter floor, the thermal energy per bit reaches the cosmic minimum. That is a natural candidate for where the "stickiness" switches on [O].

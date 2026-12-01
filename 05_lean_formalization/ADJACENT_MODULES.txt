@@ -637,3 +637,4 @@ AGLPIndex.lean                   # AGLP index -6 (3 families downstairs), chiral
 ITTProgramLemmas.lean            # CP2 HRR polynomial, two-channel = independence, trit no-go, mu_std Fisher angle = arctan x
 PostulateReduction.lean          # Gudermannian: Fisher-angle postulate <=> celerity <=> Postulate R; mu_std = T_Minkowski/T_deSitter
 MuTermDiscreteSymmetry.lean      # exhaustive, family-universal SU(5) charges: no Z2 forbids mu; with GS anomaly universality no ordinary Z_N works and the minimal is Z4^R (Lee et al. Table 2.1 reproduced); Wilson-line-split charges are outside the model (RESULTS_ZN.md)
+EquipartitionRestEnergy.lean     # algebra: 1/2 * holographic bits * Unruh k_B T at g=GM/r^2 equals M c^2 exactly (inputs are definitions; see REST_ENERGY_FROM_BITS.md)
