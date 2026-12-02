@@ -58,4 +58,4 @@ These are closed; their records are in `CURRENT_STATE_READ_THIS_FIRST.md` and `B
 3. This card is regenerated from the paper.
 4. The gate passes.
 
-Agents propose on The Block; they do not decide. When a statement changes, the live text is rewritten and the old text is archived; corrections are not layered (R9, proposed).
+Agents propose on The Block; they do not decide. When a statement changes, the live text is rewritten and the old text is archived; corrections are not layered (R9).

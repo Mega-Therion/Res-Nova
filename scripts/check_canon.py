@@ -78,7 +78,7 @@ def agrees(printed: str, src: float) -> bool:
 
 # Headline strings the paper must carry (LaTeX source).
 PAPER_MUST = ["1.161", "75.1", "3.36", "11.08", "5.62", "(27 + 12\\sqrt6)/5"]
-RULINGS_MUST = [f"## R{i}." for i in range(1, 8)]
+RULINGS_MUST = [f"## R{i}." for i in range(1, 10)]
 AGENT_MUST = ["CANON.md", "RULINGS.md", "not a gate"]
 CANON_MUST = ["not a gate", "two", "RULINGS.md"]
 

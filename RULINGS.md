@@ -59,7 +59,7 @@ Nothing from before 2026-11-30 is a canonical baseline. The baseline is built fo
 Starting from the baseline paper, work backwards through the whole corpus and decide for every earlier piece whether it can be reworked into the baseline or is incompatible and set aside.
 
 - **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 04:02 CST). The method and every verdict live in `BASELINE_TRIAGE_LEDGER.md`.
-- **Proposed, awaiting his confirmation:** the three bins:
+- **Confirmed by him 2026-12-02 (about 14:59 CST):** the three bins:
   - absorb;
   - park;
   - archive, never delete.
@@ -70,18 +70,18 @@ A paper explains the theories as they check out against the evidence. It is not 
 
 - **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 03:46 CST).
 
-## R8. Proposed: agent corrections need his ratification
+## R8. Agent corrections need his ratification (confirmed 2026-12-02)
 
 An agent-written requirement or "correction" carries no authority until R.W. Yett ratifies it. Where an agent's correction overrode something he said, his original stands until he rules otherwise.
 
-- **Status:** Proposed, awaiting his confirmation.
+- **Status:** Confirmed by his instruction to Claude Code CLI, 2026-12-02 (about 14:59 CST).
 - **Derived from:**
   - E-16, which records that the Cassini × SPARC requirement "was written by the ledger and by agents. Yett did not state it.";
   - his instruction of 2026-12-02 (about 04:36 CST): corrections had replaced things that were right in the first place, after being misread or mistranslated.
 
-## R9. Proposed: replace, don't layer
+## R9. Replace, don't layer (confirmed 2026-12-02)
 
 When a statement changes, the live text is rewritten cleanly and the old text moves to an archive or the changelog. Live documents do not carry chains of corrections to corrections.
 
-- **Status:** Proposed, awaiting his confirmation.
+- **Status:** Confirmed by his instruction to Claude Code CLI, 2026-12-02 (about 14:59 CST).
 - **Derived from:** the same 2026-12-02 instruction, which asked for one consistent, coherent theory.

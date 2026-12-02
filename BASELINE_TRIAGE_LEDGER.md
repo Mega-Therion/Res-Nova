@@ -12,7 +12,7 @@
 3. **Something new.** It adds something the paper does not already have.
 4. **His original wins.** When the item is a correction, find what R.W. Yett originally said.
    - If an agent's correction overrode him, the correction needs his ratification.
-   - Until then his original stands (RULINGS.md R8, proposed; E-16 is the template).
+   - Until then his original stands (RULINGS.md R8; E-16 is the template).
    - The "fixed" version is not assumed right because it came later.
 
 **Bins:**
