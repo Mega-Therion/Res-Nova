@@ -166,6 +166,9 @@ TARGETS=(
   ExpanderQuantumChannel.lean
   OrbifoldUCPBridge.lean
   MestreNagaoConcentration.lean
+  ExpanderTomographyBridge.lean
+  SymplecticSpinGlassBridge.lean
+  CategoryChaosCopulaBridge.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------

@@ -257,6 +257,10 @@ lean_lib «ResNovaFormal» where
     `LensingMetricGeometry,
     `ExpanderQuantumChannel,
     `OrbifoldUCPBridge,
-    `MestreNagaoConcentration
+    `MestreNagaoConcentration,
+    -- New Inward Bridge directions (2026-12-02; adjacent, not Table 2).
+    `ExpanderTomographyBridge,
+    `SymplecticSpinGlassBridge,
+    `CategoryChaosCopulaBridge
   ]
 

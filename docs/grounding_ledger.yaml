@@ -673,3 +673,30 @@ modules:
     denotes: "none. Hasse-normalized Chebyshev T2 bound, weighted Markov and Chebyshev tail concentration over Finset N, and Mestre-Nagao Cauchy-Schwarz bound (Inward Bridge Angle 8: F4.BSD <-> math.PR; companion to verify_inward_bridges_4_to_8.py)."
     observable: "none"
     falsifier: "none"
+
+  - module: ExpanderTomographyBridge
+    tier: STRUCT
+    theorems: 3
+    structures: 1
+    plain_real_defs: 0
+    denotes: "none. Coupled Ramanujan expander QFI attenuation and strictly increasing discrete Cramer-Rao minimax risk floor (Angles 4+6; companion to verify_new_directions.py)."
+    observable: "none"
+    falsifier: "none"
+
+  - module: SymplecticSpinGlassBridge
+    tier: STRUCT
+    theorems: 5
+    structures: 2
+    plain_real_defs: 0
+    denotes: "none. Baik-Ben Arous-Peche (BBP) spectral outlier HasDerivAt, critical threshold, supercritical gap, and symplectic spectral Lipschitz stability on Matrix (Fin n) (Fin n) R (math.SG <-> cond-mat.dis-nn; companion to verify_new_directions.py)."
+    observable: "none"
+    falsifier: "none"
+
+  - module: CategoryChaosCopulaBridge
+    tier: STRUCT
+    theorems: 3
+    structures: 1
+    plain_real_defs: 0
+    denotes: "none. Pointwise Gibbs log-sum bound, discrete KL divergence non-negativity, and copula mutual information non-negativity over Finset (math.CT <-> nlin.CD; companion to verify_new_directions.py)."
+    observable: "none"
+    falsifier: "none"

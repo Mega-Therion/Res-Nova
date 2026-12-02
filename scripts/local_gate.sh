@@ -55,6 +55,8 @@ step "covariant spherical 214 self-test" python3 02_galaxy_dynamics/verify_aest_
 step "spherical bvp sweep 214 self-test" python3 02_galaxy_dynamics/aest_spherical_bvp_sweep.py --self-test
 step "unified spine v2 verification" python3 06_unification_and_spin/unified_spine_v2/verify_unified_spine_gaps.py
 step "inward bridges 4-8 SymPy/NumPy" python3 06_unification_and_spin/unified_spine_v2/verify_inward_bridges_4_to_8.py --self-test
+step "new directions SymPy/NumPy" python3 06_unification_and_spin/unified_spine_v2/verify_new_directions.py
+step "pom1v2 radial slope diagnostic" python3 03_observer_jwst/pom1v2_radial_slope_diagnostic.py
 step "floor2 3-gen flavor probe" python3 06_unification_and_spin/unified_spine_v2/floor2_su3_flavor_probe.py
 step "mushroom toroidal vortex probe" python3 06_unification_and_spin/unified_spine_v2/mushroom_toroidal_vortex_probe.py
 step "lean target inventory" python3 05_lean_formalization/check_target_inventory.py
