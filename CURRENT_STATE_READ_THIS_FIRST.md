@@ -10,6 +10,11 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-02 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-02 — D9 scalar-channel response tested on the pinned SPARC data (#291; no tier change):** `02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md`.
+- λ_s = 0 reproduces `PARAMETER_LEDGER.json` Tier-0 and Tier-1 to ≤ 3×10⁻¹² (171 galaxies, 3,375 points).
+- One global λ_s profiled on 134 training galaxies (2.51 at the horizon anchor, 1.58 at 1.2×10⁻¹⁰) does not beat λ_s = 0 on the 37 held-out galaxies once M/L is fitted (median χ²_red 2.28 against 2.02).
+- So the data do not prefer the finite-λ_s D9 response over the total-law μ_std `[D]`. λ_s is profiled, not derived.
+
 **2026-12-02 — Tidal-AeST empirical blitz committed (agent run of 2026-11-24; no tier change):** `exploration/tidal_aest_empirical_blitz/README.md`.
 - At the pre-registered screen x_H,low = 154, tidal-AeST fails X-COP at R200.
 - The post-hoc x_H,low = 250 closes X-COP. Frozen at 250, it fails the independent Li et al. (2024) eROSITA sample (arXiv:2411.09735) at R200: 13 of 21 clusters in [0.7, 1.4], median 0.745.

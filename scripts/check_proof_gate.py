@@ -2,13 +2,14 @@ import re, sys, json, subprocess, pathlib, os
 R = os.environ.get('RES_NOVA', '/tmp/res-nova')
 def git(*a):
     return subprocess.run(['git', '-C', R] + list(a), capture_output=True, text=True).stdout
-paths = [l for l in git('ls-tree', '-r', '--name-only', 'origin/main').splitlines() if l]
+REF = os.environ.get('PROOF_GATE_REF', 'HEAD')  # PR merge commit includes base plus proposed changes.
+paths = [l for l in git('ls-tree', '-r', '--name-only', REF).splitlines() if l]
 mods = {}
 for p in paths:
     if p.endswith('.lean') and not p.startswith('imports/'):  # quarantine never satisfies a citation
         stem = pathlib.Path(p).stem
         mods.setdefault(stem, '')
-        mods[stem] += git('show', 'origin/main:' + p)
+        mods[stem] += git('show', REF + ':' + p)
 def strip_comments(t):
     t = re.sub(r'/-.*?-/', '', t, flags=re.S)
     return re.sub(r'--[^\n]*', '', t)
@@ -17,7 +18,7 @@ sorries = {m: len(re.findall(r'\bsorry\b', strip_comments(t))) for m, t in mods.
 docs = [p for p in paths if p.endswith('.md') and not any(x in p for x in ('node_modules/', 'research-hub/client/', 'legacy/', 'notes/', 'drafts/', 'seeds/', 'scratch/', 'ideas/', 'imports/'))]
 errs, checked, phantom = [], 0, False
 for p in docs:
-    txt = git('show', 'origin/main:' + p)
+    txt = git('show', REF + ':' + p)
     for i, line in enumerate(txt.splitlines(), 1):
         if 'phantom' in line.lower():
             phantom = True
