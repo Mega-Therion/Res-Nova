@@ -26,3 +26,18 @@
 - So no factor-wise Heisenberg symmetry acts on this bundle.
 
 **Test 3:** the qutrit Clifford normalizer is next.
+
+**Test 3: not confirmed. The mechanism is present, but it over-protects** (`trit_clifford.py`).
+- **Class.** Qutrit Clifford elements g = (g₁, g₂, g₃) that normalize Γ and preserve the Wilson line w = (0,1). The induced automorphism must be γ₁ ↦ γ₁, γ₂ ↦ γ₁^c γ₂ with c ∈ {1, 2}.
+- **Count:** 1,458 candidates per action. 1,440 fail twisted V-parity; 18 per action are valid, with covariant families of dimension 5 or 2.
+- **On every valid family:**
+  - the doublet-block determinant vanishes identically, so one Higgs pair is forced massless;
+  - but the blocks with characters (0,1) and (0,2) vanish too, the triplet block among them. The Higgs triplets are forced massless with it, and the total rank is 7 (1 on a degenerate dimension-2 family).
+- **Why it must be so.** An automorphism that fixes the Wilson-line character w fixes every character on the line through w, namely (0,0), (0,1) and (0,2). A symmetry in this class therefore protects the doublets and the w-triplets together.
+- **So no Clifford symmetry splits doublets from triplets [D, within class].**
+
+**Status of the hypothesis "forced, then broken": partly supported.**
+- A Wilson-line-compatible trit Clifford symmetry does pin the model onto the Higgs locus: its family of dimension 5 lies inside the doublet-determinant hypersurface of dimension 8.
+- It also leaves the triplets massless. An exact MSSM point needs that symmetry broken in a direction that stays on the Higgs hypersurface while giving the triplets mass. Test 1 shows that such points exist.
+
+**Not checked:** smoothness of members of the symmetric family.
