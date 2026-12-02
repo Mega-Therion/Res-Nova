@@ -11,9 +11,9 @@ export type StatusTone = "blue" | "amber" | "red" | "slate";
 
 export const releaseState = {
   version: "Public atlas v0.4",
-  researchRelease: "Res Nova · observation tier 2026-11-25",
-  commit: "212b55a8",
-  note: "Aligned on 2026-11-21 under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md: μ_std with measured a₀ (1.1607 × 10⁻¹⁰ m s⁻²) is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies. The agent-written joint Cassini × SPARC gate and solar-system screening chase (working-C = 0.579, tidal x*, duality screen S, ν_6) are withdrawn; computed Saturn extrapolation values stay archived strictly as out-of-domain extrapolation measurements. Coupled AeST Q^4 + running λ_s(Q) passes the 626-bin Planck plik_lite + DESI DR2 BAO Boltzmann fit at 1.35σ (Δχ² = +1.82); unscreened hydrostatic AeST dust overshoots X-COP clusters at R_200 [X]; the Lean suite passes in CI with 0 sorry and standard axioms only; retracted-claim list matches assurance/claims.json (24/24). Updated 2026-11-25: Ω_Λ = ln 2 is consistent with Planck 2018 distance priors + DESI DR2 BAO + Pantheon+ or DES-Dovekie (Δχ² = 1.73 and 1.44 against free ΛCDM) and stays [O] as a conjectured horizon boundary condition; the ΩCDM status check is deposited as Zenodo 10.5281/zenodo.24530683. R.W. Yett's observation-tier directive separates the galaxy-level dynamics (the law above) from a geometric optical effect on how galaxies are observed; optical map v0 is written ([O]). Its first test, the KiDS-1000 weak-lensing RAR, failed as written (χ² = 52/7) and passes on re-test once lens baryons are put on the mass system a₀ was measured on (joint χ² = 17.8/14; early- and late-type galaxies agree); a blind test on new data is still owed.",
+  researchRelease: "Res Nova · scope & audit alignment 2026-12-02",
+  commit: "dc164807",
+  note: "Aligned under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md (clarified 287ea4b0): μ_std with measured a₀ (1.1607 × 10⁻¹⁰ m s⁻²) is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration interior regime (local, solar-system, and intra-galactic interior). The agent-written joint Cassini × SPARC gate and solar-system screening chase (working-C = 0.579, tidal x*, duality screen S, ν_6) are withdrawn; computed Saturn extrapolation values stay archived strictly as out-of-domain extrapolation measurements. In cosmology, a coupled AeST Q^4 + running λ_s(Q) Planck plik_lite + DESI DR2 BAO Boltzmann fit (1.35σ, Δχ² = +1.82) is reported in the corpus but not yet verified with an independent receipt in assurance/claims.json; unscreened hydrostatic AeST dust overshoots X-COP clusters at R_200 [X], tidal-AeST fails X-COP at pre-registered x_H,low = 154 and independent Li et al. (2024) eROSITA clusters at post-hoc x_H,low = 250, single-invariant ℱ(𝒴) K-mouflage screening fails [X], ν_6 Pass-3 fails on SPARC, and D9 scalar-channel profiling (#291) shows finite λ_s does not beat λ_s = 0 on held-out SPARC galaxies. Constitutive-selection audit #289 confirms the live covariant action admits an infinite family μₙ and leaves μ_std as an adopted galaxy axiom [A] (Postulate R, CLM-PR-01). Ω_Λ = ln 2 stays [O] (Zenodo 10.5281/zenodo.24530683); optical map v0 ([O]) passed P-OM-1 v2 on seen KiDS-1000 data (χ² = 17.8/14) but failed the pre-registered KiDS-Legacy DR5 + GAMA DR4 blind run (χ² = 99.77/28, passing within mass systematic only for late types or at Q_ETG = 1.4 under Hartlap); JWST/NIRSpec O4 a₀(z) is CONFOUNDED. The Navier–Stokes lane was archived (archive/navier-stokes-lane-2026-12-01), 16 imported Chyren modules and 6 SM-from-ITT modules sit as adjacent Lean targets (128 target modules in verify_all_proofs.sh), and the retracted-claim list matches assurance/claims.json (24/24).",
   links: {
     github: "https://github.com/Mega-Therion/Res-Nova",
     zenodo: "https://doi.org/10.5281/zenodo.21969121",
@@ -32,9 +32,9 @@ export const stats = [
     detail: "3,391 kinematic points",
   },
   {
-    value: "98",
-    label: "Lean targets in the current gate",
-    detail: "98/98 in CI on 2026-11-21 (lean-gate, 0 sorry)",
+    value: "128",
+    label: "Lean target modules in the current gate",
+    detail: "Canon + adjacent targets in verify_all_proofs.sh (NS lane archived 2026-12-01)",
   },
   { value: "6", label: "evidence states", detail: "from derived to refuted" },
   {
@@ -99,13 +99,13 @@ export const claims = [
     status: "conditional" as EvidenceStatus,
     tone: "amber" as StatusTone,
     domain: "theory",
-    title: "The surviving interpolation branch is μstd(x) = x / √(1 + x²)",
+    title: "The surviving interpolation branch is μstd(x) = x / √(1 + x²) (adopted axiom)",
     summary:
-      "The current state treats μstd as the live branch after the previous μdual(x) = x/(1+x) closure was falsified by its solar-system behavior. The structural uniqueness argument remains conditional on its stated postulates.",
+      "The live branch uses μ_std after the previous μ_dual(x) = x/(1+x) closure and its three uniqueness routes (CLM-12, CLM-13, CLM-D2-00..04) were retired. Under constitutive-selection audit #289 and Postulate R (CLM-PR-01), the covariant action leaves an infinite admissible family μₙ = x/(1+xⁿ)^{1/n} (q3_action_forces_mu.json), so μ_std is adopted empirically on galaxies (CLM-D2-06) rather than derived.",
     source:
-      "TARGET_D1_SUPPLEMENT_MU_STD_REBUILD.md; TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md",
+      "assurance/claims.json#CLM-PR-01; TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md; audits/2026-12-01/constitutive-selection-and-scope-audit.md",
     limitation:
-      "A conditional uniqueness theorem does not explain why nature must choose the postulated structure.",
+      "Adopted galactic axiom [A], not a first-principles uniqueness derivation; MuNDuality.lean confirms duality holds for every n.",
   },
   {
     id: "CLM-AEST-01",
@@ -114,11 +114,11 @@ export const claims = [
     domain: "covariant completion",
     title: "AeST is the live covariant completion under review",
     summary:
-      "The corrected program uses a scalar-sector AeST action with minimal matter coupling. Tensor-speed and selected weak-field claims are separated from unresolved post-Newtonian, screening, and nonlinear cosmology work. In the spherical quasistatic limit, the scalar function whose total law is μ_std is single-valued and meets both static ghost conditions for λ_s < 11.28. D9's function stays the one in use.",
+      "The corrected program uses a scalar-sector AeST action with minimal matter coupling (CLM-D7-07). In the spherical quasistatic limit, the scalar function whose total law is μ_std is single-valued and meets static ghost conditions for λ_s < 11.28 (CLM-D9-03). However, single-invariant ℱ(𝒴) K-mouflage screening fails [X], ν_6 Pass-3 fails on SPARC, tidal-AeST fails X-COP at pre-registered x_H,low = 154 and Li et al. (2024) eROSITA at post-hoc x_H,low = 250, and D9 SPARC profiling (#291) shows finite λ_s does not beat λ_s = 0 on held-out galaxies.",
     source:
-      "TARGET_D7_COVARIANT_COMPLETION.md; TARGET_D8_TENSOR_SPEED.md; AEST_TOTAL_SCALAR_CORRESPONDENCE_2026-10-14.md",
+      "assurance/claims.json#CLM-D7-07, CLM-D9-02, CLM-D9-03; 02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md; exploration/tidal_aest_empirical_blitz/README.md",
     limitation:
-      "Downstream calculations inherited from the retired vector/disformal action are not current evidence. A stage-2 search proposed a no-go. That no-go was not adopted. D7 stays open.",
+      "Downstream calculations from the retired vector/disformal action are excluded. λ_s is profiled rather than derived, second-derivative screening stays [O], and D7 remains open.",
   },
   {
     id: "CLM-LEAN-01",
@@ -127,10 +127,10 @@ export const claims = [
     domain: "formal verification",
     title: "Lean checks encoded mathematical statements, not physical adequacy",
     summary:
-      "The formalization suite is a machine-checkable boundary around selected definitions and theorems. The repository explicitly records where assumptions enter as structure fields or hypotheses.",
-    source: "05_lean_formalization/; THEORY_ASSUMPTION_AUDIT.md",
+      "The formalization suite (CLM-08, CLM-D9-02) is a machine-checkable boundary across 128 declared target modules in verify_all_proofs.sh (canon + adjacent Chyren/SM-from-ITT targets; the Navier–Stokes lane was archived 2026-12-01). Modules under imports/ are quarantined and cannot satisfy [P] citations.",
+    source: "05_lean_formalization/verify_all_proofs.sh; THEORY_ASSUMPTION_AUDIT.md; IMPORTS_PLACEMENT_MAP.md",
     limitation:
-      "Elaboration and standard axiom footprints do not prove that the encoded definitions model nature.",
+      "Elaboration and standard axiom footprints do not prove that encoded definitions model nature; conditional theorems (e.g. CLM-17, CLM-18) explicitly declare their assumed hypotheses.",
   },
   {
     id: "CLM-HORIZON-01",
@@ -149,13 +149,13 @@ export const claims = [
     status: "open" as EvidenceStatus,
     tone: "amber" as StatusTone,
     domain: "redshift test",
-    title: "The horizon-tied a₀(z) corollary is constrained, not excluded",
+    title: "The horizon-tied a₀(z) corollary is constrained and JWST is confounded",
     summary:
-      "[O] RC100 (100 galaxies, anchored on non-flow T3) misses both 2-bin 95% corollary intervals in opposite directions: a flat shape where H(z) rises, with Δχ² = 8.9–19.8 stat-only against the Hubble form. Verdict: CONSTRAINED, NOT EXCLUDED. Beam smearing is now tested: its allowed bias moves ln a₀ by at most −0.085 across z = 0.6–2.6, against +1.026 for the Hubble shape. The shape depends on the pressure-support correction: n = −0.28 at the published Burkert scale, and the Hubble shape enters the 95% interval only at three times that scale or more.",
+      "[O] RC100 (100 galaxies, anchored on non-flow T3) shows a flat shape where H(z) rises (Δχ² = 8.9–19.8 stat-only against the Hubble form; n = −0.28). On 2026-11-26, the resolved JWST/NIRSpec run (MSA-3D + ALPINE-CRISTAL-JWST) returned CONFOUNDED across all 11 variants: shape-only Δχ²_shape = −4.82 (n = +0.15, 4-bin RC100+JWST n = −0.34), governed by radial-normalization vs. a₀(z) degeneracy.",
     source:
-      "A0_HIGHZ_MEASUREMENT_2026-09-16.md; A0_HIGHZ_COROLLARY_COMPARISON_2026-09-17.md; scripts/a0_highz_resolution_test.py; scripts/a0_highz_pressure_scale_test.py",
+      "A0_HIGHZ_MEASUREMENT_2026-09-16.md; A0_HIGHZ_COROLLARY_COMPARISON_2026-09-17.md; 04_cosmology/O4_JWST_A0Z_RECORD_2026-11-26.md",
     limitation:
-      "The live two-sided falsifier needs geometric cross-method calibration, an fDM prior independent of redshift, and a measured pressure-support scale. A first literature pass points to a correction below Burkert's, not three times above it.",
+      "Reconciled O4 remains unseparated / confounded pending geometric cross-method calibration, an independent fDM prior, and breaking the radial-normalization degeneracy.",
   },
   {
     id: "CLM-SPARC-TIER0",
@@ -175,11 +175,11 @@ export const claims = [
     status: "conditional" as EvidenceStatus,
     tone: "slate" as StatusTone,
     domain: "domain boundary",
-    title: "Solar-system domain boundary: ordinary GR holds outside galaxies",
+    title: "High-acceleration domain boundary: ordinary Newtonian gravity and GR hold",
     summary:
-      "Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md (FRONT.md Blocks 2–3), μ_std(x) = x/√(1+x²) with measured a₀ is the galaxy law scored on galaxies, while ordinary general relativity holds outside galaxies (the solar system and vacuum light cones). The agent-written joint Cassini × SPARC gate and solar-system screening chase (duality screen S, tidal x*, Oort working-C = 0.579, ν_6) are withdrawn. Extrapolating the galaxy formula into the Milky Way external field at Saturn yields Q₂ = 15.4–19.9 × 10⁻²⁷ s⁻² against Park et al. (2026); those numbers remain archived strictly as out-of-domain extrapolation measurements marking where Block 3 stops, not as failures of the galaxy law.",
+      "Under 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) and OUTSIDE_GALAXIES.md (FRONT.md Blocks 2–3), μ_std(x) = x/√(1+x²) with measured a₀ is the galaxy law scored on galaxies, while ordinary Newtonian gravity and GR govern the high-acceleration interior regime (local, solar-system, and intra-galactic interior). The agent-written joint Cassini × SPARC gate and solar-system screening chase (duality screen S, tidal x*, Oort working-C = 0.579, ν_6) are withdrawn. Extrapolating the galaxy formula into the Milky Way external field at Saturn yields Q₂ = 1.67–1.72 × 10⁻²⁶ s⁻² at anchor a₀ (+8.4 to +8.7σ against Park et al. 2026, or 15.4–19.9 × 10⁻²⁷ s⁻² across anchors); those numbers remain archived strictly as out-of-domain extrapolation measurements marking where Block 3 stops, not as failures of the galaxy law.",
     source:
-      "02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md; OUTSIDE_GALAXIES.md; FRONT.md; audits/2026-11-21/HILL_SPHERE_EFE_BVP.md; 02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md",
+      "assurance/claims.json#CLM-Z-03; 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md; OUTSIDE_GALAXIES.md; 02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md",
     limitation:
       "Out-of-domain solar-system extrapolation measurement only; Cassini Q₂ is not a gate on μ_std, a₀, or SPARC, and μ_std is never retuned to move Saturn extrapolation numbers.",
   },
@@ -194,13 +194,52 @@ export const claims = [
     source: "CURRENT_STATE_READ_THIS_FIRST.md; CLAIM_EVIDENCE_LEDGER.md",
     limitation: "Historical presence is provenance, not endorsement.",
   },
+  {
+    id: "CLM-PR-01",
+    status: "open" as EvidenceStatus,
+    tone: "amber" as StatusTone,
+    domain: "postulate ledger",
+    title: "Postulate R: μ_std is adopted empirically rather than forced by action",
+    summary:
+      "[O] Replaces the three retired Padé/Fisher/odds uniqueness routes (CLM-12, CLM-13, CLM-D2-00..04). μ_std(x) = x/√(1+x²) is selected empirically by SPARC within the lⁿ family near n ≈ 2 and by L² quadrature, with no derivation from the covariant action (Q3 admits any μₙ).",
+    source:
+      "assurance/claims.json#CLM-PR-01; audits/2026-12-01/constitutive-selection-and-scope-audit.md",
+    limitation:
+      "Open until an independent covariant principle (causal structure, spectral action, or symmetry) selects n = 2 without galactic data.",
+  },
+  {
+    id: "CLM-D5-03",
+    status: "conditional" as EvidenceStatus,
+    tone: "amber" as StatusTone,
+    domain: "cosmological sector",
+    title: "Cosmological perturbations and CMB fits remain reported or inconclusive",
+    summary:
+      "The coupled AeST Q^4 + running λ_s(Q) Boltzmann fit to Planck plik_lite + DESI DR2 BAO (1.35σ, Δχ² = +1.82) is reported in the corpus without a verified claim-registry receipt. In assurance/claims.json, RMOND's non-linear structure check (CLM-D5-03) stays INCONCLUSIVE (3.03% worst bin at k = 1.354 h/Mpc vs. 1% bound), and cluster tests fail X-COP/eROSITA out-of-sample.",
+    source:
+      "assurance/claims.json#CLM-D5-03; OPEN_PROBLEMS_AND_TESTS.md; exploration/tidal_aest_empirical_blitz/README.md",
+    limitation:
+      "Reported Boltzmann fit is not tagged verified without a committed independent verification receipt; nonlinear k₀ sensitivity and cluster screening remain open.",
+  },
+  {
+    id: "CLM-POM1-01",
+    status: "conditional" as EvidenceStatus,
+    tone: "amber" as StatusTone,
+    domain: "observation tier",
+    title: "Observation-tier optical map v0 passes seen lensing re-test, fails blind run as written",
+    summary:
+      "Optical map v0 (CLM-09, [O]) failed P-OM-1 v1 as written on KiDS-1000 (χ² = 52.1/7 [X]), passed the kinematic-mass-system re-test on seen data (v2: joint χ² = 17.8/14), and failed the pre-registered KiDS-Legacy DR5 + GAMA DR4 blind test at Q_ETG = 1.0 (χ² = 99.77/28), passing within mass systematic only for late types (6.36–6.74/7) or at Q_ETG = 1.4 under Hartlap (54.59/28).",
+    source:
+      "03_observer_jwst/OPTICAL_MAP_v0_2026-11-25.md; 03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md",
+    limitation:
+      "Optical map stays [O]; ΛCDM is not separated by these lensing data, and early-type excess remains sensitive to hot-gas/SPS calibration.",
+  },
 ];
 
 export const claimRegistryState = {
   source: "CLAIM_EVIDENCE_LEDGER.md",
   release: releaseState.researchRelease,
   commit: releaseState.commit,
-  snapshotDate: "2026-11-25",
+  snapshotDate: "2026-12-02",
   totalClaims: claims.length,
   statuses: {
     derived: claims.filter(claim => claim.status === "derived").length,
@@ -453,19 +492,19 @@ export const datasets = [
   },
   {
     name: "Intermediate-redshift test",
-    scope: "RC100 · 100 galaxies · two redshift bins",
+    scope: "RC100 (100 galaxies) · JWST/NIRSpec (MSA-3D + ALPINE-CRISTAL-JWST)",
     artifact:
-      "A0_HIGHZ_MEASUREMENT_2026-09-16.md · A0_HIGHZ_COROLLARY_COMPARISON_2026-09-17.md",
+      "A0_HIGHZ_MEASUREMENT_2026-09-16.md · 04_cosmology/O4_JWST_A0Z_RECORD_2026-11-26.md",
     provenance:
-      "Horizon corollary is constrained, not excluded; calibration and beam-smearing limits remain explicit.",
+      "Horizon corollary is constrained on RC100 and CONFOUNDED on JWST/NIRSpec (radial-normalization vs. a₀(z) degeneracy).",
     color: "#f1b86a",
   },
   {
     name: "Lean formalization",
-    scope: "66 current gate targets",
+    scope: "128 current gate target modules",
     artifact: "05_lean_formalization/verify_all_proofs.sh",
     provenance:
-      "Pinned modules, target inventory, verification runs, and assumption audit.",
+      "Pinned modules (canon + adjacent), target inventory, verification runs, and assumption audit (NS lane archived 2026-12-01).",
     color: "#82aaff",
   },
 ];
@@ -498,8 +537,13 @@ export const timeline = [
   },
   {
     date: "2026 · 11 · 21",
-    title: "Scope realigned, Q⁴ Boltzmann fit closed, and 98 Lean targets green",
-    body: "GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) withdraws the joint Cassini × SPARC gate: μ_std is scored on galaxies and ordinary GR holds outside galaxies. Coupled Q⁴ clears Planck + DESI DR2 BAO at 1.35σ; 98/98 Lean targets compile with 0 sorry.",
+    title: "Scope realigned, Q⁴ Boltzmann fit reported, and Lean targets updated",
+    body: "GALAXY_LAW_SCOPE_2026-11-21.md (Erratum E-16) withdraws the joint Cassini × SPARC gate: μ_std is scored on galaxies and ordinary Newtonian gravity/GR govern high-acceleration regimes. Coupled Q⁴ Planck + DESI DR2 BAO fit (1.35σ) is reported in the corpus (unverified without an independent claim-registry receipt).",
+  },
+  {
+    date: "2026 · 12 · 02",
+    title: "Blind lensing run, O4 JWST check, constitutive & D9 audits",
+    body: "P-OM-1 v2 blind KiDS-Legacy/GAMA test failed as pre-registered (χ² = 99.77/28; late types pass); JWST O4 a₀(z) returned CONFOUNDED; tidal-AeST failed eROSITA out-of-sample; audit #289 confirmed the covariant action leaves μₙ open; D9 SPARC profiling (#291) did not beat λ_s = 0; Lean suite stands at 128 target modules.",
   },
   {
     date: "Now",
