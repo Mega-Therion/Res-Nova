@@ -14,3 +14,15 @@
 **Outcome semantics.**
 - **Confirmed (within class):** some g passes. μ = 0 is then a symmetry statement.
 - **Not confirmed in the class:** no g passes. The locus is accidental within that class; this does not exclude other classes.
+
+## Results (same day)
+**Test 1: PASS.**
+- **Locus point.** Over F₆₅₅₂₁ (`trit_locus_fp.py`), a point of the Γ-covariant family (dimension 9) where the doublet-block determinant vanishes. There the doublet block has rank 1 and the total rank is 9. Every other block, including the Wilson-line triplet block, stays full. (In the exact U⁻¹MV⁻ᵀ basis, x-character c pairs with z-character −c.)
+- **That member is smooth and Γ-free** (msolve). So the generic member of the locus over C is too, and an exact MSSM with one Higgs pair exists on CICY 7669 [D].
+
+**Test 2: not confirmed in class.**
+- All 80 factor-wise qutrit-Pauli candidates, modulo Γ, fail V-parity on L₄ = (1, −2, 0) or L₅ = (2, 2, −3) (`trit_mu_symmetry.py`).
+- **Control:** Γ's own elements pass the same check.
+- So no factor-wise Heisenberg symmetry acts on this bundle.
+
+**Test 3:** the qutrit Clifford normalizer is next.
