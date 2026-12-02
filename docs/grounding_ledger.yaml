@@ -628,3 +628,21 @@ modules:
     denotes: "none. Exact integer arithmetic for Toeplitz V_0 Hermitian signature bounds, Fejer-Riesz V_1 bounded winding intervals (arXiv:2609.40028), Fredholm index cancellation Ind(T_f + T_fbar) = 0, single-channel odd-holonomy dispersion inflation, and two-ended YWR preservation of DispersionQuadrature bounds Q_3D^2 in [1, 2] (companion to 02_galaxy_dynamics/verify_toeplitz_ywr_dual.py)."
     observable: "none"
     falsifier: "none"
+
+  - module: AQUALWeakFormDraft
+    tier: STRUCT
+    theorems: 1
+    structures: 5
+    plain_real_defs: 0
+    denotes: "a contract draft for the weak form of the mu_std AQUAL field equation, div(mu_std(|grad Phi|/a0) grad Phi) = 4 pi G rho, on Euclidean space with caller-supplied gradient fields and test-admissibility; its one theorem restates F_std' = x*mu_std. Regularity, integrability, and the variational origin of the weak form are not proved; not a result, listed in Table 2 as a draft (2026-12-02)."
+    observable: "none directly (formal contract for RN-AQUAL-FIELD-001); the galaxy-scale field equation it encodes is scored on SPARC rotation curves"
+    falsifier: "failure of the inherited identity F_std' = x*mu_std, or a sign-convention mismatch with the AQUAL field equation used for the SPARC benchmark"
+
+  - module: MasterEquationCore
+    tier: STRUCT
+    theorems: 2
+    structures: 1
+    plain_real_defs: 0
+    denotes: "a typed constitutive slice of the galaxy law: scalar-gradient data on an index type, its nonnegative dimensionless gradient |grad Phi|/a0, and the inherited identity F_std'(x) = x*mu_std(x). No manifold, metric, action, or field equation is constructed (MasterEquationSpec.md, RN-ME-SPEC-0.1)."
+    observable: "none directly (formal typing layer); the constitutive law it types is scored on galaxy rotation curves"
+    falsifier: "failure of the inherited identity F_std' = x*mu_std, or a negative dimensionless gradient"

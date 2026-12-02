@@ -1,5 +1,7 @@
 # Submission Package — Res-Nova v1.6.0
 
+> **STATUS NOTICE (2026-12-02):** The manuscript was rebuilt on 2026-12-02 to the 2026-11-21 scope ruling (Erratum E-16; `../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`). Lines below that name the 2026-10-17 rebuild as the file to send, a quadrupole behind the abstract, or a falsifiable Q₂ prediction as the paper's spine are superseded. The cover letter predates the ruling and needs the author's revision before any send. Current checklist: `../RELEASE_CHECKLIST.md`.
+
 ## Journal recommendation: Physical Review D
 
 **Why PRD.** The manuscript's spine is a gravitational *action* and its relativistic completion: uniqueness of F_dual, the RMOND embedding, ghost freedom, PPN/solar-system limits, and a falsifiable Q₂ prediction. SPARC is one section supporting it, not the centrepiece. That is PRD's Gravitation and Cosmology section. It is also where the directly competing literature lives — Skordis & Złośnik (PRL/PRD) and Park et al. 2026 (PRD) — so referees will already know the context, and the Q₂ prediction lands as a direct response to a PRD paper.

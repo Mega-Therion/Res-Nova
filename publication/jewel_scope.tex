@@ -1,22 +1,23 @@
 % Jewel scope box. Ledger wins over this box if they disagree.
 % Not a deposit. Placed before \maketitle so a reader sees the cut first.
-\begin{tcolorbox}[colback=boxbg,colframe=primary,title={In the jewel / not in the jewel (2026-10-17)},fonttitle=\bfseries]
+% Rewritten 2026-12-02 to the 2026-11-21 scope ruling (Erratum E-16); the
+% 2026-10-17 box it replaces quoted the Cassini quadrupole as a failure of mu_std.
+\begin{tcolorbox}[colback=boxbg,colframe=primary,title={In the jewel / not in the jewel (2026-12-02)},fonttitle=\bfseries]
 \textbf{In.}
-Algebraic $\mu_{\mathrm{std}}(x)=x/\sqrt{1+x^2}$ on the SPARC samples.
+The galaxy law $\mu_{\mathrm{std}}(x)=x/\sqrt{1+x^2}$ with one measured acceleration scale, scored on galaxies.
 The public headline is 171 galaxies / 3375 points: Tier~0 median $\chi^2/N$ is 11.08 (horizon $a_0$) and 9.93 (literature $a_0$), from \texttt{PARAMETER\_LEDGER.json}.
 The separate T1 measurement is 175 galaxies / 3391 points, $a_0=1.1607\times10^{-10}\,\mathrm{m\,s^{-2}}$, bootstrap 95\% $[0.972,1.295]\times10^{-10}$ (\texttt{A0\_DISTANCE\_CORRECTED\_2026-09-16.json}).
-Lean certifies named theorems only: $F'=x\mu_{\mathrm{std}}$, convexity, and the AeST embedding.
-Bare $\mu_{\mathrm{std}}$ fails the Cassini external-field quadrupole.
-Quote $+8.7\sigma$ against the 2026 window $(1.6\pm1.8)\times10^{-27}\,\mathrm{s^{-2}}$.
-The $\approx4.6\sigma$ figure in the abstract is the older $(3\pm3)\times10^{-27}$ window.
-$\lambda_s\lesssim2.60$ is a scalar-channel heuristic, not a statement that the solar system is general relativity.
-$a_0=cH_0/2\pi$, high-$z$ $a_0(z)$, and AeST branch selection stay open.
-The tidal screen at the pre-registered Lagrangian zero $C=0$ is withdrawn.
+Lean certifies named theorems only: $F'=x\mu_{\mathrm{std}}$, convexity, and the AeST embedding $2\mathcal{J}_{\mathrm{std}}'=\mu_{\mathrm{std}}$.
+Newtonian gravity and GR govern the high-acceleration regime (solar system, galactic interiors, local light cones); the galaxy law is not promoted there.
+The Cassini quadrupole is a solar-system measurement, not a gate on $\mu_{\mathrm{std}}$, $a_0$, or SPARC; Saturn numbers from extrapolating $\mu_{\mathrm{std}}$ inward are out-of-domain measurements, not failures of the galaxy law.
+The AeST $Q^4$ cosmological sector fits Planck \texttt{plik\_lite} with DESI DR2 BAO at $\Delta\chi^2=+1.8$ relative to $\Lambda$CDM.
+The two irreducible inputs stay inputs: $\mu_{\mathrm{std}}$ (an axiom) and the $a_0$ scale (declared). The $2\pi$ in $cH_0/2\pi$, high-$z$ $a_0(z)$, and AeST branch selection stay open.
 
 \textbf{Out.}
-Any claim that screening restores Cassini and keeps the galaxy law with one scalar.
+The joint Cassini $\times$ SPARC requirement and the solar-system screening chase (withdrawn 2026-11-21, Erratum E-16).
+Any claim that $\mu_{\mathrm{std}}$ fails Cassini, and any claim that it clears Cassini.
 The retracted $5.9\sigma$ high-$z$ result.
-TTEY warp bubbles and $\mathrm{E}_8$.
-The three local drafts \texttt{SPARC\_MODEL\_COMPARISON.md}, \texttt{COVARIANT\_DUALITY\_SCREENING\_ACTION.md}, and \texttt{DUALITY\_SCREENING\_ACTION.md}.
+Closed routes, kept as record: the dual-channel branch, the Cosh tracker, and the unscreened hydrostatic AeST cluster route at $R_{200}$.
+TTEY warp bubbles, $\mathrm{E}_8$, and the Standard-Model-from-geometry program (adjacent work).
 \end{tcolorbox}
 \vspace{0.6em}

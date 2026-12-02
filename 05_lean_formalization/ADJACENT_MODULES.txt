@@ -145,39 +145,16 @@ GateHolonomySusceptibility.lean  # ADDED 2026-09-24. The substrate-holonomy
                                  # [O] why the base angle is arccos(1-ln2), and
                                  # whether alpha_fs is an angle increment --
                                  # NEITHER is used in any proof here.
-MuStdDuality.lean                # ADDED 2026-09-24. The x -> 1/x involution
-                                 # (a -> a0^2/a) on BOTH branches. Companion to
-                                 # MuStdUniqueness.lean, which IS a manuscript
-                                 # result; this one is not, because its results
-                                 # are presented in HAMILGRANGIAN_CANONICAL.tex
-                                 # (sec:involutions), not in Table 2.
-                                 # PROVED [P], 8 theorems, no sorry, standard
-                                 # axioms only: mu_std(1/x) = 1/sqrt(1+x^2);
-                                 # theorem_livedual mu_std(1/x)^2 + mu_std(x)^2
-                                 # = 1, which through MuStdUniqueness's
-                                 # mu_std_sinh reads beta^2 + gamma^-2 = 1;
-                                 # odds(1-p) = 1/odds(p), which is WHY 1/x is
-                                 # the involution to test; and the dead-branch
-                                 # contrast mu_dual(1/x) = 1 - mu_dual(x).
-                                 # Sabotage-tested: replacing theorem_livedual's
-                                 # RHS with 2 fails to elaborate.
-                                 # [O], stated in the module header: reading x
-                                 # as a celerity and naming tanh/cosh as
-                                 # beta/gamma is MuStdUniqueness's Postulate R,
-                                 # not re-derived; and nothing here selects
-                                 # a -> a0^2/a as a symmetry of the DYNAMICS.
-                                 # mu_dual is physically excluded; its theorem
-                                 # is recorded for contrast only.
+# MuStdDuality.lean moved into Table 2 of res_nova_manuscript.tex on 2026-12-02: the
+# manuscript cites it as a result, so it is no longer adjacent.
 
 MuNDuality.lean                  # ADDED 2026-09-27. l^n family mu_n(x)=x/(1+x^n)^(1/n):
                                  # duality in mu^n for EVERY n (MuStdDuality is n=2),
                                  # mu_n(1)=2^(-1/n). Not a manuscript result: it records
                                  # that the x->1/x duality does not select n=2. See
                                  # 02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md.
-SZStdEmbedding.lean              # ADDED 2026-09-27. D9 on the live branch: F_std = (x sqrt(1+x^2) - arsinh x)/2,
-                                 # J_std(Y) = F_std(sqrt Y), and HasDerivAt proofs that F' = x mu_std and
-                                 # 2 J' = mu_std (derived, replacing the definitional sz_std_aqual_reduction).
-                                 # Sabotage (mu/3) fails. Adjacent: supports D9, not a Table 2 result.
+# SZStdEmbedding.lean moved into Table 2 of res_nova_manuscript.tex on 2026-12-02: the
+# manuscript cites it as a result, so it is no longer adjacent.
 AeSTTotalScalarCorrespondence.lean  # ADDED 2026-10-14. D7/D9: the scalar-channel function whose TOTAL
                                  # quasistatic law is mu_std is J = a0^2[2 eta F_std - eta^2 y^2],
                                  # single-valued iff lambda_s < (27+12 sqrt6)/5 = 11.2788; both static
@@ -638,3 +615,13 @@ ITTProgramLemmas.lean            # CP2 HRR polynomial, two-channel = independenc
 PostulateReduction.lean          # Gudermannian: Fisher-angle postulate <=> celerity <=> Postulate R; mu_std = T_Minkowski/T_deSitter
 MuTermDiscreteSymmetry.lean      # exhaustive, family-universal SU(5) charges: no Z2 forbids mu; with GS anomaly universality no ordinary Z_N works and the minimal is Z4^R (Lee et al. Table 2.1 reproduced); Wilson-line-split charges are outside the model (RESULTS_ZN.md)
 EquipartitionRestEnergy.lean     # algebra: 1/2 * holographic bits * Unruh k_B T at g=GM/r^2 equals M c^2 exactly (inputs are definitions; see REST_ENERGY_FROM_BITS.md)
+
+# --- Added 2026-12-02 when check_manuscript_inventory.py was repointed at ---
+# --- res_nova_manuscript.tex (it had been reading a missing file). These ---
+# --- three are tracked and gated but are not results of the MOND paper.  ---
+AeSTCurlVortexBalance.lean       # unified spine v2 (06_unification_and_spin/unified_spine_v2),
+                                 # Angle 3: AeST curl-vortex energy balance vs Hill's vortex.
+FataMorganaKTRisk.lean           # unified spine v2, Angle 2: K0-index defect, CPTP trace
+                                 # conservation, K0-weighted excess risk.
+QuarkMassLadder.lean             # Standard-Model mass-ladder programme; companion to
+                                 # LeptonMassCollar.lean (already adjacent).

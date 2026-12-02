@@ -7,6 +7,12 @@
 %                 preview the published layout; the wide tables
 %                 are already `table*` floats so both compile.
 % ============================================================
+% BRANCH NOTICE (2026-12-02): mu_dual(x) = x/(1+x) and its kinetic potential
+% F_dual are the retired branch (falsified 2026-09-12; its uniqueness routes
+% retired [X] 2026-11-18). Every mention below is historical record, not the
+% live model. The live galaxy law is mu_std(x) = x/sqrt(1+x^2) with the
+% measured a_0, scored on galaxies (scope ruling 2026-11-21, Erratum E-16).
+% ============================================================
 \documentclass[aps,prd,preprint,superscriptaddress,nofootinbib,amsmath,amssymb,floatfix]{revtex4-2}
 
 \usepackage{amsfonts}
@@ -77,32 +83,41 @@
 \date{\today}
 
 \begin{abstract}
-We investigate the dual-channel AQUAL potential $\mathcal{F}_{\text{dual}}(x) = \tfrac{1}{2}x^2 - x + \ln(1+x)$ and show that its constitutive ratio $\mu(x) = x/(1+x)$ is \textbf{falsified} (2026-09-12): it leaves a constant, unscreened anomalous acceleration that exceeds the Mercury perihelion bound by $\sim10^3$, and no GW170817-safe screening removes a constant offset. The conditional uniqueness of $\mathcal{F}_{\text{dual}}$ under Pad\'e$[1/1]$ minimality, with its odds-ratio and Fisher identities, is retired $\mathbf{[X]}$: those identities are theorems that \emph{force} $\mu_{\text{dual}} = x/(1+x)$ and fail for $\mu_{\text{std}}$ (the Fisher identity fails by the exact factor $x+\sqrt{1+x^2}$), so they are neither used nor cited as support anywhere in this paper. The live interpolation is adopted, not derived: Postulate~R $\mathbf{[O]}$. The theory is rebuilt on the standard interpolation $\mu_{\text{std}}(x) = x/\sqrt{1+x^2}$, with kinetic potential $F_{\text{std}} = \tfrac12[x\sqrt{1+x^2} - \operatorname{arsinh} x]$, $F_{\text{std}}' = x\mu_{\text{std}}$. Its covariant completion is the Aether--Scalar--Tensor theory of Skordis and Z\l{}o\'snik, with free function $\mathcal{J}_{\text{std}}(\mathcal{Y}) = F_{\text{std}}(\sqrt{\mathcal{Y}})$ $\mathbf{[P]}$. In that completion $c_T = c$ holds structurally and every mode on Minkowski space propagates at or below $c$ at the published parameter points $\mathbf{[D]}$; a RAQUAL-type P(X) completion of $\mu_{\text{std}}$ would instead be superluminal along the field gradient, $c_\parallel^2 = (x^2+2)/(x^2+1)$ $\mathbf{[P]}$. In the solar system the isolated-Sun monopole tail $1-\mu_{\text{std}} \le 1/(2x^2)$ passes. The external field of the Milky Way does not: the Cassini quadrupole $Q_2$ excludes bare $\mu_{\text{std}}$ at $+8.7\sigma$ at the derived $a_0$ against the Park et al.\ (2026) bound $Q_2=(1.6\pm1.8)\times10^{-27}\,\mathrm{s^{-2}}$ \cite{Park2026} $\mathbf{[D]}$; the earlier Hees et al.\ (2014) bound \cite{Hees2014} gave $+4.6\sigma$ and is superseded. A phenomenological screening restores the pass without changing the SPARC fits but has no covariant realization $\mathbf{[O]}$, and AeST's stealth (exact-GR) branch recovers GR only if that branch is the one selected $\mathbf{[O]}$. Across 175 SPARC galaxies (3,391 points) we measure $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$ (95\% bootstrap interval $[0.972, 1.295]\times10^{-10}$) under $\mu_{\text{std}}$ $\mathbf{[D]}$. Horizon-temperature (KMS) matching gives $a = cH$, with the $2\pi$ cancelling $\mathbf{[P]}$, so the anchor $a_0 = cH_0/2\pi$ is a declared normalisation rather than a derivation $\mathbf{[O]}$. The pre-registered 20-galaxy $a_0(z)$ test is withdrawn: its input table could not be traced to the sources it cites $\mathbf{[X]}$. Real high-redshift kinematics (RC100 and MUSE-DARK III) place $a_0$ at $z\sim1$--$2$ at $\sim2$--$2.6$ times the local value; within that range the shape favours a constant over $H(z)$ but not significantly, and the step from $z=0$ is calibration-limited, so neither a constant nor a horizon-tied $a_0$ is excluded $\mathbf{[C]}$. The mathematics cited here, 32 Lean~4 modules, is machine-checked with no \texttt{sorry} and only the standard axioms; that certifies the mathematics, not the physical identification of each theorem. Branch selection in AeST, a covariant screening mechanism, non-linear structure formation and cluster scales remain open.
+The galaxy law of this theory is the interpolation $\mu_{\text{std}}(x) = x/\sqrt{1+x^2}$ with one measured acceleration scale $a_0$. It is an adopted axiom $\mathbf{[A]}$ for the low-acceleration regime, the outer disk and the rotation-curve scale, and it is scored on galaxy catalogs. Standard Newtonian gravity and general relativity govern the high-acceleration regime (the solar system, intra-galactic interiors and local light cones), and the galaxy law is not promoted into it (scope ruling of 2026-11-21, Erratum E-16). The kinetic potential $F_{\text{std}} = \tfrac12[x\sqrt{1+x^2} - \operatorname{arsinh} x]$ satisfies $F_{\text{std}}' = x\mu_{\text{std}}$ and is strictly convex $\mathbf{[P]}$. Its covariant completion is the Aether--Scalar--Tensor (AeST) theory of Skordis and Z\l{}o\'snik with free function $\mathcal{J}_{\text{std}}(\mathcal{Y}) = F_{\text{std}}(\sqrt{\mathcal{Y}})$, for which $2\mathcal{J}_{\text{std}}' = \mu_{\text{std}}$ is proved by differentiation $\mathbf{[P]}$. In that completion $c_T = c$ holds structurally and every mode on Minkowski space propagates at or below $c$ at the published parameter points $\mathbf{[D]}$; a RAQUAL-type P(X) completion would instead be superluminal along the field gradient, $c_\parallel^2 = (x^2+2)/(x^2+1)$ $\mathbf{[P]}$. The live covariant action does not select $\mu_{\text{std}}$: an infinite admissible family remains, so the choice of $\mu$ is one of the theory's two irreducible inputs, the other being the $a_0$ scale. Across 175 SPARC galaxies (3,391 points) we measure $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$ (95\% bootstrap interval $[0.972, 1.295]\times10^{-10}$) $\mathbf{[D]}$. Horizon-temperature (KMS) matching gives $a = cH$, with the $2\pi$ cancelling $\mathbf{[P]}$, so the anchor $a_0 = cH_0/2\pi$ is a declared input $\mathbf{[A]}$ whose $2\pi$ remains open $\mathbf{[O]}$. A finite scalar-channel coupling $\lambda_s$, profiled on SPARC, does not improve held-out fits over $\lambda_s = 0$ $\mathbf{[D]}$. In cosmology, the AeST $Q^4$ radiation tracker with a running $\lambda_s$ fits the Planck 2018 \texttt{plik\_lite} TTTEEE spectrum together with DESI DR2 BAO at $\Delta\chi^2 = +1.8$ relative to $\Lambda$CDM $\mathbf{[D]}$; a Cosh tracker fails at matter--radiation equality $\mathbf{[X]}$. On X-COP clusters the unscreened hydrostatic AeST route reproduces the mass at $R_{500}$ but overshoots at $R_{200}$ $\mathbf{[X]}$. The earlier dual-channel closure $\mu_{\text{dual}} = x/(1+x)$ was falsified on 2026-09-12, and the conditional-uniqueness, odds-ratio and Fisher routes that force it are retired $\mathbf{[X]}$; they are kept as a closed record and are not cited as support. Real high-redshift kinematics leave $a_0(z)$ unseparated: neither a constant nor a horizon-tied $a_0$ is excluded. The mathematics cited here, 29 Lean~4 modules inside a 128-target gate, is machine-checked with no \texttt{sorry} and only the standard axioms; that certifies the mathematics, not the physical identification of each theorem. AeST branch selection, cluster outskirts and non-linear structure formation remain open.
 \end{abstract}
 
-\keywords{Modified Newtonian Dynamics; Dual-Channel AQUAL; SPARC Galaxy Kinematics; Skordis--Z\l{}o\'snik; Lean~4 Formal Verification; Horizon Thermodynamics}
+\keywords{Modified Newtonian Dynamics; AQUAL; Aether--Scalar--Tensor Gravity; SPARC Galaxy Kinematics; Skordis--Z\l{}o\'snik; Lean~4 Formal Verification; Horizon Thermodynamics}
 
 \maketitle
 
 \input{publication/canonical_citation}
-\noindent\textbf{This deposit.} Version \texttt{v1.7.0} of the GitHub release-archive concept
+\noindent\textbf{This text.} The revision of 2026-12-02 to the GitHub release-archive concept
 \href{https://doi.org/10.5281/zenodo.21969120}{10.5281/zenodo.21969120}.
-The version DOI is the DOI Zenodo assigns to this record.
-The predecessor release archive is \texttt{v1.6.2},
+It is not yet deposited, so it has no version DOI of its own and none is printed here.
+The latest deposited version is the release archive \texttt{v1.7.0},
+\href{https://doi.org/10.5281/zenodo.23444890}{10.5281/zenodo.23444890} (2026-10-17).
+Its predecessor, the release archive \texttt{v1.6.2},
 \href{https://doi.org/10.5281/zenodo.21969121}{10.5281/zenodo.21969121},
-which stays unmodified. This paper is not concept
+stays unmodified. This paper is not concept
 \href{https://doi.org/10.5281/zenodo.21539453}{10.5281/zenodo.21539453}.
-See the Note Added below.
+See the Notes Added below.
 
 \noindent\textbf{Artifacts.} Verified artifact references
-\texttt{VERIFICATION\_RUN\_003 / 005 / 006 / 007}.
+\texttt{VERIFICATION\_RUN\_003 / 005 / 006 / 007 / 008}, and the nightly fresh-clone Lean reproduction (\S\ref{sec:lean}).
 
 \section{Introduction and Scope}
 \label{sec:intro}
 
 The asymptotic flatness of galactic rotation curves and the empirical Baryonic Tully--Fisher Relation (BTFR) \cite{McGaugh2016} have motivated extensive investigation into modified gravity, including MOND \cite{Milgrom1983} and AQUAL \cite{Bekenstein1984}. Prior work in this research program (PAPER\_01, now quarantined) proposed a single-channel arcsinh action whose Euler--Lagrange derivative yields $\operatorname{arcsinh}(x)$, not the required rational $\mu(x)$, establishing a correspondence failure.
 
-This v1.6.0 assessment supersedes all prior working papers. It systematically delineates: what is mechanically proved $\mathbf{[P]}$, what is directly computed $\mathbf{[D]}$, what is cited from literature $\mathbf{[C]}$, and what remains open $\mathbf{[O]}$. The governing standard is the Sovereign Epistemic Covenant; the authoritative version record is \texttt{EPISTEMIC\_BOUNDARY\_v1.5.0.md}; in any conflict between this manuscript and the ledger, the ledger governs.
+This revision (2026-12-02) brings the text into line with the scope ruling of 2026-11-21 and with the results recorded since. It delineates what is mechanically proved $\mathbf{[P]}$, what is derived or computed $\mathbf{[D]}$, what is cited from literature $\mathbf{[C]}$, what is adopted as an input $\mathbf{[A]}$, what remains open $\mathbf{[O]}$, and what is closed $\mathbf{[X]}$. The live ledger is \texttt{CURRENT\_STATE\_READ\_THIS\_FIRST.md}; in any conflict between this manuscript and the ledger, the ledger governs.
+
+\subsection{Scope of the galaxy law}
+\label{sec:scope}
+
+The theory is organised in blocks (\texttt{FRONT.md}). The galaxy law (Block~3) is $\mu_{\text{std}}(x) = x/\sqrt{1+x^2}$ with the measured $a_0$. It governs the low-acceleration regime, the outer disk and the galactic rotation-curve scale, and it is scored on galaxy catalogs. Standard Newtonian gravity and Einstein GR (Block~2) govern the local, solar-system, and intra-galactic interior scales, including local vacuum light cones. The galaxy law is not promoted into that regime, and a screen that would let one formula cover both regimes is not a task of this paper.
+
+The Cassini external-field quadrupole $Q_2$ is a solar-system measurement. It is not a gate on $\mu_{\text{std}}$, on $a_0$, or on a SPARC fit (scope ruling of 2026-11-21, Erratum E-16: \path{02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md}; \path{OUTSIDE_GALAXIES.md}). Saturn numbers computed by extrapolating $\mu_{\text{std}}$ into the Sun's neighbourhood stay in their files as measurements of that extrapolation (\S\ref{sec:solar}). They mark where Block~3 stops. They are not a failure of the galaxy law; $\mu_{\text{std}}$ is not retuned to move them, and it is not claimed to clear them.
 
 \section{Epistemic Classification and Reproducibility Policy}
 \label{sec:epistemic}
@@ -113,9 +128,11 @@ All claims are governed by four explicit tiers:
     \item \textbf{[D] Direct Empirical / Computed:} Quantities evaluated from raw, SHA-256-authenticated observational data using auditable, version-controlled scripts.
     \item \textbf{[C] Cited External Literature:} Established results from peer-reviewed sources.
     \item \textbf{[O] Open / Quarantined:} Conjectured boundary conditions, unproved physical mechanisms, or claims awaiting future derivation or data.
+    \item \textbf{[A] Axiom / Declared Input:} Assumed, not derived, with the reason stated. The theory's two irreducible inputs, the choice $\mu_{\text{std}}$ and the $a_0$ scale, carry this tag.
+    \item \textbf{[X] Closed:} Falsified, retracted, or superseded, with the date and the reason. Closed results stay in the record and are not cited as support.
 \end{itemize}
 
-\noindent The complete claim-by-claim audit matrix is maintained in \texttt{CLAIM\_EVIDENCE\_LEDGER.md} and \texttt{EPISTEMIC\_BOUNDARY\_v1.5.0.md}. A human-readable referee index is in \texttt{FOR\_REFEREES.md}.
+\noindent The canonical tier legend is \texttt{docs/EPISTEMIC\_TIER\_LEGEND.md}. The live claim-by-claim ledger is \texttt{CURRENT\_STATE\_READ\_THIS\_FIRST.md}; the older matrix \texttt{CLAIM\_EVIDENCE\_LEDGER.md} is kept for provenance. A human-readable referee index is in \texttt{FOR\_REFEREES.md}.
 
 \section{No-Go Theorem for the Single-Channel Action (PAPER\_01 Quarantine)}
 \label{sec:nogo}
@@ -124,6 +141,8 @@ The single-channel AQUAL potential $\mathcal{F}_{\text{single}}(x) = x\operatorn
 
 \section{Dual-Channel Variational Closure}
 \label{sec:dual_channel}
+
+\noindent\textbf{Status $\mathbf{[X]}$ (falsified 2026-09-12).} This section and the next record the retired dual-channel branch. Its mathematics stays true; its physics is closed. The live law is Block~3 (\S\ref{sec:scope}).
 
 \subsection{The Dual-Channel Action}
 
@@ -157,7 +176,7 @@ The asymptotic limits are exact:
 &\qquad \text{(Newtonian),} \quad \mathbf{[P]}
 \end{align}
 
-Both limits and the underlying algebraic identities are machine-certified in Lean~4 (\texttt{DualChannelDerivation.lean}, \texttt{PPNLimits.lean}). The Newtonian limit is additionally certified as a formal filter statement, \texttt{PPNLimits.mu\_newtonian\_limit}, proved from \texttt{fractional\_deviation\_eq} in the 43-target gate (added 2026-09-09, D3.1; green cold in CI). Its type is $\mathrm{Filter.Tendsto}\,(\mu)\,\mathrm{atTop}\,(\mathrm{nhds}\,1)$. \textbf{Scope note:} the Lean module certifies the channel-balance identity $x - \tfrac{x}{1+x} = \tfrac{x^2}{1+x}$ and the bounds $\mu(x)<x$, $\mu(x)<1$; it does not carry out symbolic differentiation of $\mathcal{F}_{\text{dual}}$. The step from Eq.~(\ref{eq:fdual}) to Eq.~(\ref{eq:fprime}) is elementary calculus verified by hand and by computer algebra, not by Lean.
+Both limits and the underlying algebraic identities are machine-certified in Lean~4 (\texttt{DualChannelDerivation.lean}, \texttt{PPNLimits.lean}). The Newtonian limit is additionally certified as a formal filter statement, \texttt{PPNLimits.mu\_newtonian\_limit}, proved from \texttt{fractional\_deviation\_eq} in the Lean gate (added 2026-09-09, D3.1; green cold in CI). Its type is $\mathrm{Filter.Tendsto}\,(\mu)\,\mathrm{atTop}\,(\mathrm{nhds}\,1)$. \textbf{Scope note:} the Lean module certifies the channel-balance identity $x - \tfrac{x}{1+x} = \tfrac{x^2}{1+x}$ and the bounds $\mu(x)<x$, $\mu(x)<1$; it does not carry out symbolic differentiation of $\mathcal{F}_{\text{dual}}$. The step from Eq.~(\ref{eq:fdual}) to Eq.~(\ref{eq:fprime}) is elementary calculus verified by hand and by computer algebra, not by Lean.
 
 \subsection{Kinetic Convexity and Stability}
 
@@ -205,15 +224,17 @@ The reason they are retired is that each one \emph{characterises} the dead branc
 \end{equation}
 so the identity is violated by exactly $x+\sqrt{1+x^2}$. These are therefore not neutral mathematics sitting beside a retired function: they are arguments that exclude the live model by construction. They cannot be repaired, because repairing them would destroy the theorems. Verification: \texttt{audits/2026-11-18/verify\_untested\_claims.py} (exit~0).
 
-\subsection{Postulate R: the live interpolation is adopted $\mathbf{[O]}$}
+\subsection{Postulate R: the live interpolation is adopted $\mathbf{[A]}$}
 \label{sec:postulate-r}
 
-\textbf{Postulate R $\mathbf{[O]}$.} The interpolating function of this theory is
+\textbf{Postulate R $\mathbf{[A]}$.} The interpolating function of this theory is
 \begin{equation}
 \mu_{\text{std}}(x) = \frac{x}{\sqrt{1+x^2}}, \qquad
 F_{\text{std}}(x) = \tfrac{1}{2}\big[x\sqrt{1+x^2} - \operatorname{arsinh}x\big], \qquad F_{\text{std}}' = x\,\mu_{\text{std}} .
 \end{equation}
 It is \textbf{adopted, not derived}. It is selected empirically by SPARC within the $\ell^n$ family at $n \approx 2$, and structurally by the $L^2$ quadrature of the argument; convexity alone does not force $n=2$. No route in this corpus produces $\mu_{\text{std}}$ except one that already assumes the chiral coordinate, which is Postulate~R itself and therefore circular. The three candidate uniqueness routes --- Pad\'e $[1/1]$ minimality, the Fisher identity, and the odds-ratio inverse --- are theorems that force $\mu_{\text{dual}}$ and are retired $\mathbf{[X]}$ (\S\ref{sec:retired-odds-fisher}). What would settle Postulate~R: a covariant argument singling out $x/\sqrt{1+x^2}$ among admissible $\mu$ without galactic data, or a derivation of $n=2$ from an independent principle.
+
+\textbf{Update (2026-12-02).} The live covariant action does not supply that argument. Its variation leaves an infinite admissible family, for example $\mu_n(x) = x/(1+x^n)^{1/n}$ (receipt \path{02_galaxy_dynamics/q3_action_forces_mu.json}; audit \path{audits/2026-12-01/constitutive-selection-and-scope-audit.md}) $\mathbf{[D]}$. On galaxies the functional choice therefore stays an axiom $\mathbf{[A]}$, one of the theory's two irreducible inputs. A dynamical realization that would select Postulate~R remains open $\mathbf{[O]}$.
 
 \subsection{The uniqueness theorem and its condition}
 
@@ -227,7 +248,7 @@ It is \textbf{adopted, not derived}. It is selected empirically by SPARC within 
 the potential $\mathcal{F}_{\text{dual}}(x) = \tfrac{1}{2}x^2 - x + \ln(1+x)$ is uniquely determined.
 
 \begin{tcolorbox}[colback=boxbg,colframe=primary,title=\textbf{What this theorem does not claim $\mathbf{[O]}$}]
-The \emph{necessity of constraint 2} is not derived from a deeper principle. Nothing here explains why $\mu$ should be rational at all, nor why the minimal Pad\'e order is the physical one. The theorem therefore relocates the functional freedom --- from ``which interpolation function?'' to ``which rational order and which boundary conditions?'' --- rather than eliminating it. Whether Pad\'e minimality follows from an information-theoretic variational principle (minimum Fisher information, or maximum entropy on the Bernoulli manifold) is open. We claim conditional uniqueness only. This target is scored $\mathbf{[P/O]}$ in the ledger, and any reading of this section as a parameter-free first-principles derivation of $\mu$ is a misreading.
+The \emph{necessity of constraint 2} is not derived from a deeper principle. Nothing here explains why $\mu$ should be rational at all, nor why the minimal Pad\'e order is the physical one. The theorem therefore relocates the functional freedom --- from ``which interpolation function?'' to ``which rational order and which boundary conditions?'' --- rather than eliminating it. Whether Pad\'e minimality follows from an information-theoretic variational principle (minimum Fisher information, or maximum entropy on the Bernoulli manifold) is open. We claim conditional uniqueness only, about the retired branch $\mathbf{[X]}$. Under the two-irreducible-inputs accounting the functional choice $\mu$ is an input of the theory, not an output (D2, closed 2026-09-27), and any reading of this section as a parameter-free first-principles derivation of $\mu$ is a misreading.
 \end{tcolorbox}
 
 \section{Effective Weak-Field Model}
@@ -238,11 +259,12 @@ In the weak-field, non-relativistic limit, the modified gravitational potential 
 \label{eq:aqual_field}
 \nabla \cdot \left[ \mu\!\left(\frac{|\nabla\Phi|}{a_0}\right) \nabla\Phi \right] = 4\pi G \rho_{\text{bar}},
 \end{equation}
-with $\mu(x) = x/(1+x)$ $\mathbf{[P]}$ — proved about the \textbf{retired} dual branch; the live interpolation is $\mu_{\text{std}}(x)=x/\sqrt{1+x^2}$. Under spherical symmetry this reduces to the algebraic relation $g \cdot \mu(g/a_0) = g_{\text{bar}}$, giving the closed-form acceleration:
+with the live interpolation $\mu = \mu_{\text{std}}$ $\mathbf{[A]}$, applied in the low-acceleration regime of \S\ref{sec:scope}. Under spherical symmetry this reduces to the algebraic relation $g \cdot \mu_{\text{std}}(g/a_0) = g_{\text{bar}}$, giving the closed-form acceleration
 \begin{equation}
 \label{eq:g_predict}
-g = g_{\text{bar}} \left[ \frac{1}{2} + \sqrt{\frac{1}{4} + \frac{a_0}{g_{\text{bar}}}} \right].
+g = g_{\text{bar}} \left[ \frac{1}{2} + \sqrt{\frac{1}{4} + \frac{a_0^2}{g_{\text{bar}}^2}} \right]^{1/2},
 \end{equation}
+with $g \to \sqrt{g_{\text{bar}}a_0}$ for $g_{\text{bar}} \ll a_0$ and $g \to g_{\text{bar}}$ for $g_{\text{bar}} \gg a_0$. Earlier versions printed $g = g_{\text{bar}}[\tfrac12 + \sqrt{\tfrac14 + a_0/g_{\text{bar}}}]$, which is the root for the retired $\mu_{\text{dual}}$ $\mathbf{[X]}$, not for $\mu_{\text{std}}$.
 
 \section{Acceleration-Scale Measurement and Open Horizon Identity}
 \label{sec:a0}
@@ -256,13 +278,13 @@ a_0 = 1.1607 \times 10^{-10}\,\text{m\,s}^{-2}, \quad 95\%\ [0.972,\, 1.295] \ti
 \end{equation}
 The interval contains both the horizon anchor $cH_0/(2\pi) \approx 1.042 \times 10^{-10}\,\text{m\,s}^{-2}$ (Planck $H_0 = 67.4\,\text{km\,s}^{-1}\text{Mpc}^{-1}$) and MOND's canonical $1.2 \times 10^{-10}$, so the two anchors are not separated at $z=0$. The earlier 171-galaxy value $(1.116 \pm 0.128_{\text{stat}} \pm 0.097_{\text{syst}}) \times 10^{-10}$ was extracted under $\mu_{\text{dual}}$ and is superseded.
 
-\textbf{Live value (2026-09-16).} The measurement above was extracted under the falsified $\mu(x) = x/(1+x)$ on the superseded 171-galaxy sample. Re-extracted under $\mu_{\text{std}}$ on all 175 galaxies (3,391 points; \texttt{02\_galaxy\_dynamics/A0\_DISTANCE\_CORRECTED\_2026-09-16.json}, treatment T1): $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$, 95\% bootstrap interval $[0.972, 1.295]\times10^{-10}$ $\mathbf{[D]}$. Rescaling Hubble-flow distances to Planck $H_0$ gives $1.098\times10^{-10}$; the 78 non-flow galaxies alone give $1.163\times10^{-10}$. Cite these values, not Eq.~(\ref{eq:a0_measured}).
+\textbf{Distance sensitivity (2026-09-16).} Eq.~(\ref{eq:a0_measured}) is the $\mu_{\text{std}}$ value on all 175 galaxies, treatment T1. Rescaling Hubble-flow distances to Planck $H_0$ gives $1.098\times10^{-10}$; the 78 non-flow galaxies alone give $1.163\times10^{-10}$ $\mathbf{[D]}$. (A paragraph printed here until 2026-12-02 said the value above was extracted under the retired $\mu_{\text{dual}}$; that described an earlier equation and contradicted the current one.)
 
 \textbf{Superseded value (do not cite):} An earlier in-sample MAP run reported $a_0 = (9.433 \pm 0.050) \times 10^{-11}$. That error bar treated 3,391 radial points as independent and leaked the global $a_0$ into every cross-validation test fold. It is permanently superseded by Eq.~(\ref{eq:a0_measured}).
 
 \subsection{Horizon Identity --- Open Problem O1}
 
-Thermal equilibrium between the de~Sitter Gibbons--Hawking temperature \cite{GibbonsHawking1977} and the Unruh temperature \cite{Unruh1976} yields $a = cH_0$; the universal KMS $2\pi$ factors cancel identically. This cancellation is now formally proved in Lean~4 (\texttt{HorizonScale.lean}: \texttt{kms\_cancellation\_equilibrium}, $\xi = 1$ $\mathbf{[P]}$). The additional $1/(2\pi)$ divisor in $a_0 = cH_0/(2\pi)$ is therefore an \textbf{open boundary normalization $\mathbf{[O]}$} (O1), not a first-principles derivation. The $2\pi$ divisor must be postulated as an auxiliary hypothesis; no derivation from the thermal equilibrium condition produces it.
+Thermal equilibrium between the de~Sitter Gibbons--Hawking temperature \cite{GibbonsHawking1977} and the Unruh temperature \cite{Unruh1976} yields $a = cH_0$; the universal KMS $2\pi$ factors cancel identically. This cancellation is now formally proved in Lean~4 (\texttt{HorizonScale.lean}: \texttt{kms\_cancellation\_equilibrium}, $\xi = 1$ $\mathbf{[P]}$). The additional $1/(2\pi)$ divisor in $a_0 = cH_0/(2\pi)$ is therefore not a first-principles derivation. Since 2026-11-21 (Gate~4 of the five-gate closure) the anchor is a \textbf{declared input $\mathbf{[A]}$}, one of the two irreducible inputs, and the origin of its $2\pi$ stays open $\mathbf{[O]}$ (O1): no derivation from the thermal equilibrium condition produces it.
 
 \subsection{Pre-Registered Redshift Test --- O4 Result}
 
@@ -278,6 +300,8 @@ Both models share the same frozen $\mu(x) = x/(1+x)$ and zero NFW parameters. No
 \textbf{Withdrawal record.}\par\noindent On real high-redshift kinematics (the 100-galaxy RC100 sample at $z = 0.6$--$2.6$ and MUSE-DARK~III), the empirical situation is \textbf{inconclusive}: within $z \approx 0.6$--$2.6$ the kinematic shape favours a constant over $H(z)$ but this is not statistically established, and the step from $z=0$ is limited by calibration. Neither a constant $a_0$ nor a horizon-tied evolution is excluded, and the horizon interpretation is neither confirmed nor disfavoured by existing data.
 
 \textbf{Caveat:} Even before the withdrawal the sample was 20 galaxies with one kinematic point each. Neither run bears on MOND or on the horizon form, since the input table itself is withdrawn; a re-run needs a sourced, calibration-controlled high-$z$ sample.
+
+\textbf{JWST run (2026-11-26).} A pre-registered run on JWST/NIRSpec resolved kinematics (MSA-3D and ALPINE-CRISTAL-JWST, $z_{\text{eff}} = 1.1$--$5.3$) is \textbf{confounded} $\mathbf{[D]}$: the mechanical comparison prefers the horizon-tied form ($\Delta\chi^2 = +16.6$), but the shape-only comparison prefers a constant ($\Delta\chi^2_{\text{shape}} = -4.8$), and all eleven sensitivity variants stay confounded by the degeneracy between the radial normalisation and $a_0(z)$ (\path{04_cosmology/O4_JWST_A0Z_RECORD_2026-11-26.md}). The two readings remain unseparated.
 
 \section[SPARC Benchmark: Data, Methods, and Matched-Parameter Comparison]{SPARC Benchmark: Data, Methods, and\\ Matched-Parameter Comparison}
 \label{sec:sparc}
@@ -361,27 +385,27 @@ For deep-MOND halos ($\phi \sim 10^{-6}$) or cosmological backgrounds ($\phi \si
 
 \subsection{Skordis--Z\l{}o\'snik Embedding (Viable, Proved)}
 
-The Skordis--Z\l{}o\'snik (2021) \cite{SkordisZlosnik2021} action admits a free kinetic function $\mathcal{J}(\mathcal{Y})$ on the spacelike projected gradient $\mathcal{Y} \equiv g^{\mu\nu}\hat\nabla_\mu\phi\,\hat\nabla_\nu\phi/a_0^2$. Setting:
+The Skordis--Z\l{}o\'snik (2021) \cite{SkordisZlosnik2021} action admits a free kinetic function $\mathcal{J}(\mathcal{Y})$ on the spacelike projected gradient $\mathcal{Y} \equiv g^{\mu\nu}\hat\nabla_\mu\phi\,\hat\nabla_\nu\phi/a_0^2$. For the live law,
 \begin{equation}
-\begin{aligned}
-\mathcal{J}(\mathcal{Y}) &= \tfrac{1}{2}\mathcal{Y} - \sqrt{\mathcal{Y}} + \ln(1+\sqrt{\mathcal{Y}}) \\
-&\equiv \mathcal{F}_{\text{dual}}(\sqrt{\mathcal{Y}})
-\end{aligned}
+\label{eq:Jstd}
+\mathcal{J}_{\text{std}}(\mathcal{Y}) = F_{\text{std}}(\sqrt{\mathcal{Y}}), \qquad 2\mathcal{J}_{\text{std}}'(\mathcal{Y}) = \mu_{\text{std}}(\sqrt{\mathcal{Y}}) > 0 \quad (\mathcal{Y} > 0),
 \end{equation}
-yields $2\mathcal{J}'(\mathcal{Y}) = \sqrt{\mathcal{Y}}/(1+\sqrt{\mathcal{Y}}) = \mu(\sqrt{\mathcal{Y}})$ $\mathbf{[P]}$.
+proved by differentiation, not by definition, in \texttt{SZStdEmbedding.lean} (\texttt{hasDerivAt\_Jstd}, \texttt{Jstd\_deriv\_pos}) $\mathbf{[P]}$. This subsection originally embedded the retired choice $\mathcal{J} = \mathcal{F}_{\text{dual}}(\sqrt{\mathcal{Y}})$, with $2\mathcal{J}' = \sqrt{\mathcal{Y}}/(1+\sqrt{\mathcal{Y}})$; that embedding is kept as record $\mathbf{[X]}$.
 
-Consequences (all machine-certified in \newline
-\texttt{Skordis\allowbreak{}Zlosnik\allowbreak{}Embedding.lean}, \texttt{TensorSpeed.lean}):
+Consequences (machine-certified in \newline
+\texttt{Skordis\allowbreak{}Zlosnik\allowbreak{}Embedding.lean}, \texttt{TensorSpeed.lean}, \texttt{MuStdFoundations.lean}):
 \begin{itemize}
     \item \textbf{GW170817:} Matter and photons couple to $g_{\mu\nu}$ directly; $c_T = c_\gamma = c$, so $|c_T/c_\gamma - 1| = 0 \le 10^{-15}$ \textbf{identically} $\mathbf{[P]}$.
     \item \textbf{Lensing / PPN:} Dynamical vector $A^\mu$ shear cancels scalar trace discrepancies, maintaining $\Phi = \Psi$ ($\gamma_{\text{PPN}} = 1$, proved in \texttt{Covariant\allowbreak{}Completion.lean}) without disformal distortion $\mathbf{[P]}$.
-    \item \textbf{Preferred-frame bound:} $\alpha_1 = -2K$; solar system constraint $|\alpha_1| \lesssim 10^{-4}$ places $|K| \lesssim 5\times 10^{-5}$ $\mathbf{[P]/[D]}$.
-    \item \textbf{Ghost freedom:} $\mathcal{J}''(\mathcal{Y}) = \tfrac{1}{4\sqrt{\mathcal{Y}}(1+\sqrt{\mathcal{Y}})^2} > 0$ $\mathbf{[P]}$.
-    \item \textbf{Cosmological decoupling:} On FLRW, $\hat\nabla_\mu\phi = 0 \implies \rho_\phi = 0$; the MOND kinetic sector contributes zero dynamical dark energy $\mathbf{[P]}$.
+    \item \textbf{Preferred-frame bound:} $\alpha_1 = -2K$; solar system constraint $|\alpha_1| \lesssim 10^{-4}$ places $|K| \lesssim 5\times 10^{-5}$ $\mathbf{[P]/[D]}$. In the high-acceleration regime the solar-system metric is GR (\S\ref{sec:scope}); on AeST's dragged branch $\alpha_1 = \alpha_2 = 0$ in linear theory $\mathbf{[D]}$, conditional on branch selection $\mathbf{[O]}$.
+    \item \textbf{Ellipticity of the static sector:} $F_{\text{std}}'' > 0$ (\texttt{MuStdFoundations.lean}, Theorem~1.1c) $\mathbf{[P]}$. The expression $\mathcal{J}''(\mathcal{Y}) = 1/(4\sqrt{\mathcal{Y}}(1+\sqrt{\mathcal{Y}})^2)$ printed here earlier belongs to the retired branch $\mathbf{[X]}$.
+    \item \textbf{Cosmological decoupling:} On FLRW, $\hat\nabla_\mu\phi = 0 \implies \rho_\phi = 0$; the $\mathcal{J}$ sector contributes zero dynamical dark energy $\mathbf{[P]}$. AeST's cosmological dynamics live in its $\mathcal{Q}$ sector (\S\ref{sec:cosmo-live}).
 \end{itemize}
 
 \section{RMOND Completion with the Dual-Channel Free Function (D7)}
 \label{sec:rmond}
+
+\noindent\textbf{Status $\mathbf{[X]}$ (void since 2026-09-12; banner added 2026-12-02).} This section is kept as a record. Its kinetic scalar $\mathcal{K}$ is not a field of the AeST action (on FLRW, AeST's $\mathcal{Y}$ vanishes identically), and its free function is the retired $\mathcal{F}_{\text{dual}}$. The background degeneracy, the screening ratio, and the coupling claims below are therefore void, not merely revised, and every $\mathbf{[P]}$ tag in this section, in the screening subsection of \S\ref{sec:cosmo}, and in \S\ref{sec:stability} that rests on $\mathcal{F}(\mathcal{K})$ is withdrawn. The live covariant completion is AeST with $\mathcal{J}_{\text{std}}$ (Eq.~\ref{eq:Jstd}); the live cosmological sector is \S\ref{sec:cosmo-live}.
 
 Section~\ref{sec:covariant} establishes that the dual-channel action \emph{can} be embedded in the Skordis--Z\l{}o\'snik framework. This section specifies the embedding as a complete relativistic theory and derives its screening behaviour, which is what makes the solar-system (\S\ref{sec:solar}) and cosmological (\S\ref{sec:cosmo}) sectors viable.
 
@@ -418,6 +442,17 @@ The MOND enhancement of linear growth is thus $\sim0.23\%$, not the order-unity 
 
 \section{Solar System and PPN Limits (D3)}
 \label{sec:solar}
+
+\subsection{Scope (2026-11-21): the high-acceleration regime is Newton and GR}
+\label{sec:solar-scope}
+
+Under the scope ruling (\S\ref{sec:scope}) the solar system belongs to Block~2: standard Newtonian gravity and GR govern it, and the galaxy law is not promoted into it. Two consequences follow for this section.
+
+First, the Cassini external-field quadrupole is not a gate on $\mu_{\text{std}}$. The joint Cassini $\times$ SPARC requirement and the solar-system screening chase of earlier versions (a duality screen $S$, a tidal $x^*$, an Oort working value $C = 0.579125$, the $\nu_6$ and $\hat\nu_4$ families) were agent-written requirements, and they are withdrawn (Erratum E-16).
+
+Second, the computed Saturn numbers stay in their files as measurements of an out-of-domain extrapolation $\mathbf{[D]}$. The unscreened run $S = 1$ gives $9.7\sigma$ and $10.3\sigma$ against the Park et al.\ (2026) window \cite{Park2026} at the two stored external-field values (\path{02_galaxy_dynamics/screen_mass_cassini.json}), and a barycentric Hill-sphere solve gives $Q_2(9.5\,\mathrm{AU}) = (15.4$--$19.9)\times10^{-27}\,\mathrm{s^{-2}}$ (\path{audits/2026-11-21/HILL_SPHERE_EFE_BVP.json}). These numbers mark where Block~3 stops. They are not a failure of the galaxy law, and $\mu_{\text{std}}$ is neither retuned to move them nor claimed to clear them. The $+8.7\sigma$ figure quoted in versions up to \texttt{v1.7.0} is the same extrapolation at another anchor: its number stands in its file (\path{02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md}), and its use as a gate is withdrawn.
+
+The subsections that follow keep the record of the retired branch and the algebra of the $\mu_{\text{std}}$ tail.
 
 \subsection{Correction (2026-09-12): $\mu=x/(1+x)$ is falsified for solar-system use}
 
@@ -485,7 +520,7 @@ Q_2 \sim 10^{-29}\,\text{s}^{-2},
 \end{equation}
 roughly two orders of magnitude below present sensitivity. This is a genuine prediction rather than a consistency check: it is a nonzero value, it is specific, and it is within reach of next-generation ranging and space-based tests. A measurement establishing $|Q_2| \lesssim 10^{-30}\,\text{s}^{-2}$ would place the theory under serious pressure. \textbf{Retracted: superseded by the Mercury-precession falsification above, which uses existing data and does not require next-generation sensitivity.}
 
-\textbf{Open $\mathbf{[O]}$:} exact PPN $\gamma$ and $\beta$ for specified $c_1,c_2,c_3$ require the post-Newtonian expansion of the RMOND metric. The framework is in place; the expansion has not been carried out.
+\textbf{Superseded:} the exact PPN expansion of the RMOND metric, listed here earlier as open, is moot because that action is void (\S\ref{sec:rmond}). In Block~2 the solar-system metric is GR; on AeST's dragged branch $\gamma = \beta = 1$ and $\alpha_1 = \alpha_2 = 0$ $\mathbf{[D]}$, conditional on branch selection $\mathbf{[O]}$.
 
 \subsection{Canonical Resolution: The $\mu_{\text{std}}$ Branch, Its Characteristic Speed, and the Solar-System Monopole}
 \label{sec:mu_std_clearance}
@@ -544,7 +579,7 @@ Kuiper Belt & $40.000$ & $3.71 \times 10^{-6}$ & $3.19 \times 10^{4}$ & $4.90 \t
 Voyager 1 & $100.000$ & $5.93 \times 10^{-7}$ & $5.11 \times 10^{3}$ & $1.92 \times 10^{-8}$ & $1.14 \times 10^{-14}$ \\
 \bottomrule
 \end{tabular}
-\caption{Isolated-Sun monopole deviation under $\mu_{\text{std}}$ ($a_0 = 1.1607 \times 10^{-10}\,\text{m/s}^2$). This is \emph{not} a Cassini clearance: $\delta$ is a fractional acceleration shift and is not comparable to the Cassini bound on $\gamma-1$. The binding Cassini test for MOND is the external-field quadrupole $Q_2$, which bare $\mu_{\text{std}}$ fails at $+8.7\sigma$ against the Park et al.\ (2026) bound \cite{Park2026} (the superseded Hees et al.\ 2014 bound \cite{Hees2014} gave $+4.6\sigma$) (\texttt{02\_galaxy\_dynamics/CASSINI\_EFE\_QUADRUPOLE\_2026-09-27.md}); passing it requires the phenomenological screening of \texttt{DWARF\_SCREENING\_TEST\_2026-09-27.md}, which has no covariant realization $\mathbf{[O]}$. Receipt: \texttt{scripts/repro/cassini\_clearance\_receipt.json}.}
+\caption{Isolated-Sun monopole deviation under $\mu_{\text{std}}$ ($a_0 = 1.1607 \times 10^{-10}\,\text{m/s}^2$). The solar system is Block~2, governed by Newtonian gravity and GR (\S\ref{sec:scope}); the table only shows how small the $\mu_{\text{std}}$ formula's own high-acceleration tail is there. It is neither a Cassini test nor a Cassini clearance: $\delta$ is a fractional acceleration shift, not comparable to the Cassini bound on $\gamma-1$, and the external-field quadrupole is an out-of-domain extrapolation (\S\ref{sec:solar-scope}). Receipt: \texttt{scripts/repro/cassini\_clearance\_receipt.json}.}
 \label{tab:cassini_clearance}
 \end{table}
 At Saturn's orbit ($x \approx 5.56 \times 10^5 > 5 \times 10^5$), Lean~4 proves $\delta_{\text{std}} \le 2 \times 10^{-12}$ $\mathbf{[P]}$ (\texttt{MuStdFoundations.lean}, Theorem~1.4). The residual monopole acceleration at Mercury is $\Delta g = 1.70 \times 10^{-19}\,\text{m/s}^2$, against the unshielded $\Delta g \approx a_0$ of the retired $\mu_{\text{dual}}$.
@@ -560,18 +595,34 @@ Linear density perturbations obey $\ddot\delta + 2H\dot\delta = 4\pi G\rho_{\tex
 \end{equation}
 so $\xi=1$ gives $\lambda=1$ ($\Lambda$CDM) while a uniform $\xi=2$ gives $\lambda=1.366$ and $D(z=0)$ larger by a factor $\sim76$ $\mathbf{[D]}$. Non-linear collapse amplifies this further. A universally applied MOND enhancement therefore \emph{catastrophically} overproduces structure --- consistent with the $\nu$HDM difficulties reported by Russell et al.~\cite{Russell2026}.
 
-\subsection{Resolution by scale-dependent screening}
+\subsection{Resolution by scale-dependent screening (void, kept as record $\mathbf{[X]}$)}
+
+\noindent\textbf{Status $\mathbf{[X]}$.} This subsection rests on the void $\mathcal{F}(\mathcal{K})$ of \S\ref{sec:rmond}; its $\mathbf{[P]}$ tag is withdrawn. The live cosmological result is \S\ref{sec:cosmo-live}.
 
 The RMOND embedding of \S\ref{sec:rmond} does not apply MOND universally. Because the cosmological background sits on the Newtonian branch, the linear enhancement is $\xi \approx 1.0023$ rather than $\xi = 2$: the overproduction is suppressed by a factor $\sim429$, from $76\times$ to $0.23\%$ $\mathbf{[P]}$. A sub-percent modification of linear growth is compatible with CMB and large-scale-structure constraints, which is the structural reason RMOND reproduces the acoustic peaks where non-relativistic MOND cosmologies do not.
 
 \begin{tcolorbox}[colback=boxbg,colframe=primary,title=\textbf{Limits of this result $\mathbf{[O]}$}]
-Three limits are stated explicitly. (i) The $0.23\%$ figure is \emph{linear} theory; the non-linear regime requires N-body simulation in the Thomas et al.~\cite{Thomas2023} formulation and has not been run. (ii) The linear CMB agreement is inherited from \cite{SkordisZlosnik2021}; it has \emph{not} been recomputed with $\mathcal{F}_{\text{dual}}$ in a modified Boltzmann code. (iii) Cluster scales remain untested (O5). We do not claim a complete cosmology --- we claim that the specific overproduction obstruction is removed at linear order.
+Three limits were stated explicitly; the box is updated 2026-12-02. (i) The $0.23\%$ figure is \emph{linear} theory computed with the void $\mathcal{F}(\mathcal{K})$, so it is withdrawn $\mathbf{[X]}$; the non-linear regime requires N-body simulation in the Thomas et al.~\cite{Thomas2023} formulation and has not been run $\mathbf{[O]}$. (ii) A Boltzmann calculation now exists for the live AeST cosmological sector (\S\ref{sec:cosmo-live}); the old remark that the linear CMB agreement was only inherited from \cite{SkordisZlosnik2021} is superseded. (iii) Cluster scales were tested on X-COP in 2026-11 (O5, \S\ref{sec:open}).
 \end{tcolorbox}
+
+\subsection{The live cosmological sector (2026-11-21, Gate~1)}
+\label{sec:cosmo-live}
+
+On FLRW, AeST's $\mathcal{J}$ sector is silent ($\mathcal{Y} \equiv 0$), and the cosmology is set by the $\mathcal{Q}$-dependent sector. Two trackers were tested through matter--radiation equality with exact constraint (Bianchi) checks (\path{audits/2026-11-21/GATE1_EQUALITY_COSH_VS_Q4.md}).
+\begin{itemize}
+    \item \textbf{Cosh tracker $\mathbf{[X]}$.} Its acoustic Jeans oscillations damp the potential to $\Phi/\Phi_{\Lambda\text{CDM}} = 0.57$ at $3\,a_{\text{eq}}$ (at $k = 0.2\,\mathrm{Mpc^{-1}}$), against matched $\Lambda$CDM.
+    \item \textbf{$Q^4$ radiation tracker with a covariant running $\lambda_s(\mathcal{Q})$ $\mathbf{[D]}$.} It is stable on the tested range ($\min M_{\text{gap}}^2/H^2 \ge 0.409$, $\max c_{s,\text{UV}}^2 \le 0.962$) and tracks $\Lambda$CDM within about $1\%$ for $k \in [0.05, 0.2]\,\mathrm{Mpc^{-1}}$. Its linear perturbations differ from an uncoupled fluid dark-radiation species by at most $1.3\%$ in $\Phi$ and $1.1\%$ in $\delta_m$ for $k \in [0.005, 0.30]\,\mathrm{Mpc^{-1}}$.
+\end{itemize}
+Joint fits with \texttt{CLASS} v3.3.4 plus an AeST transfer dressing, against the 613-bin Planck 2018 \texttt{plik\_lite} TTTEEE covariance and the 13-point DESI DR2 BAO covariance (626 bins), give $\chi^2_{\text{total}} = 564.30$ and $564.46$ for the two $Q^4$ points ($\Delta N_{\text{eff}} = 0.270$ and $0.291$), against $562.48$ for refitted $\Lambda$CDM: $\Delta\chi^2 = +1.82$ and $+1.98$ ($1.35\sigma$ and $1.41\sigma$), with $H_0 = 70.0$ and $70.2\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $S_8 = 0.803$ $\mathbf{[D]}$ (\path{audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md}). The fit is therefore slightly worse than $\Lambda$CDM, not better. The linear $P(k, z=0)$ stays within $1.4\%$ of $\Lambda$CDM for $k \in [0.10, 0.30]\,\mathrm{Mpc^{-1}}$. The transfer dressing carries much of the fit: without it, the same $Q^4$ points give $\chi^2_{\text{plik}} \approx 662$. A native Boltzmann implementation of the AeST perturbations would remove that dependence.
+
+The horizon-density conjecture $\Omega_\Lambda = \ln 2$ was tested separately against CMB distance priors, DESI DR2 BAO and Pantheon+ (pre-registered): $\Delta\chi^2 = 1.73$ (1.44 with DES-Dovekie), consistent $\mathbf{[D]}$ (\path{04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md}). The conjecture itself stays $\mathbf{[O]}$: consistency of a definition with data is not the derivation that remains unwritten.
 
 \section{Relativistic Stability (D6)}
 \label{sec:stability}
 
-The RMOND completion with $\mathcal{F}_{\text{dual}}$ satisfies the standard stability criteria $\mathbf{[P]}$:
+\noindent\textbf{Status (2026-12-02).} The list below was derived for the void RMOND completion with $\mathcal{F}_{\text{dual}}$ (\S\ref{sec:rmond}); its $\mathbf{[P]}$ tag is withdrawn $\mathbf{[X]}$ and the list is kept as record. For the live AeST completion: $c_T = c$ holds structurally (\S\ref{sec:covariant}); every mode on Minkowski space propagates at or below $c$ at the published parameter points, and the scalar sector is subluminal for $\mathcal{K}_2 \ge 3.75$ (Target D6) $\mathbf{[D]}$; the static sector is elliptic because $F_{\text{std}}'' > 0$ $\mathbf{[P]}$; the equivalence principle is safe against MICROSCOPE ($\eta \lesssim 4\times10^{-49}$) $\mathbf{[D]}$; and the $Q^4$ tracker keeps $M_{\text{gap}}^2 > 0$ and $c_{s,\text{UV}}^2 < 1$ on the tested range (\S\ref{sec:cosmo-live}) $\mathbf{[D]}$.
+
+The retired RMOND completion with $\mathcal{F}_{\text{dual}}$ was stated to satisfy the standard stability criteria:
 \begin{itemize}
     \item \textbf{No Ostrogradsky ghosts:} $\mathcal{F}''(\mathcal{K}) > 0$ for all $\mathcal{K}>0$, so the kinetic matrix is positive-definite.
     \item \textbf{Hamiltonian bounded below:} $\mathcal{F} - \tfrac{1}{2}\mathcal{K}\mathcal{F}' > 0$ on the physical branch.
@@ -584,13 +635,13 @@ The RMOND completion with $\mathcal{F}_{\text{dual}}$ satisfies the standard sta
 \section{Lean~4 Formal Verification: Scope and Limits}
 \label{sec:lean}
 
-The Lean~4 suite (\texttt{05\_lean\_}\allowbreak\texttt{formalization/}) comprises \textbf{32 modules}, 0 \texttt{sorry}, axioms $\{\texttt{propext}$, $\texttt{Classical.choice}$, $\texttt{Quot.sound}\}$, Lean \texttt{v4.33.0-rc1}, Mathlib pinned at \texttt{5eec30bc}. Gate: \texttt{verify\_}\allowbreak\texttt{all\_proofs.sh}. The directory also contains Lean modules belonging to adjacent projects that share this package and its Mathlib pin; they are built and gated identically but are not results of this paper and are not enumerated in Table~\ref{tab:lean_modules}. They are declared in \texttt{05\_lean\_}\allowbreak\texttt{formalization/}\allowbreak\texttt{ADJACENT\_MODULES.txt} so the scoping is auditable.
+The Lean~4 suite for this paper (\texttt{05\_lean\_}\allowbreak\texttt{formalization/}) comprises \textbf{29 modules}, enumerated in Table~\ref{tab:lean_modules}: 0 \texttt{sorry}, axioms $\{\texttt{propext}$, $\texttt{Classical.choice}$, $\texttt{Quot.sound}\}$, Lean \texttt{v4.33.0-rc1}, Mathlib pinned at \texttt{5eec30bc}. Gate: \texttt{verify\_}\allowbreak\texttt{all\_proofs.sh}, which builds and checks all 128 targets of the package. The other 99 targets belong to adjacent projects that share this package and its Mathlib pin; they are built and gated identically but are not results of this paper and are not enumerated in Table~\ref{tab:lean_modules}. They are declared in \texttt{05\_lean\_}\allowbreak\texttt{formalization/}\allowbreak\texttt{ADJACENT\_MODULES.txt} so the scoping is auditable, and \texttt{check\_manuscript\_inventory.py} fails the build if Table~\ref{tab:lean_modules} and the tracked modules disagree.
 
-\textbf{Important provenance note:} O6 (fresh-clone reproduction) --- closed 2026-09-08. Cold-machine condition: \texttt{VERIFICATION\_RUN\_008} (2026-09-07, commit \texttt{d482823}; fresh container, no pre-existing \texttt{.lake/packages} or Mathlib host cache, genuine network fetch; 32/32 targets PASS, exit 0; artifacts in \texttt{VERIFICATION\_RUN\_008/01\_lean/}). CI-release-gate condition: the \texttt{lean-gate} workflow runs \texttt{verify\_all\_proofs.sh} on every push, on schedule, and on dispatch, and was 3/3 green including the cold scheduled run of 2026-09-08 at the then-declared 39 targets. The honest claim at closure was ``39/39 targets pass from a cold fetch, gated in CI on every push.'' The gate has since grown to 43 targets (SU(2) envelope rungs, merged 2026-09-09, independently verified at merge; CI green on every push), so current runs cover 43/43. Residual infrastructure caveat, not an open reproduction question: the Mathlib prebuilt-cache endpoint is sometimes-cold-fetchable, not reliably so, and the daily cron bounds the stall rate with data.
+\textbf{Important provenance note:} O6 (fresh-clone reproduction) --- closed 2026-09-08. Cold-machine condition: \texttt{VERIFICATION\_RUN\_008} (2026-09-07, commit \texttt{d482823}; fresh container, no pre-existing \texttt{.lake/packages} or Mathlib host cache, genuine network fetch; 32/32 targets PASS, exit 0; artifacts in \texttt{VERIFICATION\_RUN\_008/01\_lean/}). CI-release-gate condition: the \texttt{lean-gate} workflow runs \texttt{verify\_all\_proofs.sh} on every push, on schedule, and on dispatch. The gate has grown with the package, from 39 targets at closure to 128 today. Since 2026-11-26 a nightly fresh-clone workflow also rebuilds every target from an empty clone; it passed on 2026-12-02 (commits \texttt{34641e74} and \texttt{a0ab7241}), after a single failure on 2026-11-30 that did not reproduce on current \texttt{main}. Residual infrastructure caveat, not an open reproduction question: the Mathlib prebuilt-cache endpoint is sometimes-cold-fetchable, not reliably so, and the daily runs bound the stall rate with data.
 
 \footnotesize
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}@{}}
-\caption{Source inventory of key Lean~4 modules (including \texttt{MuStdFoundations} and the canonical $\mu_{\text{std}}$ suite), enumerated from the tracked contents of \texttt{05\_lean\_formalization/}. Three entries are diagnostic or assumption-declaring files rather than physics results. Physical-theory selection is never certified; Lean certifies only that mathematical statements follow from their encoded definitions, and not that assumptions carried as typeclass or structure fields are justified (see \texttt{THEORY\_ASSUMPTION\_AUDIT.md}).}
+\caption{Source inventory of key Lean~4 modules (including \texttt{MuStdFoundations} and the canonical $\mu_{\text{std}}$ suite), enumerated from the tracked contents of \texttt{05\_lean\_formalization/}. Four entries are diagnostic, assumption-declaring, or contract-draft files rather than physics results. Physical-theory selection is never certified; Lean certifies only that mathematical statements follow from their encoded definitions, and not that assumptions carried as typeclass or structure fields are justified (see \texttt{THEORY\_ASSUMPTION\_AUDIT.md}).}
 \label{tab:lean_modules}\\
 \toprule
 \textbf{Module} & \textbf{What is proved $\mathbf{[P]}$ / What is not $\mathbf{[O]}$} \\
@@ -611,11 +662,11 @@ The Lean~4 suite (\texttt{05\_lean\_}\allowbreak\texttt{formalization/}) compris
 \texttt{HorizonScale.lean} & KMS thermal equilibrium formally yields $a = cH_0$ ($\xi = 1$); $2\pi$ cancels identically $\mathbf{[P]}$. The $1/(2\pi)$ divisor is an unproved auxiliary postulate $\mathbf{[O]}$. \\
 \texttt{ITActionClosure.lean} & Polynomial $\tau$-law / simple-$\mu$ relation; deep-MOND BTFR; flat rotation curve for $n=2$ $\mathbf{[P]}$. Relativistic stability $\mathbf{[O]}$. \\
 \texttt{MuProjection.lean} & Properties of $\mu(x)$; root uniqueness; power-law solves the dilaton EOM; exponential profile falsified $\mathbf{[P]}$. Physical derivation of closure $\mathbf{[O]}$. \\
-\texttt{MuStdFoundations.lean} & Constitutive derivative $F_{\text{std}}'(x) = x\,\mu_{\text{std}}(x)$; strict convexity $F_{\text{std}}''(x) > 0$; P(X)-completion speed along the gradient $c_\parallel^2 = xF''/F' = (x^2+2)/(x^2+1) \in (1,2]$ (superluminal); monopole tail $1-\mu_{\text{std}} \le 2\times10^{-12}$ at Saturn $\mathbf{[P]}$. Not a Cassini clearance (EFE quadrupole fails). \\
+\texttt{MuStdFoundations.lean} & Constitutive derivative $F_{\text{std}}'(x) = x\,\mu_{\text{std}}(x)$; strict convexity $F_{\text{std}}''(x) > 0$; P(X)-completion speed along the gradient $c_\parallel^2 = xF''/F' = (x^2+2)/(x^2+1) \in (1,2]$ (superluminal); monopole tail $1-\mu_{\text{std}} \le 2\times10^{-12}$ at Saturn $\mathbf{[P]}$. Neither a Cassini test nor a Cassini clearance: the solar system is Block~2 (\S\ref{sec:scope}). \\
 \texttt{AeSTStealthSector.lean} & Kinematic identities of the AeST stealth / dragged branch ($A_\mu = -Q_0^{-1}\partial_\mu\phi$) in the free-fall frame: $P^{00} = 0$, $Y = 0$, $Q = Q_0$, $F(Y,Q) = 0$ $\mathbf{[P]}$. The vacuum field equations are checked symbolically, not here $\mathbf{[D]}$; PPN values are definitional. Applies only on the dragged branch (selection $\mathbf{[O]}$). \\
 \texttt{MuStdUniqueness.lean} & Rapidity conjugacy $dF/d\psi = x^2$ (Postulate R); chiral Fisher identity $F'^2\,\mathcal{I}_\pm = x^4$; uniqueness of $\mu_{\text{std}}$ under the chiral coordinate and $\mu'(0)=1$ $\mathbf{[P]}$. \\
 \texttt{MuStdDuality.lean} & Inversion involution $x \mapsto 1/x$; $\mu_{\text{std}}(1/x)^2 + \mu_{\text{std}}(x)^2 = 1$; fixed point $\mu(1) = 1/\sqrt{2}$ $\mathbf{[P]}$. \\
-\texttt{MuStdSelection.lean} & Collapse of the A4 disjunction under the \texttt{ScreenedTail} condition; exclusion of falsified $\mu_{\text{dual}}$ branch $\mathbf{[P]}$. \\
+\texttt{MuStdSelection.lean} & Collapse of the A4 disjunction under the \texttt{ScreenedTail} condition; exclusion of falsified $\mu_{\text{dual}}$ branch $\mathbf{[P]}$, as conditional mathematics only. \texttt{ScreenedTail} was motivated by a Cassini/Mercury screening requirement that the 2026-11-21 ruling withdrew, so it is a historical premise, not a current physical selector (module header rescoped 2026-12-01). \\
 \texttt{PPNLimitsStd.lean} & Quantitative inverse-square screening bound $1 - \mu_{\text{std}}(x) \le 1/(2x^2)$; MESSENGER perihelion bound ($x \ge 3\times 10^8$) and planetary bound ($x \ge 10^4$) $\mathbf{[P]}$. \\
 \texttt{PPNLimits.lean} & Solar-system PPN precision bounds at $x \ge 10^4$; Cassini radar delay satisfied at $x \ge 6\times10^7$ $\mathbf{[P]}$. No asymptotic limit is formalized $\mathbf{[O]}$. \\
 \texttt{PrintAxioms.lean} & \emph{Diagnostic helper, not a physics module.} Emits \texttt{\#print axioms} for the \texttt{CovariantCompletion} results. No proof content. \\
@@ -623,7 +674,12 @@ The Lean~4 suite (\texttt{05\_lean\_}\allowbreak\texttt{formalization/}) compris
 \texttt{RelativisticStability.lean} & Kinetic convexity $\mathcal{F}'' > 0$ $\mathbf{[P]}$. \\
 \texttt{SOCasimirGenuine.lean} & $\mathfrak{so}(n)$ Casimir eigenvalue from explicit generators $\mathbf{[P]}$. Physical gauge symmetry $\mathbf{[O]}$. \\
 \texttt{Skordis\allowbreak{}Zlosnik\allowbreak{}Embedding.lean} & Exact $\mathcal{J}(\mathcal{Y})$ embedding; $c_T = c$; weak-field lensing $\Phi = \Psi$ $\mathbf{[P]}$. \\
-\texttt{SovereignRegularity.lean} & Pointwise vorticity bounded by an assumed control field; \texttt{sovereign\_regularity\_theorem} restates that hypothesis. No integral and no PDE are formalized, so this is not the Beale--Kato--Majda criterion \cite{BealeKatoMajda1984} $\mathbf{[O]}$. \\
+\texttt{SZStdEmbedding.lean} & D9 on the live branch: $F_{\text{std}}' = x\mu_{\text{std}}$ and $2\mathcal{J}_{\text{std}}' = \mu_{\text{std}}(\sqrt{\mathcal{Y}})$ by differentiation (\texttt{hasDerivAt\_Fstd}, \texttt{hasDerivAt\_Jstd}); $\mathcal{J}_{\text{std}}' > 0$ for $\mathcal{Y} > 0$ $\mathbf{[P]}$. Replaces the definitional $\mu_{\text{std}}$ reduction in \texttt{Skordis\allowbreak{}Zlosnik\allowbreak{}Embedding.lean}. \\
+\texttt{AQUALWeakFormDraft.lean} & \emph{Contract draft, not a result.} Freezes the sign convention of the $\mu_{\text{std}}$ AQUAL weak form; its one theorem restates $F_{\text{std}}' = x\mu_{\text{std}}$ from \texttt{MasterEquationCore.lean}. Regularity, integrability, and the variational origin of the weak form are not proved $\mathbf{[O]}$. \\
+\texttt{MasterEquationCore.lean} & Typed constitutive slice: scalar-gradient data, a nonnegative dimensionless gradient, and the inherited identity $F_{\text{std}}' = x\mu_{\text{std}}$ $\mathbf{[P]}$. No manifold, metric, action, or field equation is constructed $\mathbf{[O]}$. \\
+\texttt{CoshCosmology.lean} & Algebra of the Cosh cosmological function: curvature at $\mathcal{Q}_0$ independent of $Z_0$, late-time value $-2\Lambda$, early saturation of the adiabatic sound speed $\mathbf{[P]}$. The Cosh tracker itself fails at matter--radiation equality $\mathbf{[X]}$ (\S\ref{sec:cosmo-live}). \\
+\texttt{LambdaSBound.lean} & For the residual $\delta g = (1+\lambda_s)^3a_0^2r^2/(2GM)$ and $Q_2 = \delta g/r$: monotonicity in $r$ and $\lambda_s$; a measured ceiling gives $(1+\lambda_s)^3 \le 2GMQ_{\max}/(a_0^2 r)$; an outer body never gives a weaker ceiling $\mathbf{[P]}$. The Cassini comparison it formalises is an out-of-domain extrapolation, not a gate on $\mu_{\text{std}}$ (\S\ref{sec:solar-scope}). \\
+\texttt{PrecessionBound.lean} & The perihelion route to $\lambda_s$: the precession from an isotropic residual is positive, increases with $r$, and a measured bound inverts to a ceiling on $(1+\lambda_s)^3$ $\mathbf{[P]}$. Same out-of-domain scope as the row above. \\
 \texttt{TensorSpeed.lean} & $c_{13} = 0$ identity; disformal falsification; $\alpha_1 = -2K$ $\mathbf{[P]}$. \\
 \texttt{YettParadigm.lean} & Positivity of an \emph{assumed} spectral gap $\kappa^2 \le \lambda_1-\lambda_0$; bounded dissipative trajectories given assumed monotonicity $\mathbf{[P\text{-}cond]}$: no operator/domain construction, no continuum gap proof. \texttt{chiral\_phase\_stable} projects its own hypothesis: $\theta \ge 0.70$ is assumed, not proved $\mathbf{[O]}$. \\
 \end{longtable}
@@ -631,18 +687,20 @@ The Lean~4 suite (\texttt{05\_lean\_}\allowbreak\texttt{formalization/}) compris
 \section{Open Problems}
 \label{sec:open}
 
-The following items are quarantined $\mathbf{[O]}$ in \texttt{OPEN\_PROBLEMS\_AND\_TESTS.md}:
+The open and recently closed items, as of 2026-12-02 (detail in \texttt{OPEN\_PROBLEMS\_AND\_TESTS.md} and \texttt{CURRENT\_STATE\_READ\_THIS\_FIRST.md}):
 
 \begin{enumerate}
-    \item \textbf{O1 --- $a_0$--Horizon Identity:} KMS thermal equilibrium formally yields $a = cH_0$ ($\xi = 1$) $\mathbf{[P]}$ (\texttt{HorizonScale.lean}). The $1/(2\pi)$ divisor remains unexplained $\mathbf{[O]}$. The pre-registered $a_0(z)$ test is withdrawn (untraceable input table) $\mathbf{[X]}$, and the real high-$z$ data are inconclusive (O4). The horizon-tied interpretation is neither supported nor killed.
-    \item \textbf{O2 --- $\Omega_\Lambda = \ln 2$:} An asymptotic entropy boundary condition, not a dynamical prediction. A full curved-spacetime covariant derivation has not been written. A pre-registered consistency check against the Pantheon+ sample (1590 SNe after the official quality cut; \texttt{O3\_PANTHEONPLUS\_RESULT.json}) finds $\Omega_\Lambda = \ln 2$ within $1.37\sigma$ of the best-fit value: consistent, but consistency of a definition with data is not evidence for the derivation that remains unwritten $\mathbf{[D]}$.
-    \item \textbf{O3 --- $\mu(x)$ Physical Mechanism:} The algebraic closure is proved; the physical origin of the dual-channel balance (bulk kinetic flux vs.\ horizon dissipation) is a motivated conjecture.
-    \item \textbf{O4 --- $a_0(z)$ Redshift Test:} \textbf{Inconclusive} $\mathbf{[O]/[C]}$. The pre-registered 20-point test is withdrawn $\mathbf{[X]}$ (2026-09-27): its table could not be traced to the cited MUSE papers, so all results from that protocol are void. On real data (RC100, 100 galaxies at $z = 0.6$--$2.6$; MUSE-DARK III), $a_0$ at $z\sim1$--$2$ is $\sim2$--$2.6\times$ local; the high-$z$ shape favours a constant over $H(z)$ (shape-only, not established) and the step from $z=0$ is calibration-limited. No reading is excluded (\path{03_observer_jwst/O4_REAL_DATA_MUSE_DARK_III_2026-09-27.md}). (Note: O4 in the original numbering referred to CMB/structure growth; the redshift test was added as a pre-registered protocol and has been completed. The CMB/structure-growth frontier remains open.)
-    \item \textbf{O5 --- Cluster Lensing and Bullet Cluster:} MOND-family theories require additional physics for galaxy cluster mass budgets; applicability of this framework at cluster scales is untested.
-    \item \textbf{O7 --- Necessity of the Pad\'e Constraint (D2):} The uniqueness theorem of \S\ref{sec:uniqueness} is conditional on Pad\'e $[1/1]$ minimality, which is assumed rather than derived. Whether it follows from a variational principle on the information geometry is open.
-    \item \textbf{O8 --- Non-Linear Structure Formation (D5):} The $0.23\%$ linear result of \S\ref{sec:cosmo} does not extend to the non-linear regime without N-body simulation in the RMOND formulation \cite{Thomas2023}. Not run.
-    \item \textbf{O9 --- Exact PPN Parameters (D3):} $\gamma$ and $\beta$ for specified $c_1,c_2,c_3$ require the post-Newtonian expansion of the RMOND metric. Framework complete; expansion not performed.
-    \item \textbf{O6 --- Clean-Worktree Lean Build:} Walked once in a clean worktree at 07185a6 (\texttt{lake exe cache get} plus 17/17 PASS, \texttt{VERIFICATION\_RUN\_007}). Not yet demonstrated on a cold machine with empty host cache, and not yet a CI release gate.
+    \item \textbf{O1 --- $a_0$--Horizon Identity:} KMS thermal equilibrium formally yields $a = cH_0$ ($\xi = 1$) $\mathbf{[P]}$ (\texttt{HorizonScale.lean}). The anchor $a_0 = cH_0/2\pi$ is a declared input $\mathbf{[A]}$; the $1/(2\pi)$ divisor remains unexplained $\mathbf{[O]}$. The horizon-tied reading of $a_0(z)$ is neither supported nor killed (O4).
+    \item \textbf{O2 --- $\Omega_\Lambda = \ln 2$:} An asymptotic entropy boundary condition, not a dynamical prediction; a covariant derivation has not been written $\mathbf{[O]}$. It is consistent with Pantheon+ alone ($1.37\sigma$; \texttt{O3\_PANTHEONPLUS\_RESULT.json}) and with CMB distance priors, DESI DR2 BAO and Pantheon+ together ($\Delta\chi^2 = 1.73$; \S\ref{sec:cosmo-live}) $\mathbf{[D]}$. Consistency of a definition with data is not evidence for the derivation that remains unwritten.
+    \item \textbf{O3 --- Selection of $\mu$:} The live covariant action does not select $\mu_{\text{std}}$; an infinite admissible family remains $\mathbf{[D]}$ (\S\ref{sec:postulate-r}). On galaxies $\mu_{\text{std}}$ is the adopted axiom $\mathbf{[A]}$, and a dynamical realization that would select it is open $\mathbf{[O]}$. The dual-channel mechanism this item once described is retired with $\mu_{\text{dual}}$ $\mathbf{[X]}$.
+    \item \textbf{O4 --- $a_0(z)$ Redshift Test:} \textbf{Unseparated.} The pre-registered 20-point test is withdrawn $\mathbf{[X]}$ (2026-09-27): its table could not be traced to the cited MUSE papers, so all results from that protocol are void. On real data (RC100, 100 galaxies at $z = 0.6$--$2.6$; MUSE-DARK III), $a_0$ at $z\sim1$--$2$ is $\sim2$--$2.6\times$ local, with a calibration-limited step from $z=0$ (\path{03_observer_jwst/O4_REAL_DATA_MUSE_DARK_III_2026-09-27.md}) $\mathbf{[C]}$. The pre-registered JWST run of 2026-11-26 is confounded: the mechanical and shape-only comparisons point opposite ways (\S\ref{sec:a0}) $\mathbf{[D]}$. No reading is excluded.
+    \item \textbf{O5 --- Clusters:} Tested on X-COP with measured gas profiles to $R_{200}$ (pre-registered). The unscreened single-metric hydrostatic AeST route reproduces the mass at $R_{500}$ (median ratio $0.81$--$0.85$, 12/12) but overshoots at $R_{200}$ in every measured configuration (median $0.61$--$0.66$, at most 3 of 12 in band), so that route is closed $\mathbf{[X]}$ (\path{exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md}). An exploratory tidal-AeST screen, whose pre-registrations were not committed before its runs, fails X-COP at $R_{200}$ at its pre-registered setting, closes X-COP only at a post-hoc setting, and, frozen there, fails the independent Li et al.\ (2024) eROSITA sample at $R_{200}$ (13 of 21 clusters in $[0.7, 1.4]$; \path{exploration/tidal_aest_empirical_blitz/README.md}). Cluster outskirts, cluster lensing, and the Bullet Cluster remain open $\mathbf{[O]}$.
+    \item \textbf{O6 --- Fresh-Clone Lean Build:} Closed 2026-09-08 (\S\ref{sec:lean}) and now exercised nightly from an empty clone across all 128 targets; last pass 2026-12-02.
+    \item \textbf{O7 --- Necessity of the Pad\'e Constraint (D2):} Moot. The Pad\'e route forces the retired $\mu_{\text{dual}}$ and was retired with it on 2026-11-18 $\mathbf{[X]}$ (\S\ref{sec:retired-odds-fisher}).
+    \item \textbf{O8 --- Non-Linear Structure Formation (D5):} Not run $\mathbf{[O]}$. The old $0.23\%$ linear figure rested on the void $\mathcal{F}(\mathcal{K})$; the live linear result is the $Q^4$ fit of \S\ref{sec:cosmo-live}, and N-body work in the AeST formulation \cite{Thomas2023} remains to be done.
+    \item \textbf{O9 --- Solar-System PPN (D3):} In Block~2 the solar-system metric is GR. On AeST's dragged branch $\gamma = \beta = 1$ and $\alpha_1 = \alpha_2 = 0$ $\mathbf{[D]}$; this is conditional on O10.
+    \item \textbf{O10 --- AeST Branch Selection (D7):} Which steady state (held or dragged) a galaxy, dwarf, or cluster outskirt occupies is open $\mathbf{[O]}$. Clearing a joint Cassini $\times$ SPARC gate is not a requirement of this item (\S\ref{sec:scope}).
+    \item \textbf{O11 --- Scalar-Channel Coupling $\lambda_s$ (D9):} A single global $\lambda_s$, profiled on 134 SPARC training galaxies ($2.51$ at the horizon anchor, $1.58$ at $1.2\times10^{-10}$), does not beat $\lambda_s = 0$ on the 37 held-out galaxies once $M/L$ is fitted (median $\chi^2_{\text{red}}$ $2.28$ against $2.02$) $\mathbf{[D]}$ (\path{02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md}). The data do not prefer the finite-$\lambda_s$ response; $\lambda_s$ is profiled, not derived.
 \end{enumerate}
 
 \section{Cosmological and Optical Extensions (Open Research Program)}
@@ -653,30 +711,32 @@ The observer and cosmological sectors incorporate proposed phenomenological rela
     \item \textbf{Disformal Optical Metric:} $g_{\mu\nu}^{\text{opt}} = g_{\mu\nu} + \beta(\chi)\nabla_\mu\chi\nabla_\nu\chi$.
     \item \textbf{Spectral Redshift Jacobian:} $1+z_{\text{obs}} = (1+z_{\text{cosm}})\mathcal{J}(\chi)$.
     \item \textbf{Luminosity Distance Modulation:} $d_L^{\text{eff}}(z) = d_L(z)\sqrt{1-\chi/\chi_{\text{crit}}}$.
-    \item \textbf{Horizon Density:} $\Omega_\Lambda(z=0) = \ln 2$.
+    \item \textbf{Horizon Density:} $\Omega_\Lambda(z=0) = \ln 2$ (consistent with CMB, BAO and SN data; O2).
 \end{itemize}
-Full derivations from Maxwell's equations on curved spacetime and confrontation with CMB/BAO remain open (O4).
+Full derivations from Maxwell's equations on curved spacetime remain open.
+
+\textbf{Lensing test of the optical map (P-OM-1, 2026-11-25/26).} The pre-registered forward model, with nothing fitted, failed as written on the KiDS-1000 weak-lensing radial acceleration relation ($\chi^2 = 52.1/7$; \path{03_observer_jwst/POM1_LENSING_RAR_RECORD_2026-11-25.md}) $\mathbf{[X]}$. Re-tested with all baryons on the kinematic mass system, it passed on the same, already-seen data ($\chi^2 = 17.8/14$); the blind run on new KiDS-Legacy data then failed as pre-registered ($\chi^2 = 99.8/28$; \path{03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md}) $\mathbf{[D]}$. Late-type lenses pass; early types drive the excess. The optical map stays $\mathbf{[O]}$.
 
 \section{Limitations and Falsifiability}
 \label{sec:falsifiability}
 
 The research program is subject to clear falsification criteria:
 \begin{enumerate}
-    \item \textbf{CMB Power Spectrum:} If the Skordis--Z\l{}o\'snik completion with $\mathcal{J}_{\text{std}} = F_{\text{std}}(\sqrt{\mathcal{Y}})$ cannot reproduce the Planck CMB acoustic peak positions and amplitudes, the covariant embedding is falsified as a complete cosmological theory.
-    \item \textbf{Structure Growth:} If the predicted matter power spectrum $P(k)$ is inconsistent with BOSS/eBOSS galaxy clustering, the model fails at cosmological scales.
-    \item \textbf{Cluster Mass Budgets:} Systematic failure on galaxy cluster rotation/lensing would restrict the framework to galactic scales only.
-    \item \textbf{$a_0(z)$ Redshift Test:} \textbf{Inconclusive} $\mathbf{[O]/[C]}$. The pre-registered 20-point test is withdrawn (untraceable input table), so its results are void $\mathbf{[X]}$. Real high-$z$ data (RC100, MUSE-DARK III) exclude neither constant $a_0$ nor the horizon-tied $a_0(z) = \xi c H(z)$; a calibration-controlled high-$z$ sample with a common $z=0$ estimator is what would settle it.
+    \item \textbf{CMB Power Spectrum:} If the Skordis--Z\l{}o\'snik completion with $\mathcal{J}_{\text{std}} = F_{\text{std}}(\sqrt{\mathcal{Y}})$ cannot reproduce the Planck CMB acoustic peak positions and amplitudes, the covariant embedding is falsified as a complete cosmological theory. \emph{Status:} the AeST $Q^4$ sector fits Planck \texttt{plik\_lite} with DESI DR2 BAO at $\Delta\chi^2 = +1.8$ relative to $\Lambda$CDM (\S\ref{sec:cosmo-live}) $\mathbf{[D]}$; a native Boltzmann implementation would sharpen the test.
+    \item \textbf{Structure Growth:} If the predicted matter power spectrum $P(k)$ is inconsistent with BOSS/eBOSS galaxy clustering, the model fails at cosmological scales. \emph{Status:} the linear $P(k, z=0)$ is within $1.4\%$ of $\Lambda$CDM for $k \in [0.10, 0.30]\,\mathrm{Mpc^{-1}}$ $\mathbf{[D]}$; the non-linear regime is untested (O8).
+    \item \textbf{Cluster Mass Budgets:} Systematic failure on galaxy cluster rotation/lensing would restrict the framework to galactic scales only. \emph{Status:} the unscreened hydrostatic AeST route fails on X-COP at $R_{200}$ $\mathbf{[X]}$ (O5), so at present the framework is established on galactic scales only.
+    \item \textbf{$a_0(z)$ Redshift Test:} \textbf{Unseparated} $\mathbf{[O]}$. The pre-registered 20-point test is withdrawn (untraceable input table), so its results are void $\mathbf{[X]}$. Real high-$z$ data (RC100, MUSE-DARK III, and the 2026-11-26 JWST run) exclude neither constant $a_0$ nor the horizon-tied $a_0(z) = \xi c H(z)$; a calibration-controlled high-$z$ sample with a common $z=0$ estimator is what would settle it.
     \item \textbf{Lean Build Failure:} Failure of \texttt{verify\_all\_proofs.sh} on a clean clone would retract all $\mathbf{[P]}$ claims pending repair.
 \end{enumerate}
 
 \section{Conclusion}
 \label{sec:conclusion}
 
-This assessment establishes the following, in order of evidential weight. \textbf{Proved $\mathbf{[P]}$:} the dual-channel action $\mathcal{F}_{\text{dual}}(x)$ yields $\mu(x) = x/(1+x)$ with exact correspondence limits, and is conditionally unique under Pad\'e minimality with odds-ratio and Fisher identities, now retired $\mathbf{[X]}$ because those identities exclude the live $\mu_{\text{std}}$ by construction (they force $\mu_{\text{dual}} = x/(1+x)$); the single-channel action $\mathcal{F}_{\text{single}} = x\operatorname{arcsinh}x - \sqrt{1+x^2}$ (a different function from $F_{\text{std}}$) has inverted correspondence limits; the live potential $F_{\text{std}}$ satisfies $F_{\text{std}}' = x\mu_{\text{std}}$, is strictly convex, and embeds in AeST as $\mathcal{J}_{\text{std}} = F_{\text{std}}(\sqrt{\mathcal{Y}})$; horizon-temperature matching gives $a = cH$ with the $2\pi$ cancelling; and pure RAQUAL and the disformal completion are excluded. \textbf{Derived or computed $\mathbf{[D]}$:} the AeST completion has $c_T = c$ structurally and no superluminal mode on Minkowski space at the published parameter points; the SPARC extraction under $\mu_{\text{std}}$ gives $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$ (95\% interval $[0.972, 1.295]\times10^{-10}$, 175 galaxies); and the Cassini external-field quadrupole excludes bare $\mu_{\text{std}}$ at $+8.7\sigma$ against Park et al.\ (2026) \cite{Park2026}, the Hees et al.\ (2014) bound \cite{Hees2014} being superseded.
+This assessment establishes the following, in order of evidential weight. \textbf{Proved $\mathbf{[P]}$:} the live potential $F_{\text{std}}$ satisfies $F_{\text{std}}' = x\mu_{\text{std}}$, is strictly convex, and embeds in AeST as $\mathcal{J}_{\text{std}} = F_{\text{std}}(\sqrt{\mathcal{Y}})$ with $2\mathcal{J}_{\text{std}}' = \mu_{\text{std}}$ by differentiation; horizon-temperature matching gives $a = cH$ with the $2\pi$ cancelling; pure RAQUAL and the disformal completion are excluded; and the single-channel action $\mathcal{F}_{\text{single}} = x\operatorname{arcsinh}x - \sqrt{1+x^2}$ (a different function from $F_{\text{std}}$) has inverted correspondence limits. \textbf{Derived or computed $\mathbf{[D]}$:} the AeST completion has $c_T = c$ structurally and no superluminal mode on Minkowski space at the published parameter points; the SPARC extraction under $\mu_{\text{std}}$ gives $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$ (95\% interval $[0.972, 1.295]\times10^{-10}$, 175 galaxies); the AeST $Q^4$ cosmological sector fits Planck \texttt{plik\_lite} with DESI DR2 BAO at $\Delta\chi^2 = +1.8$ relative to $\Lambda$CDM; and the SPARC data do not prefer a finite scalar-channel coupling $\lambda_s$. \textbf{Adopted $\mathbf{[A]}$:} the galaxy law $\mu_{\text{std}}$ and the $a_0$ anchor, the theory's two irreducible inputs, with the galaxy law scored on galaxies and Newtonian gravity and GR governing the high-acceleration regime.
 
-Three earlier results of this programme are withdrawn or narrowed, and we state them plainly. The solar-system safety claim ($Q_2 \approx 4.9\times10^{-29}\,\mathrm{s^{-2}}$, a factor $\sim70$ below the Cassini bound) and the ``sharpest prediction'' of a residual $Q_2 \sim 10^{-29}\,\mathrm{s^{-2}}$ rested on $\mu(x) = x/(1+x)$ and on a Vainshtein screening that the $c_T = c$-safe sector cannot supply; both are retracted $\mathbf{[X]}$ (\S\ref{sec:solar}). The linear screening of structure growth to $0.23\%$ was computed with $\mathcal{F}_{\text{dual}}$'s ratio $\mathcal{F}''/\mathcal{F}'$ and has not been recomputed for $\mu_{\text{std}}$; it is conditional. The $a_0$ value $1.116\times10^{-10}$ and its $0.46\sigma$ agreement with the horizon anchor were extracted under $\mu_{\text{dual}}$ on a superseded 171-galaxy sample and are replaced by the value above; inverted through the declared $a_0 = cH_0/2\pi$, it corresponds to $H_0 \approx 71$--$75\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, a consistency check that depends on that declared normalisation.
+Several earlier results of this programme are withdrawn or narrowed, and we state them plainly. The dual-channel closure $\mu_{\text{dual}} = x/(1+x)$ is falsified (2026-09-12), and the Pad\'e, odds-ratio and Fisher routes that force it are retired $\mathbf{[X]}$ (2026-11-18). The solar-system safety claim ($Q_2 \approx 4.9\times10^{-29}\,\mathrm{s^{-2}}$, a factor $\sim70$ below the Cassini bound) and the ``sharpest prediction'' of a residual $Q_2 \sim 10^{-29}\,\mathrm{s^{-2}}$ rested on the retired $\mu_{\text{dual}}$ and on a Vainshtein screening that the $c_T = c$-safe sector cannot supply; both are retracted $\mathbf{[X]}$ (\S\ref{sec:solar}). The RMOND completion with $\mathcal{F}(\mathcal{K})$, its $0.23\%$ linear screening of structure growth, and its stability list are void $\mathbf{[X]}$ (\S\ref{sec:rmond}). Versions up to \texttt{v1.7.0} called the Cassini external-field quadrupole the sharpest test the theory faced and reported that bare $\mu_{\text{std}}$ fails it at $+8.7\sigma$; under the scope ruling of 2026-11-21 that number is an out-of-domain extrapolation, not a test of the galaxy law, and the joint Cassini $\times$ SPARC requirement and the screening chase built on it are withdrawn (Erratum E-16). The Cosh cosmological tracker and the unscreened hydrostatic AeST cluster route at $R_{200}$ are closed $\mathbf{[X]}$. The $a_0$ value $1.116\times10^{-10}$ and its $0.46\sigma$ agreement with the horizon anchor were extracted under $\mu_{\text{dual}}$ on a superseded 171-galaxy sample and are replaced by the value above; inverted through the declared $a_0 = cH_0/2\pi$, the current value corresponds to $H_0 \approx 71$--$75\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, a consistency check that depends on that declared normalisation.
 
-The open problems are of three kinds. \emph{Structural:} which AeST branch (held or dragged) a given system occupies, a covariant realization of the screening that the Cassini quadrupole requires, and the origin of the $1/(2\pi)$ normalisation. \emph{Computational:} non-linear structure formation, the $\mu_{\text{std}}$ screening ratio on FLRW backgrounds, and a Boltzmann calculation that does not rely on unpublished AeST initial conditions. \emph{Observational:} a calibration-controlled high-$z$ kinematic sample --- the pre-registered $a_0(z)$ test is withdrawn (untraceable input table), and the real RC100 and MUSE-DARK III data exclude neither a constant nor a horizon-tied $a_0$ --- and next-generation ranging. The Cassini quadrupole is the sharpest test the theory currently faces, and bare $\mu_{\text{std}}$ does not pass it.
+The open problems are of three kinds. \emph{Structural:} which AeST branch (held or dragged) a given system occupies, a dynamical realization that would select $\mu_{\text{std}}$, and the origin of the $1/(2\pi)$ normalisation. \emph{Computational:} non-linear structure formation, a native Boltzmann implementation of the AeST perturbations, and cluster outskirts beyond $R_{500}$. \emph{Observational:} a calibration-controlled high-$z$ kinematic sample (the RC100, MUSE-DARK III and JWST data leave $a_0(z)$ unseparated) and new galaxy--galaxy lensing data for the optical map. The galaxy law is scored on galaxies, and the decisive tests ahead are on that ground: held-out rotation curves, high-$z$ kinematics, and weak lensing around isolated galaxies.
 
 \section*{Data and Code Availability}
 The public repository is \url{https://github.com/Mega-Therion/Res-Nova}. The deposited v1.6.2 text remains the historical snapshot at DOI \href{https://doi.org/10.5281/zenodo.21969121}{10.5281/zenodo.21969121} and is not this file. The numbers printed here are checked against these files:
@@ -684,7 +744,14 @@ The public repository is \url{https://github.com/Mega-Therion/Res-Nova}. The dep
 \item \path{02_galaxy_dynamics/PARAMETER_LEDGER.json}
 \item \path{02_galaxy_dynamics/NFW_CONSTRAINED.json}
 \item \path{02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json}
-\item \path{02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md}
+\item \path{02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md} and \path{OUTSIDE_GALAXIES.md} (scope)
+\item \path{02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md}, \path{02_galaxy_dynamics/screen_mass_cassini.json}, \path{audits/2026-11-21/HILL_SPHERE_EFE_BVP.json} (out-of-domain extrapolation records)
+\item \path{audits/2026-11-21/GATE1_EQUALITY_COSH_VS_Q4.md} and \path{audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md}
+\item \path{exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md}
+\item \path{02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md}
+\item \path{audits/2026-12-01/constitutive-selection-and-scope-audit.md}
+\item \path{04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md} and \path{04_cosmology/O4_JWST_A0Z_RECORD_2026-11-26.md}
+\item \path{03_observer_jwst/POM1_LENSING_RAR_RECORD_2026-11-25.md} and \path{03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md}
 \item \path{CURRENT_STATE_READ_THIS_FIRST.md}
 \item \path{05_lean_formalization/}, run by \path{verify_all_proofs.sh}
 \item \path{02_galaxy_dynamics/fetch_sparc.sh}
@@ -698,6 +765,17 @@ This version corrects one published number in the deposited v1.6.2 release archi
 \item \path{GHOSTFREE_AND_SCREENING_CORRECTION_2026-09-08.md}
 \end{itemize}
 The corrected screening is $1.7\times$ stronger than published, so the published figure was conservative against the theory: no claimed bound, verdict, or pass/fail status changes, and the ghost-freedom result is unaffected ($1/(4u(1+u)^2) > 0$ for $u > 0$, now machine-checked as \texttt{CovariantCompletion.F\_dual\_ghost\_free}). The deposited v1.6.2 record is left unmodified as a historical document; this note connects the two versions.
+
+\section*{Note Added (2026-12-02): Scope Ruling and Five-Gate Closure}
+This revision corrects the deposited \texttt{v1.7.0} text (Zenodo DOI 10.5281/zenodo.23444890) in five places.
+\begin{itemize}\raggedright
+\item \textbf{Scope (Erratum E-16).} \texttt{v1.7.0} treated the Cassini external-field quadrupole as a test of the galaxy law, reported that bare $\mu_{\text{std}}$ fails it at $+8.7\sigma$, and listed a covariant screening as an open requirement. Under the ruling of 2026-11-21 the galaxy law is scored on galaxies, Newtonian gravity and GR govern the high-acceleration regime, and the Saturn numbers are out-of-domain extrapolation measurements. The abstract, \S\ref{sec:scope}, \S\ref{sec:solar-scope}, the caption of Table~\ref{tab:cassini_clearance}, and the conclusion are rewritten to match.
+\item \textbf{Tiers.} $\mu_{\text{std}}$ and the $a_0$ anchor are tagged as adopted inputs $\mathbf{[A]}$, as the ledger tags them; the $2\pi$ of the anchor stays $\mathbf{[O]}$.
+\item \textbf{Retired sections.} \S\ref{sec:rmond}, the screening subsection of \S\ref{sec:cosmo}, and \S\ref{sec:stability} rested on the void $\mathcal{F}(\mathcal{K})$; their $\mathbf{[P]}$ tags are withdrawn and the text is kept as record. The closed form Eq.~(\ref{eq:g_predict}) is now the $\mu_{\text{std}}$ root; \texttt{v1.7.0} printed the $\mu_{\text{dual}}$ root.
+\item \textbf{New results.} The live cosmological sector (\S\ref{sec:cosmo-live}), the X-COP cluster test, the JWST $a_0(z)$ run, the lensing test of the optical map, the $\lambda_s$ profile, and the constitutive-selection audit are added with their tiers.
+\item \textbf{Lean inventory.} Table~\ref{tab:lean_modules} now lists the 29 modules of this paper. The module \texttt{SovereignRegularity} was removed from the repository on 2026-12-01 and its row is gone; the inventory check now reads this file.
+\end{itemize}
+No number in the SPARC benchmark (Table~\ref{tab:sparc_results}) or in the $a_0$ measurement changes. The deposited \texttt{v1.7.0} record is left unmodified as a historical document.
 
 \begin{acknowledgments}
 This work was carried out independently.

@@ -23,7 +23,10 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 LEAN_DIR = REPO / "05_lean_formalization"
-TEX_FILES = ["final_manuscript.tex", "reproducibility_appendix.tex"]
+# Repointed 2026-12-02: this list named "final_manuscript.tex", which no longer
+# exists, so Table 2 of the live manuscript was never checked.
+MANUSCRIPT = "res_nova_manuscript.tex"
+TEX_FILES = [MANUSCRIPT, "reproducibility_appendix.tex"]
 
 # The gate iterates *.lean and skips lakefile.lean; mirror that exactly.
 SKIP = {"lakefile.lean"}
@@ -57,6 +60,9 @@ def all_disk_modules() -> set[str]:
 
 def named_in_tex(text: str) -> set[str]:
     r"""Every \texttt{Foo.lean} mention, with LaTeX escaping undone."""
+    # \allowbreak{} inside \texttt{...} (used to wrap long names) hid
+    # CovariantCompletion and SkordisZlosnikEmbedding from this regex.
+    text = text.replace("\\allowbreak{}", "").replace("\\allowbreak", "")
     raw = re.findall(r"\\texttt\{([A-Za-z0-9_\\]+\.lean)\}", text)
     return {m.replace("\\_", "_") for m in raw}
 
@@ -70,18 +76,25 @@ def check_inventory() -> list[str]:
         if not tex.exists():
             continue
         named = named_in_tex(tex.read_text(encoding="utf-8", errors="replace"))
+        everywhere = all_disk_modules()
         for phantom in sorted(named - on_disk):
-            errors.append(
-                f"{tex_name}: names {phantom!r}, which does not exist on disk"
-            )
+            if phantom in everywhere:
+                errors.append(
+                    f"{tex_name}: names {phantom!r}, which ADJACENT_MODULES.txt "
+                    f"declares adjacent (not a result of this manuscript)"
+                )
+            else:
+                errors.append(
+                    f"{tex_name}: names {phantom!r}, which does not exist on disk"
+                )
 
     # Table 2 is the authoritative inventory surface; it must be complete.
-    manuscript = REPO / "final_manuscript.tex"
+    manuscript = REPO / MANUSCRIPT
     if manuscript.exists():
         named = named_in_tex(manuscript.read_text(encoding="utf-8", errors="replace"))
         for missing in sorted(on_disk - named):
             errors.append(
-                f"final_manuscript.tex: never mentions {missing!r}, which exists on disk"
+                f"{MANUSCRIPT}: never mentions {missing!r}, which exists on disk"
             )
 
     return errors
