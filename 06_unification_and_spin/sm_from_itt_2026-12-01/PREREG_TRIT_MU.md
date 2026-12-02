@@ -41,3 +41,22 @@
 - It also leaves the triplets massless. An exact MSSM point needs that symmetry broken in a direction that stays on the Higgs hypersurface while giving the triplets mass. Test 1 shows that such points exist.
 
 **Not checked:** smoothness of members of the symmetric family.
+
+## Follow-up: smoothness at the symmetric point, and the breaking directions (`trit_breaking.py`)
+**A. The Clifford-symmetric families are singular** [D, exact over F_p].
+- All 18 valid symmetries were checked, across both actions and both shears (phase-gate type, e.g. diag(1, ω, 1) on each factor). Each family has dimension 5.
+- A random member of every family is singular, and the first one checked is also not Γ-free.
+- So the symmetric point is not a valid compactification. The extra massless triplets there are the usual extra states of a singular point.
+
+**B. Breaking along the Z3-charged moduli gives the smooth exact MSSM.**
+- Under g, the 9 complex-structure directions split into 5 fixed and 4 charged (Z3 charges 1, 1, 2, 2). The charged ones are the 4D singlets whose VEVs break g.
+- Starting at a symmetric point (rank 7) and stepping along charged directions while staying on the Higgs hypersurface (f = 0):
+  - the doublet block stays at rank 1, so the Higgs stays light;
+  - the triplet entry becomes nonzero and grows as ε² (1.25e-3 at ε = 0.01, 1.13e-2 at ε = 0.03);
+  - the total rank becomes 9, an exact MSSM.
+- Generic points of the Higgs hypersurface are smooth and Γ-free (test 1).
+
+**Reading [O].**
+- In this trit model the symmetry that would force μ = 0 exists only on a singular stratum.
+- The physical, smooth MSSM is reached by giving the charged singlets VEVs. That one step resolves the singularity and gives the triplets a mass of order (VEV)², and it keeps μ = 0 as long as the deformation stays on the Higgs hypersurface.
+- So "forced, then broken" holds, with a twist: the forcing point is singular. Within this class, μ = 0 is not protected by an exact symmetry of a smooth compactification, unlike Bundle I's Z2.
