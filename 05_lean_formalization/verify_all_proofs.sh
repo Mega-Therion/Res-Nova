@@ -36,6 +36,10 @@ TARGETS=(
   PostulateReduction.lean \
   MuTermDiscreteSymmetry.lean \
   EquipartitionRestEnergy.lean \
+  FirstRungFinite.lean \
+  FirstRungTension.lean \
+  FirstRungTensionMax.lean \
+  FirstRungGateChoice.lean \
   SMGaugeFromSU5.lean \
   AGLPIndex.lean \
   ITTProgramLemmas.lean \

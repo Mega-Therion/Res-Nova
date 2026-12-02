@@ -12,6 +12,12 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-02 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-02 — The First Rung (trit → information tension) reviewed and its Lean core absorbed (no tier change):**
+- Muse's `FirstRungFinite.lean` and `FirstRungTension.lean`, plus two review companions (`FirstRungTensionMax.lean`, `FirstRungGateChoice.lean`), are registered as adjacent modules (132 targets) [P].
+- The first equation is parked: under the rung's own definition of held, resolution releases at most k_B T ln2 τ(p), and re-holding costs at least that.
+- "Min/max are forced" is archived: they are an adopted choice [A].
+- Verdicts: `BASELINE_TRIAGE_LEDGER.md`.
+
 **2026-12-02 — New paper: what checks out (no tier change):** `manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.{tex,pdf}` (12 pages; not deposited). It was built forward from the work of 2026-11-30 to 2026-12-02, and it states only the results that check out, each with its evidence and tier. Older numbers appear only where a document from that window re-derives or uses them.
 - **Covered:** the one-postulate reduction and the Unruh temperature ratio [P]; SPARC a₀ and the plain-law preference on held-out galaxies [D]; a₀ = cH₀/2π ⇒ H₀ = 75.1 [D]; stickiness (RC100, −3.2σ) [D]; rest energy from bits [P]; the SM structure from one heterotic choice [P]; α_s and the lepton Koide phase [D]; the two-hands Z2 selection (two bundles of 88) and Bundle I's exact-MSSM top branch [D]; the trit geometry on (P²)³ [D]; a short forward-framed "what comes next".
 - Six grounding-ledger entries were added for the modules it cites.

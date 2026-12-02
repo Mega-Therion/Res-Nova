@@ -243,6 +243,11 @@ lean_lib «ResNovaFormal» where
     `PostulateReduction,
     `MuTermDiscreteSymmetry,
     `EquipartitionRestEnergy,
+    -- First Rung (Muse, 2026-12-02) plus review companions (Claude Code CLI); adjacent.
+    `FirstRungFinite,
+    `FirstRungTension,
+    `FirstRungTensionMax,
+    `FirstRungGateChoice,
     -- SU(5) / heterotic lane (2026-11-30); adjacent, not Table 2. Registered 2026-12-01.
     `DoubletTripletSplit,
     `E6LightSlots,

@@ -625,3 +625,12 @@ FataMorganaKTRisk.lean           # unified spine v2, Angle 2: K0-index defect, C
                                  # conservation, K0-weighted excess risk.
 QuarkMassLadder.lean             # Standard-Model mass-ladder programme; companion to
                                  # LeptonMassCollar.lean (already adjacent).
+
+# --- First Rung: trit -> information tension (2026-12-02) ---
+FirstRungFinite.lean             # Muse: Trit/Bit, pigeonhole no-injective-resolution and
+                                 # no-recovery, min/max gate tables, held idempotence.
+FirstRungTension.lean            # Muse: capacity split log2 3 = 1 + log2(3/2); tension tau(p)
+                                 # = binary entropy in bits, values at 0, 1/2, 1.
+FirstRungTensionMax.lean         # Claude Code CLI review: tau <= 1, = 1 iff p = 1/2, >= 0 on [0,1].
+FirstRungGateChoice.lean         # Claude Code CLI review: a lawful weak (Bochvar) conjunction that
+                                 # is not min, so min/max is an adopted choice, not forced.
