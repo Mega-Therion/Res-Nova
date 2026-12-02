@@ -49,16 +49,10 @@ lean_lib «ResNovaFormal» where
     `DeSitterExtremal,
     `DualChannelDerivation,
     `GODActionKinematics,
-    `NavierStokesGeometry,
-    `NavierStokesScope,
-    `NavierStokesSpec,
     -- ADDED 2026-10-12. Periodic-domain types (T3 = (R/Z)^3) and the alignment-along-velocity
     -- interface. Interfaces only; no persistence theorem.
-    `NavierStokesDomain,
-    `NavierStokesSpacetimeBridge,
     -- ADDED 2026-10-08. The periodic target (Fefferman's statement B) as a Prop, the
     -- alignment obligation over genuine solutions, and four sanity theorems. No proof of B.
-    `NavierStokesTarget,
     -- AUDITED VACUOUS 2026-08-29 (D47_generation_index_audit.md). Compiles and is
     -- sorry-free, which is why it is gated -- but `z3NetChirality` returns 3/-3/0
     -- because those literals are written into its if-then-else, and the theorem
@@ -116,7 +110,6 @@ lean_lib «ResNovaFormal» where
     `SOCasimirGenuine,
     `SovereignSpinCeiling,
     `SkordisZlosnikEmbedding,
-    `SovereignRegularity,
     `SovereignSemiotics,
     `TensorSpeed,
     `TrialityG2,
@@ -124,7 +117,6 @@ lean_lib «ResNovaFormal» where
     `YettParadigm,
     `RamanujanGapDerivation,
     `LeptonMassCollar,
-    `NavierStokesCorticalBound,
     `YangMillsCasimirBound,
     `RiemannSpectralExpander,
     `StiefelLaplaceEigenvalue,
@@ -225,6 +217,32 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-11-28 (Issues #186/#187). Exact nu6 sixth-power slope gap factorization,
     -- 1/(M6 - 1) single-valuedness threshold, C3 mass-term suppression, and R3 spatial projector trace orthogonality.
     `Nu6AndR3ScreeningBounds,
+    -- Master-equation spine, promoted from imports/chyren_2026-12-01 (triage 2026-12-01).
+    `AQUALWeakForm,
+    `GalaxyLawInverse,
+    `MasterEquationSpec,
+    -- Triage batch 2 from imports/chyren_2026-12-01 (2026-12-01): physics modules, build test.
+    `AqualDispersionLandmarks,
+    `CovariantDualScalarSeesaw,
+    `ITT_Definitions,
+    `ITT_Lensing,
+    `RebuildSheet01,
+    `ShadowLadderStreams,
+    `TraceWindowChirality,
+    `ThreeBridges,
+    `SON_Casimir,
+    `GeometrodynamicaFormal,
+    `ThetaFixedPoint,
+    `ChiralMirror,
+    `TriScaleDynamicalFractal,
+    -- SM-from-ITT program items 1-4, 6, 7 (2026-12-01).
+    `SMGaugeFromSU5,
+    `AGLPIndex,
+    `ITTProgramLemmas,
+    -- Three-postulate attack P4-P6 (2026-12-01).
+    `PostulateReduction,
+    `MuTermDiscreteSymmetry,
+    `EquipartitionRestEnergy,
     -- SU(5) / heterotic lane (2026-11-30); adjacent, not Table 2. Registered 2026-12-01.
     `DoubletTripletSplit,
     `E6LightSlots,

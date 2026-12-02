@@ -1,0 +1,23 @@
+{
+ "readings": {
+  "H0=67.4": {
+   "a_H=cH": 6.548322413981453e-10,
+   "a_H=cH/2pi (thermal-period reading)": 1.0421978811446008e-10
+  },
+  "H0=67.4, asymptotic dS (sqrt OmegaL)": {
+   "a_H=cH": 5.419701155013489e-10,
+   "a_H=cH/2pi (thermal-period reading)": 8.625722289012513e-11
+  },
+  "H0=73.04": {
+   "a_H=cH": 7.096282924587616e-10,
+   "a_H=cH/2pi (thermal-period reading)": 1.1294085050267307e-10
+  },
+  "H0=73.04, asymptotic dS (sqrt OmegaL)": {
+   "a_H=cH": 5.873219174513133e-10,
+   "a_H=cH/2pi (thermal-period reading)": 9.347518634858662e-11
+  }
+ },
+ "H0_implied_by_a0=cH0/2pi_(km/s/Mpc)": 75.06365289678202,
+ "ratio cH0/a0 at H0=67.4": 5.641701054520076,
+ "verdict": "The temperature-ratio form fixes the SHAPE mu_std exactly, but with the standard Gibbons-Hawking/Unruh normalisation it predicts a0 = cH ~ 6.5e-10 (5.6x too big) or c*H_Lambda ~ 5.4e-10 (4.7x). Only the 'thermal period' reading a_H = c/beta = cH/2pi lands on the measured scale (1.04-1.13e-10). The 2pi is Gap 1, unchanged."
+}

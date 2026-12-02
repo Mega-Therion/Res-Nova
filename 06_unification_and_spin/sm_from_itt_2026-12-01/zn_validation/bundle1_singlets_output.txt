@@ -1,0 +1,56 @@
+ambient dims [1, 1, 1, 1, 4]  K = 5  bundles [(1, 0, 1, 1, -1), (1, 0, -1, 0, 0), (0, 1, 0, -1, 0), (0, -2, 1, 0, 0), (-2, 1, -1, 0, 1)]
+
+=== g1 = r3 r4: lambda_Omega exponent 0 (mod 4) ===
+  S12: -   S21: -   [rigid]
+  S13: -   S31: -   [rigid]
+  S14: -   S41: -   [rigid]
+  S15: -   S51: {'+': 1, '-': 1}   [d1 E1(4, 5) -> E1(3, 5); Gamma-inv (source, target) dims by g-phase {((0,), 0): (5, 6), ((0,), 2): (5, 6)}; rank generic 10, g-symmetric 10]
+  S23: -   S32: -   [rigid]
+  S24: {'-': 3}   S42: -   [rigid]
+  S25: -   S52: {'+': 3, '-': 3}   [d1 E1(5, 7) -> E1(4, 7); Gamma-inv (source, target) dims by g-phase {((0,), 0): (10, 7)}; rank generic 7, g-symmetric 7]
+  S34: -   S43: {'+': 2, '-': 2}   [rigid]
+  S35: -   S53: {'-': 2}   [rigid]
+  S45: {'+': 1}   S54: {'+': 2, '-': 3}   [d1 E1(5, 6) -> E1(4, 6); Gamma-inv (source, target) dims by g-phase {((0,), 0): (0, 2), ((0,), 2): (10, 13)}; rank generic 10, g-symmetric 10]
+
+=== g2: lambda_Omega exponent 0 (mod 4) ===
+  S12: -   S21: -   [rigid]
+  S13: -   S31: -   [rigid]
+  S14: -   S41: -   [rigid]
+  S15: -   S51: {'+': 1, '-': 1}   [d1 E1(4, 5) -> E1(3, 5); Gamma-inv (source, target) dims by g-phase {((0,), 0): (5, 6), ((0,), 2): (5, 6)}; rank generic 10, g-symmetric 10]
+  S23: -   S32: -   [rigid]
+  S24: {'+': 3}   S42: -   [rigid]
+  S25: -   S52: {'+': 3, '-': 3}   [d1 E1(5, 7) -> E1(4, 7); Gamma-inv (source, target) dims by g-phase {((0,), 0): (10, 7)}; rank generic 7, g-symmetric 7]
+  S34: -   S43: {'+': 2, '-': 2}   [rigid]
+  S35: -   S53: {'-': 2}   [rigid]
+  S45: {'-': 1}   S54: {'+': 3, '-': 2}   [d1 E1(5, 6) -> E1(4, 6); Gamma-inv (source, target) dims by g-phase {((0,), 0): (10, 13), ((0,), 2): (0, 2)}; rank generic 10, g-symmetric 10]
+
+=== operators and vacuum branches ===
+
+g1 = r3 r4: Q4 ['-'] Q5 ['+', '-'] u4 ['+'] u5 ['+', '-'] H_u ['-'] H_d ['+'] (Higgs pair L4L5)
+  neutral-monomial generators (cycles of the singlet charge graph): ['S45*S54', 'S24*S45*S52']
+  mu = H_u H_d x M needs a g-odd neutral monomial M (H_u H_d phase 2):
+     S45*S54 g-allowed state choices (phases): [(0, 2)]
+     S24*S45*S52 g-allowed state choices (phases): [(2, 0, 0)]
+  first-order dressed up-type couplings Q_a u_b H_u S (U(1) charge fixes S):
+     Q4 u4 H_u: [('-', '+', 'S54+')]
+     Q5 u5 H_u: [('+', '-', 'S45+'), ('-', '+', 'S45+')]
+     Q4 u5 H_u: [('-', '+', 'renormalizable (zero by the type theorem); next dressing S45*S54')]
+     Q5 u4 H_u: [('-', '+', 'renormalizable (zero by the type theorem); next dressing S45*S54')]
+
+g2: Q4 ['-'] Q5 ['+', '-'] u4 ['-'] u5 ['+', '-'] H_u ['-'] H_d ['+'] (Higgs pair L4L5)
+  neutral-monomial generators (cycles of the singlet charge graph): ['S45*S54', 'S24*S45*S52']
+  mu = H_u H_d x M needs a g-odd neutral monomial M (H_u H_d phase 2):
+     S45*S54 g-allowed state choices (phases): [(2, 0)]
+     S24*S45*S52 g-allowed state choices (phases): [(0, 2, 0)]
+  first-order dressed up-type couplings Q_a u_b H_u S (U(1) charge fixes S):
+     Q4 u4 H_u: [('-', '-', 'S54-')]
+     Q5 u5 H_u: [('+', '+', 'S45-'), ('-', '-', 'S45-')]
+     Q4 u5 H_u: [('-', '+', 'renormalizable (zero by the type theorem); next dressing S45*S54')]
+     Q5 u4 H_u: [('+', '-', 'renormalizable (zero by the type theorem); next dressing S45*S54')]
+
+=== D-flatness: sides of the L4/L5 stability wall (c2 = (24, 24, 24, 24, 56) ; d_rst validated by HRR on all 25 bundles) ===
+  zero-slope point t0 = [1.4189, 5.7746, 1.4189, 5.7746, 1.0]; d slope(L4)/ds along the slope(L1..3)=0 curve = 30.533
+     side: inside Kaehler cone True, slopes L1..L5 = [0.0, -0.0, 0.0, 1.5303, -1.5303]
+     side: inside Kaehler cone True, slopes L1..L5 = [0.0, 0.0, -0.0, -1.523, 1.523]
+  S54 = Ext^1(L4, L5): the extension 0 -> L5 -> U -> L4 -> 0 is stable where slope(L5) < 0 < slope(L4).
+  S45 = Ext^1(L5, L4): stable where slope(L4) < 0 < slope(L5). Zero-FI branch: |S45|^2 = sum |S54|^2 at t0.
