@@ -3,41 +3,52 @@ import Mathlib.Tactic
 import Mathlib.Topology.Order.IntermediateValue
 
 /-!
-# Selecting `mu_std` from the A4 disjunction
+# Conditional screening selector: mathematical theorem, historical physical premise
 
-`AXIOMS_V2.Axiom_A4_VariationalClosure` closes the weak-field constitutive
-relation with a *disjunction*:
+AXIOMS_V2.Axiom_A4_VariationalClosure supplies a mathematical disjunction
+between the two candidate functions
 
-    mu x = x / (1 + x)   ∨   mu x = x / sqrt (1 + x ^ 2)
+    mu x = x / (1 + x)   OR   mu x = x / sqrt (1 + x ^ 2).
 
-The first disjunct is `mu_dual`, falsified 2026-09-12: its approach to the
-Newtonian limit is too slow, leaving an anomalous acceleration in the solar
-system far above the Cassini and Mercury-precession bounds. The second is
-`mu_std`, the live branch.
+This file proves conditional consequences of that disjunction plus
+ScreenedTail, and (for the global branch result) continuity. It does not
+derive either premise from the current canonical action.
 
-Leaving the disjunction in an axiom means the axiom still *admits* the dead
-branch. This module removes it, not by deleting a disjunct, but by stating the
-physical requirement that distinguishes them and proving the disjunction
-collapses under it.
+## Current scope correction (2026-12-01)
 
-The discriminant is the rate at which `mu` approaches 1:
+The original physical motivation for ScreenedTail was an inverse-square
+solar-system screening requirement motivated by Cassini/Mercury. That use is
+superseded by the 2026-11-21 galaxy-law scope ruling (E-16),
+OUTSIDE_GALAXIES.md, and the 2026-11-25 observation-tier directive:
 
-    1 - mu_dual x = 1 / (1 + x)                  -- falls like 1/x
-    1 - mu_std  x = 1 / (S (S + x)) ≤ 1 / x ^ 2  -- falls like 1/(2 x^2)
+- mu_std is applied to low-acceleration outer-galaxy dynamics and is scored
+  on galaxies.
+- Ordinary Newtonian gravity/GR governs the high-acceleration interior,
+  including the solar system.
+- Cassini's external-field quadrupole is not a gate on the galaxy law.
 
-A solar-system screening bound is an inverse-square tail condition. `mu_std`
-satisfies it; `mu_dual` cannot, for any constant.
+Therefore the theorems below remain valid conditional mathematics, but
+ScreenedTail is not a current physical premise for selecting the galaxy
+interpolation law. Do not cite this module as a present-day derivation or
+physical selection of mu_std.
 
-## What this does and does not establish
+## Mathematical content
 
-It does **not** derive `mu_std` from nothing. It shows that *given* the A4
-disjunction, one added, independently motivated, falsifiable condition
-(`ScreenedTail`) selects `mu_std` and excludes `mu_dual`. The content is the
-exclusion: the dead branch is now ruled out inside the formal system rather
-than by a note in a markdown file.
+The module proves:
+- mu_std_screened and mu_dual_not_screened for the stated inverse-square
+  tail property;
+- under an explicit A4 disjunction, this tail can exclude the dual branch;
+- continuity on the positive real interval prevents pointwise switching
+  between the two branches, so the conditional selector can be made global.
 
-`ScreenedTail` is a postulate about the theory's solar-system behaviour, stated
-as such. Its physical warrant is the Cassini bound, which is empirical.
+All these results are conditional on the formal hypotheses shown in the
+theorem statements. The current theory's independent selection of mu_std
+remains open: q3_action_forces_mu.json records that the admitted covariant
+action and current health/boundary conditions allow an infinite-dimensional
+family of interpolation functions.
+
+No theorem below is deleted or weakened. Only the physical scope statement is
+corrected.
 -/
 
 namespace ResNova.MuStdSelection

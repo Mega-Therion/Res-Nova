@@ -1,0 +1,53 @@
+name: d9-sparc-profile
+
+# D9 scalar-channel profile on the pinned SPARC data (02_galaxy_dynamics/d9_sparc_profile.py).
+# It downloads the 175 CWRU rotmod files, so it runs only when the script, the fetch script or the
+# manifest changes, or by hand. It fails closed unless lambda_s = 0 reproduces PARAMETER_LEDGER.json.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 02_galaxy_dynamics/d9_sparc_profile.py
+      - scripts/fetch_sparc.sh
+      - VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256
+      - 02_galaxy_dynamics/PARAMETER_LEDGER.json
+  push:
+    branches: [main]
+    paths:
+      - 02_galaxy_dynamics/d9_sparc_profile.py
+      - scripts/fetch_sparc.sh
+      - VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256
+      - 02_galaxy_dynamics/PARAMETER_LEDGER.json
+
+jobs:
+  d9-sparc-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numerical dependencies
+        run: python -m pip install --disable-pip-version-check numpy scipy
+      - name: Fetch and verify pinned CWRU SPARC data
+        run: SPARC_DATA_DIR="$RUNNER_TEMP/sparc_data" bash scripts/fetch_sparc.sh
+      - name: Run D9 scalar-channel profile
+        run: |
+          python 02_galaxy_dynamics/d9_sparc_profile.py \
+            --data-dir "$RUNNER_TEMP/sparc_data" \
+            --repo-root "$GITHUB_WORKSPACE" \
+            --out-dir "$RUNNER_TEMP/d9-sparc-report"
+      - name: Add report to job summary
+        run: cat "$RUNNER_TEMP/d9-sparc-report/d9_sparc_profile.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload machine-readable profile
+        uses: actions/upload-artifact@v4
+        with:
+          name: d9-sparc-profile
+          path: "${{ runner.temp }}/d9-sparc-report/"
+          if-no-files-found: error
+          retention-days: 30
+      - name: Verify report files
+        run: test -s "$RUNNER_TEMP/d9-sparc-report/d9_sparc_profile.json"

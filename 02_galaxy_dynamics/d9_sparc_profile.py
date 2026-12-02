@@ -276,9 +276,14 @@ def main() -> None:
 
     manifest = verify_data_manifest(args.data_dir, args.repo_root)
     galaxies = load_galaxies(args.data_dir)
-    if len(galaxies) != 175:
-        raise RuntimeError(f"Expected 175 usable galaxies, loaded {len(galaxies)}")
     n_points = sum(g["n_points"] for g in galaxies)
+    # parameter_ledger.py's parser and mask keep 171 of the 175 SPARC files (each needs >= 5 valid points);
+    # the ledger's 374 Tier-1 parameters are 171 x 2 + 32 bulges. Fail closed unless the sample matches it.
+    ledger = json.loads((args.repo_root / "02_galaxy_dynamics" / "PARAMETER_LEDGER.json").read_text())
+    want_points = int(ledger["tier1_GOD"]["total_points"])
+    if len(galaxies) != 171 or n_points != want_points:
+        raise RuntimeError(f"Expected the ledger sample (171 galaxies, {want_points} points), "
+                           f"loaded {len(galaxies)} galaxies, {n_points} points")
     train, heldout = deterministic_split(galaxies)
 
     lambda_grid = np.concatenate(([0.0], np.geomspace(1e-4, 1000.0, 141)))

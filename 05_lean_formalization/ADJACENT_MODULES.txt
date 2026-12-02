@@ -199,16 +199,6 @@ LeptonMassCollar.lean
 # --- 2D Cortical Riemannian Manifold Enstrophy Program ---
 # Vanishing vortex stretching and monotonic enstrophy dissipation on (C, g)
 # with Re_c = sqrt(2) algebraic duality with theta_geom = 1/sqrt(2).
-NavierStokesCorticalBound.lean
-
-# --- 3D periodic Navier-Stokes conditional-regularity program (added 2026-10-08) ---
-# The periodic target (Fefferman's statement B) as a Prop, the alignment obligation over
-# genuine solutions, and sanity theorems about those definitions. It proves no
-# regularity result. NavierStokesGeometry/Scope/Spec predate this list and are counted
-# in the manuscript's module total.
-NavierStokesTarget.lean
-NavierStokesDomain.lean
-NavierStokesSpacetimeBridge.lean
 
 # --- Yang-Mills Gauge Theory & Casimir Mass Gap Program ---
 # Positive spectral mass gap Delta_YM(N) = (kappa / theta) * (N - 1),
@@ -640,3 +630,11 @@ GeometrodynamicaFormal.lean      # imported physics module; build-tested 2026-12
 ThetaFixedPoint.lean             # imported physics module; build-tested 2026-12-01
 ChiralMirror.lean                # imported physics module; build-tested 2026-12-01
 TriScaleDynamicalFractal.lean    # imported physics module; build-tested 2026-12-01
+
+# --- SM-from-ITT program (2026-12-01; see 06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md) ---
+SMGaugeFromSU5.lean              # SU(5)+Z2 Wilson line -> SM algebra (dim 12), hypercharges, 4 anomalies, Z6 quotient
+AGLPIndex.lean                   # AGLP index -6 (3 families downstairs), chiral spectrum by HRR
+ITTProgramLemmas.lean            # CP2 HRR polynomial, two-channel = independence, trit no-go, mu_std Fisher angle = arctan x
+PostulateReduction.lean          # Gudermannian: Fisher-angle postulate <=> celerity <=> Postulate R; mu_std = T_Minkowski/T_deSitter
+MuTermDiscreteSymmetry.lean      # exhaustive, family-universal SU(5) charges: no Z2 forbids mu; with GS anomaly universality no ordinary Z_N works and the minimal is Z4^R (Lee et al. Table 2.1 reproduced); Wilson-line-split charges are outside the model (RESULTS_ZN.md)
+EquipartitionRestEnergy.lean     # algebra: 1/2 * holographic bits * Unruh k_B T at g=GM/r^2 equals M c^2 exactly (inputs are definitions; see REST_ENERGY_FROM_BITS.md)

@@ -1,0 +1,7519 @@
+{
+ "prereg": "PREREG_Z4R.md",
+ "class": "diagonal mu_4 automorphisms, factor-preserving, commuting with Gamma",
+ "pairs": [
+  {
+   "pair": [
+    6770,
+    1
+   ],
+   "n_valid": 8,
+   "n_R": 4,
+   "n_R_certified": 4,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2
+    ]
+   ],
+   "cert_fail_reasons": {},
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6770,
+    2
+   ],
+   "n_valid": 8,
+   "n_R": 4,
+   "n_R_certified": 4,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0
+    ]
+   ],
+   "cert_fail_reasons": {},
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6777,
+    1
+   ],
+   "n_valid": 5436,
+   "n_R": 3838,
+   "n_R_certified": 2,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0
+    ]
+   ],
+   "cert_fail_reasons": {
+    "fixed point": 3446,
+    "singular": 390
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6777,
+    2
+   ],
+   "n_valid": 5436,
+   "n_R": 3838,
+   "n_R_certified": 2,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0
+    ]
+   ],
+   "cert_fail_reasons": {
+    "fixed point": 3446,
+    "singular": 390
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6777,
+    3
+   ],
+   "n_valid": 5436,
+   "n_R": 3838,
+   "n_R_certified": 2,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2
+    ]
+   ],
+   "cert_fail_reasons": {
+    "fixed point": 3446,
+    "singular": 390
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6777,
+    4
+   ],
+   "n_valid": 5436,
+   "n_R": 3838,
+   "n_R_certified": 2,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2
+    ]
+   ],
+   "cert_fail_reasons": {
+    "fixed point": 3446,
+    "singular": 390
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6890,
+    1
+   ],
+   "n_valid": 47270,
+   "n_R": 35138,
+   "n_R_certified": 8,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     0
+    ]
+   ],
+   "cert_fail_reasons": {
+    "fixed point": 33694,
+    "singular": 1436
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     0
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6890,
+    2
+   ],
+   "n_valid": 47270,
+   "n_R": 35138,
+   "n_R_certified": 8,
+   "certified_R": [
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "cert_fail_reasons": {
+    "fixed point": 33982,
+    "singular": 1148
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "generic_diagonal_R": []
+  },
+  {
+   "pair": [
+    6732,
+    1
+   ],
+   "n_valid": 423894,
+   "n_R": 317302,
+   "n_R_certified": 0,
+   "certified_R": [],
+   "cert_fail_reasons": {
+    "fixed point": 162383,
+    "singular": 2844
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0
+    ]
+   ],
+   "generic_diagonal_R": [],
+   "mode": "physics-first",
+   "n_need": 164920,
+   "n_need_certified": 0,
+   "n_sample": 600,
+   "n_sample_certified": 0
+  },
+  {
+   "pair": [
+    6732,
+    2
+   ],
+   "n_valid": 423894,
+   "n_R": 317302,
+   "n_R_certified": 0,
+   "certified_R": [],
+   "cert_fail_reasons": {
+    "fixed point": 162375,
+    "singular": 2844
+   },
+   "generic_diagonal": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     0,
+     2
+    ]
+   ],
+   "generic_diagonal_R": [],
+   "mode": "physics-first",
+   "n_need": 164920,
+   "n_need_certified": 0,
+   "n_sample": 600,
+   "n_sample_certified": 0
+  }
+ ],
+ "models": [
+  {
+   "cicy": 6770,
+   "sym": 1,
+   "model": 1,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 1,
+   "model": 2,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 1,
+   "model": 3,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 1,
+   "model": 4,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 1,
+   "model": 5,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 1,
+   "model": 6,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 2,
+   "model": 1,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 2,
+   "model": 2,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 2,
+   "model": 3,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 2,
+   "model": 4,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 2,
+   "model": 5,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6770,
+   "sym": 2,
+   "model": 6,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 5,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 6,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 9,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 10,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 13,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 14,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 17,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 1,
+   "model": 20,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 7,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 8,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 11,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 12,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 13,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 14,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 17,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 2,
+   "model": 20,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 5,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 6,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 9,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 10,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 13,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 14,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 17,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 3,
+   "model": 20,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 7,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 8,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 11,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 12,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 13,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 14,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 17,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6777,
+   "sym": 4,
+   "model": 20,
+   "higgs_pair": [
+    1,
+    2
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 10,
+   "higgs_pair": [
+    3,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 13,
+   "higgs_pair": [
+    3,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 14,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 16,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 17,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 20,
+   "higgs_pair": [
+    1,
+    4
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 22,
+   "higgs_pair": [
+    1,
+    4
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 23,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 24,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 1,
+   "model": 27,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 11,
+   "higgs_pair": [
+    3,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 12,
+   "higgs_pair": [
+    3,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 14,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 16,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 17,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 20,
+   "higgs_pair": [
+    1,
+    4
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 22,
+   "higgs_pair": [
+    1,
+    4
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 23,
+   "higgs_pair": [
+    2,
+    4
+   ],
+   "rank_symbolic": false,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": true,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": true,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 25,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6890,
+   "sym": 2,
+   "model": 26,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [
+    {
+     "u": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": false,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    },
+    {
+     "u": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "family_jump": true,
+     "mu_forbidden": false,
+     "anomaly_universal": true,
+     "top_yukawa": false,
+     "PASS": false
+    }
+   ],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 3,
+   "higgs_pair": [
+    1,
+    3
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 4,
+   "higgs_pair": [
+    1,
+    3
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 10,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 13,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 18,
+   "higgs_pair": [
+    3,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 21,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 24,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 29,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 34,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 1,
+   "model": 35,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 3,
+   "higgs_pair": [
+    1,
+    3
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 4,
+   "higgs_pair": [
+    1,
+    3
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 11,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 12,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 18,
+   "higgs_pair": [
+    3,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 22,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 23,
+   "higgs_pair": [
+    4,
+    5
+   ],
+   "rank_symbolic": true,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 29,
+   "higgs_pair": [
+    2,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 34,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  },
+  {
+   "cicy": 6732,
+   "sym": 2,
+   "model": 35,
+   "higgs_pair": [
+    1,
+    5
+   ],
+   "rank_symbolic": false,
+   "candidates": [],
+   "PASS": false
+  }
+ ],
+ "summary": {
+  "models_in_class": 84,
+  "models_pass": 0,
+  "excluded_out_of_class": "4 models on CICY 7487 (Gamma = Z2xZ2 Pauli pair)"
+ }
+}

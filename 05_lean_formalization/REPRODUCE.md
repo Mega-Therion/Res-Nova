@@ -56,7 +56,6 @@ foundational axioms of Lean 4's type theory.
 | DeSitterExtremal.lean | Horizon lapse vanishes | [P] |
 | SOCasimirGenuine.lean | so(n) Casimir eigenvalues | [P] |
 | SkordisZlosnikEmbedding.lean | Covariant embedding properties | [P] |
-| Historical regularity artifact (not in current tree) | No current theorem establishes Beale-Kato-Majda regularity | [O] |
 | RelativisticStability.lean | Stability conditions | [P] |
 | YettParadigm.lean | Ramanujan-Yett spectral gap (conditional on assumed gap bound; no operator/domain) | [P-cond] |
 | CosmologicalSector.lean | Cosmological sector definitions | [P] |

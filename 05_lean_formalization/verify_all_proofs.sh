@@ -33,6 +33,12 @@ STD_AXIOMS='propext|Classical.choice|Quot.sound'
 
 # Explicit target list. Must equal the `roots` in lakefile.lean.
 TARGETS=(
+  PostulateReduction.lean \
+  MuTermDiscreteSymmetry.lean \
+  EquipartitionRestEnergy.lean \
+  SMGaugeFromSU5.lean \
+  AGLPIndex.lean \
+  ITTProgramLemmas.lean \
   AqualDispersionLandmarks.lean \
   CovariantDualScalarSeesaw.lean \
   ITT_Definitions.lean \
@@ -79,12 +85,6 @@ TARGETS=(
   DeSitterExtremal.lean
   DualChannelDerivation.lean
   GODActionKinematics.lean
-  NavierStokesGeometry.lean
-  NavierStokesScope.lean
-  NavierStokesSpec.lean
-  NavierStokesDomain.lean
-  NavierStokesSpacetimeBridge.lean
-  NavierStokesTarget.lean
   GenerationIndex.lean
   DiagonalConeIndex.lean
   Hamilgrangian.lean
@@ -117,14 +117,12 @@ TARGETS=(
   SOCasimirGenuine.lean
   SovereignSpinCeiling.lean
   SkordisZlosnikEmbedding.lean
-  SovereignRegularity.lean
   SovereignSemiotics.lean
   TensorSpeed.lean
   TrialityFixedSubalgebra.lean \
   TrialityG2.lean \
   YettParadigm.lean \
   LeptonMassCollar.lean \
-  NavierStokesCorticalBound.lean \
   YangMillsCasimirBound.lean \
   RiemannSpectralExpander.lean \
   StiefelLaplaceEigenvalue.lean
