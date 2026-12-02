@@ -646,3 +646,57 @@ modules:
     denotes: "a typed constitutive slice of the galaxy law: scalar-gradient data on an index type, its nonnegative dimensionless gradient |grad Phi|/a0, and the inherited identity F_std'(x) = x*mu_std(x). No manifold, metric, action, or field equation is constructed (MasterEquationSpec.md, RN-ME-SPEC-0.1)."
     observable: "none directly (formal typing layer); the constitutive law it types is scored on galaxy rotation curves"
     falsifier: "failure of the inherited identity F_std' = x*mu_std, or a negative dimensionless gradient"
+
+  - module: PostulateReduction
+    tier: STRUCT
+    theorems: 5
+    structures: 2
+    plain_real_defs: 0
+    denotes: "the shape postulate of the galaxy law in three equivalent forms: with chirality m = tanh(psi), Fisher angle arcsin(mu) = slope angle arctan(x) holds iff x = sinh(psi) (Gudermannian), which with F' = x*mu_std gives dF/dpsi = x^2 (Postulate R); and the exact identity a/sqrt(a^2 + a_H^2) = mu_std(a/a_H) with mu(x)^2 + mu(1/x)^2 = 1, i.e. mu_std as the ratio of the Minkowski and de Sitter Unruh temperatures (algebra only; the physical identification is open)"
+    observable: "galaxy rotation curves through the AQUAL law with mu_std; the temperature reading is not separately observable"
+    falsifier: "failure of the Gudermannian or temperature-ratio identities, or a galaxy-scale interpolation measured to differ from mu_std"
+
+  - module: EquipartitionRestEnergy
+    tier: ARITH
+    theorems: 2
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the algebra of holographic equipartition: N = 4 pi r^2 c^3/(G hbar) bits at the Unruh temperature of g = GM/r^2 give (1/2) N k T = M c^2 exactly; on the de Sitter horizon (R = c/H, Gibbons-Hawking T) the same chain gives c^5/(G H) = 2 M_crit c^2. Inputs are definitions; the physical reading is open"
+    observable: "none directly (an identity among standard inputs); the cosmic-horizon version relates to the critical density"
+    falsifier: "an algebraic slip in either identity (any leftover factor of hbar, 2 pi, or r)"
+
+  - module: SMGaugeFromSU5
+    tier: ARITH
+    theorems: 15
+    structures: 0
+    plain_real_defs: 0
+    denotes: "SU(5) broken by the Z2 Wilson line diag(1,1,1,-1,-1): commutant su(3)+su(2)+u(1) with hypercharge 6Y = diag(-2,-2,-2,3,3), the SM hypercharges of 5bar + 10, per-generation cancellation of the four gauge anomalies, and the Z6 that acts trivially, i.e. the gauge group (SU3 x SU2 x U1)/Z6"
+    observable: "the measured Standard Model gauge group and hypercharge assignments"
+    falsifier: "a mismatch with the observed hypercharges or a nonvanishing anomaly"
+
+  - module: AGLPIndex
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the index arithmetic of the AGLP SU(5) line-bundle model: sum k_a^3 = -36, index -6 on the cover and -3 after the free Z2 quotient (three families), with the 10s from L2 and L5 and the 5bars from L2 x L4 and L4 x L5 (arithmetic of Hirzebruch-Riemann-Roch, not HRR itself)"
+    observable: "the number of fermion generations (three)"
+    falsifier: "an index other than -3 downstairs"
+
+  - module: ITTProgramLemmas
+    tier: STRUCT
+    theorems: 11
+    structures: 1
+    plain_real_defs: 0
+    denotes: "program lemmas: chi(O(k)) on CP^2 = (k+1)(k+2)/2 = 3 at k = 1; the two-channel union 1 - (1-theta)^2 = theta(2-theta) = kappa^2 for independent channels; the trit no-go (equal computational-basis statistics, different Fourier amplitudes); mu_std = sin(arctan x) and the Fisher angle of the chirality equal to arctan x"
+    observable: "three generations (CP^2 count); the mu_std shape on galaxies"
+    falsifier: "failure of any of the listed identities"
+
+  - module: MuTermDiscreteSymmetry
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "discrete symmetries that forbid the MSSM mu-term for family-universal SU(5) charges: no Z2 works; before anomalies the minimal is Z3^R; with Green-Schwarz anomaly universality Z3^R is anomalous and the minimal anomaly-free choice is Z4^R (Lee et al. Table 2.1 reproduced)"
+    observable: "absence of a large Higgs mass term and of fast proton decay"
+    falsifier: "a family-universal Z2 that forbids mu while keeping the Yukawas, or an anomaly-free Z3^R"

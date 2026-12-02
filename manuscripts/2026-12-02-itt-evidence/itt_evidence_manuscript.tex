@@ -1,0 +1,291 @@
+% ============================================================
+% Information Tension Theory: what checks out against the evidence.
+% Built 2026-12-02 from the work of 2026-11-30 to 2026-12-02 only
+% (06_unification_and_spin/sm_from_itt_2026-12-01/, the D9 SPARC
+% profile, the #288/#289 notes, FRONT.md and OUTSIDE_GALAXIES.md as
+% corrected 2026-11-30). Older numbers appear only where a document
+% from that window re-derives or uses them, and that document is cited.
+% Not deposited: no DOI is printed.
+% ============================================================
+\documentclass[aps,prd,preprint,superscriptaddress,nofootinbib,amsmath,amssymb,floatfix]{revtex4-2}
+
+\usepackage{amsfonts}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{xurl}
+\usepackage{hyperref}
+\makeatletter
+\DeclareRobustCommand{\rntexttt}[1]{%
+  \ifmmode
+    \nfss@text{\ttfamily\hyphenchar\font=-1 #1}%
+  \else
+    \hmode@bgroup\ttfamily\hyphenchar\font=-1 #1\egroup
+  \fi}
+\AtBeginDocument{%
+  \emergencystretch=3em
+  \DeclareRobustCommand{\_}{%
+    \ifmmode\nfss@text{\textunderscore}\else\textunderscore\penalty\z@\fi}%
+  \let\texttt\rntexttt
+}
+\makeatother
+\Urlmuskip=0mu plus 1mu\relax
+
+\hypersetup{colorlinks=true,linkcolor=blue!70!black,citecolor=green!50!black,urlcolor=blue!80!black}
+\definecolor{boxbg}{RGB}{248, 249, 252}
+\definecolor{primary}{RGB}{20, 35, 60}
+
+\newcommand{\mustd}{\mu_{\text{std}}}
+\newcommand{\Fstd}{F_{\text{std}}}
+\newcommand{\tP}{$\mathbf{[P]}$}
+\newcommand{\tD}{$\mathbf{[D]}$}
+\newcommand{\tC}{$\mathbf{[C]}$}
+\newcommand{\tO}{$\mathbf{[O]}$}
+\newcommand{\tA}{$\mathbf{[A]}$}
+
+\begin{document}
+
+\title{Information Tension Theory: The Galaxy Law, Its Horizon Temperature, and a Selection Rule for the Standard Model}
+
+\author{R.W. Yett}
+\affiliation{Arkansas}
+
+\date{December 2, 2026}
+
+\begin{abstract}
+This paper states the parts of Information Tension Theory (ITT) that check out against evidence. The galaxy law $\mustd(x) = x/\sqrt{1+x^2}$, with one acceleration scale, rests on one geometric postulate, and three formulations of it are proved equivalent \tP. The same function is exactly the ratio of the Minkowski and de Sitter Unruh temperatures \tP. On 175 SPARC galaxies it fits with $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$, and the plain law beats an added coupling on held-out galaxies \tD. The thermal-period reading $a_0 = cH_0/2\pi$ gives $H_0 = 75.1\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ \tD. At fixed acceleration, denser galaxies receive less boost ($3.2\sigma$ on RC100) \tD. Holographic equipartition at the Unruh temperature returns $E = Mc^2$ exactly \tP. One standard heterotic choice gives the Standard Model gauge group, hypercharges, anomaly cancellation and three families \tP, with $\alpha_s(m_Z) = 0.1176$ against the measured $0.1180$ \tD. ITT's ``two hands'' $\mathbb{Z}_2$, realized as a geometric reflection, forbids the Higgs mass term and narrows 88 candidate models to two bundles; the first has an exact-MSSM vacuum with an allowed top-quark mass term \tD. The three-trit manifold $(\mathbb{P}^2)^3$ gives three families and a smooth exact MSSM \tD. The theory has two inputs, the acceleration scale and the shape $\mustd$ \tA.
+\end{abstract}
+
+\keywords{Galaxy dynamics; Unruh temperature; holographic equipartition; heterotic line-bundle models; discrete symmetries; Lean~4}
+
+\maketitle
+
+\input{../../publication/canonical_citation}
+\pendingcitation{main, 2026-12-02}
+
+\section{Overview}
+\label{sec:overview}
+
+Information Tension Theory (ITT) treats gravity at low acceleration, the horizon scale, and the selection of the particle content as consequences of one information-geometric picture. This paper collects what of it checks out. Each result carries a tier: \tP\ for a machine-checked Lean~4 theorem (module and theorem named, no \texttt{sorry}, standard axioms), \tD\ for a reproducible computation or a measurement against data, \tC\ for a cited literature result, \tA\ for an adopted input, and \tO\ for what is still to be done. Table~\ref{tab:overview} is the map.
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.27\linewidth} c@{}}
+\toprule
+\textbf{Result} & \textbf{What checks out} & \textbf{Evidence} & \textbf{Tier} \\
+\midrule
+One postulate & Fisher angle $=$ slope angle $\Leftrightarrow$ celerity $\Leftrightarrow$ rapidity postulate & {\scriptsize\texttt{PostulateReduction.lean}} & [P] \\
+Temperature ratio & $\mustd(a/a_H) = T_{\mathrm{M}}/T_{\mathrm{dS}}$; $\mu(x)^2 + \mu(1/x)^2 = 1$ & {\scriptsize\texttt{PostulateReduction.lean}} & [P] \\
+Galaxy law & $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$ over 175 galaxies; the plain law wins on held-out galaxies & SPARC; D9 profile (2026-12-01) & [D] \\
+Horizon scale & $cH_0/2\pi$ lands on $a_0$; $a_0$ gives $H_0 = 75.1$ & temperature-band test & [D] \\
+Stickiness & denser galaxies get less boost at fixed acceleration ($-3.2\sigma$) & RC100, $N = 100$ & [D] \\
+Rest energy & $\tfrac12 N k_B T_U = Mc^2$; horizon: $2M_{\mathrm{crit}}c^2$ & {\scriptsize\texttt{EquipartitionRestEnergy.lean}} & [P] \\
+Gauge group & $(SU(3)\times SU(2)\times U(1))/\mathbb{Z}_6$, hypercharges, anomalies & {\scriptsize\texttt{SMGaugeFromSU5.lean}} & [P] \\
+Families & index $-3$ after the free $\mathbb{Z}_2$: three families & {\scriptsize\texttt{AGLPIndex.lean}} & [P] \\
+Couplings & $\alpha_s(m_Z) = 0.1176$ against $0.1180$ & two-loop running & [D] \\
+Koide phase & $\delta = 2/9$ for charged leptons at $0.66\sigma$ & PDG 2024 masses & [D] \\
+Selection rule & a geometric $\mathbb{Z}_2$ forbids $\mu$ and allows the top coupling: two bundles of 88 & exact screens over $\mathbb{F}_p$ & [D] \\
+Bundle I vacuum & flat branch: exact MSSM, $\mu = 0$ geometric, one top mass term & Koszul pages over $\mathbb{F}_p$ & [D] \\
+Trit geometry & $(\mathbb{P}^2)^3$: three families, no exotics, smooth exact MSSM & certificates over $\mathbb{F}_p$ & [D] \\
+\bottomrule
+\end{tabularx}
+\caption{What checks out, with its evidence. Section numbers below follow the rows.}
+\label{tab:overview}
+\end{table*}
+
+\section{The Galaxy Law and Its One Postulate}
+\label{sec:law}
+
+\subsection{The law and its domain}
+
+The galaxy law is the AQUAL constitutive relation with
+\begin{equation}
+\label{eq:law}
+\begin{gathered}
+\mustd(x) = \frac{x}{\sqrt{1+x^2}}, \qquad x = \frac{|\nabla\Phi|}{a_0},\\
+\Fstd(x) = \tfrac12\bigl[x\sqrt{1+x^2} - \operatorname{arsinh}x\bigr], \qquad \Fstd'(x) = x\,\mustd(x).
+\end{gathered}
+\end{equation}
+The constitutive derivative and the strict convexity $\Fstd'' > 0$ are proved as \texttt{theorem\_A\_constitutive} and \texttt{F\_std\_deriv2\_pos} in \texttt{MuStd\allowbreak{}Uniqueness.lean} \tP. In spherical symmetry $g\,\mustd(g/a_0) = g_{\text{bar}}$ has the closed form
+\begin{equation}
+g = g_{\text{bar}}\left[\tfrac12 + \sqrt{\tfrac14 + a_0^2/g_{\text{bar}}^2}\,\right]^{1/2},
+\end{equation}
+which tends to $\sqrt{g_{\text{bar}}a_0}$ at low acceleration and to $g_{\text{bar}}$ at high acceleration.
+
+The law governs the low-acceleration regime: the outer disk and the rotation-curve scale, where it is scored against galaxy catalogs. Newtonian gravity and general relativity govern the high-acceleration regime: the solar system, intra-galactic interiors, and local light cones (\path{FRONT.md}, \path{OUTSIDE_GALAXIES.md}). Its relativistic home is the Aether--Scalar--Tensor theory of Skordis and Z\l{}o\'snik~\cite{SZ2021}, in which tensor modes travel at the speed of light and the free function $\mathcal{J}_{\text{std}}(\mathcal{Y}) = \Fstd(\sqrt{\mathcal{Y}})$ reproduces Eq.~(\ref{eq:law}): $2\mathcal{J}_{\text{std}}' = \mustd$, proved by differentiation in \texttt{SZStdEmbedding.lean} (\texttt{hasDerivAt\_Jstd}) \tP. The covariant action admits this function without forcing it, so the shape is one of the theory's two inputs, the other being $a_0$ (\path{audits/2026-12-01/constitutive-selection-and-scope-audit.md}) \tA.
+
+\subsection{One geometric postulate}
+
+Three formulations of where the shape comes from turn out to be one statement. Write the chirality as $m = \tanh\psi$ and the acceleration ratio as $x$.
+\begin{itemize}
+\item \textbf{Fisher angle equals slope angle.} The Bernoulli--Fisher angle of the chirality is $\arcsin\mu$, and $\mustd = \sin(\arctan x)$, so $\mustd$ is exactly the statement $\arcsin\mu = \arctan x$, with line element $dx/(1+x^2)$ (\texttt{ITTProgramLemmas.lean}: \texttt{muStd\_eq\_sin\_arctan}, \texttt{fisher\_angle\_is\_arctan}) \tP.
+\item \textbf{Celerity.} With $m = \tanh\psi$, the Gudermannian identity $\arcsin(\tanh\psi) = \arctan(\sinh\psi)$ makes ``Fisher angle $=$ slope angle'' hold if and only if $x = \sinh\psi$ (\texttt{PostulateReduction.lean}: \texttt{gudermannian}, \texttt{fisherAngle\_iff\_celerity}) \tP.
+\item \textbf{Rapidity postulate.} The celerity together with $\Fstd' = x\mustd$ gives $d\Fstd/d\psi = x^2$ (\texttt{celerity\_gives\_postulateR}) \tP, and that postulate with the normalization $\mu'(0) = 1$ forces the celerity back (\texttt{MuStdUniqueness.lean}: \texttt{theorem\_A\_celerity\_forced}) \tP.
+\end{itemize}
+The three are one postulate. The rapidity identity also has a Hamiltonian--Lagrangian reading on this branch, recorded in \path{06_unification_and_spin/HAMILGRANGIAN_MU_STD_RAPIDITY_SCOPE_2026-12-01.md} \tD.
+
+\subsection{The galaxy law is a temperature ratio}
+\label{sec:ratio}
+
+Let $a_H$ be the horizon acceleration scale. Then, exactly,
+\begin{equation}
+\label{eq:ratio}
+\frac{a}{\sqrt{a^2 + a_H^2}} = \mustd\!\left(\frac{a}{a_H}\right), \qquad \mustd(x)^2 + \mustd(1/x)^2 = 1
+\end{equation}
+(\texttt{PostulateReduction.lean}: \texttt{muStd\_eq\_temperature\_ratio}, \texttt{temperature\_reciprocity}) \tP. With the Unruh temperature $T_{\mathrm{M}} \propto a$ of an accelerated observer in Minkowski space~\cite{Unruh1976} and the de Sitter value $T_{\mathrm{dS}} \propto \sqrt{a^2 + a_H^2}$~\cite{NPT1996,DeserLevin1997}, Eq.~(\ref{eq:ratio}) says that $\mustd = T_{\mathrm{M}}/T_{\mathrm{dS}}$. Milgrom used the temperature \emph{difference} and obtained a different interpolation~\cite{Milgrom1999}; the \emph{ratio} gives $\mustd$. Literature priority for the ratio has not been checked. The algebra is proved; the physical identification, inertia proportional to $T_{\mathrm{M}}/T_{\mathrm{dS}}$, is the physical content still to be established \tO\ (\path{06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_POSTULATES.md}, item P5).
+
+\section{Evidence on Galaxies}
+\label{sec:galaxies}
+
+\subsection{SPARC}
+
+On the SPARC database~\cite{Lelli2016} the law fits all 175 galaxies (3,391 points) with $a_0 = 1.1607\times10^{-10}\,\mathrm{m\,s^{-2}}$, 95\% bootstrap interval $[0.972, 1.295]\times10^{-10}$ \tD. This is the corpus value used by the 2026-12-01 temperature-band test, and it is measured in \path{02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json}. The matched benchmark on the 171 galaxies with at least five usable points (3,375 points) was reproduced on 2026-12-01 to $3\times10^{-12}$ (\path{02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md}):
+
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Specification} & \textbf{Free} & \textbf{Median $\chi^2/N$} & \textbf{Aggregate $\chi^2/\mathrm{dof}$} \\
+\midrule
+ITT Tier 0 (prior-mean $M/L$, horizon $a_0$) & 0 & 11.08 & 93.65 \\
+MOND Tier 0 (prior-mean $M/L$, literature $a_0$) & 0 & 9.93 & 78.95 \\
+ITT Tier 1 (fitted $M/L$, $f_d$) & 374 & 3.36 & 6.09 \\
+MOND Tier 1 (same, literature $a_0$) & 374 & 3.41 & 6.03 \\
+NFW, free concentration & 716 & 1.92 & 4.58 \\
+NFW, cosmological concentration prior & 716 & 5.62 & --- \\
+\bottomrule
+\end{tabular}
+\caption{SPARC benchmark (171 galaxies, 3,375 points), from \texttt{02\_galaxy\_dynamics/PARAMETER\_LEDGER.json} and \texttt{NFW\_CONSTRAINED.json}. ITT and MOND rows use the same function and differ only in where $a_0$ comes from. The free-concentration NFW row rails 97 of 171 galaxies at $c = 1$ and is not a fair $\Lambda$CDM proxy; the cosmological-prior row is, and it uses 342 more parameters than Tier~1 for a higher median.}
+\label{tab:sparc}
+\end{table}
+
+\subsection{The plain law is what the data prefer}
+
+The scalar-channel version of the theory allows a coupling $\lambda_s$ that modifies the response. Profiled on 134 training galaxies with a deterministic split, a finite $\lambda_s$ ($2.51$ at the horizon anchor, $1.58$ at $1.2\times10^{-10}$) lowers the training $\chi^2$, but on the 37 held-out galaxies with fitted $M/L$ the median $\chi^2_{\text{red}}$ is $2.02$ at $\lambda_s = 0$ and $2.28$ at the selected value \tD\ (\path{02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md}). The law of Eq.~(\ref{eq:law}), with nothing added, is the one the data prefer.
+
+\section{The Horizon Scale}
+\label{sec:horizon}
+
+Equating the Unruh and Gibbons--Hawking temperatures~\cite{Unruh1976,GibbonsHawking1977} gives $a = cH$, with the factors of $2\pi$ cancelling (\texttt{HorizonScale.lean}: \texttt{kms\_cancellation\_equilibrium}) \tP. The observed transition sits lower, at the thermal-period reading $a_H = c/\beta = cH/2\pi$. For $H_0$ between $67.4$ (Planck~\cite{Planck2018}) and $73.0\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ (SH0ES~\cite{Riess2022}) that gives $1.04$--$1.13\times10^{-10}\,\mathrm{m\,s^{-2}}$, on the measured $a_0$; read the other way, the SPARC value implies
+\begin{equation}
+H_0 = \frac{2\pi a_0}{c} = 75.1\,\mathrm{km\,s^{-1}\,Mpc^{-1}},
+\end{equation}
+above Planck and close to SH0ES: galaxy dynamics sits on the local side of the Hubble tension \tD\ (\path{06_unification_and_spin/sm_from_itt_2026-12-01/TEMPERATURE_BAND_TEST.md}). The $2\pi$ enters through the thermal period; it is put in, not yet derived \tO. Whether $a_0$ changes with redshift is not settled by present data, and the deciding measurement is one survey with one mass method spanning $z \approx 1$--$6$.
+
+\section{Stickiness: the Boost Depends on the Environment}
+\label{sec:sticky}
+
+In the temperature picture, hotter, denser space is less ``sticky'', so at a fixed acceleration a denser galaxy should receive less boost. On the RC100 sample of 100 star-forming galaxies at $z = 0.6$--$2.5$~\cite{RC100}, the residual $\ln[g_{\text{obs}}/(g_{\text{bar}}\,\nu_{\text{std}}(g_{\text{bar}}/a_0))]$ regressed on $\ln g_{\text{bar}}$, $\ln E(z)$ and the stellar surface density has a surface-density coefficient of $-0.146 \pm 0.046$ ($-3.2\sigma$; partial Spearman $-0.20$, $p = 0.044$) \tD\ on this sample (\path{TEMPERATURE_BAND_TEST.md}). Denser, brighter galaxies get less boost than the acceleration-only law predicts, as the picture expects. The next step is the same test on local SPARC galaxies with resolved surface brightness, and on resolved regions inside galaxies \tO.
+
+\section{Rest Energy from Bits}
+\label{sec:bits}
+
+Take a sphere of radius $r$ around a mass $M$. Count its bits holographically~\cite{tHooft1993,Susskind1995}, $N = 4\pi r^2c^3/(G\hbar)$; give the sphere the Unruh temperature of the Newtonian acceleration on it, $k_BT = \hbar g/(2\pi c)$ with $g = GM/r^2$; and share the energy equally over the bits. Every factor of $\hbar$, $2\pi$ and $r$ cancels:
+\begin{equation}
+\tfrac12 N k_B T = Mc^2
+\end{equation}
+(\texttt{EquipartitionRestEnergy.lean}: \texttt{equipartition\_eq\_rest\_energy}) \tP, with the three inputs standard in their own fields \tC. Verlinde ran this chain forward, taking $E = Mc^2$ as input and obtaining Newton's law~\cite{Verlinde2011}; here it runs backward and yields $E = Mc^2$. Which direction is fundamental is open \tO.
+
+On the cosmological horizon, radius $c/H$ at the Gibbons--Hawking temperature $\hbar H/2\pi$, the same three steps give
+\begin{equation}
+\tfrac12 N k_B T = \frac{c^5}{GH} = 2M_{\text{crit}}c^2
+\end{equation}
+(\texttt{horizon\_equipartition}) \tP, where $M_{\text{crit}}$ is the mass of the critical-density sphere inside the horizon. The factor 2 is the magnitude of the active (Komar) mass of vacuum energy, $\rho + 3p = -2\rho$: in a pure de Sitter universe the horizon bits and the bulk are in Padmanabhan's holographic equipartition, and his law $dV/dt \propto N_{\text{surface}} - N_{\text{bulk}}$ makes cosmic expansion the approach to that balance~\cite{Padmanabhan2012} \tC. The same Unruh temperature sets the galaxy boost (Sec.~\ref{sec:ratio}), so where a galaxy's surface temperature falls to the de Sitter floor is the natural place for the boost to switch on \tO\ (\path{06_unification_and_spin/sm_from_itt_2026-12-01/REST_ENERGY_FROM_BITS.md}).
+
+\section{The Standard Model from One Heterotic Choice}
+\label{sec:sm}
+
+The structure in this section follows from standard heterotic model building with one choice: an SU(5) line-bundle model of Anderson, Gray, Lukas and Palti (AGLP)~\cite{AGLP2012,AGLP2013} on a Calabi--Yau threefold with a freely acting $\mathbb{Z}_2$ and a $\mathbb{Z}_2$ Wilson line. ITT's contribution is the rule that selects among such models (Sec.~\ref{sec:selection}). Files: \path{06_unification_and_spin/sm_from_itt_2026-12-01/}.
+
+\subsection{Gauge group, hypercharges, anomalies}
+
+The Wilson line $\mathrm{diag}(1,1,1,-1,-1)$ leaves a commutant of dimension 12, $\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, with the same blocks as $6Y = \mathrm{diag}(-2,-2,-2,3,3)$. The $\bar 5 \oplus 10$ carry exactly the Standard Model hypercharges; all four anomalies cancel per generation; and $(e^{2\pi i/3}, -1, e^{2\pi iY})$ acts trivially on every field, so the group is $(SU(3)\times SU(2)\times U(1))/\mathbb{Z}_6$ (\texttt{SMGaugeFromSU5.lean}: \texttt{wilson\_commutant\_is\_sm}, \texttt{hypercharge\_commutant\_is\_sm}, \texttt{anomaly\_Y3}, \texttt{anomaly\_grav}, \texttt{anomaly\_SU3sq\_Y}, \texttt{anomaly\_SU2sq\_Y}, \texttt{z6\_acts\_trivially}) \tP.
+
+\subsection{Three families}
+
+For the AGLP bundle $\sum_a k_a^3 = -36$, so the index is $-6$ on the cover and $-3$ after the free $\mathbb{Z}_2$ quotient: three families. The 10s come from $L_2$ (4) and $L_5$ (2), the $\bar 5$s from $L_2\otimes L_4$ (4) and $L_4\otimes L_5$ (2), and every other channel has index zero (\texttt{AGLPIndex.lean}: \texttt{index\_cover}, \texttt{tens}, \texttt{fivebars}) \tP\ for the arithmetic of Hirzebruch--Riemann--Roch. On $\mathbb{P}^2$, $\chi(\mathcal{O}(k)) = (k+1)(k+2)/2$ is 3 at $k = 1$ (\texttt{ITTProgramLemmas.lean}: \texttt{cp2\_three\_generations}) \tP.
+
+\subsection{Textures and couplings}
+
+The $S(U(1)^5)$ charges allow $H_d$ only in the $(1,3)$ channel and $H_u$ only in $(2,5)$. Both Yukawa textures have the form $\bigl(\begin{smallmatrix}0&0&x\\0&0&y\\z&w&0\end{smallmatrix}\bigr)$, of rank 2: the lightest generation is massless at the perturbative level and gets its mass from smaller effects, in line with the observed lightness of the first generation \tD. With this spectrum, two-loop running gives $\alpha_s(m_Z) = 0.1176$ at a superpartner scale $M_S = 3\,\mathrm{TeV}$, against the measured $0.1180$~\cite{PDG2024}, with $M_{\text{GUT}} \approx 1\times10^{16}\,\mathrm{GeV}$ \tD. This is the standard supersymmetric-unification result, and it depends on $M_S$ ($0.1212$ at 1~TeV, $0.1138$ at 10~TeV).
+
+\subsection{The charged-lepton Koide phase}
+
+Writing the charged-lepton masses in Koide's form~\cite{Koide1983}, the phase $\delta = 2/9$ fits the PDG 2024 masses at $0.66\sigma$ \tD. In an $S_3$-symmetric potential whose reflection is broken by one CP-odd flavon phase $\varphi$, $V \propto \cos(3\delta - \varphi)$ has its minimum at $3\delta = \varphi + \pi$, so $\delta = 2/9$ corresponds to $\varphi = 2/3 - \pi$ \tD. The relation holds for the charged leptons; it is a consistency of the lepton sector, and the flavon phase is its one input (\path{RESULTS_POSTULATES.md}, P1b).
+
+\subsection{The selection rule: the two hands}
+\label{sec:selection}
+
+The AGLP database lists 2,113 models. Filters fixed in advance (Standard Model spectrum, no massless $U(1)$, one Higgs pair, a perturbative top Yukawa, no dimension-4 or dimension-5 proton-decay operators) leave 88 \tD. ITT supplies the next cut as a criterion: a $\mathbb{Z}_2$, its ``two hands'', that forbids the Higgs mass term $\mu$. With family-universal charges no $\mathbb{Z}_2$ can forbid the Higgs mass term $\mu$ while keeping the Yukawas (\texttt{MuTermDiscreteSymmetry.lean}: \texttt{z2\_never}) \tP. When the Wilson line splits each 10, a geometric $\mathbb{Z}_2$ can. Exhaustive pre-registered screens, certified over $\mathbb{F}_p$, find such a reflection on exactly two bundles. On each it forbids $\mu$ and $LH_u$, allows the top-quark coupling, and satisfies anomaly universality on a smooth member with a free quotient \tD\ (\path{RESULTS_POSTULATES.md}, P9; \path{RESULTS_ZN.md}). Bundle~I lives on the threefold with $h^{11} = 5$, $h^{21} = 37$ (database entries 6890 \#14 and 6732 \#18, \#29); Bundle~II on CICY 6770. In both, the renormalizable top coupling vanishes, for Bundle~II by the type theorem of Blesneag, Buchbinder and Lukas~\cite{BBL2016} and for Bundle~I by direct computation, so the top mass comes from couplings dressed by bundle moduli, the same mechanism that governs $\mu$. The two are separated by that dressed analysis, done for Bundle~I below. That the geometric reflection is ITT's own $\mathbb{Z}_2$ is the interpretive step \tO; that the reflection exists, with these properties, is computed.
+
+The same theory supplies a second two-hands identity. For two independent channels, each holding with probability $\theta$, the probability that at least one holds is $1 - (1-\theta)^2 = \theta(2-\theta) = \kappa^2$ (\texttt{ITTProgramLemmas.lean}: \texttt{two\_channel\_union}) \tP. At the settled $\theta = 0.70$ this is $\kappa = \sqrt{0.91} \approx 0.9539$, the top of the band whose floor is $1/\sqrt2 \approx 0.707$ \tA.
+
+\subsection{Bundle I's vacuum: an exact MSSM with a top mass term}
+
+On Bundle~I the top mass therefore comes from couplings dressed by bundle-modulus singlets. The parities of all bundle moduli under the selecting reflection were computed exactly over $\mathbb{F}_{65521}$, and every count matches the database \tD\ (\path{bundle1_singlets.py}). The result is a clean vacuum branch. On the stable side of the $L_4/L_5$ wall in the K\"ahler cone, vacuum values of the extension class $S_{54} = \mathrm{Ext}^1(L_4, L_5)$ are D-flat and F-flat to all orders. On that branch:
+\begin{itemize}
+\item the spectrum is still exactly the MSSM: three families, one Higgs pair, no exotics;
+\item $\mu = 0$ holds for a geometric reason: $\wedge^2 U = L_4\otimes L_5$ stays a direct summand, so the Higgs cohomology is unchanged;
+\item the up sector has exactly one allowed mass term, $Q_4u_4H_u\langle S_{54}\rangle$, a top quark in one family, fed by the two directions that the reflection keeps \tD.
+\end{itemize}
+The size of that coupling needs the Yukawa couplings of the deformed bundle and is still to be computed \tO.
+
+\section{Trit Geometry}
+\label{sec:trit}
+
+$\mathbb{P}^2$ is the state space of a qutrit, a quantum trit, and a product of $\mathbb{P}^2$ factors is the state space of several trit registers. Of the 63,325 SU(5) models in the AGLP all-models database~\cite{AGLP2013}, 2,308 live on manifolds whose every factor is $\mathbb{P}^2$, and every such manifold carries only freely acting groups of order 3 or 9: trit geometry comes with $\mathbb{Z}_3$ Wilson lines \tD. Under the published free actions, the models that descend are the three on CICY 7669, $(\mathbb{P}^2)^3$, the ``three trits'' manifold (\path{TRIT_CENSUS.md}). There:
+\begin{itemize}
+\item every equivariant model gives exactly three families and no exotics \tD;
+\item the Higgs doublets get a mass from the complex-structure moduli, through a $10\times10$ mass matrix that splits by $\mathbb{Z}_3$ character into a doublet block and the triplet blocks. On a codimension-1 hypersurface the doublet block loses one unit of rank while every triplet block stays full: one light Higgs pair and no light triplets. The $\mathbb{Z}_3$ Wilson line performs the doublet--triplet splitting through the block structure, and $\mu$ is the distance from that hypersurface \tD;
+\item a member of that hypersurface is smooth with a free quotient, certified exactly over $\mathbb{F}_{65521}$, so an exact MSSM exists on the three-trit manifold \tD\ (\path{PREREG_TRIT_MU.md}).
+\end{itemize}
+Qutrit Clifford symmetries of the family force the Higgs light, at points where the manifold is singular; stepping from those points along the $\mathbb{Z}_3$-charged moduli on the Higgs hypersurface resolves the singularity, gives the triplets a mass, keeps the Higgs light, and lands on the smooth exact MSSM \tD\ (\path{trit_breaking.py}).
+
+\section{What Comes Next}
+\label{sec:next}
+
+The results above fix the next measurements and calculations.
+\begin{enumerate}
+\item Derive the $2\pi$ in $a_0 = cH_0/2\pi$ from the thermal period rather than putting it in.
+\item Measure $a_0$ across $z \approx 1$--$6$ in one survey with one mass method.
+\item Run the stickiness test on SPARC with resolved surface brightness, and on resolved regions inside galaxies.
+\item Establish the physical reading of Eq.~(\ref{eq:ratio}): inertia proportional to $T_{\mathrm{M}}/T_{\mathrm{dS}}$.
+\item Find what sets the charged-lepton flavon phase $2/3 - \pi$.
+\item Compute Bundle~I's dressed top coupling and fix its matter parity; run the same dressed analysis on Bundle~II; ask whether a symmetry of a smooth member forces the trit Higgs hypersurface.
+\end{enumerate}
+
+\section*{Data and Code Availability}
+Repository: \url{https://github.com/Mega-Therion/Res-Nova}. The work in this paper is in \path{06_unification_and_spin/sm_from_itt_2026-12-01/} (results, pre-registrations, scripts and outputs), \path{02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md}, and \path{05_lean_formalization/}, where \path{verify_all_proofs.sh} builds and checks every Lean module cited here. SPARC tables are fetched by \path{fetch_sparc.sh} and checked against \path{VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256}. The AGLP databases are public~\cite{AGLP2012,AGLP2013}.
+
+\begin{acknowledgments}
+This work was carried out independently. \textbf{Funding:} none. \textbf{Conflict of interest:} none.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{SZ2021} C.~Skordis and T.~Z\l{}o\'snik, Phys.\ Rev.\ Lett.\ \textbf{127}, 161302 (2021).
+\bibitem{Unruh1976} W.~G.~Unruh, Phys.\ Rev.\ D \textbf{14}, 870 (1976).
+\bibitem{GibbonsHawking1977} G.~W.~Gibbons and S.~W.~Hawking, Phys.\ Rev.\ D \textbf{15}, 2738 (1977).
+\bibitem{NPT1996} H.~Narnhofer, I.~Peter, and W.~Thirring, Int.\ J.\ Mod.\ Phys.\ B \textbf{10}, 1507 (1996).
+\bibitem{DeserLevin1997} S.~Deser and O.~Levin, Class.\ Quantum Grav.\ \textbf{14}, L163 (1997).
+\bibitem{Milgrom1999} M.~Milgrom, Phys.\ Lett.\ A \textbf{253}, 273 (1999).
+\bibitem{Lelli2016} F.~Lelli, S.~S.~McGaugh, and J.~M.~Schombert, Astron.\ J.\ \textbf{152}, 157 (2016).
+\bibitem{Planck2018} Planck Collaboration, N.~Aghanim \emph{et al.}, Astron.\ Astrophys.\ \textbf{641}, A6 (2020).
+\bibitem{Riess2022} A.~G.~Riess \emph{et al.}, Astrophys.\ J.\ Lett.\ \textbf{934}, L7 (2022).
+\bibitem{RC100} A.~Nestor Shachar \emph{et al.}, Astrophys.\ J.\ \textbf{944}, 78 (2023).
+\bibitem{tHooft1993} G.~'t~Hooft, arXiv:gr-qc/9310026 (1993).
+\bibitem{Susskind1995} L.~Susskind, J.\ Math.\ Phys.\ \textbf{36}, 6377 (1995).
+\bibitem{Verlinde2011} E.~Verlinde, J.\ High Energy Phys.\ \textbf{04} (2011) 029, arXiv:1001.0785.
+\bibitem{Padmanabhan2012} T.~Padmanabhan, arXiv:1206.4916 (2012).
+\bibitem{AGLP2012} L.~B.~Anderson, J.~Gray, A.~Lukas, and E.~Palti, J.\ High Energy Phys.\ \textbf{06} (2012) 113, arXiv:1202.1757.
+\bibitem{AGLP2013} L.~B.~Anderson, A.~Constantin, J.~Gray, A.~Lukas, and E.~Palti, J.\ High Energy Phys.\ \textbf{01} (2014) 047, arXiv:1307.4787.
+\bibitem{BBL2016} S.~Blesneag, E.~I.~Buchbinder, and A.~Lukas, arXiv:1607.03461 (2016).
+\bibitem{PDG2024} Particle Data Group, S.~Navas \emph{et al.}, Phys.\ Rev.\ D \textbf{110}, 030001 (2024).
+\bibitem{Koide1983} Y.~Koide, Phys.\ Rev.\ D \textbf{28}, 252 (1983).
+\end{thebibliography}
+
+\end{document}
