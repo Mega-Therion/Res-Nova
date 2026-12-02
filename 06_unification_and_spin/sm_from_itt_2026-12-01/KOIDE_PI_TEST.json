@@ -1,0 +1,9 @@
+{
+ "delta_measured": 0.22222170877231154,
+ "delta_sigma_from_tau": 7.80220437104906e-07,
+ "delta_if_ratio_is_minus_pi": 0.22248573867612795,
+ "delta_two_ninths": 0.2222222222222222,
+ "pull_pi_hypothesis_sigma": 338.4042396993876,
+ "pull_2_9_sigma": 0.658083134270396,
+ "m_tau_predicted_by_pi_hypothesis_MeV": 1807.723315441271
+}

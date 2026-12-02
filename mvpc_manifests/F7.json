@@ -1,12 +1,12 @@
 {
   "schema_version": "mvpc-claim-manifest-v1",
   "claim_id": "F7",
-  "title": "Lean 4 Formal Verification Suite (17 Tracked Modules)",
-  "statement": "All 17 tracked Lean 4 formalization modules elaborate cleanly under Lean v4.33.0-rc1 and pinned Mathlib 5eec30bc with 0 sorry and exclusively standard foundational axioms [propext, Classical.choice, Quot.sound].",
+  "title": "Lean 4 Formal Verification Suite (16 Tracked Modules)",
+  "statement": "All 16 tracked Lean 4 formalization modules elaborate cleanly under Lean v4.33.0-rc1 and pinned Mathlib 5eec30bc with 0 sorry and exclusively standard foundational axioms [propext, Classical.choice, Quot.sound].",
   "epistemic_tier": "[P]",
   "status": "VERIFIED",
   "target_backend": "lean4",
-  "module_count": 17,
+  "module_count": 16,
   "artifacts": [
     {
       "path": "05_lean_formalization/AXIOMS_V2.lean",
@@ -79,11 +79,6 @@
       "role": "physics_proof"
     },
     {
-      "path": "05_lean_formalization/SovereignRegularity.lean",
-      "sha256": "695b817d7f2aa133ada35246fede813972bfdf532272f6a351cbf7cb06cb9c5f",
-      "role": "physics_proof"
-    },
-    {
       "path": "05_lean_formalization/TensorSpeed.lean",
       "sha256": "bf067db214340983abf3a60d95ecb0002fca5454f38d974e9622737357cf5854",
       "role": "physics_proof"
@@ -110,7 +105,7 @@
     "pass": true
   },
   "epistemic_boundary": {
-    "provenance": "O6 — walked once in a clean worktree at 07185a6 (lake exe cache get + 17/17 PASS, VERIFICATION_RUN_007). Not yet demonstrated on a cold machine with empty host cache, and not yet a CI release gate.",
+    "provenance": "O6 \u2014 walked once in a clean worktree at 07185a6 (lake exe cache get + 17/17 PASS, VERIFICATION_RUN_007). Not yet demonstrated on a cold machine with empty host cache, and not yet a CI release gate.",
     "audit_note": "Elaboration certifies that statements follow from their encoded definitions; it does not certify assumptions carried as typeclass or structure fields (see THEORY_ASSUMPTION_AUDIT.md)."
   }
 }

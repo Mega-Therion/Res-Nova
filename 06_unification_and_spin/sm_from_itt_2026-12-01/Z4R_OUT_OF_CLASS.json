@@ -1,0 +1,192 @@
+{
+ "factor_permutations": {
+  "6732": {
+   "configuration_permutations": 1,
+   "models": 20,
+   "V_invariant_models": []
+  },
+  "6770": {
+   "configuration_permutations": 11,
+   "models": 12,
+   "V_invariant_models": []
+  },
+  "6777": {
+   "configuration_permutations": 1,
+   "models": 32,
+   "V_invariant_models": []
+  },
+  "6890": {
+   "configuration_permutations": 0,
+   "models": 20,
+   "V_invariant_models": []
+  },
+  "7487": {
+   "configuration_permutations": 23,
+   "models": 4,
+   "V_invariant_models": []
+  }
+ },
+ "swap_type": {
+  "6732": {
+   "models": 20,
+   "models_with_admissible_swaps": 0,
+   "detail": []
+  },
+  "6770": {
+   "models": 12,
+   "models_with_admissible_swaps": 12,
+   "detail": [
+    {
+     "sym": 1,
+     "model": 1,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 1,
+     "model": 2,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 1,
+     "model": 3,
+     "admissible_F_(0-based_factors)": [
+      [
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 1,
+     "model": 4,
+     "admissible_F_(0-based_factors)": [
+      [
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 1,
+     "model": 5,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 1,
+     "model": 6,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "sym": 2,
+     "model": 1,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 2,
+     "model": 2,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 2,
+     "model": 3,
+     "admissible_F_(0-based_factors)": [
+      [
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 2,
+     "model": 4,
+     "admissible_F_(0-based_factors)": [
+      [
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 2,
+     "model": 5,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "sym": 2,
+     "model": 6,
+     "admissible_F_(0-based_factors)": [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "6777": {
+   "models": 32,
+   "models_with_admissible_swaps": 0,
+   "detail": []
+  },
+  "6890": {
+   "models": 20,
+   "models_with_admissible_swaps": 0,
+   "detail": []
+  }
+ }
+}

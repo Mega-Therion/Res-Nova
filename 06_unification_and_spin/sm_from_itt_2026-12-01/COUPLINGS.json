@@ -1,0 +1,47 @@
+{
+ "oneloop_MSSM_sin2_pred_from_alpha_s": 0.23090872490161865,
+ "MSSM MS=91 1loop": {
+  "alpha_s_pred": 0.1169,
+  "M_GUT": "2.01e+16",
+  "alpha_GUT": 0.0411
+ },
+ "MSSM MS=91 2loop": {
+  "alpha_s_pred": 0.1302,
+  "M_GUT": "3.31e+16",
+  "alpha_GUT": 0.0433
+ },
+ "MSSM MS=1000 1loop": {
+  "alpha_s_pred": 0.1102,
+  "M_GUT": "9.87e+15",
+  "alpha_GUT": 0.0384
+ },
+ "MSSM MS=1000 2loop": {
+  "alpha_s_pred": 0.1212,
+  "M_GUT": "1.49e+16",
+  "alpha_GUT": 0.04
+ },
+ "MSSM MS=3000 1loop": {
+  "alpha_s_pred": 0.1074,
+  "M_GUT": "7.12e+15",
+  "alpha_GUT": 0.0373
+ },
+ "MSSM MS=3000 2loop": {
+  "alpha_s_pred": 0.1176,
+  "M_GUT": "1.04e+16",
+  "alpha_GUT": 0.0387
+ },
+ "MSSM MS=10000 1loop": {
+  "alpha_s_pred": 0.1045,
+  "M_GUT": "4.97e+15",
+  "alpha_GUT": 0.0361
+ },
+ "MSSM MS=10000 2loop": {
+  "alpha_s_pred": 0.1138,
+  "M_GUT": "7.04e+15",
+  "alpha_GUT": 0.0373
+ },
+ "MSSM+1 extra Higgs pair MS=1TeV 2loop": "no alpha_s in [0.05,0.3] unifies: an extra light Higgs pair spoils unification",
+ "SM: 1/a3 - 1/a1 at a1=a2 crossing": -4.91,
+ "measured alpha_s": 0.118,
+ "measured sin2": 0.23121
+}

@@ -1,7 +1,7 @@
 \section*{Appendix A: Lean~4 Source Inventory and\\ Verification Provenance}
 \label{app:lean_theorems}
 
-The tracked Lean~4 sources under \texttt{05\_lean\_formalization/} comprise \textbf{34 modules},
+The tracked Lean~4 sources under \texttt{05\_lean\_formalization/} comprise \textbf{30 modules},
 enumerated in Table~\ref{tab:lean_modules}. This appendix records the headline declarations per
 module and the provenance of the verification run; it adds no claim beyond that table.
 
@@ -45,7 +45,6 @@ Table~\ref{tab:lean_modules}; this table lists declaration names only.}
 \texttt{RelativisticStability.lean} & \texttt{first\_derivative\_pos}, \texttt{second\_derivative\_pos}, \texttt{ghost\_free\_convexity} \\
 \texttt{SOCasimirGenuine.lean} & \texttt{gen\_skew}, \texttt{sum\_dg}, \texttt{casimir\_defining\_rep}, \texttt{gen\_sq}, \texttt{casimir\_scalar\_eq} \\
 \texttt{SkordisZlosnikEmbedding.lean} & \texttt{sz\_aqual\_reduction}, \texttt{dJ\_dY\_pos}, \texttt{sz\_tensor\_speed\_luminal}, \texttt{sz\_weak\_field\_lensing} \\
-\texttt{SovereignRegularity.lean} & \texttt{chiral\_iff\_lipschitz\_constant}, \texttt{lipschitz\_implies\_angle\_modulus}, \texttt{bkm\_no\_blowup}, \texttt{sovereign\_regularity\_theorem} \\
 \texttt{TensorSpeed.lean} & \texttt{c\_T\_sq\_at\_zero}, \texttt{maxwellian\_c13\_vanishes}, \texttt{foster\_jacobson\_alpha\_1\_eval}, \texttt{speed\_ratio\_unity\_iff}, \texttt{gw170817\_deviation\_of\_pos} \\
 \texttt{YettParadigm.lean} & \texttt{ramanujan\_yett\_spectral\_gap\_pos}, \texttt{adccl\_trajectory\_bounded}, \texttt{chiral\_phase\_stable} \\ \midrule
 \multicolumn{2}{@{}l}{\emph{Assumption declarations --- not physics results}} \\ \midrule
@@ -54,13 +53,6 @@ Table~\ref{tab:lean_modules}; this table lists declaration names only.}
 \texttt{PrintAxioms.lean} & \texttt{\#print axioms} for the \texttt{CovariantCompletion} results \\
 \texttt{PrintAxiomsD8.lean} & \texttt{\#print axioms} for the tensor-speed results \\ \bottomrule
 \end{longtable}
-
-\paragraph{Scope note on \texttt{SovereignRegularity.lean}.}
-The module bounds pointwise vorticity by an assumed control field. It does not formalize an
-integral and does not formalize a partial differential equation, so it does not establish the
-Beale--Kato--Majda criterion \cite{BealeKatoMajda1984}, which concerns
-$\int_0^T \lVert \omega \rVert_\infty \, \mathrm{d}t$. \texttt{sovereign\_regularity\_theorem}
-restates the module's own hypothesis.
 
 \section*{Appendix B: SPARC Metric Definitions}
 \label{app:sparc_metrics}
