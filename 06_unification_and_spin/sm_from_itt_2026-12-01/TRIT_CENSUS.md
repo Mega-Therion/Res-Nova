@@ -46,3 +46,22 @@ For V to descend to X/Γ it must be Γ-equivariant. If Γ permutes P² factors, 
 3. the geometric μ-symmetry screen.
 
 The Heisenberg action is a monomial matrix group, which `nd_screen.py` already handles.
+
+## Stage 2: downstairs spectrum on CICY 7669 (`trit_spectrum.py`)
+**Validation.** The traces pass holomorphic Lefschetz (χ_γ(X, L) = 0 for every γ ≠ 1, on all 16 bundles of every model) with Braun's `polyact` in its given orientation. Four of the seven factor-preserving actions fail equivariance: the lifted Heisenberg generators anticommute on some L_a.
+
+**Results**, with abelian equivariant structures and every Z3 Wilson line, scanning all twists:
+
+| Action | Model | Generic complex structure (Q, u, e, d, T, 10̄, L+H_d, H_u) | Where the Higgs-sector map vanishes |
+|---|---|---|---|
+| sym 2, Z3×Z3 | 1 | (3, 3, 3, 3, 0, 0, 3, **0**) | (3, 3, 3, 4, 1, 0, 5, 2) |
+| sym 7, Z3×Z3 | 1 | (3, 3, 3, 3, 0, 0, 3, **0**) | (3, 3, 3, 4, 1, 0, 5, 2) |
+| sym 4, Z3 | 1, 2 | (3, 3, 3, 3, 0, 0, 3, **0**) | (3, 3, 3, 6, 3, 0, 7, 4) |
+
+**Reading.**
+- Every equivariant trit model gives exactly three families and no exotics, but no light Higgs at generic complex structure.
+- The Higgs doublets live in a sector whose Koszul E1 page is not rigid. A differential d₃ pairs the H¹ and H² states, which gives them a mass that depends on the complex-structure moduli: a geometric μ-term.
+- The Wilson line splits that map into a doublet block and a triplet block. An exact MSSM with one Higgs pair exists on the locus where the doublet block loses one unit of rank while the triplet block stays full. That is geometric doublet–triplet splitting [O].
+- **Next:** compute d₃ explicitly on the Γ-invariant family; find that locus and its codimension; and check whether a symmetry forces it, which would tie it to the μ-symmetry criterion.
+
+**Not covered:** non-abelian equivariant structures. Three line bundles are identical, (−1, 0, 1), so Γ may also act by mixing them.
