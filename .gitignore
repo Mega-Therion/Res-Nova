@@ -67,3 +67,6 @@ exploration/d7_stage2/cache_branch/
 
 # Package-manager stores (never commit a dependency store)
 .pnpm-store/
+
+# Raw Cobaya chains of the joint Planck+SPARC run: regenerate with scripts/run_joint_cobaya.py; the posterior summary is committed as JOINT_LITE_FD1_POSTERIOR.json.
+04_cosmology/joint_planck_sparc/chains/

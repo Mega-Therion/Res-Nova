@@ -15,6 +15,11 @@ any pre-2026-09-16 substrate claim not updated by it.
 - One global λ_s profiled on 134 training galaxies (2.51 at the horizon anchor, 1.58 at 1.2×10⁻¹⁰) does not beat λ_s = 0 on the 37 held-out galaxies once M/L is fitted (median χ²_red 2.28 against 2.02).
 - So the data do not prefer the finite-λ_s D9 response over the total-law μ_std `[D]`. λ_s is profiled, not derived.
 
+**2026-12-02 — Tidal-AeST empirical blitz committed (agent run of 2026-11-24; no tier change):** `exploration/tidal_aest_empirical_blitz/README.md`.
+- At the pre-registered screen x_H,low = 154, tidal-AeST fails X-COP at R200.
+- The post-hoc x_H,low = 250 closes X-COP. Frozen at 250, it fails the independent Li et al. (2024) eROSITA sample (arXiv:2411.09735) at R200: 13 of 21 clusters in [0.7, 1.4], median 0.745.
+- The pre-registrations were not committed before the runs. Data: `02_galaxy_dynamics/clusters/li2024_erosita/`.
+
 **2026-12-02 — Constitutive-selection scope audit merged (#289; no tier change):** `audits/2026-12-01/constitutive-selection-and-scope-audit.md`.
 - The live covariant action does not select μ_std. The Q3 receipt (`02_galaxy_dynamics/q3_action_forces_mu.json`) leaves an infinite admissible family, for example μₙ = x/(1+xⁿ)^{1/n}.
 - On galaxies the functional choice stays the axiom [A], as D2 already records.
