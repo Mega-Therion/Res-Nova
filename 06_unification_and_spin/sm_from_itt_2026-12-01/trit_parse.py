@@ -1,5 +1,6 @@
-import re, json
-t=open('cicylist.m').read(); g=open('GUTall.m').read()
+import re, json, os
+_D=os.environ.get('TRIT_DATA', os.path.dirname(os.path.abspath(__file__)))
+t=open(os.path.join(_D,'cicylist.m')).read(); g=open(os.path.join(_D,'GUTall.m')).read()
 def balanced(s,i):
     d=0
     for j in range(i,len(s)):

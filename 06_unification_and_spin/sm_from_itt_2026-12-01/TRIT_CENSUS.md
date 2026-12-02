@@ -65,3 +65,18 @@ The Heisenberg action is a monomial matrix group, which `nd_screen.py` already h
 - **Next:** compute d₃ explicitly on the Γ-invariant family; find that locus and its codimension; and check whether a symmetry forces it, which would tie it to the μ-symmetry criterion.
 
 **Not covered:** non-abelian equivariant structures. Three line bundles are identical, (−1, 0, 1), so Γ may also act by mixing them.
+
+## Stage 3: the Higgs mass map d₃ on CICY 7669 (`trit_d3.py`)
+**Setup.** For the Higgs sector L = O(3, 0, −3), d₃ is multiplication by D(x, z) = det_{j,β} ∂p_j/∂y_β, a determinant of bidegree (3, 3). Its 10 × 10 coefficient matrix is the Higgs mass matrix. It is evaluated on the Γ-covariant family (dimension 9 for both Z3×Z3 actions, sym 2 and sym 7).
+
+**Results**, the same for both actions:
+- **Generic member: rank 10.** No massless Higgs, as stage 2 found. The matrix splits by Γ-character into one 2 × 2 block, the doublet block (character (0,0)), and eight 1 × 1 blocks. One of the 1 × 1 blocks is the Higgs-triplet block for the Wilson line w = (0,1). This is exactly the block structure stage 2 predicted from the characters.
+- **The doublet-block determinant** is not identically zero. Along a random complex line in the family it has zeros, so its zero set is a hypersurface: codimension 1 in complex-structure moduli.
+- **On that hypersurface:** the total rank is 9. The doublet block drops to rank 1, and every other block, the triplet block included, stays full.
+  - So exactly one massless Higgs pair appears there, with no Higgs triplets. With the counts of stage 2, that is an exact MSSM (3 families, 1 Higgs pair, no exotics) on a codimension-1 locus [D, numerical rank].
+
+**Meaning.** In this trit model, μ is the distance in complex-structure moduli from that hypersurface, and the Z3 Wilson line performs the doublet–triplet splitting through the block structure.
+
+**Next.**
+- Certify that members of the locus are smooth and Γ-free (msolve over F_p at a point of the locus).
+- Check whether a symmetry of the covariant family forces the doublet determinant to vanish. That would make μ = 0 a symmetry statement, as in Bundle I.
