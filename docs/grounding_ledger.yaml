@@ -628,3 +628,48 @@ modules:
     denotes: "none. Exact integer arithmetic for Toeplitz V_0 Hermitian signature bounds, Fejer-Riesz V_1 bounded winding intervals (arXiv:2609.40028), Fredholm index cancellation Ind(T_f + T_fbar) = 0, single-channel odd-holonomy dispersion inflation, and two-ended YWR preservation of DispersionQuadrature bounds Q_3D^2 in [1, 2] (companion to 02_galaxy_dynamics/verify_toeplitz_ywr_dual.py)."
     observable: "none"
     falsifier: "none"
+
+  - module: GKSLMinimaxBridge
+    tier: STRUCT
+    theorems: 8
+    structures: 2
+    plain_real_defs: 0
+    denotes: "none. 2x2 complex CPTP dephasing channel, Quantum Fisher Information attenuation, Cramer-Rao minimax variance floor HasDerivAt, and Helstrom error monotonicity (Inward Bridge Angle 4: R0.GKSL <-> math.ST; companion to verify_inward_bridges_4_to_8.py)."
+    observable: "none"
+    falsifier: "none"
+
+  - module: LensingMetricGeometry
+    tier: STRUCT
+    theorems: 6
+    structures: 1
+    plain_real_defs: 0
+    denotes: "none. Axisymmetric mean surface density differential identity, power-law excess surface density DeltaSigma, isothermal sphere limit, and Weyl slip scaling (Inward Bridge Angle 5: R3.WLENS <-> math.DG; companion to verify_inward_bridges_4_to_8.py)."
+    observable: "none"
+    falsifier: "none"
+
+  - module: ExpanderQuantumChannel
+    tier: STRUCT
+    theorems: 5
+    structures: 2
+    plain_real_defs: 0
+    denotes: "none. Doubly stochastic matrix stationary/mass conservation, Ramanujan spectral gap identity, and iterative l2 mixing decay bound (Inward Bridge Angle 6: F4.RH <-> quant-ph; companion to verify_inward_bridges_4_to_8.py)."
+    observable: "none"
+    falsifier: "none"
+
+  - module: OrbifoldUCPBridge
+    tier: STRUCT
+    theorems: 9
+    structures: 3
+    plain_real_defs: 0
+    denotes: "none. Primitive 9th-root Z9 character orthogonality, Z9->Z3 triality quotient, and UCP twirling conditional expectation on M_3(C) (Inward Bridge Angle 7: R1.ORB9 <-> math.OA; companion to verify_inward_bridges_4_to_8.py)."
+    observable: "none"
+    falsifier: "none"
+
+  - module: MestreNagaoConcentration
+    tier: STRUCT
+    theorems: 6
+    structures: 1
+    plain_real_defs: 0
+    denotes: "none. Hasse-normalized Chebyshev T2 bound, weighted Markov and Chebyshev tail concentration over Finset N, and Mestre-Nagao Cauchy-Schwarz bound (Inward Bridge Angle 8: F4.BSD <-> math.PR; companion to verify_inward_bridges_4_to_8.py)."
+    observable: "none"
+    falsifier: "none"

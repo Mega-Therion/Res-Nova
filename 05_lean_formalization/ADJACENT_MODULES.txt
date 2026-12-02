@@ -638,3 +638,10 @@ ITTProgramLemmas.lean            # CP2 HRR polynomial, two-channel = independenc
 PostulateReduction.lean          # Gudermannian: Fisher-angle postulate <=> celerity <=> Postulate R; mu_std = T_Minkowski/T_deSitter
 MuTermDiscreteSymmetry.lean      # exhaustive, family-universal SU(5) charges: no Z2 forbids mu; with GS anomaly universality no ordinary Z_N works and the minimal is Z4^R (Lee et al. Table 2.1 reproduced); Wilson-line-split charges are outside the model (RESULTS_ZN.md)
 EquipartitionRestEnergy.lean     # algebra: 1/2 * holographic bits * Unruh k_B T at g=GM/r^2 equals M c^2 exactly (inputs are definitions; see REST_ENERGY_FROM_BITS.md)
+
+# --- Inward Bridge Walk Angles 4-8 (2026-12-02; real Mathlib STRUCT formalizations, adjacent, not Table 2) ---
+GKSLMinimaxBridge.lean           # R0.GKSL <-> math.ST: 2x2 CPTP dephasing channel, QFI attenuation, Cramer-Rao minimax risk, Helstrom error
+LensingMetricGeometry.lean       # R3.WLENS <-> math.DG: general d(Sbar)/dR = 2(Sigma - Sbar)/R, power-law DeltaSigma, Weyl slip factor
+ExpanderQuantumChannel.lean      # F4.RH <-> quant-ph: doubly stochastic transition, Ramanujan spectral gap, exponential l2 mixing decay
+OrbifoldUCPBridge.lean           # R1.ORB9 <-> math.OA: Z9 character orthogonality, Z9->Z3 triality quotient, UCP twirling projection
+MestreNagaoConcentration.lean    # F4.BSD <-> math.PR: Hasse-normalized Chebyshev T2, weighted Markov/Chebyshev, Mestre-Nagao Cauchy-Schwarz

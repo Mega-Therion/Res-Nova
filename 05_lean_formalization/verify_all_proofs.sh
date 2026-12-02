@@ -161,6 +161,11 @@ TARGETS=(
   AeSTCurlVortexBalance.lean
   FataMorganaKTRisk.lean
   Nu6AndR3ScreeningBounds.lean
+  GKSLMinimaxBridge.lean
+  LensingMetricGeometry.lean
+  ExpanderQuantumChannel.lean
+  OrbifoldUCPBridge.lean
+  MestreNagaoConcentration.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------

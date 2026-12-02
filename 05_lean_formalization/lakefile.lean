@@ -251,6 +251,12 @@ lean_lib «ResNovaFormal» where
     `KahlerPoint,
     `PancharatnamWindow,
     `SchoenBundle,
-    `ThreeLabels
+    `ThreeLabels,
+    -- Inward Bridge Walk Angles 4-8 (2026-12-02; adjacent, not Table 2).
+    `GKSLMinimaxBridge,
+    `LensingMetricGeometry,
+    `ExpanderQuantumChannel,
+    `OrbifoldUCPBridge,
+    `MestreNagaoConcentration
   ]
 
