@@ -50,19 +50,19 @@ The Navier–Stokes lane was removed from Res-Nova.
 
 ## R5. The baseline is built forward (2026-12-02)
 
-Nothing from before 2026-11-30 is a canonical baseline. The baseline is built forward from the newest work, which is now the paper `manuscripts/2026-12-02-itt-evidence/`.
+Nothing from before 2026-11-30 is a canonical baseline. The baseline is built forward from the newest work, which is now the paper `manuscripts/2026-12-02-itt-evidence/`. This ruling governs which documents serve as the baseline. His rulings stand whatever their date, so R1–R3 are not voided by it.
 
 - **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 03:47 CST).
 
 ## R6. Older work is triaged backwards against the baseline (2026-12-02)
 
-Starting from the baseline paper, work backwards through the whole corpus and decide for every earlier piece whether it can be reworked into the baseline or must be set aside.
+Starting from the baseline paper, work backwards through the whole corpus and decide for every earlier piece whether it can be reworked into the baseline or is incompatible and set aside.
 
 - **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 04:02 CST). The method and every verdict live in `BASELINE_TRIAGE_LEDGER.md`.
-- **Bins:**
+- **Proposed, awaiting his confirmation:** the three bins:
   - absorb;
   - park;
-  - archive. Archive, not delete, was proposed and accepted in that exchange.
+  - archive, never delete.
 
 ## R7. Papers state what checks out (2026-12-02)
 
