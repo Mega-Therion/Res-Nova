@@ -107,6 +107,11 @@ step "sparc summary invariants" python3 scripts/validate_sparc_reproduction.py 0
 step "json numeric comparator self-test" python3 scripts/compare_json_numeric.py --self-test
 step "visualizer ledger in sync" python3 scripts/export_visualizer_ledger.py --check
 step "visualizer physics" node scripts/test_visualizer_physics.mjs
+# Canon (2026-12-02): CANON.md must match the data files, the baseline paper,
+# RULINGS.md and the always-on agent rules file. One fixed reference point,
+# so agents stop re-deriving the theory from older files.
+step "canon card" python3 scripts/check_canon.py
+step "canon card self-test" python3 scripts/check_canon.py --self-test
 
 echo
 if [ "$fails" -eq 0 ]; then

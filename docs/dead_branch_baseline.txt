@@ -83,3 +83,38 @@ build_smoky_quartz/publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_dual inte
 # distinct from the live F_std slice (a KEEP-AS-CONTRAST mention, not a live use).
 MasterEquationSpec.md::F_dual kinetic function::c002a19dda59
 MasterEquationSpec.md::F_dual kinetic function::6594f94dc57e
+
+# 2026-12-02: "mu_std fails Cassini claim" entity added (CANON.md, RULINGS.md R1).
+# These pre-existing mentions are baselined as a ratchet: no NEW one may land.
+# The backward triage (BASELINE_TRIAGE_LEDGER.md) rewrites or archives each file.
+02_galaxy_dynamics/AEST_NONSPHERICAL_EFE_184_RECORD_2026-11-28.md::mu_std fails Cassini claim::8c356ebc474d
+02_galaxy_dynamics/CASSINI_A0_BOUNDARY_2026-10-27.md::mu_std fails Cassini claim::ae89a8c62735
+02_galaxy_dynamics/CASSINI_A0_BOUNDARY_2026-10-27.md::mu_std fails Cassini claim::dc426e3b204b
+02_galaxy_dynamics/CASSINI_A0_BOUNDARY_2026-10-27.md::mu_std fails Cassini claim::e85455e2b1db
+02_galaxy_dynamics/CASSINI_SPARC_JOINT_SCAN_2026-10-27.md::mu_std fails Cassini claim::b57e912c8146
+02_galaxy_dynamics/CASSINI_SPARC_JOINT_SCAN_2026-10-27.md::mu_std fails Cassini claim::ff09f59d1dfa
+02_galaxy_dynamics/CASSINI_SPARC_JOINT_SCAN_PREREG_2026-10-27.md::mu_std fails Cassini claim::34691d34b03c
+02_galaxy_dynamics/COVARIANT_DUALITY_SCREENING_ACTION.md::mu_std fails Cassini claim::eb6398178e1e
+02_galaxy_dynamics/DUALITY_SCREENING_ACTION.md::mu_std fails Cassini claim::79d89d1abda5
+02_galaxy_dynamics/PREREG_TIDAL_WIDE_BINARY_2026-10-15.md::mu_std fails Cassini claim::aaa4f5112529
+02_galaxy_dynamics/RUNGE_LENZ_PRECESSION_2026-10-06.md::mu_std fails Cassini claim::d90b99528080
+02_galaxy_dynamics/SCREENING_WINDOW_2026-09-27.md::mu_std fails Cassini claim::96d752f3a3ac
+02_galaxy_dynamics/TURNOVER_WAVELENGTHS.md::mu_std fails Cassini claim::2f2a04bc4949
+02_galaxy_dynamics/WIDE_BINARY_FISH_2026-10-04.md::mu_std fails Cassini claim::2cb90bdb3d65
+02_galaxy_dynamics/literature_sweep_2026-10-28/notes/constraint_landscape.md::mu_std fails Cassini claim::bd1a160d2ee2
+AXIOM_LEDGER.md::mu_std fails Cassini claim::5cd79ac23051
+audits/2026-11-18/aest-three-exclusion-analysis.md::mu_std fails Cassini claim::872c81cacf86
+audits/2026-11-18/res-nova-physics-synthesis-2026-11-18.md::mu_std fails Cassini claim::7eb8ac21326f
+build_smoky_quartz/publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_std fails Cassini claim::93c2d490dfb4
+build_smoky_quartz/publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_std fails Cassini claim::aa1774928a9d
+build_smoky_quartz/publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_std fails Cassini claim::b03ed46fe26d
+build_smoky_quartz/publication/jewel_scope.tex::mu_std fails Cassini claim::0221939758a8
+build_smoky_quartz/publication/jewel_scope.tex::mu_std fails Cassini claim::7420efb962bd
+exploration/theory3_gate/README.md::mu_std fails Cassini claim::194c73c14efd
+exploration/theory3_gate/README.md::mu_std fails Cassini claim::26c697414cc5
+exploration/theory3_gate/README.md::mu_std fails Cassini claim::9d8c438bc3f2
+exploration/theory3_gate/README.md::mu_std fails Cassini claim::d563ebd1e43f
+exploration/theory3_gate/README.md::mu_std fails Cassini claim::eb90fa6e2690
+publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_std fails Cassini claim::93c2d490dfb4
+publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_std fails Cassini claim::aa1774928a9d
+publication/PAPER_OUTLINE_ONE_LAW_2026-09-27.md::mu_std fails Cassini claim::b03ed46fe26d

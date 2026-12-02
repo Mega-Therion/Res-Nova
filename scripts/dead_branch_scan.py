@@ -128,6 +128,18 @@ RETIRED = [
                 r"(?:\\times|×|\*|\\cdot|·)\s*T\(r\)"),
      "historical tau law: v = v_N sqrt(tau) (docs/corrections/ITT_VELOCITY_LAW_2026-10-11.md); "
      "the live galaxy law is quasistatic AQUAL with mu_std"),
+    # Added 2026-12-02 (CANON.md / RULINGS.md R1). The 2026-11-21 scope ruling
+    # (E-16) makes the solar system Newton/GR: Cassini is not a gate on mu_std.
+    # Agents kept re-importing "mu_std fails Cassini (+8.7 sigma)" from older
+    # files and from an always-on rules file. Existing mentions are baselined
+    # (ratchet); new ones fail unless the line is framed as out-of-domain,
+    # extrapolation, not-a-gate, E-16, withdrawn or superseded.
+    ("mu_std fails Cassini claim",
+     re.compile(r"(?:\bfails?\b|\bfailing\b|exclud\w*|exclusion|conflict)[^\n]{0,60}cassini|"
+                r"cassini[^\n]{0,80}(?:exclud\w*|\bfails?\b|conflict)|"
+                r"\+\s?8\.7\s*(?:σ|\\sigma|sigma)", re.I),
+     "scope ruling 2026-11-21 (E-16): Cassini Q2 is an out-of-domain solar-system measurement, "
+     "not a gate on mu_std; see CANON.md and RULINGS.md R1"),
 ]
 
 # Surfaces where a retired entity is a defect. Everything else -- archives,
@@ -268,6 +280,16 @@ def tracked() -> list[tuple[Path, str]]:
     return corpus_surfaces.surfaces(LIVE_GLOBS, EXEMPT)
 
 
+# Per-entity context that marks a mention as correctly framed. Global
+# RETIRED_CONTEXT words (withdrawn, superseded, ...) already exempt a line;
+# these are the extra framings that are correct for one entity only.
+ENTITY_CONTEXT = {
+    "mu_std fails Cassini claim": re.compile(
+        r"out[- ]of[- ]domain|extrapolat|not a gate|\bE-16\b|GALAXY_LAW_SCOPE|"
+        r"scope ruling|v1\.7\.0|neither said to fail|nor claimed to clear", re.I),
+}
+
+
 def baseline_key(rel: str, label: str, line: str) -> str:
     """Key a baselined mention by its CONTENT, not its line number.
 
@@ -303,6 +325,9 @@ def scan_lines(lines: list[str], rel: str, base: set[str]) -> list[str]:
         for label, pat, instead in RETIRED:
             m = entity_match(label, pat, line)
             if m:
+                ectx = ENTITY_CONTEXT.get(label)
+                if ectx is not None and ectx.search(window):
+                    break
                 if head_notice_covers(head, label):
                     break
                 if baseline_key(rel, label, line) in base:

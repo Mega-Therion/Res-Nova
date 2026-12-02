@@ -1,0 +1,87 @@
+# Rulings
+
+**What this file is.** These are R.W. Yett's rulings on the theory and on how the work is done, each with its date and source.
+- They outrank everything else in the corpus: `CANON.md`, the baseline paper, `CURRENT_STATE_READ_THIS_FIRST.md`, every note, and every agent's text.
+- Only R.W. Yett adds or changes a ruling.
+- An agent may write a ruling down only from a source it can cite: a file, a commit, or a dated instruction of his.
+- His messages are paraphrased here, never quoted. This repository is public, and his conversations stay private.
+- Anything an agent inferred is marked **Proposed** until he confirms it.
+
+**Order of authority:**
+1. `RULINGS.md` (this file).
+2. `CANON.md`, together with the paper it summarizes: `manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.pdf`.
+3. `CURRENT_STATE_READ_THIS_FIRST.md`, the dated ledger of results.
+4. Everything else, which is history and working material.
+
+---
+
+## R1. The galaxy law's scope (2026-11-21)
+
+μ_std(x) = x/√(1+x²), with the measured a₀, is the galaxy law. It governs the low-acceleration regime (the outer disk and the rotation-curve scale) and is scored on galaxy catalogs. Standard Newtonian gravity and GR govern the high-acceleration regime: the solar system, intra-galactic interiors, and local light cones. The Cassini external-field quadrupole is a solar-system measurement, not a gate on μ_std, on a₀, or on a SPARC fit. Computed Saturn numbers stay in their files as measurements of an out-of-domain extrapolation. They are not a failure of the galaxy law, and μ_std is not retuned to move them.
+
+- **Source:** `02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md` ("Authority: R.W. Yett"), Erratum E-16. He restated it himself on 2026-12-02 in a private session.
+- **Overrides:**
+  - the joint Cassini × SPARC requirement;
+  - the solar-system screening chase: the duality screen S, the tidal x*, the Oort working value C = 0.579125, ν₆, and ν̂₄.
+
+  The ruling records that both were written by the ledger and by agents, and that he never stated them.
+
+## R2. Two irreducible inputs
+
+The theory carries two inputs:
+- the acceleration scale a₀;
+- the functional choice μ (μ_std).
+
+It is never described as having zero free parameters.
+
+- **Source:** `FOR_REFEREES.md` ("it carries two irreducible ones, the `a0` scale and the choice of μ"); the two-irreducible-parameters accounting of 2026-09-27 (`PEER_REVIEW_READINESS.md`, D2).
+
+## R3. The chiral band
+
+θ = 0.70 is settled, with κ = √(θ(2 − θ)) = √0.91 ≈ 0.9539. The band runs from 1/√2 ≈ 0.707 to κ. The constant 0.9539 is named κ, never χ_s.
+
+- **Source:** settled 2026-09-26 (recorded in `scripts/dead_branch_scan.py`); κ² = θ(2 − θ) is proved as the two-channel identity in `ITTProgramLemmas.lean`.
+
+## R4. Navier–Stokes is out of Res-Nova (2026-12-01)
+
+The Navier–Stokes lane was removed from Res-Nova.
+
+- **Source:** commit `d25dbf47` ("Remove the Navier-Stokes lane from Res-Nova (RY, 2026-12-01)").
+
+## R5. The baseline is built forward (2026-12-02)
+
+Nothing from before 2026-11-30 is a canonical baseline. The baseline is built forward from the newest work, which is now the paper `manuscripts/2026-12-02-itt-evidence/`.
+
+- **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 03:47 CST).
+
+## R6. Older work is triaged backwards against the baseline (2026-12-02)
+
+Starting from the baseline paper, work backwards through the whole corpus and decide for every earlier piece whether it can be reworked into the baseline or must be set aside.
+
+- **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 04:02 CST). The method and every verdict live in `BASELINE_TRIAGE_LEDGER.md`.
+- **Bins:**
+  - absorb;
+  - park;
+  - archive. Archive, not delete, was proposed and accepted in that exchange.
+
+## R7. Papers state what checks out (2026-12-02)
+
+A paper explains the theories as they check out against the evidence. It is not a catalogue of failed branches. Closed results live in the ledgers, not in the paper's narrative.
+
+- **Source:** his instruction to Claude Code CLI, 2026-12-02 (about 03:46 CST).
+
+## R8. Proposed: agent corrections need his ratification
+
+An agent-written requirement or "correction" carries no authority until R.W. Yett ratifies it. Where an agent's correction overrode something he said, his original stands until he rules otherwise.
+
+- **Status:** Proposed, awaiting his confirmation.
+- **Derived from:**
+  - E-16, which records that the Cassini × SPARC requirement "was written by the ledger and by agents. Yett did not state it.";
+  - his instruction of 2026-12-02 (about 04:36 CST): corrections had replaced things that were right in the first place, after being misread or mistranslated.
+
+## R9. Proposed: replace, don't layer
+
+When a statement changes, the live text is rewritten cleanly and the old text moves to an archive or the changelog. Live documents do not carry chains of corrections to corrections.
+
+- **Status:** Proposed, awaiting his confirmation.
+- **Derived from:** the same 2026-12-02 instruction, which asked for one consistent, coherent theory.

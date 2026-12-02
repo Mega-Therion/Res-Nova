@@ -1,5 +1,7 @@
 # READ THIS BEFORE WRITING ANY PHYSICS CONTENT
 
+> **CANON FIRST (2026-12-02).** The theory's canon is `RULINGS.md` (R.W. Yett's rulings), then `CANON.md` with the paper it summarizes, `manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.pdf`. This file is the dated ledger of results, kept in the order they happened. Where an entry below conflicts with the canon, the canon wins. Corrections are rewritten into the canon; they are not layered here. `scripts/check_canon.py` and the dead-branch gate enforce it.
+
 **If you are an agent (Manus, Grok, antigravity, Claude, or anything else) about to write,
 summarize, or extend any claim in this theory — stop and read this file completely first.
 Do not pull from the Obsidian vault's `raw/Logs/`, `80_Archive/`, `obsidian_vault_legacy/`,

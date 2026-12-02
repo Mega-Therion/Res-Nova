@@ -6,10 +6,14 @@
 - Walk backwards through the corpus, newest version of each thread first.
 - Decide for every earlier piece whether it joins the baseline or stays out.
 
-**The test.** An item is absorbed only if it passes all three:
+**The test.** An item is absorbed only if it passes all of these:
 1. **Same definitions.** It uses the baseline's definitions: μ_std, the measured a₀, the galaxy/high-acceleration split, and the two inputs.
 2. **Same evidence bar.** It meets the bar used for the new work: a Lean theorem with no `sorry` on standard axioms, or a reproducible computation or data test that passes. Old material gets no grandfather clause.
 3. **Something new.** It adds something the paper does not already have.
+4. **His original wins.** When the item is a correction, find what R.W. Yett originally said.
+   - If an agent's correction overrode him, the correction needs his ratification.
+   - Until then his original stands (RULINGS.md R8, proposed; E-16 is the template).
+   - The "fixed" version is not assumed right because it came later.
 
 **Bins:**
 - **Absorb:** goes into the paper.
