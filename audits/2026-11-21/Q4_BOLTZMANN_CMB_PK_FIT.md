@@ -1,5 +1,7 @@
 # Gate 1 Follow-Up: Multi-Species Boltzmann CMB (`plik_lite_v22_TTTEEE` + DESI DR2 BAO) & Matter Power Spectrum $P(k)$ Audit for AeST $Q^4$ (`Q4_PR226_running_lam_with_CDM`)
 
+> **STATUS NOTICE (2026-12-02):** §1.2 of this record predates the 2026-11-21 scope ruling (Erratum E-16; `02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md`). Under that ruling the Cassini quadrupole is an out-of-domain solar-system measurement, not a gate on or failure of μ_std, and clearing Cassini is not a D7 requirement. The fits in Parts A and B are unaffected.
+
 - **Date:** 2026-11-21
 - **Script:** `audits/2026-11-21/q4_boltzmann_cmb_pk_fit.py` (exit 0)
 - **Machine-Readable Receipt:** `audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.json`

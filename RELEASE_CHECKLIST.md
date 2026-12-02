@@ -33,7 +33,7 @@ A box is ticked only when it was re-verified on the date above, with the receipt
 - [x] **No Cassini claim either way.** No live sentence says μ_std fails Cassini or clears it. The Saturn numbers appear only as out-of-domain extrapolation measurements with their files.
 - [x] **Inputs tagged as inputs.** μ_std is an adopted axiom [A] (the live action does not select it; `audits/2026-12-01/constitutive-selection-and-scope-audit.md`). The anchor a₀ = cH₀/2π is a declared input [A]; its 2π is open [O]; KMS matching gives a = cH with the 2π cancelling [P] (`HorizonScale.lean`).
 - [x] **Retired branch fenced.** μ_dual = x/(1+x) is falsified (2026-09-12), and its Padé, odds-ratio and Fisher routes are retired [X] (2026-11-18). The void RMOND F(𝒦) sections carry [X] banners and their [P] tags are withdrawn. The closed form for g is now the μ_std root. Dead-branch scan PASS.
-- [x] **New results carried with their tiers.** Cosmology: the AeST Q⁴ sector fits Planck plik_lite with DESI DR2 BAO at Δχ² = +1.8 relative to ΛCDM [D]; the Cosh tracker fails at equality [X]. Clusters: the hydrostatic AeST route is [X] at R₂₀₀. JWST a₀(z) is confounded. The P-OM-1 lensing test failed blind. Ω_Λ = ln 2 is consistent with the data but stays [O].
+- [x] **New results carried with their tiers.** Cosmology: computed with CLASS plus an AeST transfer dressing, the AeST Q⁴ sector fits Planck plik_lite with DESI DR2 BAO at Δχ² = +1.8 relative to ΛCDM [D] (undressed, χ²_plik ≈ 662); the Cosh tracker fails at equality [X]. Clusters: the hydrostatic AeST route is [X] at R₂₀₀. JWST a₀(z) is confounded. The P-OM-1 lensing test failed blind. Ω_Λ = ln 2 is consistent with the data but stays [O].
 - [x] **Overclaim purge.** No "grand unified theory", "proves dark matter", "confirmed", or "all galaxies fit". The tier legend check PASS.
 
 ---
@@ -45,6 +45,7 @@ A box is ticked only when it was re-verified on the date above, with the receipt
 - [x] [`references.bib`](references.bib): BibTeX ran with 0 warnings.
 - [x] [`CURRENT_STATE_READ_THIS_FIRST.md`](CURRENT_STATE_READ_THIS_FIRST.md): the live claim ledger. It wins if the PDF disagrees.
 - [x] [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md): this file.
+- Not rebuilt and not deliverables: the smoky-quartz variant (`res_nova_manuscript_smoky_quartz.pdf`, `build_smoky_quartz/`) still carries the pre-ruling scope box.
 - Not a deliverable of this paper: `build/STATUS_AND_SCOPE.tex` is a summary sheet for an older monograph (last edited 2026-10-09) and is not part of the manuscript build.
 
 ---

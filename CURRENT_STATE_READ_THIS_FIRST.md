@@ -13,7 +13,7 @@ any pre-2026-09-16 substrate claim not updated by it.
 **2026-12-02 — Manuscript and release checklist synced to the scope ruling (no tier change):** `res_nova_manuscript.tex` (PDF rebuilt, 44 pages), `publication/jewel_scope.tex`, `reproducibility_appendix.tex`, `RELEASE_CHECKLIST.md`.
 - The abstract, the scope box, §I A, §XI A, the Table II caption and the conclusion follow E-16: the galaxy law is scored on galaxies, Newton/GR govern the high-acceleration regime, and the Saturn numbers are out-of-domain extrapolation measurements. No live sentence says μ_std fails Cassini or clears it.
 - μ_std and the a₀ anchor are tagged [A], as in this ledger. The void RMOND F(𝒦) sections carry [X] banners with their [P] tags withdrawn. The closed form for g is now the μ_std root (the deposited v1.7.0 text printed the μ_dual root).
-- Added with their tiers: Gate 1 cosmology (Q⁴ Δχ² = +1.82 vs ΛCDM [D]; Cosh [X]), Gate 2 clusters ([X] at R₂₀₀), the JWST O4 run (confounded), P-OM-1 (blind run failed), the λ_s profile (#291), and the constitutive-selection audit (#289).
+- Added with their tiers: Gate 1 cosmology (Q⁴ Δχ² = +1.82 vs ΛCDM with CLASS plus the AeST transfer dressing [D]; Cosh [X]), Gate 2 clusters ([X] at R₂₀₀), the JWST O4 run (confounded), P-OM-1 (blind run failed), the λ_s profile (#291), and the constitutive-selection audit (#289).
 - `05_lean_formalization/check_manuscript_inventory.py` now reads the live manuscript; it had been reading a missing `final_manuscript.tex`, so Table 2 was unguarded. Table 2 lists 29 modules. MuStdDuality and SZStdEmbedding moved into it; AeSTCurlVortexBalance, FataMorganaKTRisk and QuarkMassLadder are declared adjacent.
 - Not deposited. A new Zenodo version of concept 10.5281/zenodo.21969120 awaits R.W. Yett's go.
 
