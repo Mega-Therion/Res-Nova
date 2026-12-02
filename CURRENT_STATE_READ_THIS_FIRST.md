@@ -23,7 +23,7 @@ any pre-2026-09-16 substrate claim not updated by it.
   - **The symmetry** is an ordinary Z2. The Wilson line splits each 10, which evades the family-universal no-go (P6b).
   - **Bundle II.** CICY 6770 models 5 and 6 also have such a symmetry. Their renormalizable top Yukawa is forced to zero by the type theorem (arXiv:1607.03461); Bundle I's is zero too, so this no longer separates them.
   - **R-symmetries.** None of Lee et al.'s list is realized.
-  - **Bundle I's singlet vacuum (`bundle1_singlets.py`, [D] at the symmetry level).** On the stable side of the L4/L5 wall, VEVs in S54 = Ext¹(L4, L5) are D- and F-flat. The only symmetry-allowed up mass there is Q₄u₄H_u⟨S54⟩, a top. μ = 0 to all orders. With S45 also on, the Z2 keeps μ = 0 while the S54 VEVs stay g-even. Coupling values [O].
+  - **Bundle I's singlet vacuum (`bundle1_singlets.py`, added analysis, [D] at the symmetry level).** On the stable side of the L4/L5 wall, VEVs in S54 = Ext¹(L4, L5) are D- and F-flat, and the spectrum stays exactly the MSSM. The only symmetry-allowed up mass there is Q₄u₄H_u⟨S54⟩, a top. μ = 0 holds geometrically, because L4⊗L5 stays a direct summand. So on that branch the Z2 is not what protects μ. Its role is the second generation (S45 on), and that configuration is F-flat only conditionally [O]. Coupling values [O].
   - **Next:** the deformed-bundle Yukawa values, Bundle II's dressed couplings, matter parity.
   - See `06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_ZN.md`.
 
