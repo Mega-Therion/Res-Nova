@@ -55,7 +55,7 @@
 \date{December 2, 2026}
 
 \begin{abstract}
-This paper states the parts of Information Tension Theory (ITT) that check out against evidence. The galaxy law $\mustd(x) = x/\sqrt{1+x^2}$, with one acceleration scale, rests on one geometric postulate, and three formulations of it are proved equivalent \tP. The same function is exactly the ratio of the Minkowski and de Sitter Unruh temperatures \tP. On 175 SPARC galaxies it fits with $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$, and the plain law beats an added coupling on held-out galaxies \tD. The thermal-period reading $a_0 = cH_0/2\pi$ gives $H_0 = 75.1\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ \tD. At fixed acceleration, denser galaxies receive less boost ($3.2\sigma$ on RC100) \tD. Holographic equipartition at the Unruh temperature returns $E = Mc^2$ exactly \tP. One standard heterotic choice gives the Standard Model gauge group, hypercharges, anomaly cancellation and three families \tP, with $\alpha_s(m_Z) = 0.1176$ against the measured $0.1180$ \tD. ITT's ``two hands'' $\mathbb{Z}_2$, realized as a geometric reflection, forbids the Higgs mass term and narrows 88 candidate models to two bundles; the first has an exact-MSSM vacuum with an allowed top-quark mass term \tD. The three-trit manifold $(\mathbb{P}^2)^3$ gives three families and a smooth exact MSSM \tD. The theory has two inputs, the acceleration scale and the shape $\mustd$ \tA.
+This paper states the parts of Information Tension Theory (ITT) that check out against evidence. The galaxy law $\mustd(x) = x/\sqrt{1+x^2}$, with one acceleration scale, rests on one geometric postulate, and three formulations of it are proved equivalent \tP. That postulate is the equilibrium of a single auxiliary field, the chirality, with potential $\tfrac12(\psi - \tanh\psi)$ in its rapidity \tP. The same function is exactly the ratio of the Minkowski and de Sitter Unruh temperatures \tP. On 175 SPARC galaxies it fits with $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$, and the plain law beats an added coupling on held-out galaxies \tD. The thermal-period reading $a_0 = cH_0/2\pi$ gives $H_0 = 75.1\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ \tD. At fixed acceleration, denser galaxies receive less boost ($3.2\sigma$ on RC100) \tD. Holographic equipartition at the Unruh temperature returns $E = Mc^2$ exactly \tP. One standard heterotic choice gives the Standard Model gauge group, hypercharges, anomaly cancellation and three families \tP, with $\alpha_s(m_Z) = 0.1176$ against the measured $0.1180$ \tD. ITT's ``two hands'' $\mathbb{Z}_2$, realized as a geometric reflection, forbids the Higgs mass term and narrows 88 candidate models to two bundles; the first has an exact-MSSM vacuum with an allowed top-quark mass term \tD. The three-trit manifold $(\mathbb{P}^2)^3$ gives three families and a smooth exact MSSM \tD. The theory has two inputs, the acceleration scale and the shape $\mustd$ \tA.
 \end{abstract}
 
 \keywords{Galaxy dynamics; Unruh temperature; holographic equipartition; heterotic line-bundle models; discrete symmetries; Lean~4}
@@ -79,6 +79,8 @@ Information Tension Theory (ITT) treats gravity at low acceleration, the horizon
 \textbf{Result} & \textbf{What checks out} & \textbf{Evidence} & \textbf{Tier} \\
 \midrule
 One postulate & Fisher angle $=$ slope angle $\Leftrightarrow$ celerity $\Leftrightarrow$ rapidity postulate & {\scriptsize\texttt{PostulateReduction.lean}} & [P] \\
+Its field & the chirality field with $V = \tfrac12(\psi - \tanh\psi)$ has equilibrium $\mustd$ and on-shell value $\Fstd$ & {\scriptsize\texttt{PostulateRAnalyticNoGo.lean}} & [P] \\
+Finite coupling & a scalar coupling $\lambda_s < (27+12\sqrt6)/5$ leaves the galaxy law exact & {\scriptsize\texttt{AeSTTotal\allowbreak{}ScalarCorrespondence.lean}} & [P] \\
 Temperature ratio & $\mustd(a/a_H) = T_{\mathrm{M}}/T_{\mathrm{dS}}$; $\mu(x)^2 + \mu(1/x)^2 = 1$ & {\scriptsize\texttt{PostulateReduction.lean}} & [P] \\
 Galaxy law & $a_0 = 1.161\times10^{-10}\,\mathrm{m\,s^{-2}}$ over 175 galaxies; the plain law wins on held-out galaxies & SPARC; D9 profile (2026-12-01) & [D] \\
 Horizon scale & $cH_0/2\pi$ lands on $a_0$; $a_0$ gives $H_0 = 75.1$ & temperature-band test & [D] \\
@@ -118,6 +120,8 @@ which tends to $\sqrt{g_{\text{bar}}a_0}$ at low acceleration and to $g_{\text{b
 
 The law governs the low-acceleration regime: the outer disk and the rotation-curve scale, where it is scored against galaxy catalogs. Newtonian gravity and general relativity govern the high-acceleration regime: the solar system, intra-galactic interiors, and local light cones (\path{FRONT.md}, \path{OUTSIDE_GALAXIES.md}). Its relativistic home is the Aether--Scalar--Tensor theory of Skordis and Z\l{}o\'snik~\cite{SZ2021}, in which tensor modes travel at the speed of light and the free function $\mathcal{J}_{\text{std}}(\mathcal{Y}) = \Fstd(\sqrt{\mathcal{Y}})$ reproduces Eq.~(\ref{eq:law}): $2\mathcal{J}_{\text{std}}' = \mustd$, proved by differentiation in \texttt{SZStdEmbedding.lean} (\texttt{hasDerivAt\_Jstd}) \tP. The covariant action admits this function without forcing it, so the shape is one of the theory's two inputs, the other being $a_0$ (\path{audits/2026-12-01/constitutive-selection-and-scope-audit.md}) \tA.
 
+The scalar channel can also carry a finite coupling $\lambda_s$ without changing the galaxy law. In the spherical, aligned, quasistatic reduction with a negligible mass term, there is a closed-form scalar function whose total (Newtonian plus scalar) force law is exactly $\mustd$ at any $\lambda_s$. With $\eta = \lambda_s/(1+\lambda_s)$ it is single-valued when $32\eta^2 < 27$, that is $\lambda_s < (27 + 12\sqrt6)/5 \approx 11.28$, and folds at $x = \sqrt2$ above it; the bound comes from the factorization $32(1+t)^3 - 27t(t+2)^2 = (t-2)^2(5t+8)$, and where the function is single-valued its flux rises, which is the second static ghost condition (\texttt{AeSTTotal\allowbreak{}ScalarCorrespondence.lean}: \texttt{poly\_identity}, \texttt{s\_strictMono}, \texttt{s\_not\_monotone}, \texttt{flux\_hasDerivAt}, \texttt{threshold\_iff}) \tP; the reduction itself is taken from the covariant analysis \tD. Together with the held-out SPARC result of Sec.~\ref{sec:galaxies}, this means galaxy data fix the total law, $\mustd$, and not $\lambda_s$.
+
 \subsection{One geometric postulate}
 
 Three formulations of where the shape comes from turn out to be one statement. Write the chirality as $m = \tanh\psi$ and the acceleration ratio as $x$.
@@ -126,7 +130,12 @@ Three formulations of where the shape comes from turn out to be one statement. W
 \item \textbf{Celerity.} With $m = \tanh\psi$, the Gudermannian identity $\arcsin(\tanh\psi) = \arctan(\sinh\psi)$ makes ``Fisher angle $=$ slope angle'' hold if and only if $x = \sinh\psi$ (\texttt{PostulateReduction.lean}: \texttt{gudermannian}, \texttt{fisherAngle\_iff\_celerity}) \tP.
 \item \textbf{Rapidity postulate.} The celerity together with $\Fstd' = x\mustd$ gives $d\Fstd/d\psi = x^2$ (\texttt{celerity\_gives\_postulateR}) \tP, and that postulate with the normalization $\mu'(0) = 1$ forces the celerity back (\texttt{MuStdUniqueness.lean}: \texttt{theorem\_A\_celerity\_forced}) \tP.
 \end{itemize}
-The three are one postulate. The rapidity identity also has a Hamiltonian--Lagrangian reading on this branch, recorded in \path{06_unification_and_spin/HAMILGRANGIAN_MU_STD_RAPIDITY_SCOPE_2026-12-01.md} \tD.
+The three are one postulate, and it has a dynamical form. Give the chirality its own field $s \in (-1, 1)$ with potential and Lagrangian
+\begin{equation}
+\label{eq:aux}
+V(s) = \tfrac12(\operatorname{artanh}s - s), \qquad L(x, s) = \tfrac12 s x^2 - V(s).
+\end{equation}
+The stationarity condition $V'(s) = x^2/2$ reads $s^2/(1-s^2) = x^2$, so with $s = \tanh\psi$ it is exactly the celerity $x = \sinh\psi$. At that point $s = \mustd(x)$, $\operatorname{artanh}\mustd(x) = \operatorname{arsinh}x$, and $L = \Fstd(x)$, which is the unique maximum over $s$ (\texttt{PostulateRAnalyticNoGo.lean}: \texttt{auxLag\_stationary\_iff}, \texttt{half\_log\_ratio\_muStd\_eq\_arsinh}, \texttt{auxLag\_on\_shell\_eq\_Fstd}, \texttt{auxLag\_eq\_Fstd\_iff}) \tP. In the rapidity, $V = \tfrac12(\psi - \tanh\psi)$, and $V'(0) = V''(0) = 0$ (\texttt{auxPot\_critical\_at\_zero}) \tP. The same module proves that one local analytic field cannot do this: every response built from an induced brane metric is even in $x$ and has zero slope at the origin, while $\mustd$ has slope 1 (\texttt{analytic\_induced\_metric\_nogo\_nonneg}) \tP. Within local analytic actions the postulate therefore needs one more field, and the chirality itself serves. The rapidity identity also has a Hamiltonian--Lagrangian reading on this branch, recorded in \path{06_unification_and_spin/HAMILGRANGIAN_MU_STD_RAPIDITY_SCOPE_2026-12-01.md} \tD.
 
 \subsection{The galaxy law is a temperature ratio}
 \label{sec:ratio}
@@ -254,7 +263,7 @@ The results above fix the next measurements and calculations.
 \item Derive the $2\pi$ in $a_0 = cH_0/2\pi$ from the thermal period rather than putting it in.
 \item Measure $a_0$ across $z \approx 1$--$6$ in one survey with one mass method.
 \item Run the stickiness test on SPARC with resolved surface brightness, and on resolved regions inside galaxies.
-\item Establish the physical reading of Eq.~(\ref{eq:ratio}): inertia proportional to $T_{\mathrm{M}}/T_{\mathrm{dS}}$.
+\item Establish the physical reading of Eq.~(\ref{eq:ratio}): inertia proportional to $T_{\mathrm{M}}/T_{\mathrm{dS}}$; and find what selects the chirality potential $V = \tfrac12(\psi - \tanh\psi)$ of Eq.~(\ref{eq:aux}).
 \item Find what sets the charged-lepton flavon phase $2/3 - \pi$.
 \item Compute Bundle~I's dressed top coupling and fix its matter parity; run the same dressed analysis on Bundle~II; ask whether a symmetry of a smooth member forces the trit Higgs hypersurface.
 \end{enumerate}

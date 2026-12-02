@@ -700,3 +700,21 @@ modules:
     denotes: "discrete symmetries that forbid the MSSM mu-term for family-universal SU(5) charges: no Z2 works; before anomalies the minimal is Z3^R; with Green-Schwarz anomaly universality Z3^R is anomalous and the minimal anomaly-free choice is Z4^R (Lee et al. Table 2.1 reproduced)"
     observable: "absence of a large Higgs mass term and of fast proton decay"
     falsifier: "a family-universal Z2 that forbids mu while keeping the Yukawas, or an anomaly-free Z3^R"
+
+  - module: PostulateRAnalyticNoGo
+    tier: STRUCT
+    theorems: 23
+    structures: 31
+    plain_real_defs: 0
+    denotes: "(1) no-go: every rotational invariant of a static induced brane metric h_ij = delta_ij + v_i v_j depends only on y = x^2, so a local action C^2 in y gives a response even in x with zero right-slope at 0, while mu_std has slope 1; (2) realization: an auxiliary field s in (-1,1) with V(s) = (artanh s - s)/2 and L(x,s) = s x^2/2 - V(s) is stationary exactly at s = mu_std(x) (with s = tanh psi this is the celerity x = sinh psi) and L there equals F_std(x), its unique maximum. Why this V is selected is open"
+    observable: "galaxy rotation curves through mu_std (the realization reproduces F_std exactly)"
+    falsifier: "a stationary point other than s = mu_std(x), or an on-shell value different from F_std"
+
+  - module: AeSTTotalScalarCorrespondence
+    tier: STRUCT
+    theorems: 20
+    structures: 12
+    plain_real_defs: 0
+    denotes: "the AeST scalar-channel free function whose total quasistatic force law (Newtonian plus scalar, spherical aligned reduction taken from TARGET_D7) is exactly mu_std at finite lambda_s: closed-form parametric J(Y(x)), Gauss law, single-valued iff 32 eta^2 < 27 (eta = lambda_s/(1+lambda_s)), i.e. lambda_s < (27+12 sqrt 6)/5 ~ 11.2788, via 32(1+t)^3 - 27 t (t+2)^2 = (t-2)^2 (5t+8); folds at x = sqrt 2 above it; rising flux gives the second static ghost condition"
+    observable: "galaxy rotation curves: the total law is mu_std for any lambda_s below the bound, so galaxy data fix the total law and not lambda_s"
+    falsifier: "a galaxy-scale total law that differs from mu_std at finite lambda_s in the stated reduction, or failure of the factorization"
