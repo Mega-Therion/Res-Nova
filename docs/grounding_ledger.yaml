@@ -793,7 +793,7 @@ modules:
 
   - module: FirstRungOrder
     tier: ARITH
-    theorems: 3
+    theorems: 4
     structures: 0
     plain_real_defs: 2
     denotes: "R10 accounting: with F = E - kT S and equal E, the free-energy gap between a held state (S = 0) and its resolved mixture (S = binEntropy p) is kT ln2 tau(p), nonnegative on [0,1] and at most kT ln2"

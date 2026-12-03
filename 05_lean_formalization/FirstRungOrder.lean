@@ -51,3 +51,18 @@ theorem orderGap_le_bit {E kT p : ℝ} (hk : 0 ≤ kT) : orderGap E kT p ≤ kT 
 #print axioms orderGap_le_bit
 
 end FirstRung
+
+namespace FirstRung
+open Real
+
+/-- **Four legs (BLK-1807).** The event price splits over the two resolution legs by
+surprisal: p·ln(1/p) + (1−p)·ln(1/(1−p)) = ln2·τ(p). -/
+theorem surprisal_split (p : ℝ) :
+    p * log p⁻¹ + (1 - p) * log (1 - p)⁻¹ = log 2 * tension p := by
+  have h2 : log 2 ≠ 0 := by positivity
+  rw [tension_eq_binEntropy, mul_div_cancel₀ _ h2]
+  rfl
+
+#print axioms surprisal_split
+
+end FirstRung
