@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "jam_v2": {
+      "zenodo_record": 17518315,
+      "file": "SDSSDR17_MaNGA_JAM_v2.fits",
+      "md5": "88f7dc25f6cadb2c5a2de4b190d00329"
+    },
+    "sp_v2": {
+      "zenodo_record": 15742825,
+      "file": "DynPop2_SP_SFH_v2.hdf5.zip",
+      "md5": "870368917b3a7c30f2da7598f21bdb2c",
+      "hdf5": "DynPop2_SP_SFH_v2.hdf5",
+      "hdf5_md5": "543bc4d28dc5d33e1244a7c33bd631b6"
+    }
+  },
+  "rows": 10296,
+  "columns": [
+    "plateifu",
+    "Qual",
+    "drp3qual",
+    "z",
+    "DA",
+    "Re_arcsec_MGE",
+    "Sigma_Re",
+    "Lambda_Re",
+    "nsa_elpetro_mass",
+    "nsa_sersic_n",
+    "logMt_Re_PLcyl",
+    "logMLdyn_Re_PLcyl",
+    "rhalf_arcsec_PLcyl",
+    "logMt_rhalf_PLcyl",
+    "logMt_Re_PLsph",
+    "logMLdyn_Re_PLsph",
+    "rhalf_arcsec_PLsph",
+    "logMt_rhalf_PLsph",
+    "fdm_Re_NFWcyl",
+    "logMt_Re_NFWcyl",
+    "fdm_Re_NFWsph",
+    "logMt_Re_NFWsph",
+    "fdm_Re_fNFWcyl",
+    "logMt_Re_fNFWcyl",
+    "fdm_Re_fNFWsph",
+    "logMt_Re_fNFWsph",
+    "fdm_Re_gNFWcyl",
+    "logMt_Re_gNFWcyl",
+    "fdm_Re_gNFWsph",
+    "logMt_Re_gNFWsph",
+    "logMLobs_Re_SPS_Salp",
+    "SNR_Re_SPS"
+  ],
+  "csv_md5": "5f1a8471f890ea2336d5c12c4c2154ff"
+}

@@ -87,7 +87,10 @@ def main():
     sph = cache / SPH[0]
     if not (sph.exists() and md5(sph) == SPH[1]):
         with zipfile.ZipFile(spz) as z:
-            members = [m for m in z.namelist() if m.endswith(SPH[0])]
+            # the archive stores the file as 'SP_SFH_v2.hdf5' (plus a __MACOSX resource fork);
+            # its md5 is checked below against the registered md5 of DynPop2_SP_SFH_v2.hdf5
+            members = [m for m in z.namelist()
+                       if m.endswith("SP_SFH_v2.hdf5") and not m.startswith("__MACOSX")]
             assert len(members) == 1, members
             with z.open(members[0]) as src, open(sph, "wb") as dst:
                 for b in iter(lambda: src.read(1 << 22), b""):

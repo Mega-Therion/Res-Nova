@@ -76,12 +76,17 @@ does not change with the source's epoch:
   Then a0 is a constant that equals cH/2pi now, and the rule owes an account of why the present
   loop (or an epoch-independent quantity equal to it today) sets a constant felt at all epochs. Open.
 
-**The normalization, and what breaks it.** High-z a0_hat sits x2.4-5.6 above the local value, and
-RC100 and MSA-3D disagree at the same redshift (3.0 vs 5.0 at z ~ 0.8-1.1), so the offset is
-recipe- and survey-dominated. The closest public same-recipe z ~ 0 anchor is MaNGA DynPop
-(Zhu et al. 2023, Paper I catalogue; Lu et al. 2024, MNRAS 530, 4474, arXiv:2309.12395: f_DM within R_e
-for ~6000 galaxies from integral-field dynamical models with stellar-population masses). Run through
-the same f_DM route at matched g_obs/a0 and stellar mass, it decides between a recipe offset
-(local same-recipe a0_hat near the high-z level) and a real step between z = 0 and z ~ 0.6
-(local same-recipe a0_hat near 1.1). Caveats to pre-register: stellar rather than ionised-gas
-kinematics, gas not in the dynamical mass, and the mix of early types. Status: [O].
+**The normalization: settled as a property of the route (2026-12-03, pre-registered `ed1ca08d`).**
+High-z a0_hat sits x2.4-5.6 above the local value, and RC100 and MSA-3D disagree at the same
+redshift (3.0 vs 5.0 at z ~ 0.8-1.1). The same f_DM route was run at z ~ 0 on MaNGA DynPop
+(Zhu et al. 2023, Paper I; Lu et al. 2024, MNRAS 530, 4474, Paper V) for 500 late-type galaxies
+matched to RC100 in acceleration and stellar mass. It returns a0_hat = 4.41 x the local value with
+stellar-population masses (the registered primary), 6.49 x with SED masses and 1.76 x with the JAM
+dark-halo decomposition. RC100 on the same distance scale gives 2.38 x. All 18 registered variants
+of the primary stay above the high-z level. Inside the matched sample a0_hat climbs with acceleration
+(2.9 x to 7.5 x across quartiles). A baryon mass heavier by 0.18 dex, about the Salpeter-Chabrier
+difference, would bring the z ~ 0 value down to the high-z level. So the high-z normalization is no
+evidence that a0 changes with z: the route is offset at z ~ 0 by more than the high-z offset. The
+evidence on a0(z) is the within-survey shape above, and that is flat. The fixed-present-epoch branch
+of the fork therefore faces no step at z ~ 0.6; why the constant equals cH/2pi today stays open.
+Record: `04_cosmology/o4_dynpop_anchor_2026-12-03/RECORD.md` [D].
