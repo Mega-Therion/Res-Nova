@@ -2104,9 +2104,43 @@ works:
     publication_date: "2026-10-17"
     repository: "Mega-Therion/Res-Nova"
     concept_doi: "10.5281/zenodo.21969120"
-    is_latest: true
+    is_latest: false
     has_versions: []
     is_new_version_of: ["10.5281/zenodo.21969121"]
+
+  - work_id: flagship_v180
+    title: "Dual-Channel Variational Closure, Covariant Completion, and a Reproducible SPARC Benchmark"
+    author: "Yett, R.W."
+    orcid: "0009-0001-1303-7190"
+    resource_type: "JournalArticle"
+    canonical_doi: "10.5281/zenodo.24770546"
+    lineage: release
+    role: version
+    version: "v1.8.0"
+    status: live
+    publication_date: "2026-12-02"
+    repository: "Mega-Therion/Res-Nova"
+    concept_doi: "10.5281/zenodo.21969120"
+    is_latest: false
+    has_versions: []
+    is_new_version_of: ["10.5281/zenodo.23444890"]
+
+  - work_id: theory_god_v181
+    title: "the☉ry: Geometrically Ordered Dynamics"
+    author: "Yett, R.W."
+    orcid: "0009-0001-1303-7190"
+    resource_type: "JournalArticle"
+    canonical_doi: "10.5281/zenodo.24771223"
+    lineage: release
+    role: version
+    version: "v1.8.1"
+    status: live
+    publication_date: "2026-12-03"
+    repository: "Mega-Therion/Res-Nova"
+    concept_doi: "10.5281/zenodo.21969120"
+    is_latest: true
+    has_versions: []
+    is_new_version_of: ["10.5281/zenodo.24770546"]
 
   - work_id: dual_channel_variational_closure_covariant_2
     title: "Dual-Channel Variational Closure, Covariant Completion, and a Reproducible SPARC Benchmark"
@@ -2122,7 +2156,7 @@ works:
     repository: "Mega-Therion/Res-Nova"
     concept_doi: "10.5281/zenodo.21969120"
     is_latest: false
-    has_versions: ["10.5281/zenodo.21969121", "10.5281/zenodo.23444890"]
+    has_versions: ["10.5281/zenodo.21969121", "10.5281/zenodo.23444890", "10.5281/zenodo.24770546", "10.5281/zenodo.24771223"]
     is_new_version_of: []
 
   - work_id: quasistatic_aether_scalar_tensor_gravity
