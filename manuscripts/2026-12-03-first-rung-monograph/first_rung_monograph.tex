@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{fontspec,xcolor,tikz,amsmath,amssymb,eso-pic,titlesec,enumitem,fancyhdr,booktabs}
+\setmainfont{DejaVu Serif}\setmonofont{JetBrainsMono NF}[Scale=0.85]
+\definecolor{void}{HTML}{05060A}\definecolor{ink}{HTML}{D9DCE3}\definecolor{gold}{HTML}{D4AF37}
+\definecolor{cyan}{HTML}{39C5D8}\definecolor{faint}{HTML}{1B2333}
+\pagecolor{void}\color{ink}
+\newcommand{\tier}[1]{\texttt{\color{cyan}[#1]}}
+\newcommand{\lab}[1]{{\ttfamily\color{cyan}\small #1}}
+\titleformat{\section}{\Large\color{gold}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\color{gold!80!ink}}{\thesubsection}{0.6em}{}
+\AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay]
+ \foreach \r in {2.2,3.4,4.6,5.8}{\draw[faint,line width=0.4pt] ([xshift=-1.2cm,yshift=-2.5cm]current page.north east) circle (\r);}
+ \foreach \a in {0,30,...,330}{\draw[faint,line width=0.3pt] ([xshift=2cm,yshift=2cm]current page.south west) -- ++(\a:3.2);}
+ \foreach \r in {1,2,3}{\draw[faint] ([xshift=2cm,yshift=2cm]current page.south west) circle (\r);}
+\end{tikzpicture}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\lab{Projection \textbullet\ Coherence \textbullet\ Evidence \quad \thepage}}
+\setlist{itemsep=2pt,topsep=3pt}
+\begin{document}\sloppy
+\thispagestyle{empty}
+\vspace*{2.2cm}
+\begin{center}
+{\color{cyan}\ttfamily GEOMETRICALLY {\color{gold}ORDERED} DYNAMICS \textbullet\ LADDER, RUNG 0}\\[1.4cm]
+{\fontsize{30}{36}\selectfont\color{ink} The First Rung}\\[0.4cm]
+{\Large\color{gold} From Trit to Information Tension}\\[1.2cm]
+\begin{tikzpicture}
+ \draw[faint] (-5,0)--(5,0);
+ \foreach \s/\c in {1/gold,-1/cyan}{\draw[\c,thick,domain=-5:5,samples=200] plot (\x,{\s*1.1*exp(-0.18*(\x+5))*sin(deg(1.9*(\x+5)))});}
+ \fill[ink] (0,0) circle (0pt);
+\end{tikzpicture}\\[1.2cm]
+{\large R.W. Yett}\\[0.2cm]
+{\small derivation by Muse \quad review and formal companions by Claude Code CLI}\\[0.2cm]
+\lab{2026-12-03 \quad canon: RULINGS R10, R11}\\[1.6cm]
+{\itshape\color{gold!70!ink} Limits first; results stated by tier.}
+\end{center}
+\vfill
+\noindent\lab{Tiers: [P] machine-checked in Lean 4 \textbullet\ [D] derived from established physics \textbullet\ [C] established result, imported \textbullet\ [A] adopted choice \textbullet\ [O] open}
+\newpage
+
+\section*{Abstract}
+A trit holds three states: $+1$, $-1$, and \emph{held}, both poles present and neither selected. This monograph builds the floor of the ladder from that primitive. A single bit cannot carry the held state, and no map from trits to bits can be undone \tier{P}. The held state has a resolution tension, the binary entropy $\tau(p)$ of its lean, between 0 and 1 bit \tier{P}. Under R.W.~Yett's ruling R10, a held trit stores \emph{order}: at equal internal energy it carries exactly $k_BT\ln 2\,\tau(p)$ more free energy than its resolved mixture \tier{P}. That is the most work resolution can pay out and the least that re-holding can cost \tier{D}. The joules come from the surroundings, and the trit steers them. The field equation above this rung is not derived here \tier{O}.
+
+\section{The primitive}
+\begin{itemize}
+\item \textbf{Three states.} $+1$ affirmed, $-1$ denied, \emph{held} both. In one bit, ``undecided'' is a blank, not a value; the trit makes suspension something logic can carry before it is resolved \tier{D}. Two bits could carry it; one bit cannot.
+\item \textbf{Resolution forgets.} Every map from three states to two is many-to-one, so no resolution keeps everything and no map back recovers it (\texttt{no\_injective\_resolution}, \texttt{no\_recovery}) \tier{P}. The forgetting is inside the register; a resolution that writes into its environment forgets nothing globally.
+\item \textbf{Two different trits.} This held trit, a logical state with a lean $p$, is not the $\mathbb{Z}_3$ family label $q\in\{-1,0,+1\}$ of the through line, where $0$ is a copy count that contributes nothing. They keep separate notation (R10).
+\end{itemize}
+
+\section{The logic of holding}
+On $\{-1,0,+1\}$ the rung takes AND $=\min$ and OR $=\max$, and held composed with held stays held (\texttt{tand\_eq\_min}, \texttt{tor\_eq\_max}, \texttt{held\_idem}) \tier{P}. That these are \emph{the} operations is not proved: the weak (Bochvar) conjunction, in which held is infectious, is also lawful and is not $\min$ (\texttt{wand\_not\_min}) \tier{P}. So $\min/\max$ is an adopted choice \tier{A}, for a stated reason: under it, a decided input can decide.
+
+\section{Two tensions}
+\begin{itemize}
+\item \textbf{Capacity.} $\log_2 3 = 1 + \log_2(3/2)$: one resolvable bit and $0.585$ bits of reserve (\texttt{capacity\_split}) \tier{P}. Resetting a random trit costs at least $k_BT\ln 3 = k_BT\ln 2 + k_BT\ln(3/2)$ \tier{D}.
+\item \textbf{Resolution.} With lean $p$, $\tau(p) = -p\log_2 p-(1-p)\log_2(1-p)$. It is $0$ at $p=0,1$, it is $1$ only at $p=\tfrac12$, and it is never negative (\texttt{tension\_le\_one}, \texttt{tension\_eq\_one\_iff}, \texttt{tension\_nonneg}) \tier{P}.
+\end{itemize}
+
+\section{A held trit stores order (R10)}
+\begin{center}\fcolorbox{gold}{void}{\parbox{0.86\linewidth}{\centering\vspace{4pt}
+$F_{\text{held}}-F_{\text{resolved}} \;=\; k_BT\ln 2\;\tau(p),\qquad 0\le \text{gap}\le k_BT\ln 2$\\[4pt]
+\lab{FirstRungOrder.lean: orderGap\_eq, orderGap\_nonneg, orderGap\_le\_bit \quad [P]}\vspace{4pt}}}\end{center}
+With $F = E-k_BTS$ and equal $E$, the held state has $S=0$ and the resolved mixture has $S=\tau(p)\ln 2$. Thermodynamics then gives both directions \tier{D}:
+\[ W_{\text{release}} \le k_BT\ln 2\,\tau(p) \quad\text{(Szilard)},\qquad E_{\text{re-hold}} \ge k_BT\ln 2\,\tau(p) \quad\text{(Landauer)}. \]
+The spring is real: it is cocked with order, not fuel. When it fires, the work is heat drawn in from the surroundings, and re-cocking it is what costs. Not a tank of joules, and not nothing.
+
+\section{The helix and the hinge}
+R.W.~Yett's three sketches of 2026-12-02 give the rung its geometry \tier{O}:
+\begin{itemize}
+\item \textbf{Spending.} Two mirrored strands swing across the timeline with shrinking swings and settle into it: a damped double helix seen from the side. The held state sits where the strands cross, in the direction a flat drawing cannot show. That is release, order paid out.
+\item \textbf{Birth.} The inverse sketch runs the same helix backwards: from the crossing, the swings grow and the strands separate. It cannot run on its own, because something must feed it. That is re-holding, order created at a price.
+\item \textbf{Handedness from one dimension up.} The mirror flip of the plane is no rotation of the plane; with one dimension added it is a rotation acting on the plane as that flip (\texttt{ChiralityOneUp.lean}) \tier{P}. From inside, the two hands cannot be told apart; from one dimension up, they can.
+\end{itemize}
+
+\section{What this rung does not do}
+\begin{itemize}
+\item It does not derive a field equation; any coupling must turn bits $\times\, k_BT\ln 2$ per site into curvature \tier{O}.
+\item It does not fix $T$. If $T$ is the Unruh temperature, this rung's $k_BT\ln 2$ per bit and holographic equipartition's $\tfrac12 k_BT$ per bit differ by $2\ln 2\approx 1.39$, which the next rung must reconcile \tier{O}.
+\item It does not derive the band. Only the chiral floor $1/\sqrt2=\cos 45^\circ$ has a rotation reading, a quarter turn halved. The ceiling $\sqrt{0.91}$ is fixed by $\theta$ \tier{O}.
+\end{itemize}
+
+\section*{What would break it}
+A single two-state unit that carries suspension as an operable value. Or a re-hold that costs less than $k_BT\ln2\,\tau(p)$, which would break thermodynamics itself.
+
+\vfill
+\begin{center}\begin{tikzpicture}\draw[gold] (0,0) circle (0.32);\draw[cyan] (0,0) circle (0.2);\fill[gold] (0,0) circle (0.04);\end{tikzpicture}\\[2pt]
+\lab{Res-Nova \textbullet\ Lean: FirstRungFinite, FirstRungTension, FirstRungTensionMax, FirstRungGateChoice, FirstRungOrder, ChiralityOneUp}\end{center}
+\end{document}
