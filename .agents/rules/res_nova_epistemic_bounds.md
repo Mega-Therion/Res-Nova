@@ -41,3 +41,7 @@ always_on: true
    - When a statement changes, rewrite the live text cleanly and move the old text to an archive or the changelog.
    - Never stack "correction to the correction" in a live document.
    - New mentions of a closed branch fail the dead-branch gate (`scripts/dead_branch_scan.py`).
+
+## Brand
+
+**Brand (canonical, R.W. Yett 2026-12-02):** every social post, publication, deck and site uses the RES NOVA kit — `research-os/00-shared/brand/BRAND_CANON.md` (Hood mirror `brand/`). Abyss #0B1110 ground, Aurum #C9AD6B signal only, Orbit #58717E, Lunar #E6E5DC, Patina #9CA5A0; Playfair Display / DM Sans / DM Mono, never more than two families per view. It replaces the codex and G.O.D. dark-void looks for new work.

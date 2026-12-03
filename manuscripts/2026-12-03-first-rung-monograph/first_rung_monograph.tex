@@ -1,14 +1,14 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=2.2cm]{geometry}
 \usepackage{fontspec,xcolor,tikz,amsmath,amssymb,eso-pic,titlesec,enumitem,fancyhdr,booktabs}
-\setmainfont{DejaVu Serif}\setmonofont{JetBrainsMono NF}[Scale=0.85]
-\definecolor{void}{HTML}{05060A}\definecolor{ink}{HTML}{D9DCE3}\definecolor{gold}{HTML}{D4AF37}
-\definecolor{cyan}{HTML}{39C5D8}\definecolor{faint}{HTML}{1B2333}
+\setmainfont{DMSans-Regular.ttf}[Path=/home/mega/research-os/00-shared/brand/fonts/,BoldFont=DMSans-Bold.ttf]\setmonofont{DMMono-Regular.ttf}[Path=/home/mega/research-os/00-shared/brand/fonts/,Scale=0.9]\newfontfamily\display{PlayfairDisplay-Regular.ttf}[Path=/home/mega/research-os/00-shared/brand/fonts/]
+\definecolor{void}{HTML}{0B1110}\definecolor{ink}{HTML}{E6E5DC}\definecolor{gold}{HTML}{C9AD6B}
+\definecolor{cyan}{HTML}{9CA5A0}\definecolor{faint}{HTML}{1D2A2C}\definecolor{orbit}{HTML}{58717E}
 \pagecolor{void}\color{ink}
 \newcommand{\tier}[1]{\texttt{\color{cyan}[#1]}}
 \newcommand{\lab}[1]{{\ttfamily\color{cyan}\small #1}}
-\titleformat{\section}{\Large\color{gold}}{\thesection}{0.8em}{}
-\titleformat{\subsection}{\large\color{gold!80!ink}}{\thesubsection}{0.6em}{}
+\titleformat{\section}{\display\Large\color{ink}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\display\large\color{ink}}{\thesubsection}{0.6em}{}
 \AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay]
  \foreach \r in {2.2,3.4,4.6,5.8}{\draw[faint,line width=0.4pt] ([xshift=-1.2cm,yshift=-2.5cm]current page.north east) circle (\r);}
  \foreach \a in {0,30,...,330}{\draw[faint,line width=0.3pt] ([xshift=2cm,yshift=2cm]current page.south west) -- ++(\a:3.2);}
@@ -21,12 +21,12 @@
 \thispagestyle{empty}
 \vspace*{2.2cm}
 \begin{center}
-{\color{cyan}\ttfamily GEOMETRICALLY {\color{gold}ORDERED} DYNAMICS \textbullet\ LADDER, RUNG 0}\\[1.4cm]
-{\fontsize{30}{36}\selectfont\color{ink} The First Rung}\\[0.4cm]
-{\Large\color{gold} From Trit to Information Tension}\\[1.2cm]
+{\color{cyan}\ttfamily RES NOVA \textbullet\ LADDER, RUNG 0}\\[1.4cm]
+{\display\fontsize{34}{40}\selectfont\color{ink} The First Rung}\\[0.4cm]
+{\display\Large\color{gold} From Trit to Information Tension}\\[1.2cm]
 \begin{tikzpicture}
  \draw[faint] (-5,0)--(5,0);
- \foreach \s/\c in {1/gold,-1/cyan}{\draw[\c,thick,domain=-5:5,samples=200] plot (\x,{\s*1.1*exp(-0.18*(\x+5))*sin(deg(1.9*(\x+5)))});}
+ \foreach \s/\c in {1/gold,-1/orbit}{\draw[\c,thick,domain=-5:5,samples=200] plot (\x,{\s*1.1*exp(-0.18*(\x+5))*sin(deg(1.9*(\x+5)))});}
  \fill[ink] (0,0) circle (0pt);
 \end{tikzpicture}\\[1.2cm]
 {\large R.W. Yett}\\[0.2cm]
