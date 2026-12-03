@@ -9,8 +9,16 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-02 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-03 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
+
+**2026-12-03 — agy's Inward Bridge modules merged as adjacent (PR #293; no tier change):**
+- Eight new Lean modules (`GKSLMinimaxBridge`, `LensingMetricGeometry`, `ExpanderQuantumChannel`, `OrbifoldUCPBridge`, `MestreNagaoConcentration`, `ExpanderTomographyBridge`, `SymplecticSpinGlassBridge`, `CategoryChaosCopulaBridge`) plus a matrix extension of `FataMorganaKTRisk`. They are registered as adjacent [P].
+- They formalize known theorems on each side of a pairing of fields: CPTP dephasing and Cramér–Rao bounds, the axisymmetric lensing identity ΔΣ = −(R/2) dΣ̄/dR, the Ramanujan spectral gap, Z₉ characters, Chebyshev and Markov tails, the BBP transition, and KL non-negativity. No rung of the ladder uses them. "Bridge" names the pairing; no new cross-domain theorem is proved.
+- `03_observer_jwst/pom1v2_radial_slope_diagnostic.py` is post-hoc. It fits a constant slip, then a radial slope, to the early-type residuals of the 2026-11-26 blind KiDS-Legacy run. That run failed as pre-registered, with the early types driving the excess.
+  - On `DR5_New329_primary` the early-type fit goes from χ² = 13.88/6 to 4.34/5, with dη/dlog₁₀ g_bar = −0.976.
+  - The early/late split is the ≥6σ KiDS-1000 result of Brouwer et al. 2021 (arXiv:2106.11677). Their hot-halo explanation (M_gas ≈ M_* around early types) predicts an excess that grows outward, so the slope does not separate a baryon systematic from a law failure.
+- Verdicts: `BASELINE_TRIAGE_LEDGER.md`.
 
 **2026-12-02 — The First Rung (trit → information tension) reviewed and its Lean core absorbed (no tier change):**
 - Muse's `FirstRungFinite.lean` and `FirstRungTension.lean`, plus two review companions (`FirstRungTensionMax.lean`, `FirstRungGateChoice.lean`), are registered as adjacent modules (132 targets) [P].

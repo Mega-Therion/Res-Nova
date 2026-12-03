@@ -634,3 +634,13 @@ FirstRungTension.lean            # Muse: capacity split log2 3 = 1 + log2(3/2); 
 FirstRungTensionMax.lean         # Claude Code CLI review: tau <= 1, = 1 iff p = 1/2, >= 0 on [0,1].
 FirstRungGateChoice.lean         # Claude Code CLI review: a lawful weak (Bochvar) conjunction that
                                  # is not min, so min/max is an adopted choice, not forced.
+
+# --- Inward Bridge Walk Angles 4-8 (2026-12-02; real Mathlib STRUCT formalizations, adjacent, not Table 2) ---
+GKSLMinimaxBridge.lean           # R0.GKSL <-> math.ST: 2x2 CPTP dephasing channel, QFI attenuation, Cramer-Rao minimax risk, Helstrom error
+LensingMetricGeometry.lean       # R3.WLENS <-> math.DG: general d(Sbar)/dR = 2(Sigma - Sbar)/R, power-law DeltaSigma, Weyl slip factor
+ExpanderQuantumChannel.lean      # F4.RH <-> quant-ph: doubly stochastic transition, Ramanujan spectral gap, exponential l2 mixing decay
+OrbifoldUCPBridge.lean           # R1.ORB9 <-> math.OA: Z9 character orthogonality, Z9->Z3 triality quotient, UCP twirling projection
+MestreNagaoConcentration.lean    # F4.BSD <-> math.PR: Hasse-normalized Chebyshev T2, weighted Markov/Chebyshev, Mestre-Nagao Cauchy-Schwarz
+ExpanderTomographyBridge.lean    # Angle 4+6 coupled: Ramanujan expander QFI attenuation and discrete Cramer-Rao growth
+SymplecticSpinGlassBridge.lean   # math.SG <-> cond-mat.dis-nn: BBP spectral outlier transition and symplectic spectral Lipschitz stability
+CategoryChaosCopulaBridge.lean   # math.CT <-> nlin.CD: Copula operad KL / Gibbs inequality and mutual information non-negativity
