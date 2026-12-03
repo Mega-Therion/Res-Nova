@@ -790,3 +790,21 @@ modules:
     denotes: "none. Pointwise Gibbs log-sum bound, discrete KL divergence non-negativity, and copula mutual information non-negativity over Finset (math.CT <-> nlin.CD; companion to verify_new_directions.py)."
     observable: "none"
     falsifier: "none"
+
+  - module: FirstRungOrder
+    tier: ARITH
+    theorems: 3
+    structures: 0
+    plain_real_defs: 2
+    denotes: "R10 accounting: with F = E - kT S and equal E, the free-energy gap between a held state (S = 0) and its resolved mixture (S = binEntropy p) is kT ln2 tau(p), nonnegative on [0,1] and at most kT ln2"
+    observable: "none directly (thermodynamic accounting); the Szilard/Landauer bound it restates is measured in single-bit engines"
+    falsifier: "an algebraic slip in the gap identity or bounds"
+
+  - module: ChiralityOneUp
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. diag(1,-1) has det -1 so is not in SO(2); diag(1,-1,-1) is in SO(3) and acts on the plane z = 0 as that flip"
+    observable: "none"
+    falsifier: "none"

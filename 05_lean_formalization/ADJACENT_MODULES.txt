@@ -644,3 +644,7 @@ MestreNagaoConcentration.lean    # F4.BSD <-> math.PR: Hasse-normalized Chebyshe
 ExpanderTomographyBridge.lean    # Angle 4+6 coupled: Ramanujan expander QFI attenuation and discrete Cramer-Rao growth
 SymplecticSpinGlassBridge.lean   # math.SG <-> cond-mat.dis-nn: BBP spectral outlier transition and symplectic spectral Lipschitz stability
 CategoryChaosCopulaBridge.lean   # math.CT <-> nlin.CD: Copula operad KL / Gibbs inequality and mutual information non-negativity
+
+# --- 2026-12-03: R10 and the hands picture ---
+FirstRungOrder.lean              # Claude Code CLI: held-trit free-energy gap = k_B T ln2 tau(p), >= 0, <= k_B T ln2 (R10).
+ChiralityOneUp.lean              # Claude Code CLI: the plane flip is no rotation; one dimension up it is one.

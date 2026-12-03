@@ -12,6 +12,18 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-03 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-03 — Rulings R10, R11 and six follow-ups from the session ideas (no tier upgrade):**
+- **R10 (held trit stores order) and R11 (I.T.T. names the theory)** are recorded in `RULINGS.md` (ruled 2026-12-02 on BLK-1777). THROUGH_LINE's band line now reads "the chiral band of I.T.T.".
+- **`FirstRungOrder.lean` [P]:** the held-trit free-energy gap is exactly k_B T ln2 τ(p), nonnegative on [0,1], and at most k_B T ln2. This is the formal core of R10.
+- **`ChiralityOneUp.lean` [P]:** the plane flip diag(1,−1) is not a rotation; diag(1,−1,−1) is a rotation of space and acts on the plane as that flip. Handedness can only be seen from one dimension up. 142 Lean targets.
+- **Band edges as angles [O]** (`06_unification_and_spin/two_pi_2026-12-03/band_angles.py`): the floor 1/√2 is cos 45°, a quarter turn halved, as spinors halve rotations. The ceiling √0.91 is cos(arcsin 0.3), with 0.3 = 1 − θ; it is fixed by θ and matches no simple angle (2/9, π/9, π/10, π/12 all fail). Only the floor has a rotation reading.
+- **The 2π as radians versus turns [O]** (`06_unification_and_spin/two_pi_2026-12-03/`): counting the star's horizon loop per radian and the cosmic loop per turn moves the crossover from cH₀ to cH₀/2π = 1.161×10⁻¹⁰. No physical reason for the different counting was found, because both horizons close with the same 2π. Still open.
+- **Pre-registered hot-gas slope test: FAIL by its rule** (`03_observer_jwst/PREREG_POM1V2_HOTGAS_SLOPE_2026-12-03.md`, committed `60721330` before scoring; `POM1V2_HOTGAS_SLOPE_2026-12-03.json`). On the `GAMA_All4_reliable` early types, with nothing fitted:
+  - χ² is 29.98/7 frozen, 21.00/7 with Q = 1.4, and 17.58/7 adding a 300 kpc isothermal hot halo (M_hot/QM* = 0.44, p = 0.014).
+  - The gain is Δχ² = 3.4, short of the required 4.
+  - The halo predicts dη/dlog g_bar = −0.17 against the after-the-fact −0.98: the right sign, about a sixth of the size. Counted hot gas does not account for the early-type slope, which stays open.
+- **Dead-branch ratchet on a second repo** (`scripts/dead_branch_portable.py`, read-only): pointed at the Chyren repo, the unchanged retired-claim patterns flag 6,113 hits in 39,649 files. The top hits are "zero free parameters" (2,294), Trinity 2.0 cited as a measurement (1,198) and V_240 (966). The tool generalizes. Chyren is an archive (Res-Nova is the single gate), so nothing there was rewritten.
+
 **2026-12-03 — agy's Inward Bridge modules merged as adjacent (PR #293; no tier change):**
 - Eight new Lean modules (`GKSLMinimaxBridge`, `LensingMetricGeometry`, `ExpanderQuantumChannel`, `OrbifoldUCPBridge`, `MestreNagaoConcentration`, `ExpanderTomographyBridge`, `SymplecticSpinGlassBridge`, `CategoryChaosCopulaBridge`) plus a matrix extension of `FataMorganaKTRisk`. They are registered as adjacent [P].
 - They formalize known theorems on each side of a pairing of fields: CPTP dephasing and Cramér–Rao bounds, the axisymmetric lensing identity ΔΣ = −(R/2) dΣ̄/dR, the Ramanujan spectral gap, Z₉ characters, Chebyshev and Markov tails, the BBP transition, and KL non-negativity. No rung of the ladder uses them. "Bridge" names the pairing; no new cross-domain theorem is proved.

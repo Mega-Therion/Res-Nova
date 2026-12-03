@@ -173,6 +173,8 @@ TARGETS=(
   ExpanderTomographyBridge.lean
   SymplecticSpinGlassBridge.lean
   CategoryChaosCopulaBridge.lean
+  FirstRungOrder.lean
+  ChiralityOneUp.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------

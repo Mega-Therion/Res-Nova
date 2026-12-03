@@ -266,6 +266,9 @@ lean_lib «ResNovaFormal» where
     -- New Inward Bridge directions (2026-12-02; adjacent, not Table 2).
     `ExpanderTomographyBridge,
     `SymplecticSpinGlassBridge,
-    `CategoryChaosCopulaBridge
+    `CategoryChaosCopulaBridge,
+    -- R10 order accounting and the one-dimension-up chirality fact (2026-12-03; adjacent).
+    `FirstRungOrder,
+    `ChiralityOneUp
   ]
 

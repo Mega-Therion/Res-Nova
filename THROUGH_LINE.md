@@ -68,7 +68,7 @@ Einstein took gravitation further, to the galaxy. Those rules stop there. They d
 
 ## Outer disk
 
-I.T.T. is the band from \(1/\sqrt{2}\approx 0.7071\) to \(\sqrt{0.7\times 1.3}\approx 0.9539\). It is not a single \(\kappa\), and it is not Einstein's equation continued.
+The chiral band of I.T.T. (R11) runs from \(1/\sqrt{2}\approx 0.7071\) to \(\sqrt{0.7\times 1.3}\approx 0.9539\). It is not a single \(\kappa\), and it is not Einstein's equation continued.
 
 \(\mu(x)=x/\sqrt{1+x^2}\) is the geometric law of what an outer disk looks like through a telescope. It is not a force, as \(a^2+b^2=c^2\) is not a force. The action does not produce it. Tag `[A]`.
 

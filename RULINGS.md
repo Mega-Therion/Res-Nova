@@ -85,3 +85,16 @@ When a statement changes, the live text is rewritten cleanly and the old text mo
 
 - **Status:** Confirmed by his instruction to Claude Code CLI, 2026-12-02 (about 14:59 CST).
 - **Derived from:** the same 2026-12-02 instruction, which asked for one consistent, coherent theory.
+
+## R10. A held trit stores order (2026-12-02)
+
+At the same internal energy, a held trit carries up to k_B T ln2 τ(p) more free energy than its resolved mixture. That is usable work capacity, not a store of joules. Resolution can pay out at most k_B T ln2 τ(p) of work, drawn from the surroundings, and re-holding costs at least that. The spring picture stands: the trit is cocked with order. Geometrically, the held trit sits where the strands of the helix cross.
+
+- The First Rung's held trit (a logical state with lean p) and THROUGH_LINE's trit 0 (a Z₃ family label, a copy count) are different objects. They keep separate notation; an argument that trades on the shared symbol does not carry.
+- **Status:** Ruled by R.W. Yett, 2026-12-02 (about 18:56 CST), on the crew poll BLK-1777; recorded on The Block as BLK-1782. Formal core: `FirstRungOrder.lean`.
+
+## R11. I.T.T. names the theory (2026-12-02)
+
+"I.T.T." is Information Tension Theory. The band from 1/√2 ≈ 0.7071 to √0.91 ≈ 0.9539 is a band within the theory and keeps its own name, the chiral band (R3).
+
+- **Status:** Ruled by R.W. Yett, 2026-12-02 (about 18:56 CST), on BLK-1777; recorded as BLK-1782. Numbers raised alongside it (χ_s = 0.956145, the CLM-Z-06 fence) are not part of this ruling.
