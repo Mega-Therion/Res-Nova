@@ -1,0 +1,78 @@
+{
+  "input_sha256_prefix": "46c2ef3650ed3640",
+  "max_degree": 8,
+  "n_neutral_monomials": 9,
+  "blocks": {
+    "g1": {
+      "allowed_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "mu_block_dim": 3,
+      "top_block_dim": 2
+    },
+    "g2": {
+      "allowed_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "mu_block_dim": 3,
+      "top_block_dim": 2
+    }
+  },
+  "checks": [
+    {
+      "check": "L1 every neutral monomial (deg <= 8) contains S45 and (S54 or S24*S52)",
+      "pass": true,
+      "detail": "9 neutral monomials (species level)"
+    },
+    {
+      "check": "L1 structural reason: the only species charged +1 under U(1)_5 is S45",
+      "pass": true,
+      "detail": "species with q_5 = +1: [(4, 5)]"
+    },
+    {
+      "check": "L2 no neutral monomial is linear in a field outside {S45, S54}",
+      "pass": true,
+      "detail": "0 offending monomials"
+    },
+    {
+      "check": "L3 family monomials are (S45*S54)^n",
+      "pass": true,
+      "detail": "degrees present: [2, 4, 6, 8]"
+    },
+    {
+      "check": "L4 g1: Q pairs only equal-phase S54 states (block-diagonal)",
+      "pass": true,
+      "detail": "allowed phase pairs [(0, 0), (2, 2)]; mu block dim 3, top block dim 2, distinct True"
+    },
+    {
+      "check": "L4 g2: Q pairs only equal-phase S54 states (block-diagonal)",
+      "pass": true,
+      "detail": "allowed phase pairs [(0, 0), (2, 2)]; mu block dim 3, top block dim 2, distinct True"
+    },
+    {
+      "check": "L5 D-terms: D_5 dependent (sum of charges and slopes vanishes)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 D-flat family |S54|^2 = |S45|^2 - |S24|^2 + |S43|^2 + k slope(L4), with S43 = S53 = S51 = 0 forced by D_1, D_3",
+      "pass": true,
+      "detail": "solution {n51: 0, n52: n24, n53: -n43, n54: k*slope4 - n24 + n43 + n45}"
+    }
+  ],
+  "all_pass": true
+}
