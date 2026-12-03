@@ -91,7 +91,7 @@ by about two-thirds of the high-z offset in log (the IMF-free JAM decomposition)
 of it (both stellar-mass routes). The evidence on a0(z) is the within-survey shape above, and it does
 not follow H(z). The fixed-present-epoch branch of the fork therefore faces no step at z ~ 0.6; why
 the constant equals cH/2pi today stays open. Post hoc, the same data open a z ~ 0 question of their
-own: on this route the matched late types do not follow mu_std with SPARC's a0 at R_e under any
-standard IMF (it would take baryon masses x2.5 the Chabrier value). Whether that is the dynamical
-modelling or the law is open [O].
+own: no standard IMF brings this route to SPARC's a0 at R_e (Salpeter masses still read 1.36-2.69 x;
+the IMF-free route reads 1.76 x), and the climb with acceleration has the shape of a constant
+baryon-mass offset. Whether the residual is the dynamical modelling or the law is open [O].
 Record: `04_cosmology/o4_dynpop_anchor_2026-12-03/RECORD.md` [D].

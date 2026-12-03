@@ -144,7 +144,7 @@ level. This finds the shift that reaches A0_REF, for the whole sample and for ea
 
 | Sample | Shift that reaches A0_REF | Galaxies outside the f window at that shift |
 |---|---|---|
-| All 500 | +0.41 dex (× 2.55) | 203 |
+| All 500 | +0.41 dex (× 2.55; overstated, see below) | 203 |
 | Quartile 1 (g ≈ 1.18 A0_REF) | +0.39 dex | 19 of 125 |
 | Quartile 2 (g ≈ 2.15 A0_REF) | +0.37 dex | 29 of 125 |
 | Quartile 3 (g ≈ 3.14 A0_REF) | +0.38 dex | 43 of 125 |
@@ -156,28 +156,39 @@ level. This finds the shift that reaches A0_REF, for the whole sample and for ea
 - +0.325 dex: 1.36 ×, 112 outside;
 - +0.41 dex: 1.00 ×, 203 outside.
 
-A positive shift lowers every f. So the galaxies it pushes out leave through the window's lower edge,
-all but at most one of them. Each such galaxy would carry more baryon mass than 1.5 × its JAM total
-mass inside R_e.
+**The shift values are not clean measurements of an offset.** A positive shift lowers every f, so
+the galaxies it pushes out leave through the window's lower edge (all but at most one). Each would
+carry more baryon mass than 1.5 × its JAM total mass inside R_e. The fit then runs only on the
+galaxies that remain, and those are the ones with the highest implied a0. So each step of the
+bisection reads high, and the sample shrinks as the shift grows. +0.41 dex therefore overstates
+any uniform offset. The quartile values carry the same effect, more weakly (19–43 galaxies out).
 
 **What this shows:**
 
-1. **Quartiles 1–3 need the same shift, 0.37–0.39 dex.** Over those quartiles, the D2 climb is what
-   one uniform baryon-mass offset produces. Nothing that depends on acceleration is needed there.
-2. **No standard IMF supplies that offset.**
-   - Salpeter masses in place of Chabrier are +0.24 dex. That lies between the +0.15 and +0.325 dex
-     trace points, where route B still reads 2.69 × and 1.36 ×.
-   - The full +0.41 dex reaches the local value only on 297 of the 500 galaxies. For the other 203,
-     it would put the baryon mass above 1.5 × the dynamical mass.
-3. **So on this route, RC100-matched late types at z ≈ 0 do not follow μ_std with SPARC's a0 at R_e.**
+1. **No standard IMF closes the gap on route B.** Salpeter masses in place of the registered
+   Chabrier + 10% gas mass are +0.24 dex. That lies between the +0.15 and +0.325 dex trace points,
+   where route B still reads 2.69 × and 1.36 × the local value. Route C has no IMF assumption and
+   reads 1.76 ×. At the sample's typical acceleration, that corresponds to f_DM ≈ 0.18 inside R_e,
+   where μ_std with SPARC's a0 implies about 0.07.
+2. **The climb with acceleration has the shape of a mass offset, not of a different a0.**
+   - Under μ_std with any constant a0′, the estimator inverts exactly. For every galaxy,
+     a0_hat = g / x = a0′, so a0_hat would be flat across the D2 quartiles.
+   - A baryon mass underestimated by a factor b > 1 instead gives a0_hat / a0′ = √(b² + x²(b² − 1)).
+     That climbs with x, as D2 does.
+   - A μ that approaches 1 more slowly than μ_std would also climb.
+   - Quartiles 1–3 needing similar shifts (0.37–0.39 dex) fits the mass-offset reading. It does not
+     prove it, given the selection effect above.
+3. **The spread is too wide for the registered errors.** At the shift that matches the local value,
+   about 40% of the matched galaxies land above 1.5 × their JAM mass. That is far outside a 0.07 dex
+   error on M*/M_JAM. So no single uniform correction puts this sample on μ_std with SPARC's a0 while
+   keeping every baryon mass below the dynamical mass.
+4. **On this route, then, RC100-matched late types at z ≈ 0 do not follow μ_std with SPARC's a0 at
+   R_e.**
    - This is a z ≈ 0 tension, separate from any question about z.
-   - Every route reads above the local value. Route C has no IMF assumption and is the closest, at
-     1.76 ×. At the sample's typical acceleration, that corresponds to f_DM ≈ 0.18 inside R_e,
-     where μ_std with SPARC's a0 implies about 0.07.
-   - **Open [O]:** whether the tension comes from the stellar-dynamical modelling or from the law.
+   - **Open [O]:** whether the residual comes from the stellar-dynamical modelling or from the law.
      Candidate modelling sources are JAM total masses for disks, spherical rather than in-plane
-     accelerations, and stellar rather than gas kinematics. Otherwise it is a real departure from
-     μ_std at R_e in these galaxies.
+     accelerations, and stellar rather than gas kinematics. Otherwise it is a departure from μ_std
+     at R_e in these galaxies.
 
 **Not done:** a direct refit of route B with Salpeter masses. It was started and then stopped, because
 the machine ran low on memory. The trace above brackets its value.
