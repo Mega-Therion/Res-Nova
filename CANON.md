@@ -12,7 +12,7 @@
 3. `CURRENT_STATE_READ_THIS_FIRST.md`, the dated ledger of results.
 4. Everything else, which is history.
 
-## The theory in ten lines
+## The theory in eleven lines
 
 1. **The galaxy law.** μ_std(x) = x/√(1+x²), with x = |∇Φ|/a₀ and F_std′ = x·μ_std. It governs the low-acceleration regime and is scored on galaxies. Its shape is an adopted input [A].
 2. **The high-acceleration regime** is Newtonian gravity and GR. Cassini Q₂ is not a gate on μ_std, and μ_std is neither said to fail it nor to clear it (R1).
@@ -29,6 +29,7 @@
    - Bundle I has an exact-MSSM vacuum branch with an allowed top mass term [D].
    - The three-trit manifold (P²)³ gives three families and a smooth exact MSSM [D].
 10. **Inputs.** The theory carries two: the scale a₀ and the shape μ_std (R2). The chiral band is θ = 0.70, κ = √0.91 (R3).
+11. **The floor of the ladder.** A held trit stores order: at equal internal energy it carries k_B T ln2 τ(p) more free energy than its resolved mixture [P] (`FirstRungOrder.lean`; R10). I.T.T. names the theory; the band is the chiral band (R11).
 
 ## Canonical numbers (checked by `scripts/check_canon.py`)
 

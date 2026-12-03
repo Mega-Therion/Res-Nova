@@ -255,6 +255,9 @@ $\mathbb{P}^2$ is the state space of a qutrit, a quantum trit, and a product of 
 \end{itemize}
 Qutrit Clifford symmetries of the family force the Higgs light, at points where the manifold is singular; stepping from those points along the $\mathbb{Z}_3$-charged moduli on the Higgs hypersurface resolves the singularity, gives the triplets a mass, keeps the Higgs light, and lands on the smooth exact MSSM \tD\ (\path{trit_breaking.py}).
 
+\subsection{The held trit stores order}
+A logical trit has three states: $+1$, $-1$, and held, with both poles present and none selected. No map from three states to two can be inverted, so a single bit cannot carry the held state (\texttt{FirstRungFinite.lean}) \tP. A held trit with lean $p$ has resolution tension $\tau(p)$, the binary entropy of its lean, with $0\le\tau\le1$ bit (\texttt{FirstRungTensionMax.lean}) \tP. At equal internal energy it carries exactly $k_BT\ln2\,\tau(p)$ more free energy than its resolved mixture (\texttt{FirstRungOrder.lean}: \texttt{orderGap\_eq}) \tP. Resolution can therefore pay out at most that much work, drawn from the surroundings, and re-holding costs at least that much (Szilard; Landauer). This logical trit is distinct from the $\mathbb{Z}_3$ family label above. The derivation, with its open steps, is the companion monograph \texttt{manuscripts/2026-12-03-first-rung-monograph}.
+
 \section{What Comes Next}
 \label{sec:next}
 
