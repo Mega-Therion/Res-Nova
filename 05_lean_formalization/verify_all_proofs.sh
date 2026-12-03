@@ -208,6 +208,28 @@ TARGETS=(
   WindingW.lean
   ax_GenerationIndex.lean
   yang_mills_sovereign.lean
+  ChyrenLogic/Basic.lean
+  ChyrenLogic/Decoherence.lean
+  ChyrenLogic/Fidelity_Theta_Proof.lean
+  ChyrenLogic/HedgehogSoldering.lean
+  ChyrenLogic/HolonomyCasimirCode.lean
+  ChyrenLogic/LeptonNodalIndex.lean
+  ChyrenLogic/MuSimpleIdentities.lean
+  ChyrenLogic/Ordering.lean
+  ChyrenLogic/Phase.lean
+  ChyrenLogic/QeffDimension.lean
+  ChyrenLogic/RYTT_Primitives.lean
+  ChyrenLogic/SOConnectivity.lean
+  ChyrenLogic/SecondOrderTorsionEntropy.lean
+  ChyrenLogic/SovereignConfinement.lean
+  ChyrenLogic/SpectralGap.lean
+  ChyrenLogic/Stiefel.lean
+  ChyrenLogic/StiefelProjector.lean
+  ChyrenLogic/T14Constructor.lean
+  ChyrenLogic/TensionProof.lean
+  ChyrenLogic/ThetaStar.lean
+  ChyrenLogic/Threshold.lean
+  ChyrenLogic/TorsionfulModularHamiltonian.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
@@ -220,7 +242,7 @@ TARGETS=(
 # `3 = 3` in an audit note) would otherwise be parsed as a root name.
 _roots=$(sed -n '/roots := #\[/,/\]/p' lakefile.lean \
          | grep -v '^[[:space:]]*--' \
-         | grep -oE '`[A-Za-z0-9_]+' | tr -d '`' | sort)
+         | grep -oE '`[A-Za-z0-9_.]+' | tr -d '`' | tr '.' '/' | sort)
 _targets=$(printf '%s\n' "${TARGETS[@]}" | sed 's/\.lean$//' | sort)
 if [ "$_roots" != "$_targets" ]; then
   echo "FATAL: verify_all_proofs.sh TARGETS != lakefile.lean roots." >&2
@@ -252,7 +274,7 @@ for f in *.lean; do
 done
 for t in "${TARGETS[@]}"; do
   [ -f "$t" ] || { echo "DRIFT $t declared as target but absent from disk"; drift=1; }
-  grep -q "\`${t%.lean}\b" lakefile.lean || { echo "DRIFT $t not among lakefile.lean roots"; drift=1; }
+  _m=${t%.lean}; grep -q "\`${_m//\//.}\b" lakefile.lean || { echo "DRIFT $t not among lakefile.lean roots"; drift=1; }
 done
 if [ "$drift" -ne 0 ]; then
   echo; echo "RESULT: FAIL (target list drift — fix before trusting any result)"; exit 1

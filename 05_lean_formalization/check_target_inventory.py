@@ -31,7 +31,7 @@ if not targets_block:
     errors.append("could not find verify_all_proofs.sh TARGETS block")
     targets: list[str] = []
 else:
-    targets = re.findall(r"([A-Za-z0-9_]+)\.lean", targets_block.group(1))
+    targets = [t for t in re.findall(r"([A-Za-z0-9_/]+)\.lean", targets_block.group(1)) if "/" not in t]
 
 if sorted(roots) != sorted(targets):
     errors.append("Lake roots and gate targets differ")
