@@ -1,0 +1,99 @@
+{
+  "note": "POST-HOC, not pre-registered; verdict unchanged. Uniform log M_bar shift on route B (primary settings, primary matched sample) that brings a0_loc to A0_REF.",
+  "a0_ref": 1.0351975860627206e-10,
+  "primary_a0_over_ref_check": 4.408222794582351,
+  "shift_dex_to_reach_a0_ref": 0.40634765624999997,
+  "salpeter_vs_chabrier_dex": 0.24,
+  "at_solution": {
+    "a0_over_ref": 0.9986141712567643,
+    "n_fit": 297,
+    "n_dropped_f": 203,
+    "sig_best": 0.2
+  },
+  "bisection": [
+    {
+      "shift_dex": 0.5,
+      "a0_over_ref": 0.7614750460341962,
+      "n_dropped_f": 303
+    },
+    {
+      "shift_dex": 0.15,
+      "a0_over_ref": 2.6891218872442733,
+      "n_dropped_f": 7
+    },
+    {
+      "shift_dex": 0.325,
+      "a0_over_ref": 1.358175635254056,
+      "n_dropped_f": 112
+    },
+    {
+      "shift_dex": 0.4125,
+      "a0_over_ref": 0.9724877654693664,
+      "n_dropped_f": 207
+    },
+    {
+      "shift_dex": 0.36875,
+      "a0_over_ref": 1.139825285135492,
+      "n_dropped_f": 154
+    },
+    {
+      "shift_dex": 0.390625,
+      "a0_over_ref": 1.045278705917954,
+      "n_dropped_f": 183
+    },
+    {
+      "shift_dex": 0.4015625,
+      "a0_over_ref": 1.026161216665403,
+      "n_dropped_f": 201
+    },
+    {
+      "shift_dex": 0.40703124999999996,
+      "a0_over_ref": 0.9999900967095261,
+      "n_dropped_f": 204
+    },
+    {
+      "shift_dex": 0.404296875,
+      "a0_over_ref": 1.0100132321061563,
+      "n_dropped_f": 202
+    },
+    {
+      "shift_dex": 0.4056640625,
+      "a0_over_ref": 1.0028557304729122,
+      "n_dropped_f": 203
+    }
+  ],
+  "per_quartile": [
+    {
+      "quartile": 1,
+      "g_median_over_ref": 1.1813342056939071,
+      "n": 125,
+      "shift_dex_to_reach_a0_ref": 0.38583984374999997,
+      "a0_over_ref_at_shift": 1.0007126192482638,
+      "n_dropped_f_at_shift": 19
+    },
+    {
+      "quartile": 2,
+      "g_median_over_ref": 2.1508400975405464,
+      "n": 125,
+      "shift_dex_to_reach_a0_ref": 0.37080078125000004,
+      "a0_over_ref_at_shift": 0.9945263408890688,
+      "n_dropped_f_at_shift": 29
+    },
+    {
+      "quartile": 3,
+      "g_median_over_ref": 3.1402931335446533,
+      "n": 125,
+      "shift_dex_to_reach_a0_ref": 0.37763671875,
+      "a0_over_ref_at_shift": 1.0022456856921211,
+      "n_dropped_f_at_shift": 43
+    },
+    {
+      "quartile": 4,
+      "g_median_over_ref": 4.826152046138014,
+      "n": 125,
+      "shift_dex_to_reach_a0_ref": 0.7850585937499999,
+      "a0_over_ref_at_shift": 0.9557923362483647,
+      "n_dropped_f_at_shift": 116
+    }
+  ]
+}
