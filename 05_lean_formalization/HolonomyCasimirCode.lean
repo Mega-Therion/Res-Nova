@@ -32,7 +32,7 @@ theorem sum_of_central_is_central {R : Type*} [Semiring R] (a b : R)
 This file previously declared `flatness_iff_trivial_holonomy`, an axiom
 postulating the constant proposition `True`, for arbitrary `M A : Type*`. It
 asserted **nothing**: `True` is trivially provable without any axiom, so that
-axiom added zero content to the kernel's axiom trace beyond noise, and it did
+the axiom added zero content to the kernel's axiom trace beyond noise, and it did
 NOT formalize the Ambrose–Singer correspondence "a connection is flat iff its
 holonomy group is trivial." Its previous name/docstring implied it captured
 that real geometric statement; it did not. It has been removed (see below).

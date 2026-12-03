@@ -91,7 +91,7 @@ under a docstring reading "Proof is closed — no `sorry`". Both were defects:
   0.3046933…`, so every `θ ∈ (0.3040, 0.3046933…]` satisfies `cos θ ≥ 0.953939`
   while failing `θ ≤ 0.3040`, refuting the biconditional. (Concretely: `θ =
   0.3045` gives `cos θ = 0.95399698… ≥ 0.953939`, yet `0.3045 > 0.3040`.) A false
-  axiom renders the file inconsistent, so this was not a cosmetic gap.
+  that axiom renders the file inconsistent, so this was not a cosmetic gap.
 * The old docstring's proof strategy names the actual culprit: it sought "a
   `norm_num`-verified bound arccos(0.953939) ≤ 0.3040". That bound is false, so
   `norm_num` correctly refused, and the false statement was axiomatised instead.
