@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-03 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-03 — a₀ gap traced to SPARC's H₀=73 distance scale (pre-registered `54a5f08e`; diagnostic, no tier change):** SPARC gives 97/175 galaxies Hubble-flow distances assuming H₀ = 73, while the anchor cH₀/2π = 1.0422×10⁻¹⁰ uses H₀ = 67.4. On the `sparc_a0_reextract_std.py` harness (μ_std, unchanged), published distances give a₀ = 1.1807×10⁻¹⁰ (ratio 1.133 to the anchor); rescaling only the 97 Hubble-flow distances to H₀ = 67.4 gives a₀ = 1.0796×10⁻¹⁰ [0.994, 1.155] (ratio 1.036, anchor inside the 68% bootstrap). Pre-registered verdict: SUPPORTS — most of the 11.4% gap is a mixed-distance-scale comparison, not physics. The 2π itself (radians vs turns) stays [O]; a₀ = 1.1607 [E] is unchanged as the published-distance value. Record: `02_galaxy_dynamics/a0_h0_scale_2026-12-03/`.
+
 **2026-12-03 — Gate repaired after the import roll-in `64360f61`, and tensor-price geometry checked (no tier change):**
 - The roll-in (59 modules, 31 records) had turned CI red. The 33 new top-level modules are registered as adjacent gate targets (175 targets). Its 22 `ChyrenLogic.*` roots are namespaced, and the inventory check now accepts them.
 - `records/imported_*` is skipped by the history-aware scans, as `imports/` already was.
