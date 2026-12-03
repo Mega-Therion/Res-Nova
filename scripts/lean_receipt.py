@@ -110,6 +110,11 @@ MSG_RE = re.compile(
     r"(?P<rest>depends on axioms:.*|does not depend on any axioms\s*)$"
 )
 PRINT_AXIOMS_RE = re.compile(r"(?m)^[ \t]*#print[ \t]+axioms\b")
+# `#guard_msgs in #print axioms ...` checks the axiom footprint inside the
+# command itself: Lean emits no `info:` line for it, so it is not a log
+# footprint. (A wrong footprint fails the guard, so the OK line never appears.)
+GUARDED_PRINT_RE = re.compile(
+    r"#guard_msgs\s*(?:\([^()\n]*\))?\s+in\s*#print\s+axioms\b")
 EXIT_RE = re.compile(r"(?m)^[ \t]*#exit\b")
 CHAR_LIT_RE = re.compile(r"'(?:[^'\\\n]|\\.)'")
 HASH_LINE_RE = re.compile(r"^([0-9a-fA-F]{64})(?:\s+\*?(\S+))?$")
@@ -126,8 +131,9 @@ def clean_lines(text: str) -> list[str]:
 
 
 def norm_file(path: str) -> str:
-    """Targets are top-level files of the Lean directory; keep the file name."""
-    return path.replace("\\", "/").rsplit("/", 1)[-1]
+    """Targets are repo-relative paths (subdirs like ChyrenLogic/ included);
+    keep the path so same-named files in different dirs stay distinct."""
+    return path.replace("\\", "/").removeprefix("./")
 
 
 def parse_footprints(lines: list[str]) -> list[tuple[str, str, tuple[str, ...]]]:
@@ -215,10 +221,13 @@ def lean_code_only(src: str) -> str:
 
 
 def count_print_axioms(src: str) -> int:
-    """`#print axioms` commands Lean will actually run (none after `#exit`)."""
+    """`#print axioms` commands Lean will actually run (none after `#exit`,
+    and none wrapped in `#guard_msgs in`, which leaves no log line)."""
     code = lean_code_only(src)
     stop = EXIT_RE.search(code)
-    return len(PRINT_AXIOMS_RE.findall(code[:stop.start()] if stop else code))
+    code = code[:stop.start()] if stop else code
+    code = GUARDED_PRINT_RE.sub(" ", code)
+    return len(PRINT_AXIOMS_RE.findall(code))
 
 
 def render(file: str, decl: str, axioms: tuple[str, ...]) -> str:
@@ -275,7 +284,17 @@ def build_receipt(log_text: str, lean_dir: Path) -> str:
             f"verified {n_ok} / {n_declared}, {len(ok)} OK lines, {n_gate} lakefile roots: "
             "not a clean full pass")
 
-    on_disk = sorted(p.name for p in lean_dir.glob("*.lean") if p.name != "lakefile.lean")
+    # Targets may live in subdirectories (e.g. ChyrenLogic/); OK lines carry
+    # repo-relative paths, so the disk scan must too. Prune hidden dirs (.lake)
+    # and audits_* scratch dirs, whose .lean files are not gate targets.
+    on_disk = []
+    for dirpath, dirnames, filenames in os.walk(lean_dir):
+        dirnames[:] = sorted(d for d in dirnames
+                             if not d.startswith(".") and not d.startswith("audits_"))
+        rel = Path(dirpath).relative_to(lean_dir)
+        on_disk += [(rel / name).as_posix() for name in filenames
+                    if name.endswith(".lean") and name != "lakefile.lean"]
+    on_disk.sort()
     if sorted(ok) != on_disk:
         raise ReceiptError(
             "OK targets differ from the .lean files on disk: "
@@ -520,9 +539,19 @@ def _fixture(root: Path) -> tuple[Path, str]:
         "#print axioms Demo.one'\n"
         "#print axioms Demo.a_rather_long_declaration_name_that_lean_wraps\n"
         "#print axioms Demo.trivial_fact\n", encoding="utf-8")
-    (lean / "Beta.lean").write_text("theorem b : True := trivial\n", encoding="utf-8")
+    (lean / "Beta.lean").write_text(
+        "theorem b : True := trivial\n"
+        "/-- info: 'b' depends on axioms: [propext] -/\n"
+        "#guard_msgs in\n#print axioms b\n", encoding="utf-8")
     (lean / "Gamma.lean").write_text(
         "#print axioms Demo.gamma\n#exit\n#print axioms Never.elaborated\n", encoding="utf-8")
+    # A target in a subdirectory (like ChyrenLogic/) and a non-target .lean in
+    # an audits_* scratch dir: the disk scan must see the first and skip the second.
+    (lean / "Sub").mkdir()
+    (lean / "Sub" / "Delta.lean").write_text("theorem d : True := trivial\n", encoding="utf-8")
+    (lean / "audits_2026-11-06").mkdir()
+    (lean / "audits_2026-11-06" / "Scratch.lean").write_text("theorem s : True := trivial\n",
+                                                           encoding="utf-8")
     tick, info, warn = chr(0x2714), chr(0x2139), chr(0x26A0)  # Lake's status glyphs
     alpha = [
         f"{info} [7/9] Built Alpha (1.2s)",
@@ -542,10 +571,11 @@ def _fixture(root: Path) -> tuple[Path, str]:
         "info: Gamma.lean:1:0: 'Demo.gamma' depends on axioms:",
         " [propext, Quot.sound]",
     ]
-    head = ["[gate] TARGETS == lakefile roots (3 modules)",
+    head = ["[gate] TARGETS == lakefile roots (4 modules)",
             "building library (required for cross-module imports)" + chr(0x2026)]
     tail = ["Build completed successfully (9 jobs).", "OK    Alpha.lean", "OK    Beta.lean",
-            "OK    Gamma.lean", "", "verified: 3 / 3 target(s)", "RESULT: PASS",
+            "OK    Gamma.lean", "OK    Sub/Delta.lean", "", "verified: 4 / 4 target(s)",
+            "RESULT: PASS",
             "NOTE: this certifies elaboration, absence of sorry, and a standard axiom"]
     return lean, "\n".join(head + alpha + beta + gamma + tail) + "\n"
 
@@ -605,7 +635,7 @@ def self_test() -> int:
             "lean-toolchain: leanprover/lean4:v0.0.0-test",
             f"mathlib-rev: {'a' * 40}",
             f"package: batteries {'b' * 40}",
-            "targets-verified: 3"], f"receipt header: {text.splitlines()[:5]}")
+            "targets-verified: 4"], f"receipt header: {text.splitlines()[:5]}")
         for line in [
             "target: Beta.lean",
             "axiom-footprints: 4",
@@ -628,11 +658,11 @@ def self_test() -> int:
         same(moved, "block order / positions / CRLF change the receipt")
         ok_lines = [ln for ln in blocks if ln.startswith("OK ")][::-1]
         reordered = [ln for ln in blocks if not ln.startswith("OK ")]
-        at = reordered.index("verified: 3 / 3 target(s)")
+        at = reordered.index("verified: 4 / 4 target(s)")
         same("\n".join(reordered[:at] + ok_lines + reordered[at:]), "OK line order changes the receipt")
         same("\x1b[32m" + log.replace("RESULT: PASS", "RESULT: PASS\x1b[0m"),
              "ANSI colour changes the receipt")
-        same(log.replace("(3 modules)", "(       3 modules)"), "padded `wc -l` count in the [gate] line")
+        same(log.replace("(4 modules)", "(       4 modules)"), "padded `wc -l` count in the [gate] line")
         # `lake build && verify_all_proofs.sh | tee`: an earlier build replays the
         # same messages before the gate line; only the gate's own output counts.
         beta, gamma = blocks[8:9], blocks[9:15]
@@ -652,8 +682,8 @@ def self_test() -> int:
         refused(log.replace("RESULT: PASS", "RESULT: FAIL"), lean, "failed gate", "RESULT: PASS")
         refused(log + log, lean, "two runs in one log", "found 2")
         refused(log.replace("[gate] TARGETS", "[gaet] TARGETS"), lean, "no gate line", "found 0")
-        refused(log.replace("verified: 3 / 3", "verified: 2 / 3"), lean, "partial pass", "verified")
-        refused(log.replace("(3 modules)", "(4 modules)"), lean, "gate count mismatch", "4 lakefile roots")
+        refused(log.replace("verified: 4 / 4", "verified: 3 / 4"), lean, "partial pass", "verified")
+        refused(log.replace("(4 modules)", "(5 modules)"), lean, "gate count mismatch", "5 lakefile roots")
         refused(log.replace("OK    Beta.lean\n", ""), lean, "missing OK line", "OK lines")
         refused(log.replace("info: Alpha.lean:10:0: 'Demo.trivial_fact' does not depend on any axioms\n",
                             ""), lean, "lost message", "Alpha.lean: 3")
