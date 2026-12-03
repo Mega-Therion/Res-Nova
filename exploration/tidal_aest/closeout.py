@@ -3,7 +3,7 @@
 (A) Nonlinear: spherical top-hat collapse in LCDM with the phantom boost b = (nu - 1) S_lin(x_H) on the shell.
     Does the screen leave delta_c (collapse threshold, hence the halo mass function) unchanged?
 (B) CMB: size of the boost on linear modes at recombination (z = 1100) and at the drag epoch.
-(C) Constants: x_H_low derived from spherical-collapse virialisation (Delta_vir = 18 pi^2 -> x_H = 0.866 Om Delta_vir);
+(C) Constants: x_H_low derived from spherical-collapse virialisation (Delta_vir = 18 pi^2, EdS -> x_H = 0.866 Delta_vir);
     x* and C checked against simple physical scales."""
 import json, math
 import numpy as np

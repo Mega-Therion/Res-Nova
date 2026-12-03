@@ -67,7 +67,7 @@ Verified with SymPy, on ρ = −∇²Φ_N/(4πG):
 - **Unscreened** (`linear_cosmology.py`, `linear_growth.py`): the QUMOND source is sub-linear (ν − 1 ≈ 12–16 for linear modes), unlike AeST's second-order AQUAL term. Growth is enhanced 245–1186×.
 - **Screening on x alone** (`xlow_scan.py`): growth within 2% needs x_low ≳ 10⁶, which screens 45% of SPARC points. Fails.
 - **Nonlinearity screen** (`xh_screen.py`): S on x_H = ‖∇∇Φ_N‖/H², with H = θ/3 from the aether expansion. Linear modes have x_H ≲ 1; SPARC has x_H ≥ 1623. With x_H,low = 10–100, growth is within 4×10⁻³ to 4×10⁻⁵ of ΛCDM and no SPARC point is screened.
-- **Natural value:** the virial scale ≈ 0.87 Ω_m Δ_vir ≈ 154 lies in the window, so MOND acts only inside collapsed structures.
+- **Natural value:** the virial scale ≈ 0.87 Δ_vir ≈ 154 (Δ_vir = 18π², EdS) lies in the window, so MOND acts only inside collapsed structures.
 
 **3. Constants: bounded on both sides by data, not derived [O] (`item3_windows.py`).**
 - x* ∈ [1.7×10¹⁰ (SPARC), 7.04×10¹¹ (Cassini)].
@@ -89,7 +89,7 @@ Verified with SymPy, on ρ = −∇²Φ_N/(4πG):
   - **Prediction:** more low-mass halos and earlier dwarf/high-z collapse. Cluster abundance moves by roughly 7% (≈1–2% in σ₈ equivalent), which is marginal against current counts and testable.
   - The absolute δ_c here uses a matter-era extrapolation (1.28 against the exact 1.686); the relative changes are the result.
 - **Constants.**
-  - **x_H,low is derived** from spherical-collapse virialisation: 0.866·Ω_m·18π² ≈ 154, inside the data window [10, 492]. "MOND switches on at virialisation" is the postulate; the number follows from it.
+  - **x_H,low is derived** from spherical-collapse virialisation: 0.866·18π² ≈ 154, inside the data window [10, 492]. "MOND switches on at virialisation" is the postulate; the number follows from it.
   - **x* is not derived.** It corresponds to a tidal density of 3.2×10³ M☉ pc⁻³ (a globular-cluster core) and stays a data-bounded [O] input in [1.7×10¹⁰, 7.04×10¹¹].
   - **C is not derived.** It stays inside the Oort window [0.209, 0.696], as a constant Lagrangian zero.
 

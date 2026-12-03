@@ -146,9 +146,11 @@ Delete this section and ask what breaks. If **only** the $n = 0$ prediction fall
 | $z$ | $a_0 \propto H(z)$ total | $a_0 \propto \sqrt{\Lambda}$ |
 |---|---|---|
 | 0 | $1.042\times10^{-10}$ | $1.042\times10^{-10}$ |
-| 1 | $2.948\times10^{-10}$ | $1.042\times10^{-10}$ |
-| 2 | $5.416\times10^{-10}$ | $1.042\times10^{-10}$ |
-| 3 | $8.338\times10^{-10}$ | $1.042\times10^{-10}$ |
+| 1 | $1.87\times10^{-10}$ | $1.042\times10^{-10}$ |
+| 2 | $3.16\times10^{-10}$ | $1.042\times10^{-10}$ |
+| 3 | $4.76\times10^{-10}$ | $1.042\times10^{-10}$ |
+
+> **Correction (2026-12-03, per the 2026-11-20 audit):** the kinematic column previously listed Einstein–de Sitter values, $1.042\times(1+z)^{3/2}$ (2.948/5.416/8.338). As headed, the column is $\Lambda$CDM $H(z)$ total ($\Omega_m = 0.315$, $\Omega_\Lambda = 0.685$): $a_0(z) = 1.042\,E(z)\times10^{-10}$.
 
 The anthropic branch is **sharper** than the kinematic one: it predicts $n = 0$ *exactly*, not approximately. The kinematic branch predicts $n \approx 1.5$ in the matter era. These are opposite, not a continuum.
 
