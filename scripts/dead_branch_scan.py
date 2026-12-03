@@ -159,7 +159,7 @@ RETIRED = [
 LIVE_GLOBS = ("*.tex", "*.md", "zenodo*.json", ".zenodo.json", "CITATION.cff",
               "visualizer/*.html", "visualizer/*.js")
 EXEMPT = (
-    "raw/Logs/", "imports/", "80_Archive/", "obsidian_vault_legacy/", "archive/",
+    "raw/Logs/", "imports/", "records/imported_", "80_Archive/", "obsidian_vault_legacy/", "archive/",
     "docs/recovered/", "archive_previous_iterations/", "Tier_2_Physics_Attempt/",
     "CURRENT_STATE_READ_THIS_FIRST.md", "scripts/", "SOLDERING_",
     "PEER_REVIEW_READINESS.md", "TARGET_D7_COVARIANT_COMPLETION.md",

@@ -648,3 +648,38 @@ CategoryChaosCopulaBridge.lean   # math.CT <-> nlin.CD: Copula operad KL / Gibbs
 # --- 2026-12-03: R10 and the hands picture ---
 FirstRungOrder.lean              # Claude Code CLI: held-trit free-energy gap = k_B T ln2 tau(p), >= 0, <= k_B T ln2 (R10).
 ChiralityOneUp.lean              # Claude Code CLI: the plane flip is no rotation; one dimension up it is one.
+
+# --- 2026-12-02 import triage roll-in (64360f61): promoted from imports/chyren_2026-12-01; adjacent, not Table 2 ---
+Basic.lean
+ChiralRepetitionCode.lean
+ConsonantalSubshift.lean
+Decoherence.lean
+Fidelity_Theta_Proof.lean
+Gods.lean
+HBK_SelfAdjoint.lean
+HedgehogSoldering.lean
+HolonomyCasimirCode.lean
+HopfThales.lean
+JacobianLadder.lean
+MuSimpleIdentities.lean
+Ordering.lean
+P_vs_NP_HolonomyNoGo.lean
+P_vs_NP_v6_InterfaceAudit.lean
+PerfectSO.lean
+Phase.lean
+PostulateLayer.lean
+Problem01_Stiefel_Holonomy.lean
+Problem02_Lindblad_SpectralGap.lean
+QeffDimension.lean
+QuartetHypercomplexOperators.lean
+RamanujanAcoustics.lean
+SecondOrderTorsionEntropy.lean
+SpectralGap.lean
+StiefelProjector.lean
+T14Constructor.lean
+ThetaStar.lean
+Threshold.lean
+TorsionfulModularHamiltonian.lean
+WindingW.lean
+ax_GenerationIndex.lean
+yang_mills_sovereign.lean

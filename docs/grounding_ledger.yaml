@@ -808,3 +808,12 @@ modules:
     denotes: "none physical. diag(1,-1) has det -1 so is not in SO(2); diag(1,-1,-1) is in SO(3) and acts on the plane z = 0 as that flip"
     observable: "none"
     falsifier: "none"
+
+  - module: Decoherence
+    tier: STRUCT
+    theorems: 21
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the decoherence rate of a pure-dephasing qubit as the spectral gap of its GKSL (Lindblad) generator: off-diagonal modes decay as exp(lambda t), and |Re lambda| of the slowest nonzero mode is the inverse coherence time"
+    observable: "qubit coherence time T2 under pure dephasing"
+    falsifier: "a pure-dephasing qubit whose measured coherence decay differs from the generator's spectral gap"

@@ -12,6 +12,13 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-03 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-03 — Gate repaired after the import roll-in `64360f61`, and tensor-price geometry checked (no tier change):**
+- The roll-in (59 modules, 31 records) had turned CI red. The 33 new top-level modules are registered as adjacent gate targets (175 targets). Its 22 `ChyrenLogic.*` roots are namespaced, and the inventory check now accepts them.
+- `records/imported_*` is skipped by the history-aware scans, as `imports/` already was.
+- `Decoherence` now has a grounding entry.
+- **R4 applied:** `NavierStokesAlignment_VACUOUS`, `NavierStokes_EnstrophyDynamics`, `Problem03_NavierStokes_LyapunovBound` and the vendored Mathlib `Defs.lean` are moved to `archive/roll-in-2026-12-02-r4/`, not deleted. Navier–Stokes is out of Res-Nova (R4), and `Defs.lean` is not corpus work.
+- `06_unification_and_spin/tensor_prices_2026-12-03/` [O]: the 2026-11-24 Euclidean tensor-price paper's mean-width price is checked numerically. Any geometry built from those prices is CAT(0), so on its own it cannot give positive curvature to the First Rung's field step.
+
 **2026-12-03 — Rulings R10, R11 and six follow-ups from the session ideas (no tier upgrade):**
 - **R10 (held trit stores order) and R11 (I.T.T. names the theory)** are recorded in `RULINGS.md` (ruled 2026-12-02 on BLK-1777). THROUGH_LINE's band line now reads "the chiral band of I.T.T.".
 - **`FirstRungOrder.lean` [P]:** the held-trit free-energy gap is exactly k_B T ln2 τ(p), nonnegative on [0,1], and at most k_B T ln2. This is the formal core of R10.

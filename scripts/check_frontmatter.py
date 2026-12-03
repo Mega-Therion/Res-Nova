@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Enumeration is shared -- see scripts/corpus_surfaces.py. PHYSICS_CORE.md, the
 # file whose frontmatter this check exists to protect, lives in 00_CANONICAL in
 # the PARENT repo, which a submodule-only ls-files never saw.
-SKIP = ("raw/", "imports/", "80_Archive/", "docs/recovered/", "archive")
+SKIP = ("raw/", "imports/", "records/imported_", "80_Archive/", "docs/recovered/", "archive")
 
 
 def tracked_md_files() -> list[tuple[Path, str]]:

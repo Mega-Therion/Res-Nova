@@ -17,7 +17,13 @@ if not roots_block:
     roots: list[str] = []
 else:
     root_lines = [line for line in roots_block.group(1).splitlines() if not line.lstrip().startswith("--")]
-    roots = re.findall(r"`([A-Za-z0-9_]+)", "\n".join(root_lines))
+    all_roots = re.findall(r"`([A-Za-z0-9_.]+)", "\n".join(root_lines))
+    # Namespaced roots (Dir.Module) live in subdirectories; they are built with the library,
+    # not listed as gate targets. Check only that their files exist.
+    for r in all_roots:
+        if "." in r and not (ROOT / (r.replace(".", "/") + ".lean")).exists():
+            errors.append(f"namespaced root {r} has no file on disk")
+    roots = [r for r in all_roots if "." not in r]
 
 gate_text = GATE.read_text()
 targets_block = re.search(r"TARGETS=\(\s*(.*?)\n\s*\)", gate_text, re.S)

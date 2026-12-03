@@ -175,6 +175,39 @@ TARGETS=(
   CategoryChaosCopulaBridge.lean
   FirstRungOrder.lean
   ChiralityOneUp.lean
+  Basic.lean
+  ChiralRepetitionCode.lean
+  ConsonantalSubshift.lean
+  Decoherence.lean
+  Fidelity_Theta_Proof.lean
+  Gods.lean
+  HBK_SelfAdjoint.lean
+  HedgehogSoldering.lean
+  HolonomyCasimirCode.lean
+  HopfThales.lean
+  JacobianLadder.lean
+  MuSimpleIdentities.lean
+  Ordering.lean
+  P_vs_NP_HolonomyNoGo.lean
+  P_vs_NP_v6_InterfaceAudit.lean
+  PerfectSO.lean
+  Phase.lean
+  PostulateLayer.lean
+  Problem01_Stiefel_Holonomy.lean
+  Problem02_Lindblad_SpectralGap.lean
+  QeffDimension.lean
+  QuartetHypercomplexOperators.lean
+  RamanujanAcoustics.lean
+  SecondOrderTorsionEntropy.lean
+  SpectralGap.lean
+  StiefelProjector.lean
+  T14Constructor.lean
+  ThetaStar.lean
+  Threshold.lean
+  TorsionfulModularHamiltonian.lean
+  WindingW.lean
+  ax_GenerationIndex.lean
+  yang_mills_sovereign.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
