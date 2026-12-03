@@ -6,14 +6,14 @@ by algebraically eliminating a finite set of auxiliary fields and Lagrange
 multipliers from a classical polynomial action.
 
 Citations verified on disk (read-only):
-- /home/mega/Chyren/3_research/Res-Nova/TARGET_D2_PHYSICAL_ACTION_DERIVATION.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/TARGET_D2_PHYSICAL_ACTION_DERIVATION.md
   line 74: F_std(x) = (1/2)[x*sqrt(1+x^2) - arsinh(x)]
-- /home/mega/Chyren/3_research/Res-Nova/TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
   lines 51-62, 87-89, 127
-- /home/mega/Chyren/3_research/Res-Nova/TARGET_D7_COVARIANT_COMPLETION.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/TARGET_D7_COVARIANT_COMPLETION.md
   lines 38-48, 84-108 (covariant AeST projector q_munu = g_munu + A_mu A_nu,
   invariant Y = q^{mu nu} nabla_mu phi nabla_nu phi, and factor-of-2 convention)
-- /home/mega/Chyren/3_research/Res-Nova/05_lean_formalization/SZStdEmbedding.lean
+- /home/mega/Chyren/chyren/3_research/Res-Nova/05_lean_formalization/SZStdEmbedding.lean
   lines 41-48, 52-76: muStd(x) = x/sqrt(1+x^2), Fstd(x) = (x*sqrt(1+x^2)-arsinh(x))/2,
   Jstd(Y) = Fstd(sqrt(Y)), Jstd'(Y) = muStd(sqrt(Y))/2
 """

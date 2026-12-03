@@ -13,8 +13,8 @@
     },
     "resnova_sparc": {
       "class": "run_joint_cobaya.SparcLikelihoodFixedDistance",
-      "python_path": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/scripts",
-      "data_dir": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/02_galaxy_dynamics/sparc_data",
+      "python_path": "/home/mega/Chyren/res-nova/scripts",
+      "data_dir": "/home/mega/Chyren/res-nova/02_galaxy_dynamics/sparc_data",
       "min_points": 3
     }
   },
@@ -113,5 +113,5 @@
       "max_tries": 10000
     }
   },
-  "output": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/04_cosmology/joint_planck_sparc/chains/lite_fd1"
+  "output": "/home/mega/Chyren/res-nova/04_cosmology/joint_planck_sparc/chains/lite_fd1"
 }

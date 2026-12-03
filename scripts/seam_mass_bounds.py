@@ -14,9 +14,9 @@ import mpmath as mp
 import sympy as sp
 
 MASS_RECEIPT = (
-    "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/seam_mass_symbols.json"
+    "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/seam_mass_symbols.json"
 )
-OUT = "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/seam_mass_bounds.json"
+OUT = "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/seam_mass_bounds.json"
 
 
 def k_rms_identity() -> None:

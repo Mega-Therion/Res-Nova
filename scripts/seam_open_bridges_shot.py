@@ -18,9 +18,9 @@ from pathlib import Path
 import mpmath as mp
 import sympy as sp
 
-ROOT = Path("/home/mega/Chyren/3_research/Res-Nova")
+ROOT = Path("/home/mega/Chyren/chyren/3_research/Res-Nova")
 REHEAT = ROOT / "02_galaxy_dynamics/seam_mass_reheat_mismatch.json"
-MODE = Path("/home/mega/Chyren/state/cpt_mode_equation.json")
+MODE = Path("/home/mega/Chyren/chyren/state/cpt_mode_equation.json")
 JOB_F = ROOT / "02_galaxy_dynamics/argon4_unidex/job_f_a0z.json"
 A0 = ROOT / "02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json"
 OUT = ROOT / "02_galaxy_dynamics/seam_open_bridges_shot.json"

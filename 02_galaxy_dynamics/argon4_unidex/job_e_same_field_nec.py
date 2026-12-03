@@ -75,7 +75,7 @@ def main():
     }
 
     # ---- Case 3: Action search in D7 and reconciliation document ----
-    base_res_nova = Path("/home/mega/Chyren/3_research/Res-Nova")
+    base_res_nova = Path("/home/mega/Chyren/chyren/3_research/Res-Nova")
     d7_path = base_res_nova / "TARGET_D7_COVARIANT_COMPLETION.md"
     reconcil_path = base_res_nova / "TTEY_FIELD_MODEL_RECONCILIATION_2026-10-14.md"
 

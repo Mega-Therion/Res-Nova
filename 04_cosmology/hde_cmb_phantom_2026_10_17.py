@@ -19,7 +19,7 @@ from scipy.optimize import brentq
 
 SPEC = importlib.util.spec_from_file_location(
     "hde_fit_chw",
-    "/home/mega/Chyren/The-Hood/artifacts/2026-10-15__claude_cli__cmb-block-fixed-chw-recipe-hde-rerun-kill-stands/hde_fit_chw.py",
+    "/home/mega/Chyren/chyren/The-Hood/artifacts/2026-10-15__claude_cli__cmb-block-fixed-chw-recipe-hde-rerun-kill-stands/hde_fit_chw.py",
 )
 H = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(H)

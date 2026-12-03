@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Q3 Chiral Maurer-Cartan Projection & Gelfand-Yaglom Functional Determinant Audit
-(/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/q3_chiral_det.py).
+(/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/q3_chiral_det.py).
 
 Tests whether:
   (1) the unprojected path-ordered exponential H(x) = P exp(-int_0^x A(u) du)

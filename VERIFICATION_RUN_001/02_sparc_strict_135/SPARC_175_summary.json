@@ -1,6 +1,6 @@
 {
   "generated": "2026-08-14",
-  "data_dir": "/home/mega/Chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data",
+  "data_dir": "/home/mega/Chyren/chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data",
   "n_galaxies": 175,
   "a0_horizon_m_s2": 1.0421152108506952e-10,
   "a0_mond_empirical_m_s2": 1.2e-10,

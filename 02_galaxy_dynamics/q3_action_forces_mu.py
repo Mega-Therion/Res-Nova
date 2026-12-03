@@ -5,17 +5,17 @@ Does the covariant AeST (or AQUAL) action force mu(x) = x / sqrt(1 + x^2),
 or is that function an external input?
 
 Citations verified on disk (read-only):
-- /home/mega/Chyren/3_research/Res-Nova/TARGET_D2_PHYSICAL_ACTION_DERIVATION.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/TARGET_D2_PHYSICAL_ACTION_DERIVATION.md
   lines 30, 50-56, 70-78, 86, 100-104, 112-116, 230-262, 323
-- /home/mega/Chyren/3_research/Res-Nova/TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
   lines 12-18, 50-81, 107-131, 145-172, 190-195, 226-269, 376
-- /home/mega/Chyren/3_research/Res-Nova/TARGET_D7_COVARIANT_COMPLETION.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/TARGET_D7_COVARIANT_COMPLETION.md
   lines 38-48, 69-74, 80-108, 128-139, 300-317, 329-352, 408-411
-- /home/mega/Chyren/3_research/Res-Nova/05_lean_formalization/MuNDuality.lean
+- /home/mega/Chyren/chyren/3_research/Res-Nova/05_lean_formalization/MuNDuality.lean
   lines 42-60
-- /home/mega/Chyren/3_research/Res-Nova/05_lean_formalization/SZStdEmbedding.lean
+- /home/mega/Chyren/chyren/3_research/Res-Nova/05_lean_formalization/SZStdEmbedding.lean
   lines 41-96
-- /home/mega/Chyren/3_research/Res-Nova/05_lean_formalization/AeSTTotalScalarCorrespondence.lean
+- /home/mega/Chyren/chyren/3_research/Res-Nova/05_lean_formalization/AeSTTotalScalarCorrespondence.lean
   lines 15-36, 46-62, 84-85, 145-163, 199-200
 """
 
@@ -700,7 +700,7 @@ def main():
     }
 
     out_json = pathlib.Path(
-        "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/q3_action_forces_mu.json"
+        "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/q3_action_forces_mu.json"
     )
     out_json.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
 

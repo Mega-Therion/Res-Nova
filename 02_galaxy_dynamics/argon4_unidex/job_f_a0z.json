@@ -72,6 +72,6 @@
   },
   "script": "job_f_a0z.py",
   "subprocess_exit_code": 0,
-  "stdout_path": "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json",
+  "stdout_path": "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json",
   "missing_path": null
 }

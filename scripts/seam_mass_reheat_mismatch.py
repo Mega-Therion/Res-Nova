@@ -17,13 +17,13 @@ from pathlib import Path
 import mpmath as mp
 import sympy as sp
 
-ROOT = Path("/home/mega/Chyren/3_research/Res-Nova")
+ROOT = Path("/home/mega/Chyren/chyren/3_research/Res-Nova")
 MASS_RECEIPT = ROOT / "02_galaxy_dynamics/seam_mass_symbols.json"
 OUT = ROOT / "02_galaxy_dynamics/seam_mass_reheat_mismatch.json"
 UNCHANGED = (
     MASS_RECEIPT,
     ROOT / "02_galaxy_dynamics/seam_mass_bounds.json",
-    Path("/home/mega/Chyren/state/cpt_mode_equation.json"),
+    Path("/home/mega/Chyren/chyren/state/cpt_mode_equation.json"),
     ROOT / "02_galaxy_dynamics/argon4_unidex/job_b_gstar_table.json",
 )
 STORED_MASS = "344685566.44462858219"

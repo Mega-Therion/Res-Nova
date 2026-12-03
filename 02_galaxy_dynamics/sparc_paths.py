@@ -6,7 +6,7 @@ in priority order:
 2. Environment variable SPARC_DATA_DIR (or legacy SPARC_DATA)
 3. 02_galaxy_dynamics/sparc_data (repo-local)
 4. ./sparc_data (current working directory)
-5. /home/mega/Chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data (last fallback)
+5. /home/mega/Chyren/chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data (last fallback)
 
 Raises FileNotFoundError listing all tried paths if no valid directory with *_rotmod.dat is found.
 """

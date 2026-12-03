@@ -15,7 +15,7 @@ import os
 import json
 import numpy as np
 
-D5_DIR = "/home/mega/Chyren/Research_and_Data/Res_Nova_Monograph/04_cosmology/D5_RUN"
+D5_DIR = "/home/mega/Chyren/chyren/Research_and_Data/Res_Nova_Monograph/04_cosmology/D5_RUN"
 VERDICT_PATH = os.path.join(D5_DIR, "D5_RUN_VERDICT_PRODUCTION.json")
 PARAMS_PATH = os.path.join(D5_DIR, "D5_MG_PARAMETERS.json")
 

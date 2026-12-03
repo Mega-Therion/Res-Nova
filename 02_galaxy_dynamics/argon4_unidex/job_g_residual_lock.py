@@ -77,7 +77,7 @@ def main():
     audit_file = script_dir.parent / "SPARC_GAS_FRACTION_AUDIT_2026-10-26.md"
     if not audit_file.exists():
         audit_file = Path(
-            "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/SPARC_GAS_FRACTION_AUDIT_2026-10-26.md"
+            "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/SPARC_GAS_FRACTION_AUDIT_2026-10-26.md"
         )
 
     parsed = parse_audit_document(audit_file)

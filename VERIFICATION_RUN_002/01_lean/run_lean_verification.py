@@ -13,7 +13,7 @@ MODULES = [
 ]
 
 ROOT_DIR = Path("/home/mega/grand_monograph/05_lean_formalization")
-LAKE_DIR = Path("/home/mega/Chyren/Research_and_Data/03_Formal_and_Lean/formal")
+LAKE_DIR = Path("/home/mega/Chyren/chyren/Research_and_Data/03_Formal_and_Lean/formal")
 
 results = []
 

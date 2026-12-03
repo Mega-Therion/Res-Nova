@@ -1,6 +1,6 @@
 import subprocess, os, json
 
-formal_dir = "/home/mega/Chyren/Research_and_Data/03_Formal_and_Lean/formal"
+formal_dir = "/home/mega/Chyren/chyren/Research_and_Data/03_Formal_and_Lean/formal"
 
 checks = [
     ("SOCasimirGenuine.lean", ["casimir_defining_rep", "casimir_scalar_eq"]),

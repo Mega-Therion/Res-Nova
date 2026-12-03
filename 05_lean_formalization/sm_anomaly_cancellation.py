@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Standard Model Chiral Gauge & Gravitational Anomaly Cancellation Audit
-(/home/mega/Chyren/3_research/Res-Nova/05_lean_formalization/sm_anomaly_cancellation.py).
+(/home/mega/Chyren/chyren/3_research/Res-Nova/05_lean_formalization/sm_anomaly_cancellation.py).
 
 Computes all five 4D perturbative triangle anomaly sums (SU(3)^3, SU(3)^2 U(1),
 SU(2)^2 U(1), U(1)^3, gravity^2 U(1)) in exact SymPy Rational arithmetic (zero floats)
@@ -174,8 +174,8 @@ def search_corpus_for_hypercharge_proposal(self_path: pathlib.Path) -> dict | No
     attaching five rational hypercharges to named SM Weyl fermions.
     """
     roots = [
-        pathlib.Path("/home/mega/Chyren/3_research/Res-Nova"),
-        pathlib.Path("/home/mega/Chyren/3_research/4Leibniz"),
+        pathlib.Path("/home/mega/Chyren/chyren/3_research/Res-Nova"),
+        pathlib.Path("/home/mega/Chyren/chyren/3_research/4Leibniz"),
     ]
     skip_dirs = {".git", ".lake", "node_modules", ".claude", "_src", "__pycache__"}
     allowed_suffixes = {".md", ".tex", ".lean", ".py", ".json", ".yaml", ".yml", ".txt"}

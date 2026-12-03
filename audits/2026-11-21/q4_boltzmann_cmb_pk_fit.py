@@ -58,7 +58,7 @@ d4 = importlib.util.module_from_spec(_d4_spec)
 _d4_spec.loader.exec_module(d4)
 
 # Import validated Planck 2018 plik_lite_v22_TTTEEE 613-bin likelihood
-_pl_path = "/home/mega/Chyren/3_research/Research_and_Data/05_Scripts_and_Tools/02_cosmology_cmb_and_chi_field/cmb_aest/plik_lite.py"
+_pl_path = "/home/mega/Chyren/chyren/3_research/Research_and_Data/05_Scripts_and_Tools/02_cosmology_cmb_and_chi_field/cmb_aest/plik_lite.py"
 _pl_spec = importlib.util.spec_from_file_location("pl", _pl_path)
 pl = importlib.util.module_from_spec(_pl_spec)
 _pl_spec.loader.exec_module(pl)

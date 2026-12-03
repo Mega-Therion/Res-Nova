@@ -1,5 +1,5 @@
 {
-  "script": "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/q3_algebraic_nogo.py",
+  "script": "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/q3_algebraic_nogo.py",
   "verdict": "no-go: algebraic elimination cannot produce arsinh",
   "exit_code": 0,
   "class_definition": {

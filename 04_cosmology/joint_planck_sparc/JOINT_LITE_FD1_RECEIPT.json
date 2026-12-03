@@ -2,7 +2,7 @@
   "runner": "scripts/run_joint_cobaya.py",
   "planck_receipt": null,
   "planck_receipt_sha256": null,
-  "sparc_manifest": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256",
+  "sparc_manifest": "/home/mega/Chyren/res-nova/VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256",
   "sparc_manifest_sha256": "e78c1d6883a7843ca69a6a6f23ebad228e4a362c4861e9cd81a01c43fae9a4e7",
   "config": {
     "theory": {
@@ -19,8 +19,8 @@
       },
       "resnova_sparc": {
         "class": "run_joint_cobaya.SparcLikelihoodFixedDistance",
-        "python_path": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/scripts",
-        "data_dir": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/02_galaxy_dynamics/sparc_data",
+        "python_path": "/home/mega/Chyren/res-nova/scripts",
+        "data_dir": "/home/mega/Chyren/res-nova/02_galaxy_dynamics/sparc_data",
         "min_points": 3
       }
     },
@@ -119,7 +119,7 @@
         "max_tries": 10000
       }
     },
-    "output": "/home/mega/research-os/01-chyren/geometrodynamica/res-nova/04_cosmology/joint_planck_sparc/chains/lite_fd1"
+    "output": "/home/mega/Chyren/res-nova/04_cosmology/joint_planck_sparc/chains/lite_fd1"
   },
   "software": {
     "numpy": "2.4.6",

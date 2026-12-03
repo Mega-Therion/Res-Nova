@@ -16,7 +16,7 @@ import subprocess
 from pathlib import Path
 
 # Add paths
-SYS_PATH = Path("/home/mega/Chyren/Research_and_Data/Res_Nova_Monograph")
+SYS_PATH = Path("/home/mega/Chyren/chyren/Research_and_Data/Res_Nova_Monograph")
 sys.path.append(str(SYS_PATH / "02_galaxy_dynamics"))
 
 from black_hole_spin_systematics import (
@@ -105,7 +105,7 @@ def test_lean_substitutability_mutation():
     
     # Mutation test: Verify that if we mutate a theorem's algebraic identity, Lean 4 FAILS to compile.
     # We mutate: YangMillsCasimirBound: change ratio from 2 to 3, verify lake build fails.
-    lean_dir = Path("/home/mega/Chyren/Research_and_Data/Res_Nova_Monograph/05_lean_formalization")
+    lean_dir = Path("/home/mega/Chyren/chyren/Research_and_Data/Res_Nova_Monograph/05_lean_formalization")
     target_file = lean_dir / "YangMillsCasimirBound.lean"
     
     with open(target_file, "r", encoding="utf-8") as f:

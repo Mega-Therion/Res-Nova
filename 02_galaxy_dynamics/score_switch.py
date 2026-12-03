@@ -22,7 +22,7 @@ from pathlib import Path
 
 os.environ.setdefault(
     "SPARC_DATA_DIR",
-    "/home/mega/Chyren/3_research/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data",
+    "/home/mega/Chyren/chyren/3_research/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data",
 )
 
 import numpy as np

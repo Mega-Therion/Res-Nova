@@ -143,7 +143,7 @@ def main():
     print(f"[+] Executing Black Hole Spin Systematics Simulation...")
     report = run_cygnus_x1_simulation()
     
-    out_dir = Path("/home/mega/Chyren/Research_and_Data/Res_Nova_Monograph/02_galaxy_dynamics")
+    out_dir = Path("/home/mega/Chyren/chyren/Research_and_Data/Res_Nova_Monograph/02_galaxy_dynamics")
     out_file = out_dir / "black_hole_spin_systematics_report.json"
     
     with open(out_file, "w", encoding="utf-8") as f:

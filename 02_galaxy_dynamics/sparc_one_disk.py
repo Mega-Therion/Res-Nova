@@ -17,7 +17,7 @@ from scipy.special import i0, i1, k0, k1
 import disk_qumond_split as q
 
 DATA = Path(
-    "/home/mega/Chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data/NGC3198_rotmod.dat"
+    "/home/mega/Chyren/chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data/NGC3198_rotmod.dat"
 )
 # (km/s)^2 / kpc
 G = 4.3009172706e-6

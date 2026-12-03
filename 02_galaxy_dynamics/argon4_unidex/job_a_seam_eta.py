@@ -12,7 +12,7 @@ import sympy as sp
 
 
 def evaluate_seam_matter_excess():
-    json_path = Path("/home/mega/Chyren/state/cpt_mode_equation.json")
+    json_path = Path("/home/mega/Chyren/chyren/state/cpt_mode_equation.json")
     if not json_path.exists():
         raise FileNotFoundError(f"Missing state file: {json_path}")
 

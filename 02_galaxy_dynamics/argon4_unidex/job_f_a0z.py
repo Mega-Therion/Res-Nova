@@ -13,7 +13,7 @@ import sys
 
 
 def run_job_f():
-    base_dir = Path("/home/mega/Chyren/3_research/Res-Nova")
+    base_dir = Path("/home/mega/Chyren/chyren/3_research/Res-Nova")
     script_path = base_dir / "scripts/a0_highz_pressure_scale_test.py"
     input_data_path = base_dir / "02_galaxy_dynamics/highz_data/RC100_NestorShachar2023_table3_transcribed.csv"
     out_json_path = base_dir / "02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json"

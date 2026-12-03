@@ -305,7 +305,7 @@ def main() -> None:
         "numeric_mass": number,
     }
     text = json.dumps(receipt, indent=2)
-    out = "/home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/seam_mass_symbols.json"
+    out = "/home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/seam_mass_symbols.json"
     with open(out, "w", encoding="utf-8") as handle:
         handle.write(text + "\n")
     print(text)

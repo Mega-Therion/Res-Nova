@@ -6,14 +6,14 @@ interior). Cassini measures the field at Saturn's orbit (~1.3e-22 kg/m^3, below 
 S_chi ratio here is not the screening Cassini sees. See exploration/theory3_gate/symmetron_route.py.
 
 Citations:
-- /home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/REPAIRED_COUPLING_CASSINI.md
-- /home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/repaired_coupling_cassini.py
-- /home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md
-- /home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/efe_quadrupole_q2.py
-- /home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/ASSEMBLY_GALAXY_ANCHOR_2026-10-04.md
-- /home/mega/Chyren/3_research/Res-Nova/01_foundational_action/PAPER_09_ALGEBRAIC_EQUIVALENCE_OF_TAU_TENSION_AND_AQUAL_SIMPLE_MU.tex (lines 692-715)
-- /home/mega/Chyren/3_research/Res-Nova/01_foundational_action/PRD_Relativistic_Extension.tex (line 146)
-- /home/mega/Chyren/3_research/Res-Nova/02_galaxy_dynamics/duality_screening_cone_check.py (line 116)
+- /home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/REPAIRED_COUPLING_CASSINI.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/repaired_coupling_cassini.py
+- /home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/CASSINI_EFE_QUADRUPOLE_2026-09-27.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/efe_quadrupole_q2.py
+- /home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/ASSEMBLY_GALAXY_ANCHOR_2026-10-04.md
+- /home/mega/Chyren/chyren/3_research/Res-Nova/01_foundational_action/PAPER_09_ALGEBRAIC_EQUIVALENCE_OF_TAU_TENSION_AND_AQUAL_SIMPLE_MU.tex (lines 692-715)
+- /home/mega/Chyren/chyren/3_research/Res-Nova/01_foundational_action/PRD_Relativistic_Extension.tex (line 146)
+- /home/mega/Chyren/chyren/3_research/Res-Nova/02_galaxy_dynamics/duality_screening_cone_check.py (line 116)
 """
 
 import json

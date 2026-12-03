@@ -32,7 +32,7 @@ def p_of_y(y):
 def main():
     data = os.environ.get(
         "SPARC_DATA_DIR",
-        "/home/mega/Chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data",
+        "/home/mega/Chyren/chyren/Research_and_Data/07_Domain_Tiers_and_Data/Datasets/data/sparc_data",
     )
     g = sr.load_rotmod(Path(data) / "NGC5055_rotmod.dat")
     vb = sr.v_baryon(g["v_gas"], g["v_disk"], g["v_bulge"], YD, 0.0)
