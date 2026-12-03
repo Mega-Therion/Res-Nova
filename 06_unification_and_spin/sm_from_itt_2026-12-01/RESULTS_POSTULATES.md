@@ -36,6 +36,6 @@ Tiers: [P] Lean-checked, [D] reproducible computation, [O] open, [X] tested and 
 3. **Postulate A.** The criterion (P9) selects Bundle I, the h¹¹ = 5, h²¹ = 37 model with a geometric Z2 μ-symmetry and a top Yukawa that is not forced to zero. 7487 is closed.
    - Next rungs:
      - compute Bundle I's top-Yukawa value;
-     - build μ from the g-odd bundle moduli;
+     - build μ from the g-odd bundle moduli — *2026-12-03:* reduced to one computation, the rank of the quartic form Q on S54 (`RESULTS_BUNDLE1_VACUUM.md`): μ ∝ ⟨S45⟩ always; μ = 0 to all perturbative orders on the S45 = 0 side; the both-on family is F-flat through cubic order;
      - fix matter parity, since the Z2 leaves some dimension-4 and dimension-5 operators allowed.
    - Open, interpretive: whether ITT's own Z2 predicts this criterion. P6 asked it; P9 shows it is realized.
