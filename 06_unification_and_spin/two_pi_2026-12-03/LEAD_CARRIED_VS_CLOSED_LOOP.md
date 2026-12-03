@@ -47,3 +47,41 @@ The independent forward prediction the rule then makes: a0(z) = c H(z) / 2pi, tr
 horizon at each redshift. That is the existing O4 test, currently CONFOUNDED by the radial-normalization
 degeneracy (`04_cosmology/O4_JWST_A0Z_RECORD_2026-11-26.md`). Breaking that degeneracy is the data
 route to condition 2.
+
+## Condition 2 against the data in hand: a0(z) already disfavours the n = 1 version (2026-12-03)
+
+Frozen outputs only, plus a read-only per-bin recomputation with the frozen RC100 likelihood
+(`04_cosmology/o4_highz_run.py` logic, `route = fdm`, a0 in 1e-10 m/s^2, Delta-chi2 = 1 intervals):
+
+| Data | z (bin median) | a0_hat | information-weighted E(z) |
+|---|---|---|---|
+| RC100 bin 1 (N = 32) | 0.83 | 3.01 [2.67, 3.47] | 1.653 |
+| RC100 bin 2 (N = 68) | 2.14 | 2.67 [2.47, 2.84] | 2.948 |
+
+Within one survey and one method, a0 proportional to H(z) predicts a rise of x1.78 between the bins;
+the data give x0.89. The frozen shape test rejects the H(z) shape at Delta-chi2 = -16.56 (4.1 sigma).
+JWST (MSA-3D + ALPINE-CRISTAL) gives n = +0.15 [-0.31, +0.50]; RC100 + JWST together give
+n = -0.34 [-0.62, -0.01] (`OPEN_PROBLEMS_AND_TESTS.md` O4). So the version of the rule in which the
+closed loop is the source galaxy's own apparent horizon at its epoch (n = 1) is disfavoured by data
+already in hand. A rescue would have to show a redshift-dependent bias of about x2.0 in a0_hat
+between z ~ 0.8 and z ~ 2.1 inside RC100 (gas masses from scaling relations, pressure-support
+corrections and f_DM modelling all trend with z). That is the specific thing a rescue must exhibit.
+
+**The fork this leaves for the rule.** If a0 does not evolve (n ~ 0), the closed loop must be one that
+does not change with the source's epoch:
+- Lambda's event horizon tends to a fixed size, but its value is 17-25% low on either consistent
+  distance scale (cH_Lambda/2pi = 0.863 vs 1.035 Planck scale; 0.934 vs 1.181 ladder scale). Disfavoured.
+- A fixed present-epoch loop matches the value on both consistent scales (ratios 0.993 and 1.046;
+  `02_galaxy_dynamics/a0_h0_scale_2026-12-03/ADDENDUM_SCALE_CONSISTENT.json`) and the flat shape.
+  Then a0 is a constant that equals cH/2pi now, and the rule owes an account of why the present
+  loop (or an epoch-independent quantity equal to it today) sets a constant felt at all epochs. Open.
+
+**The normalization, and what breaks it.** High-z a0_hat sits x2.4-5.6 above the local value, and
+RC100 and MSA-3D disagree at the same redshift (3.0 vs 5.0 at z ~ 0.8-1.1), so the offset is
+recipe- and survey-dominated. The closest public same-recipe z ~ 0 anchor is MaNGA DynPop
+(Zhu et al. 2023, Paper I catalogue; Lu et al. 2024, MNRAS 530, 4474, arXiv:2309.12395: f_DM within R_e
+for ~6000 galaxies from integral-field dynamical models with stellar-population masses). Run through
+the same f_DM route at matched g_obs/a0 and stellar mass, it decides between a recipe offset
+(local same-recipe a0_hat near the high-z level) and a real step between z = 0 and z ~ 0.6
+(local same-recipe a0_hat near 1.1). Caveats to pre-register: stellar rather than ionised-gas
+kinematics, gas not in the dynamical mass, and the mix of early types. Status: [O].
