@@ -86,7 +86,12 @@ dark-halo decomposition. RC100 on the same distance scale gives 2.38 x. All 18 r
 of the primary stay above the high-z level. Inside the matched sample a0_hat climbs with acceleration
 (2.9 x to 7.5 x across quartiles). A baryon mass heavier by 0.18 dex, about the Salpeter-Chabrier
 difference, would bring the z ~ 0 value down to the high-z level. So the high-z normalization is no
-evidence that a0 changes with z: the route is offset at z ~ 0 by more than the high-z offset. The
-evidence on a0(z) is the within-survey shape above, and that is flat. The fixed-present-epoch branch
-of the fork therefore faces no step at z ~ 0.6; why the constant equals cH/2pi today stays open.
+evidence that a0 changes with z: on every mass route the same method is already offset at z ~ 0,
+by about two-thirds of the high-z offset in log (the IMF-free JAM decomposition) or by more than all
+of it (both stellar-mass routes). The evidence on a0(z) is the within-survey shape above, and it does
+not follow H(z). The fixed-present-epoch branch of the fork therefore faces no step at z ~ 0.6; why
+the constant equals cH/2pi today stays open. Post hoc, the same data open a z ~ 0 question of their
+own: on this route the matched late types do not follow mu_std with SPARC's a0 at R_e under any
+standard IMF (it would take baryon masses x2.5 the Chabrier value). Whether that is the dynamical
+modelling or the law is open [O].
 Record: `04_cosmology/o4_dynpop_anchor_2026-12-03/RECORD.md` [D].

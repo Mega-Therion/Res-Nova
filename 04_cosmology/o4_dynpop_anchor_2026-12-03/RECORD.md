@@ -8,6 +8,8 @@
 - **Inputs:** `extract_dynpop.py` → `dynpop_extract.csv` (10296 rows, md5 `5f1a8471f890ea2336d5c12c4c2154ff`).
   Source checksums are in `EXTRACT_PROVENANCE.json`.
 - **Reference:** A0_REF = 1.0352e-10 m s⁻² (SPARC, all distances on the Planck scale).
+- **Post-hoc addendum:** `addendum_shift_to_ref.py` → `ADDENDUM_SHIFT_TO_REF.json` (not
+  pre-registered; it does not change the verdict).
 - **Tier:** [D], no tier change.
 
 ## Verdict: HIGH (ROBUST). All three routes are HIGH.
@@ -93,10 +95,13 @@ the high-z level. That is about the size of the Salpeter-to-Chabrier IMF differe
 
 ## Reading
 
-1. **The route is offset at z ≈ 0, by more than the high-z offset.**
+1. **The route is offset at z ≈ 0, on every mass route.**
    - For the same galaxies, the same estimator returns 1.8–6.5 × the local value, depending on how
      the baryon mass is obtained. The primary route gives 4.4 ×.
-   - RC100 on the same distance scale gives 2.4 ×.
+   - RC100 on the same distance scale gives 2.4 ×. Routes A and B exceed that level.
+   - Route C fits the stellar M/L dynamically and assumes no IMF. It reaches about two-thirds of the
+     high-z offset in log (φ = 0.65), which is still HIGH. Its f ≥ 0.95 cut removes the galaxies with
+     the highest implied a0, so the cut biases route C low and its HIGH is conservative.
    - So the high-z normalization offset is not evidence that a0 changes with z.
 2. **On these data the route does not measure a0 as a constant.**
    - It moves ×3.7 across mass routes for the same galaxies.
@@ -104,10 +109,12 @@ the high-z level. That is about the size of the Salpeter-to-Chabrier IMF differe
    - The reason is leverage. At fixed g, d ln a0 / d ln g_bar = −(1 + x²). At x ≈ 2.5, a 0.18 dex
      change in baryon mass moves a0_hat by ×1.85 (D3, 4.4 × down to 2.4 ×). The whole high-z
      offset is ×2.4.
-   - The rise with acceleration is what a baryon mass that is increasingly underestimated toward
-     high acceleration would produce. Lu et al. 2024 find the IMF heavier at higher σ_e, and Chabrier
-     masses were used throughout here. A departure from μ_std at R_e in these galaxies would produce
-     the same pattern. This test does not separate the two.
+   - The rise with acceleration is what an underestimated baryon mass produces. The leverage grows
+     with x, so even a uniform underestimate makes the estimate climb. In early types, Lu et al. 2024
+     find the IMF heavier at higher σ_e, running from Chabrier-like to Salpeter. Routes A and B use
+     Chabrier-IMF stellar masses; route C fits the stellar M/L dynamically. A departure from μ_std at
+     R_e in these galaxies would produce the same pattern. This test does not separate the two. The
+     post-hoc addendum below shows that no standard IMF closes the gap.
 3. **This does not mean a0 falls with z.**
    - The z ≈ 0 route value (4.4 ×) sits above the high-z value (2.4 ×).
    - But the high-z recipe differs in gas fraction, kinematic tracer and mass estimator. Each of those
@@ -126,6 +133,54 @@ the high-z level. That is about the size of the Salpeter-to-Chabrier IMF differe
 - **Error model:** it is a registered assumption, because the catalogue gives no per-galaxy errors.
   None of these caveats changes the category. The smallest route value, route C, is still above the
   HIGH threshold.
+
+## Post-hoc addendum: what it takes to reach the local value (not pre-registered; verdict unchanged)
+
+**Script:** `addendum_shift_to_ref.py` → `ADDENDUM_SHIFT_TO_REF.json`. It reuses the frozen functions
+and the same 500 galaxies. D3 found the uniform shift in route-B baryon mass that reaches the high-z
+level. This finds the shift that reaches A0_REF, for the whole sample and for each D2 quartile.
+
+**Results:**
+
+| Sample | Shift that reaches A0_REF | Galaxies outside the f window at that shift |
+|---|---|---|
+| All 500 | +0.41 dex (× 2.55) | 203 |
+| Quartile 1 (g ≈ 1.18 A0_REF) | +0.39 dex | 19 of 125 |
+| Quartile 2 (g ≈ 2.15 A0_REF) | +0.37 dex | 29 of 125 |
+| Quartile 3 (g ≈ 3.14 A0_REF) | +0.38 dex | 43 of 125 |
+| Quartile 4 (g ≈ 4.83 A0_REF) | not reached; at +0.79 dex the fit gives 0.96 × | 116 of 125 |
+
+**The bisection trace on the whole sample** (a0 / A0_REF, galaxies outside the window):
+
+- +0.15 dex: 2.69 ×, 7 outside;
+- +0.325 dex: 1.36 ×, 112 outside;
+- +0.41 dex: 1.00 ×, 203 outside.
+
+A positive shift lowers every f. So the galaxies it pushes out leave through the window's lower edge,
+all but at most one of them. Each such galaxy would carry more baryon mass than 1.5 × its JAM total
+mass inside R_e.
+
+**What this shows:**
+
+1. **Quartiles 1–3 need the same shift, 0.37–0.39 dex.** Over those quartiles, the D2 climb is what
+   one uniform baryon-mass offset produces. Nothing that depends on acceleration is needed there.
+2. **No standard IMF supplies that offset.**
+   - Salpeter masses in place of Chabrier are +0.24 dex. That lies between the +0.15 and +0.325 dex
+     trace points, where route B still reads 2.69 × and 1.36 ×.
+   - The full +0.41 dex reaches the local value only on 297 of the 500 galaxies. For the other 203,
+     it would put the baryon mass above 1.5 × the dynamical mass.
+3. **So on this route, RC100-matched late types at z ≈ 0 do not follow μ_std with SPARC's a0 at R_e.**
+   - This is a z ≈ 0 tension, separate from any question about z.
+   - Every route reads above the local value. Route C has no IMF assumption and is the closest, at
+     1.76 ×. At the sample's typical acceleration, that corresponds to f_DM ≈ 0.18 inside R_e,
+     where μ_std with SPARC's a0 implies about 0.07.
+   - **Open [O]:** whether the tension comes from the stellar-dynamical modelling or from the law.
+     Candidate modelling sources are JAM total masses for disks, spherical rather than in-plane
+     accelerations, and stellar rather than gas kinematics. Otherwise it is a real departure from
+     μ_std at R_e in these galaxies.
+
+**Not done:** a direct refit of route B with Salpeter masses. It was started and then stopped, because
+the machine ran low on memory. The trace above brackets its value.
 
 ## Sources
 
