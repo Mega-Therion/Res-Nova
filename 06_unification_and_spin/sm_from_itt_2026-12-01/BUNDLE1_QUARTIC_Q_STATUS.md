@@ -138,3 +138,40 @@ vectors), `ToricVectorBundles`, `PushForward`.
 Status unchanged: rank Q_μ, rank Q_top **[O] open**. The M2 install and
 verified ring/resolution asset are now banked for whichever route is
 pursued next.
+
+## Update — uncollapsed complex built + box-truncation obstruction (2026-12-04)
+
+`bundle1_uncollapsed.py` now materializes the Koszul×Čech term set
+(S, Ic, u) and its sparse boundary d = d_Cech + (-1)^c d_Koszul. Verified
+**d² = 0** on the B=1 model (41,280 degree-0 basis vectors checked, all
+exact). The box [-B, m_f+B] is a genuine subcomplex: d_Cech preserves u
+(chart coord moves from u_k>=0 into the free range) and d_Koszul shifts u
+by an equation monomial whose per-factor degree is exactly q_{j,f}, so the
+target column multidegree m' = m + q_j keeps every bound.
+
+### The real obstruction is now sharper: box truncation does not stabilize
+
+Euler characteristic of the truncated complex is NOT quasi-isomorphism
+invariant here — chi(cochain) grows with B:
+
+| B | dim C^0..C^4 (kO) | chi |
+|---|-------------------|-----|
+| 0 | 80 / 320 / 600 / 680 / 501 | 181 |
+| 1 | 41k / 204k / 533k / 834k / 821k | 357,796 |
+| 2 | 7.0M / 23M / 47M / 63M / 56M | 24,066,871 |
+
+Each B gives a valid subcomplex (d²=0 where checked) but with
+B-dependent cohomology — the Laurent-monomial box only approaches the
+true sheaf cohomology as B→∞. Capturing H³(O_X) (Bottstein exponent −1)
+needs B≥1; the S45/S54 classes have Bottstein exponents down to −4, so
+the bundle complexes need B≳4, where term counts are again ~10⁷–10⁸.
+
+Conclusion: a naive exponent-box Čech model is infeasible. The viable
+model must be **support-restricted** — generate only the monomials in the
+orbit of the actual class representatives under d (the "reachable
+subcomplex"), not a global box. That requires (a) Bottstein→Čech lifts of
+the specific E1 classes and (b) a lazy boundary that expands only along
+supports. This is the concrete next build; the dga machinery above is
+the verified substrate it sits on.
+
+rank Q_μ, rank Q_top remain **[O] open**.
