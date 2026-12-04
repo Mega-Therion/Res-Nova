@@ -103,3 +103,38 @@ rank Q_μ and rank Q_top remain **[O] open**. What is now settled: the
 and the precise mathematical+computational obstruction to Q is characterized.
 The next rung is an implementation task (non-minimal dga model + sparse
 linear algebra), not a conceptual one.
+
+## Update — Macaulay2 route explored (2026-12-04)
+
+Macaulay2 1.22 installed (`apt-get install macaulay2`, previously absent).
+Asset `cicy_m2_probe.m2` (with `cicy_g1_equations.txt`) builds the
+multigraded Cox ring of A = P¹×P¹×P¹×P¹×P⁴ over QQ, verifies the g1
+equations are multihomogeneous, and computes `res` of T=S/I — the Koszul
+resolution (length 5, CI codim 5) — cleanly.
+
+Relevant installed packages: `DGAlgebras`, `AInfinity`, `Complexes`,
+`SpectralSequences`, `CompleteIntersectionResolutions` (ExtModule /
+matrixFactorization / TateResolution over a CI), `AbstractToricVarieties`,
+`NormalToricVarieties`, `CohomCalg` (ambient H*(A,O(m)) cohomology
+vectors), `ToricVectorBundles`, `PushForward`.
+
+### Why M2 does not yet close the rung
+
+- Sheaf Ext on X=Proj(T) is *not* module-Ext over T: Ext^i_T(T(a),T(b))
+  vanishes for i>0 (T is free over itself). The needed object is the
+  derived endomorphism dga of ⊕O_X(k_i) — a sheaf-level non-minimal model.
+- `CompleteIntersectionResolutions` computes Ext^*_T(M,k) (residue-field
+  Ext / stable Ext of the affine cone), which relates to sheaf cohomology
+  only through local duality and gives Ext *groups*, not the A∞/m₃
+  product structure Q needs.
+- `CohomCalg`+Koszul reproduces the same E1-page (minimal) cohomology
+  already computed — validation, not new structure.
+- The Massey product requires explicit cocycle representatives and
+  null-homotopies in the *non-minimal* complex — the same ~10⁷–10⁹-term
+  object identified above. M2 speeds the linear algebra but does not
+  compress the combinatorial model; a lazy reachable-subcomplex sparse
+  F_p solver remains the concrete path.
+
+Status unchanged: rank Q_μ, rank Q_top **[O] open**. The M2 install and
+verified ring/resolution asset are now banked for whichever route is
+pursued next.
