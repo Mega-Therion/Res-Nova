@@ -14,6 +14,17 @@ Per factor P^n (charts U_0..U_n, U_i = {x_i != 0}):
 A product class (t = sum t_i) lifts to a Cech t-cochain on A whose terms are
 tuples (I_1x...xI_5 chart tuple, u) with |I_f|-1 = t_f per factor; support =
 prod over factors of per-factor support.
+
+WARNING (2026-12-04, BLK-1932 pickup): a raw Bottstein lift is a cocycle
+of the E1 complex only -- it is NOT a cocycle of the total (uncollapsed)
+complex. d_Cech(lift) = 0 for all six Bundle I lifts, but d_Koszul(lift)
+!= 0 (|dL| = 168 S45, 200/260/260 mu, 120/120 top), so there are no
+representatives to shift until the lifts are corrected. Pass every lift
+through cech_staircase.staircase_correct before using it as a
+representative: the staircase descends one Koszul level per stage, solving
+d_Cech w = -err on each (S, u) column, and returns a genuine total cocycle
+z with dz = 0 and the E1 leading term untouched (corrections strictly
+below the lift's own Koszul level). See verify_substrate_fixes.py.
 """
 import itertools, collections
 import numpy as np

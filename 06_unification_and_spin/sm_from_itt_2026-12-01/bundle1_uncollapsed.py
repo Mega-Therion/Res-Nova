@@ -14,10 +14,23 @@ Degree: n = c - s,  c = sum_f (|I_f| - 1).
 Differential d = d_Cech + (-1)^c d_Koszul  (verified d^2 = 0 on B=0 model):
   d_Cech : insert chart k not in I_f -> I_f + k, sign (-1)^pos, preserves u,S.
            Closed under box: u_k>=0 stays in [-B,m_f+B].
-  d_Koszul: for j in S (position posi): -> (S\{j}, Ic, u+mo) for each monomial
-           mo of p_j coeff co, sign (-1)^posi * co.
+           CORRECTION 2026-12-04 (BLK-1932 pickup): the per-factor insertion
+           sign alone does NOT make d^2 = 0 on the tensor product of the
+           per-factor Cech complexes. Each insertion into factor f carries
+           the extra cross-factor sign (-1)^{sum_{g<f} (|I_g|-1)}.
+  d_Koszul: for j in S (position posi): -> (S - {j}, Ic, u+mo) for each monomial
+           mo of p_j coeff co, sign (-1)^{c+posi} * co, where c is the Cech
+           degree of the source term.
+           CORRECTION 2026-12-04 (BLK-1932 pickup): the committed code used
+           (-1)^posi, dropping the (-1)^c factor the total-complex
+           convention requires; with it dropped, d_Cech d_Koszul and
+           d_Koszul d_Cech add instead of cancelling and d^2 != 0 on most
+           patch terms (5128/5368 k45 terms, 80/280 k54 terms).
            Closed under box: target column multidegree m' = m + q_j, and
            u+mo per-factor degree = m_f + q_{j,f} = m'_f ; bounds preserved.
+Both corrections verified by verify_substrate_fixes.py (d^2 = 0 on all
+lift patch terms; Leibniz 30/30 aggregate; staircase-corrected lifts
+d z = 0 with the recorded supports).
 """
 import os, sys, itertools, collections
 import numpy as np
@@ -94,25 +107,36 @@ def boundary_sparse(G, kvec, B, terms, pos, polys, n):
     out = [collections.Counter() for _ in src]
     for ci, (S, Ic, u) in enumerate(src):
         cdeg = sum(len(I) - 1 for I in Ic)
-        # d_Cech: for each factor f, each chart k not in I_f
+        # d_Cech: for each factor f, each chart k not in I_f.
+        # Sign = (-1)^pos (insertion position within factor f) times the
+        # tensor cross-factor sign (-1)^{sum_{g<f} (|I_g|-1)}: the Cech
+        # complex is the tensor product of the per-factor complexes, and
+        # the insertion into factor f must pass the Cech degrees of the
+        # earlier factors. (Correction 2026-12-04, BLK-1932 pickup: the
+        # per-factor sign alone gives d^2 != 0 on all patch terms.)
         for f in range(G.m):
             I_f = Ic[f]
             Is = set(I_f)
+            extra = sum(len(Ic[g]) - 1 for g in range(f)) % 2
             for k in range(G.dims[f] + 1):
                 if k in Is:
                     continue
                 J = tuple(sorted(I_f + (k,)))
                 posi = sum(1 for x in J if x < k)
-                sg = -1 if posi % 2 else 1
+                sg = -1 if (posi + extra) % 2 else 1
                 # u_k must be >=0 (it was non-chart) -> automatically ok
                 Ic2 = list(Ic); Ic2[f] = J; Ic2 = tuple(Ic2)
                 ti = tidx.get((S, Ic2, u))
                 if ti is not None:
                     out[ci][ti] = (out[ci][ti] + sg) % P
-        # d_Koszul: for each j in S
+        # d_Koszul: for each j in S. Total sign (-1)^{c+posi}: the (-1)^c
+        # factor is the total-complex convention (d = d_Cech + (-1)^c
+        # d_Koszul) and is what makes d_Cech d_Koszul cancel
+        # d_Koszul d_Cech. (Correction 2026-12-04, BLK-1932 pickup: the
+        # committed code used (-1)^posi, dropping (-1)^c, and d^2 != 0.)
         for posi, j in enumerate(S):
             Sp = tuple(x for x in S if x != j)
-            sg = -1 if posi % 2 else 1
+            sg = -1 if (cdeg + posi) % 2 else 1
             for mo, co in polys[j].items():
                 u2 = tuple(a + b for a, b in zip(u, mo))
                 ti = tidx.get((Sp, Ic, u2))

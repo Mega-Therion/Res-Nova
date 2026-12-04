@@ -71,12 +71,11 @@ def ambient_cup(G, Ic1, u1, Ic2, u2, deg1, deg2):
         if not res:
             return []
         per_factor_results.append(res)
-    # tensor product over factors; sign = prod s_f * (-1)^{cross terms}
-    # For tensor product of complexes, cup is graded-commutative with sign
-    # (-1)^{deg1_f * deg2_g} for swapping factors -- but our factors are
-    # distinct projective spaces; the standard convention gives sign from
-    # reordering the tensor factors. Use sign = prod_f s_f (per-factor) and
-    # a global (-1)^{sum_{f<g} deg2_f*deg1_g}?  Keep it simple: prod s_f.
+    # tensor product over factors; sign = prod s_f (per-factor AW signs,
+    # +1 in pn_cup_terms). The Koszul/tensor signs that make the cup
+    # satisfy Leibniz live in uncollapsed_cup (they need S1/S2 and the
+    # per-factor Cech degrees, which ambient_cup does not see); do NOT
+    # add a cross sign here or the signs will be applied twice.
     out = []
     for combo in itertools.product(*per_factor_results):
         Ic = tuple(c[0] for c in combo)
@@ -99,12 +98,35 @@ def wedge_sign(S1, S2):
 
 def uncollapsed_cup(G, t1, t2, deg1, deg2):
     """t1=(S1,Ic1,u1), t2=(S2,Ic2,u2) -> list of ((S12,Ic,u), coeff).
-    Koszul wedge on S, ambient cup on (Ic,u)."""
+    Koszul wedge on S, ambient cup on (Ic,u).
+
+    Sign (CORRECTED 2026-12-04, BLK-1932 pickup): the substrate's
+    wedge_sign x per-factor AW cup does NOT satisfy Leibniz. The working
+    cup is
+      wedge_sign(S1,S2) x (-1)^{|S1| * c2} x (-1)^{sum_{i<j} c2_i * c1_j}
+        x (per-factor Alexander-Whitney cup),
+    where c1_f, c2_f are the per-factor Cech degrees |I_f|-1 and
+    c2 = sum_f c2_f. The (-1)^{|S1|*c2} moves the Koszul part of the first
+    factor past the Cech part of the second; the cross exponent moves
+    the second factor's Cech degree at earlier factors past the first
+    factor's at later ones (the exponent runs i<j on c2_i*c1_j -- the
+    reversed exponent sum_{f>g} c2_f*c1_g is wrong and was pinned by a
+    concrete defect pair, phase0f). Verified: single-term Leibniz 16/16,
+    aggregate random-cochain Leibniz 30/30; z_mu0 cup z45 is a cocycle.
+    See verify_substrate_fixes.py.
+    """
     S1, Ic1, u1 = t1
     S2, Ic2, u2 = t2
     sg = wedge_sign(S1, S2)
     if sg is None:
         return []
+    c1f = [len(I) - 1 for I in Ic1]
+    c2f = [len(I) - 1 for I in Ic2]
+    if (len(S1) * sum(c2f)) % 2:
+        sg = -sg
+    if sum(c2f[i] * c1f[j] for i in range(len(Ic1))
+           for j in range(i + 1, len(Ic1))) % 2:
+        sg = -sg
     S12 = tuple(sorted(set(S1) | set(S2)))
     res = []
     for Ic, u, cf in ambient_cup(G, Ic1, u1, Ic2, u2, deg1, deg2):
