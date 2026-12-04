@@ -7,6 +7,7 @@ import Mathlib.Data.Finsupp.Encodable
 import Mathlib.SetTheory.Cardinal.Basic
 import Mathlib.SetTheory.Cardinal.Continuum
 import Mathlib.SetTheory.Cardinal.Order
+import Mathlib.Algebra.Field.ZMod
 import BalancedArithmetic
 
 /-!
@@ -307,6 +308,97 @@ theorem card_polyShadow_zmod2 :
       exact absurd h2 (by decide)
   exact Cardinal.mk_eq_aleph0 _
 
+/-! ## The state layer inside the template: constants are a retract [P] -/
+
+/-- Resolution reads constant series back exactly: `constantCoeff` is a
+    retraction onto the constant subring — it forgets the interior but
+    not the state. [P] -/
+theorem resolution_retracts_constants (a : R) :
+    PowerSeries.constantCoeff (PowerSeries.C a : R⟦X⟧) = a :=
+  PowerSeries.constantCoeff_C a
+
+/-- The constant subring is a section of resolution: `C` embeds `R`
+    into `R⟦X⟧` and `constantCoeff` projects back — the state layer is
+    a retract of the valuation template. [P] -/
+theorem constant_series_is_section :
+    Function.LeftInverse (⇑(PowerSeries.constantCoeff (R := R)))
+      (⇑(PowerSeries.C (R := R))) :=
+  fun a => PowerSeries.constantCoeff_C a
+
+/-- **Poles sit at station zero [P].** A nonzero constant series has
+    order `0`: fully resolved, no held content — the template's image
+    of a resolved state. [P] -/
+theorem station_const_of_ne_zero (a : R) (ha : a ≠ 0) :
+    (PowerSeries.C a).order = 0 := by
+  rw [← PowerSeries.monomial_zero_eq_C_apply]
+  simpa using PowerSeries.order_monomial_of_ne_zero 0 a ha
+
+/-- **Held-as-zero sits at station `⊤` [P].** The zero constant series
+    has order `⊤`: maximal station, infinite depth — the `ℵ₀ = 0`
+    identification in valuation language. [P] -/
+theorem station_const_zero :
+    (PowerSeries.C (0 : R)).order = ⊤ := by
+  rw [map_zero]
+  exact PowerSeries.order_zero
+
+/-- **Composition on the state layer IS series addition [P].**
+    Transported to constant series, `balAdd` is literally addition in
+    `(ZMod 3)⟦X⟧`: the state layer composes exactly as the template's
+    coefficient layer does — the tropical `min`-law governs general
+    series addition, while on constants (all at station `0` or `⊤`)
+    the `𝔽₃` law shows through. [P] -/
+theorem balAdd_eq_const_series_add : ∀ a b : Trit,
+    PowerSeries.C (tritDigit (balAdd a b)) =
+      PowerSeries.C (tritDigit a) + PowerSeries.C (tritDigit b) := by
+  intro a b
+  rw [balAdd_eq_zmod3_add a b, map_add]
+
+/-- **The station of a state [P].** Poles (`pos`, `neg`) sit at station
+    `0` — resolved; `held` sits at station `⊤` — the zero series,
+    infinite depth. Station reads the state layer directly. [P] -/
+theorem station_of_state (a : Trit) :
+    (PowerSeries.C (tritDigit a) : (ZMod 3)⟦X⟧).order =
+      if tritDigit a = 0 then ⊤ else 0 := by
+  haveI : Fact (Nat.Prime 3) := ⟨by decide⟩
+  by_cases h : tritDigit a = 0
+  · rw [if_pos h, h, map_zero]
+    exact PowerSeries.order_zero
+  · rw [if_neg h]
+    exact station_const_of_ne_zero _ h
+
+/-- The positive pole sits at station `0`. [P] -/
+theorem station_trit_pos :
+    (PowerSeries.C (tritDigit .pos) : (ZMod 3)⟦X⟧).order = 0 := by
+  rw [station_of_state]
+  have h : ¬ tritDigit .pos = 0 := by decide
+  rw [if_neg h]
+
+/-- The negative pole sits at station `0`. [P] -/
+theorem station_trit_neg :
+    (PowerSeries.C (tritDigit .neg) : (ZMod 3)⟦X⟧).order = 0 := by
+  rw [station_of_state]
+  have h : ¬ tritDigit .neg = 0 := by decide
+  rw [if_neg h]
+
+/-- Held sits at station `⊤`. [P] -/
+theorem station_trit_held :
+    (PowerSeries.C (tritDigit .held) : (ZMod 3)⟦X⟧).order = ⊤ := by
+  rw [station_of_state]
+  have h : tritDigit .held = 0 := rfl
+  rw [if_pos h]
+
+/-- **Resolution forgets the interior, not the state [P].** Reading a
+    state's constant series through `constantCoeff` and back through
+    `tritEquivZMod3` recovers the state exactly: resolution is lossy on
+    the full template but lossless on the state layer. [P] -/
+theorem resolution_recovers_state : ∀ a : Trit,
+    tritEquivZMod3.symm (PowerSeries.constantCoeff
+      (PowerSeries.C (tritDigit a) : (ZMod 3)⟦X⟧)) = a := by
+  intro a
+  rw [PowerSeries.constantCoeff_C]
+  show tritEquivZMod3.symm (tritEquivZMod3 a) = a
+  exact tritEquivZMod3.symm_apply_apply a
+
 #print axioms station_adds
 #print axioms station_is_valuation
 #print axioms station_monomial
@@ -335,5 +427,15 @@ theorem card_polyShadow_zmod2 :
 #print axioms powerSeriesEquiv
 #print axioms card_powerSeries_zmod2
 #print axioms card_polyShadow_zmod2
+#print axioms resolution_retracts_constants
+#print axioms constant_series_is_section
+#print axioms station_const_of_ne_zero
+#print axioms station_const_zero
+#print axioms balAdd_eq_const_series_add
+#print axioms station_of_state
+#print axioms station_trit_pos
+#print axioms station_trit_neg
+#print axioms station_trit_held
+#print axioms resolution_recovers_state
 
 end BalancedArithmeticValuation
