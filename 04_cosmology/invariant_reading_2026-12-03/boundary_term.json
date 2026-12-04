@@ -1,0 +1,22 @@
+{
+  "term": "rho = a0^2 * L_std(2*pi) / (8*pi*G*c^2)",
+  "L_std_definition": "0.5*x^2 - 0.5*x*sqrt(1+x^2) + 0.5*asinh(x)",
+  "x_circumference": 6.283185307179586,
+  "L_std": 1.0202121553429793,
+  "half_asinh": 1.2686487506866806,
+  "algebraic_remainder": -0.24843659534370133,
+  "fraction_of_critical_if_anchor": 0.00861409192880427,
+  "rho_at_sparc_a0": 9.116821952860483e-29,
+  "rho_at_anchor_H67_4": 7.350279879562268e-29,
+  "sparc_a0": 1.1607e-10,
+  "anchor_a0_H67_4": 1.0421978811446008e-10,
+  "o3_free_rho": 6.136e-27,
+  "sparc_rho_over_o3": 0.014857923651989053,
+  "fraction_over_o3_omega": 0.012337570794620839,
+  "inputs_refused": [
+    "Omega_Lambda",
+    "ln2",
+    "a0(z)"
+  ],
+  "tier": "[O] identification. [P] algebra of L_std. [D] this arithmetic. No tier promotion."
+}

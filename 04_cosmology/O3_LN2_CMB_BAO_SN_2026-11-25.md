@@ -37,3 +37,4 @@ Every named likelihood available locally puts Ω_Λ = ln 2 within about 1.6σ of
 - These are test outcomes, `[D]`.
 - Ω_Λ = ln 2 stays `[O]`. Consistency is not promotion. The closure path (a covariant action whose Friedmann constraint outputs ln 2 without inserting it) is untouched.
 - The quarantine sentence stands: "conjectured horizon boundary condition, not a derived density."
+- Scope note, 2026-12-03, no tier change: today's fraction is not an invariant. The density per volume computed from these same fits is in `invariant_reading_2026-12-03/RECORD.md`.

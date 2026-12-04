@@ -1,0 +1,201 @@
+{
+  "protocol": "SAMPLE_DISPERSION.md",
+  "scored": true,
+  "source": "o4_dynpop_anchor_2026-12-03/dynpop_extract.csv",
+  "g_bar": "(1 - f) * g_dyn from route B, f_DM SPS/JAM",
+  "dispersion": "Sigma_Re",
+  "inverse": "highz_a0_method.a0_from_fdm",
+  "hot_gas_record_faced": "03_observer_jwst/PREREG_POM1V2_HOTGAS_SLOPE_2026-12-03.md remains a failed slope. This score does not refit it.",
+  "not_a_sparc_refit": true,
+  "populations": {
+    "all_quality": {
+      "verdict": "SPLIT",
+      "bins": [
+        {
+          "i": 0,
+          "occupied": true,
+          "n_low": 701,
+          "n_high": 699,
+          "g_bar_median": 5.2753733158521754e-11,
+          "sigma_cut_km_s": 81.8,
+          "a0_low_sigma": 3.90810882591402e-10,
+          "a0_high_sigma": 5.279543134527917e-10,
+          "delta_high_minus_low": 1.3714343086138968e-10,
+          "error": 1.4834620950402923e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 1,
+          "occupied": true,
+          "n_low": 700,
+          "n_high": 699,
+          "g_bar_median": 1.436865070847527e-10,
+          "sigma_cut_km_s": 116.9,
+          "a0_low_sigma": 3.314176398794561e-10,
+          "a0_high_sigma": 5.294991936697487e-10,
+          "delta_high_minus_low": 1.980815537902926e-10,
+          "error": 1.239800040645769e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 2,
+          "occupied": true,
+          "n_low": 701,
+          "n_high": 699,
+          "g_bar_median": 2.6040680485002023e-10,
+          "sigma_cut_km_s": 162.2,
+          "a0_low_sigma": 4.111943508688483e-10,
+          "a0_high_sigma": 7.230169983123972e-10,
+          "delta_high_minus_low": 3.118226474435489e-10,
+          "error": 1.809769993516377e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 3,
+          "occupied": true,
+          "n_low": 700,
+          "n_high": 700,
+          "g_bar_median": 4.778663404245152e-10,
+          "sigma_cut_km_s": 178.05,
+          "a0_low_sigma": 5.285803999350117e-10,
+          "a0_high_sigma": 9.575189173372491e-10,
+          "delta_high_minus_low": 4.289385174022374e-10,
+          "error": 2.3568042941600645e-11,
+          "significant": true,
+          "sign": 1
+        }
+      ],
+      "n": 5599
+    },
+    "early": {
+      "verdict": "SPLIT",
+      "bins": [
+        {
+          "i": 0,
+          "occupied": true,
+          "n_low": 390,
+          "n_high": 388,
+          "g_bar_median": 1.4531880368224552e-10,
+          "sigma_cut_km_s": 141.3,
+          "a0_low_sigma": 3.876021020615753e-10,
+          "a0_high_sigma": 6.341373615489139e-10,
+          "delta_high_minus_low": 2.4653525948733857e-10,
+          "error": 2.109641559357947e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 1,
+          "occupied": true,
+          "n_low": 389,
+          "n_high": 389,
+          "g_bar_median": 2.4872457730568257e-10,
+          "sigma_cut_km_s": 180.4,
+          "a0_low_sigma": 4.575812490604854e-10,
+          "a0_high_sigma": 8.230476771655928e-10,
+          "delta_high_minus_low": 3.654664281051074e-10,
+          "error": 2.7760482101069926e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 2,
+          "occupied": true,
+          "n_low": 389,
+          "n_high": 389,
+          "g_bar_median": 3.5948048569434303e-10,
+          "sigma_cut_km_s": 188.05,
+          "a0_low_sigma": 5.067341736536136e-10,
+          "a0_high_sigma": 8.384662650737402e-10,
+          "delta_high_minus_low": 3.317320914201266e-10,
+          "error": 2.72671073508569e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 3,
+          "occupied": true,
+          "n_low": 391,
+          "n_high": 388,
+          "g_bar_median": 5.901459370257499e-10,
+          "sigma_cut_km_s": 180.3,
+          "a0_low_sigma": 6.283644333572337e-10,
+          "a0_high_sigma": 1.0308001750445402e-09,
+          "delta_high_minus_low": 4.0243574168730654e-10,
+          "error": 3.4337178212200566e-11,
+          "significant": true,
+          "sign": 1
+        }
+      ],
+      "n": 3113
+    },
+    "late": {
+      "verdict": "SPLIT",
+      "bins": [
+        {
+          "i": 0,
+          "occupied": true,
+          "n_low": 312,
+          "n_high": 310,
+          "g_bar_median": 3.182390234172608e-11,
+          "sigma_cut_km_s": 76.5,
+          "a0_low_sigma": 4.5912006424558775e-10,
+          "a0_high_sigma": 5.646576172224501e-10,
+          "delta_high_minus_low": 1.0553755297686232e-10,
+          "error": 2.5980970055368706e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 1,
+          "occupied": true,
+          "n_low": 311,
+          "n_high": 310,
+          "g_bar_median": 7.129389983764583e-11,
+          "sigma_cut_km_s": 87.6,
+          "a0_low_sigma": 3.1011491223100577e-10,
+          "a0_high_sigma": 4.844799378858615e-10,
+          "delta_high_minus_low": 1.7436502565485573e-10,
+          "error": 1.6262758767464596e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 2,
+          "occupied": true,
+          "n_low": 312,
+          "n_high": 309,
+          "g_bar_median": 1.2476596791599373e-10,
+          "sigma_cut_km_s": 103.2,
+          "a0_low_sigma": 3.0715337829007905e-10,
+          "a0_high_sigma": 4.3786993789078477e-10,
+          "delta_high_minus_low": 1.3071655960070572e-10,
+          "error": 1.5524968056252686e-11,
+          "significant": true,
+          "sign": 1
+        },
+        {
+          "i": 3,
+          "occupied": true,
+          "n_low": 311,
+          "n_high": 311,
+          "g_bar_median": 2.3251173724855753e-10,
+          "sigma_cut_km_s": 118.5,
+          "a0_low_sigma": 3.410893443628785e-10,
+          "a0_high_sigma": 4.4447469880969725e-10,
+          "delta_high_minus_low": 1.0338535444681876e-10,
+          "error": 1.7178741904180535e-11,
+          "significant": true,
+          "sign": 1
+        }
+      ],
+      "n": 2486
+    }
+  },
+  "verdict": "SPLIT",
+  "reading": "the correction channel does work beyond acceleration",
+  "tier": "[D] test outcome on an existing extract. No tier promotion. mu_dual not used."
+}

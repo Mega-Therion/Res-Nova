@@ -1,0 +1,126 @@
+{
+  "tier": "[D] arithmetic on published inputs; no tier change",
+  "non_claims": [
+    "does not derive rho_lambda",
+    "does not amend CANON.md line 5, which remains an [A] present-epoch anchor",
+    "does not promote Omega_Lambda = ln 2",
+    "rho_planck uses the Planck energy density over c^2 and is an order-of-magnitude comparison"
+  ],
+  "constants": {
+    "G": 6.6743e-11,
+    "c": 299792458.0,
+    "hbar": 1.054571817e-34,
+    "Mpc_m": 3.085677581491367e+22
+  },
+  "cases": [
+    {
+      "name": "O3 free, CMB + DESI + Pantheon+",
+      "source": "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md",
+      "h": 0.684,
+      "H0_km_s_Mpc": 68.4,
+      "omega_m": 0.3018,
+      "omega_l": 0.6981999999999999,
+      "rho_lambda_kg_m3": 6.135735487603614e-27,
+      "rho_planck_over_rho_lambda": 8.401353866733746e+122
+    },
+    {
+      "name": "O3 ln2 point, CMB + DESI + Pantheon+",
+      "source": "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md",
+      "h": 0.6802,
+      "H0_km_s_Mpc": 68.02,
+      "omega_m": 0.3068,
+      "omega_l": 0.6932,
+      "rho_lambda_kg_m3": 6.024297216018381e-27,
+      "rho_planck_over_rho_lambda": 8.55676325646228e+122
+    },
+    {
+      "name": "O3 free, CMB + DESI + DES-Dovekie",
+      "source": "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md",
+      "h": 0.6836,
+      "H0_km_s_Mpc": 68.36,
+      "omega_m": 0.3023,
+      "omega_l": 0.6977,
+      "rho_lambda_kg_m3": 6.124172457783023e-27,
+      "rho_planck_over_rho_lambda": 8.417216435262644e+122
+    },
+    {
+      "name": "O4 frozen flat LCDM inputs",
+      "source": "04_cosmology/O4_HIGHZ_RESULT.json frozen_inputs",
+      "h": 0.6736,
+      "H0_km_s_Mpc": 67.36,
+      "omega_m": 0.3153,
+      "omega_l": 0.6847,
+      "rho_lambda_kg_m3": 5.835513334449542e-27,
+      "rho_planck_over_rho_lambda": 8.833581916387927e+122
+    },
+    {
+      "name": "exact ln 2 at H0 = 67.4",
+      "source": "fraction fixed by hand; H0 is the Planck-scale anchor used for SPARC rescaling",
+      "h": 0.674,
+      "H0_km_s_Mpc": 67.4,
+      "omega_m": 0.3068528194400547,
+      "omega_l": 0.6931471805599453,
+      "rho_lambda_kg_m3": 5.9145244988722795e-27,
+      "rho_planck_over_rho_lambda": 8.715575541848347e+122
+    },
+    {
+      "name": "exact ln 2 at H0 = 73",
+      "source": "same fraction, SPARC Hubble-flow H0",
+      "h": 0.73,
+      "H0_km_s_Mpc": 73.0,
+      "omega_m": 0.3068528194400547,
+      "omega_l": 0.6931471805599453,
+      "rho_lambda_kg_m3": 6.938183186981123e-27,
+      "rho_planck_over_rho_lambda": 7.429680605833554e+122
+    }
+  ],
+  "omega_lambda_of_z_flat_w_minus_1": [
+    {
+      "z": 0.0,
+      "O3 free, CMB + DESI + Pantheon+": 0.6981999999999999,
+      "O3 ln2 point, CMB + DESI + Pantheon+": 0.6932
+    },
+    {
+      "z": 0.3,
+      "O3 free, CMB + DESI + Pantheon+": 0.5129091942095181,
+      "O3 ln2 point, CMB + DESI + Pantheon+": 0.5070069649825825
+    },
+    {
+      "z": 0.5,
+      "O3 free, CMB + DESI + Pantheon+": 0.4066927815234961,
+      "O3 ln2 point, CMB + DESI + Pantheon+": 0.40100656581725624
+    },
+    {
+      "z": 1.0,
+      "O3 free, CMB + DESI + Pantheon+": 0.22431407826254576,
+      "O3 ln2 point, CMB + DESI + Pantheon+": 0.22023128733002922
+    },
+    {
+      "z": 2.0,
+      "O3 free, CMB + DESI + Pantheon+": 0.07892119184337838,
+      "O3 ln2 point, CMB + DESI + Pantheon+": 0.07722128152571071
+    },
+    {
+      "z": 1100.0,
+      "O3 free, CMB + DESI + Pantheon+": 1.7333994377961578e-09,
+      "O3 ln2 point, CMB + DESI + Pantheon+": 1.6929387319173977e-09
+    }
+  ],
+  "comparison": {
+    "rho_lambda_free_over_ln2_point": 1.0184981363948848,
+    "rho_lambda_H73_over_H67_4_at_fixed_ln2": 1.1730753990965839,
+    "note": "Moving H0 at fixed fraction changes the density more than pinning the fraction to ln 2 changes it."
+  },
+  "a0_scope": {
+    "source": "CURRENT_STATE_READ_THIS_FIRST.md 2026-12-03 scale-consistent addendum",
+    "planck_scale_a0_over_cH0_over_2pi": 0.9932834388792937,
+    "ladder_scale_a0_over_cH0_over_2pi": 1.0459780297661234,
+    "o4_shape": {
+      "source": "04_cosmology/O4_HIGHZ_RESULT.json shape_diagnostic",
+      "shape_chi2_const": 0.6292219149316378,
+      "shape_chi2_horizon": 17.185160234390075,
+      "shape_delta_chi2_const_minus_horizon": -16.555938319458438,
+      "reading": "normalization-free shape prefers a constant a0 over H(z) tracking"
+    }
+  }
+}

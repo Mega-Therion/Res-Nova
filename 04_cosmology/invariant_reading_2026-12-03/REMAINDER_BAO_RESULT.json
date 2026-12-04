@@ -1,0 +1,32 @@
+{
+  "protocol": "PREREG_REMAINDER.md",
+  "executed": true,
+  "data": "DESI DR2 BAO only, Aubourg 2015 r_d, no supernova, no CMB likelihood",
+  "n_bao": 13,
+  "w_minus_1": {
+    "omega_m": 0.29719543813045973,
+    "h": 0.7418962838391516,
+    "omega_b": 0.02999998233522324,
+    "chi2": 10.281658553998797
+  },
+  "remainder": {
+    "omega_m": 0.30803260268327837,
+    "h": 0.755788008486098,
+    "omega_b": 0.02999996473992639,
+    "nu": -0.050764453990778016,
+    "chi2": 10.28090778050731,
+    "improvement_over_w_minus_1": 0.0007507734914877773
+  },
+  "cpl": {
+    "omega_m": 0.3860554402328522,
+    "h": 0.5704309216573746,
+    "omega_b": 0.015000000316063397,
+    "w0": -0.18014122287476417,
+    "wa": -2.709531682424201,
+    "chi2": 5.618329967074166,
+    "improvement_over_w_minus_1": 4.6633285869246315
+  },
+  "verdict": "LOSES",
+  "reading": "rho_Lambda stays a constant after nullification",
+  "tier": "[D] test outcome. rho_Lambda is not derived. Omega_Lambda = ln 2 was not an input. No tier promotion."
+}
