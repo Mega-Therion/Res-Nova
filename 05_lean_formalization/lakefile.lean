@@ -272,6 +272,8 @@ lean_lib «ResNovaFormal» where
     `ChiralityOneUp,
     -- Balanced arithmetic founding identification aleph_0 = 0 (BLK-1930, 2026-12-04; adjacent).
     `BalancedArithmetic,
+    -- k[[X]] valuation template for balanced arithmetic (BLK-1930 follow-up; adjacent).
+    `BalancedArithmeticValuation,
     `Basic,
     `ChiralRepetitionCode,
     `ChyrenLogic.Basic,

@@ -26,6 +26,15 @@ modules:
     observable: "none"
     falsifier: "none (finite/group/countability facts; no measurement discriminates until a physical carrier for the bookkeeping is named)"
 
+  - module: BalancedArithmeticValuation
+    tier: ARITH
+    theorems: 12
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. The k[[X]] valuation template for BLK-1930 balanced arithmetic over any commutative domain R: PowerSeries.order is the X-adic station valuation (order_mul: stations add under multiplication; orderHom packages it as a monoid hom into Multiplicative ENat); constantCoeff is resolution/evaluation at X=0, a ring hom whose kernel is the held ideal {f | 1 <= order f} = (X); PowerSeries.trunc n is the bounded counter (degree < n, composition faithful below cutoff); monomials X^n are countable. No physical carrier is identified; denotes remains bookkeeping-level mathematics."
+    observable: "none"
+    falsifier: "none (valuation-theoretic facts over an arbitrary domain; no measurement discriminates until a physical carrier is named)"
+
   - module: BinaryTetrahedral
     tier: ARITH
     theorems: 18
