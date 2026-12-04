@@ -155,8 +155,12 @@ theorem monomial_counter_countable :
 #print axioms station_unbounded
 #print axioms station_depth
 #print axioms resolution_is_ringHom
+#print axioms resolution_kills_generator
 #print axioms resolution_not_injective
 #print axioms held_iff_order_pos
+#print axioms held_iff_X_dvd
+#print axioms station_nonzero_iff_held
+#print axioms bounded_counter_degree
 #print axioms bounded_counter_composition
 #print axioms monomial_counter_countable
 

@@ -649,6 +649,15 @@ CategoryChaosCopulaBridge.lean   # math.CT <-> nlin.CD: Copula operad KL / Gibbs
 FirstRungOrder.lean              # Claude Code CLI: held-trit free-energy gap = k_B T ln2 tau(p), >= 0, <= k_B T ln2 (R10).
 ChiralityOneUp.lean              # Claude Code CLI: the plane flip is no rotation; one dimension up it is one.
 
+# --- Balanced arithmetic: founding identification aleph_0 = 0 (BLK-1930, 2026-12-04; adjacent, not Table 2) ---
+BalancedArithmetic.lean          # BLK-1930: balAdd = Z/3 law on trits (held unique identity),
+                                 # BookLabel componentwise +, LoopCounter = phase x station,
+                                 # #LoopCounter = aleph_0; interaction witnesses; fixed-point reading.
+BalancedArithmeticValuation.lean # BLK-1930 follow-up: k[[X]] valuation template — station =
+                                 # X-adic order (adds under composition), resolution =
+                                 # constantCoeff (kernel = held ideal (X)), bounded counter =
+                                 # trunc n, monomials countable. PowerSeries skeleton, no carrier.
+
 # --- 2026-12-02 import triage roll-in (64360f61): promoted from imports/chyren_2026-12-01; adjacent, not Table 2 ---
 Basic.lean
 ChiralRepetitionCode.lean
