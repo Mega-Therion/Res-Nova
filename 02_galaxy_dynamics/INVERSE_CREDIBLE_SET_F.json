@@ -1,0 +1,53 @@
+{
+  "artifact": "INVERSE_CREDIBLE_SET_F",
+  "vector": "V-INVERSE (Advanced Modus dossier 2026-12-04)",
+  "date": "2026-12-04",
+  "agent": "devin_cli",
+  "scope": "tested subspace = 320-row grid of CASSINI_SPARC_JOINT_SCAN; full F_cov(Y,Q) space requires residual-likelihood model",
+  "counts": {
+    "grid_rows": 320,
+    "admissible": 298,
+    "sparc_pass": 20,
+    "cassini_pass": 63,
+    "joint_credible": 0
+  },
+  "credible_set": "EMPTY",
+  "tension": {
+    "min_Q2max_over_sparc_pass": {
+      "value": 1.7054062203438967e-26,
+      "band_top": 5.2e-27,
+      "ratio_to_band_top": 3.279627346815186,
+      "params": [
+        2.0,
+        10.0
+      ],
+      "family": "c"
+    },
+    "min_max_abs_delta_over_cassini_pass": {
+      "value": 1.297969498140609,
+      "params": [
+        6.0,
+        0.25
+      ],
+      "family": "b"
+    }
+  },
+  "interpretation": "Under a uniform prior over the tested admissible grid, the joint credible set is empty: every mu that fits SPARC produces Q2 >= 3.28x the Cassini band top, and every mu that passes Cassini misses SPARC by >= 1.3 sigma-equivalent deviation (family a worst case 28 sigma). The data do not select a point in F-space; they EXCLUDE the entire tested operator class. Combined with q3_action_forces_mu.json (infinite admissible mu family at action level), the honest closure is: selection is impossible AND the tested family is falsified \u2014 the resolution must come from outside the 1-D interpolation ansatz (shear-selective operator [O]).",
+  "action_level_context": {
+    "source": "q3_action_forces_mu.json",
+    "does_covariant_action_force_mu_std": false,
+    "admissible_family": "infinite-dim (mu(x)=F'(x)/x, C^omega)"
+  },
+  "untested_constraints": [
+    "wide binaries (onset regime, eta~1.6-2.3)",
+    "PPN gamma beyond Cassini Q2",
+    "cosmological background",
+    "ghost cone / gradient stability"
+  ],
+  "extension_path": [
+    "likelihood model over SPARC rotation-curve residuals (per-galaxy, not tier-aggregated deltas)",
+    "credible set over 2-D F(Y,Q) once shear operator is built",
+    "wide-binary onset as third gate"
+  ],
+  "epistemic_tier": "[D] counts/tension (receipted scan); [O] interpretation beyond tested grid"
+}
