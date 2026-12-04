@@ -47,11 +47,32 @@ support the Massey product:
 
 The correct model is the uncollapsed bicomplex Tot(Koszul ⊗ Čech): terms
 (S, I⃗, u) with I⃗ a tuple of per-factor chart subsets and u ∈ Z¹³ exponent
-vector. Measured term counts for the O_X complex at total degrees 0–3
-(exponent box B=4, no symmetry reduction): **~2.7×10⁹–1.1×10¹⁰ terms** —
-infeasible for dense linear algebra, and the tensor-product-of-factors
+vector. `bundle1_cech.py` implements the term generator + degree counter.
+**Measured** term counts for the O_X complex at total degrees 1–3 (no
+symmetry reduction):
+
+- box B=2: degree1 = 23,164,390; degree2 = 47,410,170; degree3 = 63,319,530
+- box B=3: degree1 = 589,924,570; degree2 = 1,027,197,870; degree3 = 1,219,873,400
+
+The symmetry group is small here (1 Gamma Z2 generator × 4 g-phases ≈ 8
+sectors), so sector filtering alone leaves ~3–8 M terms/degree at B=2 —
+still too large for dense linear algebra. The tensor-product-of-factors
 structure means it cannot be reduced by Künneth (products need the full
 cochain complex, not just cohomology).
+
+Useful measured facts for the next attempt:
+
+- Each equation p_j has only **5–15 monomials** (not hundreds), so the
+  Koszul differential branches by ~5–15 per removed index — a *local*
+  (reachable-subcomplex) solver is plausible where the global one is not.
+- The Čech differential preserves u and never violates chart constraints
+  (inserting a chart only relaxes the u_j≥0 condition); the Koszul
+  differential shifts u by p_j-monomial exponents. Both preserve the
+  (Gamma char, g-phase) sector because the member is chosen covariant.
+- Correctness requires a box B large enough that H*(O_X) = {0:1, 3:1}
+  stabilizes; B=2 is likely too small, B=3 already ~10⁹ terms — so a global
+  solve is out; a **lazy solver building only the past/future cone of each
+  product's support** is the viable route.
 
 What a working implementation needs (any one suffices):
 
