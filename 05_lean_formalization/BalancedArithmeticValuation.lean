@@ -13,8 +13,8 @@ import BalancedArithmetic
 /-!
 # Balanced Arithmetic — the `k[[X]]` valuation template [P skeleton]
 
-Follow-up rung to BLK-1930 (balanced arithmetic, commits `51123ab0` /
-`ec976599`): the proposed formal-power-series template, formalized as
+Follow-up rung to BLK-1930 (balanced arithmetic, commits `ad703c5b` /
+`1bf3b7d6`): the proposed formal-power-series template, formalized as
 far as mathlib's `PowerSeries` API reaches without new theory.
 
 Slot map — every entry below is a proved fact `[P]`; the *identification*
