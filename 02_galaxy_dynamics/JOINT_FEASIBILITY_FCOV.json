@@ -1,0 +1,213 @@
+{
+  "artifact": "JOINT_FEASIBILITY_FCOV",
+  "vector": "V-JOINT (Advanced Modus dossier 2026-12-04)",
+  "date": "2026-12-04",
+  "agent": "devin_cli",
+  "scan_verdict_single_field": "NO_JOINT_POINT",
+  "families": {
+    "a": {
+      "n_rows": 74,
+      "n_admissible": 74,
+      "n_sparc_pass": 2,
+      "n_cassini_pass": 42,
+      "n_joint": 0,
+      "min_Q2max_over_sparc_pass": {
+        "params": [
+          2.0
+        ],
+        "a0": "derived",
+        "Q2_max": 1.7170052693462543e-26,
+        "max_abs_delta": 2.9904967391303217e-12
+      },
+      "min_maxdelta_over_cassini_pass": {
+        "params": [
+          5.5
+        ],
+        "a0": "fitted",
+        "Q2_max": 5.032843094886002e-27,
+        "max_abs_delta": 28.3832101113492,
+        "binding_delta": "tier0_agg",
+        "delta": {
+          "tier0_median": 2.2163656237344274,
+          "tier0_agg": 28.3832101113492,
+          "tier1_median": 0.2150347124797105,
+          "tier1_agg": 1.991152122135449
+        }
+      }
+    },
+    "b": {
+      "n_rows": 168,
+      "n_admissible": 146,
+      "n_sparc_pass": 0,
+      "n_cassini_pass": 17,
+      "n_joint": 0,
+      "min_Q2max_over_sparc_pass": null,
+      "min_maxdelta_over_cassini_pass": {
+        "params": [
+          6.0,
+          0.25
+        ],
+        "a0": "derived",
+        "Q2_max": 4.237030962303998e-27,
+        "max_abs_delta": 1.297969498140609,
+        "binding_delta": "tier1_agg",
+        "delta": {
+          "tier0_median": 0.8242826260502163,
+          "tier0_agg": 0.18726041088997647,
+          "tier1_median": 0.12839987919759865,
+          "tier1_agg": 1.297969498140609
+        }
+      }
+    },
+    "c": {
+      "n_rows": 78,
+      "n_admissible": 78,
+      "n_sparc_pass": 18,
+      "n_cassini_pass": 4,
+      "n_joint": 0,
+      "min_Q2max_over_sparc_pass": {
+        "params": [
+          2.0,
+          10.0
+        ],
+        "a0": "derived",
+        "Q2_max": 1.7054062203438967e-26,
+        "max_abs_delta": 0.4233796748572871
+      },
+      "min_maxdelta_over_cassini_pass": {
+        "params": [
+          1.5,
+          1.0
+        ],
+        "a0": "derived",
+        "Q2_max": 4.9864979743423335e-27,
+        "max_abs_delta": 10.348669506843095,
+        "binding_delta": "tier0_agg",
+        "delta": {
+          "tier0_median": 0.7744660522727891,
+          "tier0_agg": 10.348669506843095,
+          "tier1_median": 0.15315940233758107,
+          "tier1_agg": 1.5212905541644224
+        }
+      }
+    }
+  },
+  "gap_to_joint": {
+    "a": {
+      "sparc_pass_best_Q2max": 1.7170052693462543e-26,
+      "Q2_over_band_top": 3.301933210281258,
+      "sparc_best_params": [
+        2.0
+      ],
+      "cassini_pass_best_max_abs_delta": 28.3832101113492,
+      "cassini_best_params": [
+        5.5
+      ]
+    },
+    "b": {
+      "cassini_pass_best_max_abs_delta": 1.297969498140609,
+      "cassini_best_params": [
+        6.0,
+        0.25
+      ]
+    },
+    "c": {
+      "sparc_pass_best_Q2max": 1.7054062203438967e-26,
+      "Q2_over_band_top": 3.279627346815186,
+      "sparc_best_params": [
+        2.0,
+        10.0
+      ],
+      "cassini_pass_best_max_abs_delta": 10.348669506843095,
+      "cassini_best_params": [
+        1.5,
+        1.0
+      ]
+    }
+  },
+  "operator_matrix": [
+    {
+      "operator": "single_field_nu_y",
+      "desc": "1-D interpolating function nu(y), families a/b/c",
+      "constraints_tested": [
+        "SPARC",
+        "Cassini_Q2"
+      ],
+      "status": "DEAD",
+      "tier": "[D]",
+      "receipt": "CASSINI_SPARC_JOINT_SCAN.json verdict=NO_JOINT_POINT",
+      "note": "320 grid rows, 0 joint points across all three shape families"
+    },
+    {
+      "operator": "isotropic_acceleration_screen",
+      "desc": "nu_eff(y) = 1 above y_cut (Galileon/magnitude screen)",
+      "constraints_tested": [
+        "Cassini_Q2",
+        "SPARC"
+      ],
+      "status": "DEAD",
+      "tier": "[D]",
+      "receipt": "audits/2026-11-18/galileon_screening_requirement.py",
+      "note": "Q2 generated at y~O(1) (eta~1.8), not Solar-System y~3e8; perfect screen above y_cut=30 changes Q2 by 0.031%"
+    },
+    {
+      "operator": "higher_derivative_screening",
+      "desc": "G4/G5 Horndeski operators for Vainshtein screening",
+      "constraints_tested": [
+        "c_T_GW170817",
+        "Cassini_Q2"
+      ],
+      "status": "DEAD",
+      "tier": "[D]",
+      "receipt": "TARGET_D7_COVARIANT_COMPLETION.md Branch B",
+      "note": "BDEF p=3 needs G4/G5 -> excluded by |c_T-1|<1e-15"
+    },
+    {
+      "operator": "aest_dual_scalar_seesaw",
+      "desc": "AeST lambda_s seesaw channel J(Y,Q)",
+      "constraints_tested": [
+        "SPARC",
+        "Cassini_Q2"
+      ],
+      "status": "DEAD",
+      "tier": "[D]",
+      "receipt": "lambda_s profiling: data prefer lambda_s=0",
+      "note": "lambda_s=0 reproduces Tier-0/1 to 3e-12; no joint rescue"
+    },
+    {
+      "operator": "shear_selective_operator",
+      "desc": "traceless tidal shear / aether shear sigma_munu suppressing l=2 while preserving l=0",
+      "constraints_tested": [
+        "Cassini_Q2",
+        "SPARC"
+      ],
+      "status": "OPEN",
+      "tier": "[O]",
+      "receipt": "galileon-screening-result.md section 5",
+      "note": "the ONLY surviving direction per corpus no-go; no such operator exists in corpus, none constructed"
+    },
+    {
+      "operator": "F_cov_bivariate_general",
+      "desc": "full bivariate F_cov(Y,Q) \u2014 target space of V-JOINT",
+      "constraints_tested": [
+        "ALL"
+      ],
+      "status": "OPEN",
+      "tier": "[O]",
+      "receipt": "this scan covered only 1-D slices",
+      "note": "320 rows are 1-parameter slices; the joint problem over full F-space is the open computation"
+    }
+  ],
+  "joint_feasible_set_within_tested_operators": "EMPTY",
+  "open_doors": [
+    "shear_selective_operator",
+    "F_cov_bivariate_general"
+  ],
+  "verdict": "EMPTY_WITHIN_CURRENT_OPERATOR_CLASSES \u2014 every isotropic/single-field/higher-derivative route is machine-checked dead. The joint problem is not 'find the right mu' but 'construct the shear-selective completion': an operator sensitive to traceless tidal shear sigma_munu that suppresses the l=2 Cassini quadrupole (generated at y~O(1), eta~1.8) while leaving the l=0 SPARC response intact. That operator does not exist in the corpus and has never been constructed [O].",
+  "next_steps": [
+    "Construct candidate shear-selective operators (covariant, c_T=1 safe: disformal/conformal or aether-shear couplings)",
+    "Extend cassini_sparc_joint_scan.py machinery to 2-D F(Y,Q) grid for the surviving operator class",
+    "Pre-register before running: joint scan is ~40min per slice"
+  ],
+  "epistemic_tier": "[D] for DEAD rows (receipted), [O] for OPEN"
+}
