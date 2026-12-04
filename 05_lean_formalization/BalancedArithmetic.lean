@@ -188,11 +188,45 @@ theorem resolution_not_hom :
     ∃ a b c d : Trit, balAdd a b = balAdd c d ∧
       ¬ (resUp a = resUp c ∧ resUp b = resUp d) := by decide
 
+/-! ## The fixed-point reading: held is the greatest fixed point -/
+
+/-- **Held is the unique ⊕-idempotent.** `a ⊕ a = a` iff `a = held`:
+    doubling fixes only the held state — `pos` and `neg` move under
+    doubling (they negate). Composition singles out held. -/
+theorem balAdd_idem_iff : ∀ a : Trit, balAdd a a = a ↔ a = .held := by decide
+
+/-- By contrast the gates are idempotent on *every* state: every trit is
+    a fixed point of `min` and `max` against itself. Only composition
+    has a unique fixed point, and it is held — the algebraic shadow of
+    "held = greatest fixed point = the infinite behavior; the poles are
+    the resolved, least-fixed-point outcomes." -/
+theorem gates_idempotent_all :
+    (∀ a : Trit, tand a a = a) ∧ (∀ a : Trit, tor a a = a) := by decide
+
+/-- **Collapse obstruction.** In any additive monoid, an element that is
+    both absorbing (`a + x = a` for all `x`) and equal to the identity
+    `0` forces the whole carrier to be a subsingleton: `a + x = a` with
+    `a = 0` gives `0 + x = 0`, hence `x = 0` for every `x`. So
+    "ℵ₀ = 0" can be an *equation* only in the trivial structure; in every
+    nontrivial arithmetic it remains a naming convention across two
+    structures — exactly the `[A]` status the identification carries. -/
+theorem absorbing_eq_zero_subsingleton {M : Type*} [AddMonoid M] {a : M}
+    (habs : ∀ x : M, a + x = a) (ha : a = 0) : Subsingleton M := by
+  have h0 : ∀ x : M, x = 0 := by
+    intro x
+    have h := habs x
+    rw [ha, zero_add] at h
+    exact h
+  exact ⟨fun x y => (h0 x).trans (h0 y).symm⟩
+
 #print axioms balAdd_unique_identity
 #print axioms balAdd_not_distrib_tand
 #print axioms resolution_not_hom
 #print axioms book_unique_identity
 #print axioms charges_pair_to_zero
 #print axioms counter_aleph0
+#print axioms balAdd_idem_iff
+#print axioms gates_idempotent_all
+#print axioms absorbing_eq_zero_subsingleton
 
 end BalancedArithmetic
