@@ -1,0 +1,19 @@
+% RES NOVA brand for LaTeX (xelatex). \usepackage{resnova} = dark showcase; \usepackage[light]{resnova} = light academic.
+% Or set \def\RNlight{} before \documentclass. Palettes from brand kit v3 index.css.
+\NeedsTeXFormat{LaTeX2e}\ProvidesPackage{resnova}[2026/12/03 RES NOVA brand]
+\newif\ifRNlight\ifdefined\RNlight\RNlighttrue\fi
+\DeclareOption{light}{\RNlighttrue}\DeclareOption{dark}{\RNlightfalse}\ProcessOptions\relax
+\RequirePackage{fontspec,xcolor}
+\def\RNfonts{/home/mega/research-os/00-shared/brand/fonts/}
+\setmainfont{DMSans-Regular.ttf}[Path=\RNfonts,BoldFont=DMSans-Bold.ttf]
+\setmonofont{DMMono-Regular.ttf}[Path=\RNfonts,Scale=0.9]
+\newfontfamily\display{PlayfairDisplay-Regular.ttf}[Path=\RNfonts]
+\ifRNlight
+  \definecolor{void}{HTML}{E6E5DC}\definecolor{ink}{HTML}{0B1110}\definecolor{gold}{HTML}{79622C}
+  \definecolor{cyan}{HTML}{516873}\definecolor{faint}{HTML}{CFCDBF}\definecolor{orbit}{HTML}{58717E}
+\else
+  \definecolor{void}{HTML}{0B1110}\definecolor{ink}{HTML}{E6E5DC}\definecolor{gold}{HTML}{C9AD6B}
+  \definecolor{cyan}{HTML}{9CA5A0}\definecolor{faint}{HTML}{1D2A2C}\definecolor{orbit}{HTML}{58717E}
+\fi
+\pagecolor{void}\color{ink}
+\endinput

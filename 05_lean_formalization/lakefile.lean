@@ -270,6 +270,8 @@ lean_lib «ResNovaFormal» where
     -- R10 order accounting and the one-dimension-up chirality fact (2026-12-03; adjacent).
     `FirstRungOrder,
     `ChiralityOneUp,
+    -- Balanced arithmetic founding identification aleph_0 = 0 (BLK-1930, 2026-12-04; adjacent).
+    `BalancedArithmetic,
     `Basic,
     `ChiralRepetitionCode,
     `ChyrenLogic.Basic,

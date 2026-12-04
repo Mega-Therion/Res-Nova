@@ -175,6 +175,7 @@ TARGETS=(
   CategoryChaosCopulaBridge.lean
   FirstRungOrder.lean
   ChiralityOneUp.lean
+  BalancedArithmetic.lean
   Basic.lean
   ChiralRepetitionCode.lean
   ConsonantalSubshift.lean

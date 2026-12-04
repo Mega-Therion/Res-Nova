@@ -17,6 +17,15 @@
 # evidence, however green the kernel is.
 
 modules:
+  - module: BalancedArithmetic
+    tier: ARITH
+    theorems: 23
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. The balanced-arithmetic bookkeeping laws adopted by BLK-1930 (aleph_0 = 0 [A]): balAdd is the Z/3 group law on trit states {-1,0,+1} with held as identity; BookLabel is componentwise addition on (exponent, charge, phase mod 4, phase mod 3) with the all-zero label as identity; LoopCounter = (ZMod 4 x ZMod 3) x N is the countable phase x station interior of held 0 with cardinality aleph_0. No field, coupling, or action term is represented; the denotation of these bookkeeping symbols to a physical carrier is open."
+    observable: "none"
+    falsifier: "none (finite/group/countability facts; no measurement discriminates until a physical carrier for the bookkeeping is named)"
+
   - module: BinaryTetrahedral
     tier: ARITH
     theorems: 18

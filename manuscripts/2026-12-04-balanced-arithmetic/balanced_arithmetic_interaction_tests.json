@@ -1,0 +1,161 @@
+{
+  "bookkeeping": {
+    "charges_pair_to_zero": true,
+    "sample": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "unique_identity": [
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "zero_is_two_sided_identity": true
+  },
+  "counter": {
+    "config_space": "(Z/4 x Z/3) x N, countably infinite",
+    "phase_period_microsteps": 12,
+    "station_after_12_steps": 1,
+    "station_after_24_steps": 2,
+    "station_after_36_steps": 3,
+    "steps_to_first_cycle_close": 12
+  },
+  "cross": {
+    "balAdd_distrib_tand_left": {
+      "violations_of_27": 8,
+      "witness": [
+        -1,
+        -1,
+        0
+      ]
+    },
+    "balAdd_distrib_tand_right": {
+      "violations_of_27": 8,
+      "witness": [
+        -1,
+        0,
+        -1
+      ]
+    },
+    "balAdd_distrib_tor_left": {
+      "violations_of_27": 8,
+      "witness": [
+        -1,
+        -1,
+        0
+      ]
+    },
+    "balAdd_distrib_tor_right": {
+      "violations_of_27": 8,
+      "witness": [
+        -1,
+        0,
+        -1
+      ]
+    },
+    "balAdd_tand_absorption_violations": 6
+  },
+  "laws": {
+    "balAdd_associative": true,
+    "balAdd_commutative": true,
+    "doubling_is_negation": true,
+    "every_element_has_inverse": true,
+    "gate_identities": {
+      "tand_annihilator": -1,
+      "tand_identity": 1,
+      "tor_annihilator": 1,
+      "tor_identity": -1
+    },
+    "held_is_identity": true,
+    "poles_pair_to_held": true,
+    "pos_not_idempotent": true,
+    "pos_not_identity": true,
+    "tand=min_absorptive": true,
+    "tand=min_associative": true,
+    "tand=min_commutative": true,
+    "tand=min_distributes_over_other": true,
+    "tand=min_idempotent": true,
+    "tor=max_absorptive": true,
+    "tor=max_associative": true,
+    "tor=max_commutative": true,
+    "tor=max_distributes_over_other": true,
+    "tor=max_idempotent": true,
+    "unique_identity": [
+      0
+    ]
+  },
+  "phases": {
+    "crt_bijective_Z12": true,
+    "phase_add_associative": true,
+    "phase_add_commutative": true,
+    "phase_space_size": 12
+  },
+  "resolution": {
+    "composition_respects_resolution_count": 16,
+    "composition_respects_resolution_witness": [
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      1
+    ],
+    "resDown_commutes_tand": "9/9",
+    "resDown_commutes_tor": "9/9",
+    "resDown_many_to_one": true,
+    "resDown_table": {
+      "-1": -1,
+      "0": -1,
+      "1": 1
+    },
+    "resUp_commutes_tand": "9/9",
+    "resUp_commutes_tor": "9/9",
+    "resUp_many_to_one": true,
+    "resUp_table": {
+      "-1": -1,
+      "0": 1,
+      "1": 1
+    }
+  },
+  "tau": {
+    "composite_entropy_max_bits": 1.584962500721156,
+    "composite_entropy_subadditive": true,
+    "composite_vs_sum_gap_max": 0.5,
+    "composite_vs_sum_gap_min": 0.02485136604462912,
+    "independent_pair_entropy_equals_sum_max_err": 4.440892098500626e-16,
+    "quantized_grid": {
+      "2^-2": {
+        "distinct_tau_values": 2,
+        "grid_points": 3
+      },
+      "2^-4": {
+        "distinct_tau_values": 8,
+        "grid_points": 15
+      },
+      "2^-8": {
+        "distinct_tau_values": 128,
+        "grid_points": 255
+      }
+    },
+    "tau_max_bits": 1.0
+  },
+  "trit_table": {
+    "-1 (+) -1": 1,
+    "-1 (+) 0": -1,
+    "-1 (+) 1": 0,
+    "0 (+) -1": -1,
+    "0 (+) 0": 0,
+    "0 (+) 1": 1,
+    "1 (+) -1": 0,
+    "1 (+) 0": 1,
+    "1 (+) 1": -1
+  }
+}

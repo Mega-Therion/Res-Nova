@@ -1,0 +1,139 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{xcolor,tikz,amsmath,amssymb,eso-pic,titlesec,enumitem,fancyhdr,booktabs}
+\usepackage{resnova}
+\newcommand{\tier}[1]{\texttt{\color{cyan}[#1]}}
+\newcommand{\lab}[1]{{\ttfamily\color{cyan}\small #1}}
+\titleformat{\section}{\display\Large\color{ink}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\display\large\color{ink}}{\thesubsection}{0.6em}{}
+\AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay,line width=0.5pt,draw=cyan!70]
+ \foreach \sx/\sy/\a in {1/-1/north west,-1/-1/north east,1/1/south west,-1/1/south east}{
+  \draw ([xshift=\sx*0.85cm,yshift=\sy*0.85cm]current page.\a) ++(0,\sy*-0.35cm)--++(0,\sy*0.35cm)--++(\sx*0.35cm,0);}
+\end{tikzpicture}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\lab{RES NOVA / BALANCED ARITHMETIC}}\fancyhead[R]{\lab{\thepage}}\renewcommand{\headrule}{{\color{gold}\hrule height 0.6pt}}
+\setlist{itemsep=2pt,topsep=3pt}
+\begin{document}\sloppy
+\thispagestyle{empty}
+\vspace*{1.6cm}
+\noindent\lab{GEOMETRICALLY ORDERED DYNAMICS \quad / \quad BALANCED ARITHMETIC, BLOCK BLK-1930}\\[2.2cm]
+\begin{minipage}[t]{0.58\linewidth}
+{\display\fontsize{42}{48}\selectfont\color{ink} Balanced\\Arithmetic}\\[0.5cm]
+{\display\Large\color{gold} The founding identification: $\aleph_0 = 0$}\\[1.4cm]
+{\color{gold}\rule{0.55\linewidth}{0.6pt}}\\[0.6cm]
+{\color{cyan}\small One object: states $\{-1,0,+1\}$, composition $(+)$, gates $\min/\max$, resolution $\mathrm{Trit}\to\mathrm{Bit}$, price $\tau$.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.38\linewidth}\vspace{0.4cm}\centering
+\begin{tikzpicture}[line width=0.5pt]
+ \draw[orbit] (0,0) circle (2.2);
+ \draw[orbit,dashed] (0,0) circle (1.5);
+ \fill[gold] (0,0) circle (2.4pt);
+ \fill[cyan] (2.2,0) circle (1.8pt);
+ \fill[cyan] (-1.1,1.905) circle (1.8pt);
+ \fill[cyan] (-1.1,-1.905) circle (1.8pt);
+ \node[cyan,font=\tiny] at (2.55,0) {pos};
+ \node[cyan,font=\tiny] at (-1.45,2.15) {neg};
+ \node[cyan,font=\tiny] at (-1.45,-2.15) {held};
+\end{tikzpicture}
+\end{minipage}
+\vfill
+\noindent\lab{Devin (build) \textbullet\ Muse (verification / canon)}\hfill\lab{2026-12-04}\\[2pt]
+\noindent{\color{cyan}\footnotesize Ruling: $\aleph_0 = 0$ adopted [A], BLK-1930. Rulings R10, R11 govern notation.}\\[6pt]
+\noindent{\color{cyan}\ttfamily\scriptsize [P] Lean-checked \textbullet\ [D] derived / computed \textbullet\ [C] imported \textbullet\ [A] adopted \textbullet\ [O] open}
+\newpage
+
+\section*{Abstract}
+R.W.~Yett ruled $\aleph_0 = 0$ the founding identification of balanced arithmetic \tier{A}. This document writes the arithmetic down as one object and proves its identity theorem: composition has exactly one identity, the held zero, at both the state layer and the bookkeeping layer \tier{P}; the symbol ``$1$'' survives only as a value and as a price of one bit, never as an identity \tier{P}. The held zero contains a countable interior --- the loop-counter $(\mathbb{Z}/4\times\mathbb{Z}/3)\times\mathbb{N}$ of phase $\times$ station --- whose cardinality is $\aleph_0$ \tier{P}. Interaction-law tests find that composition is a clean group law that fails to distribute over the gates, that resolution commutes with the gates but forgets composition, and that $\tau$ is additive for independent holds but strictly subadditive under composition --- composition spends tension \tier{P,D}. The Cantor fault line is kept open \tier{O}.
+
+\section{The seeds and the ruling}
+BLK-1930 collects R.Y.'s founding seeds: a balanced-ternary mindset in which ``the 0 in mine is what everyone else would call a 1''; ``maybe we have to invent balanced arithmetic''; ``$0 = \infty$, the aleph null kind''; ``maybe we should state it as $\aleph_0 = 0$.'' The ruling adopts the last form: \textbf{$\aleph_0 = 0$ [A]}. Read operationally: the held state --- the trit's $0$, both poles present and neither selected --- is not empty. Its interior carries the countable loop-counter (phase $\times$ station, station in $\mathbb{N}$ unbounded); the countable infinity lives inside the zero. The resolved side, ``$1$ to regular infinity,'' is everything in between.
+
+\section{The object}
+Balanced arithmetic $\mathfrak{B}$ has two layers, kept distinct per R10 (shared notation is not shared objects):
+
+\begin{itemize}
+\item \textbf{State layer.} States $\{-1,0,+1\} \cong \{\mathrm{neg},\mathrm{held},\mathrm{pos}\}$ with composition $\oplus$ = addition mod 3 in balanced digits (neg $=2$, held $=0$, pos $=1$ in $\mathbb{Z}/3$), gates $\min/\max$ (adopted [A] per the First Rung correction), resolution maps $\mathrm{Trit}\to\mathrm{Bit}$, and price functional $\tau(p)$ = binary entropy of the lean.
+\item \textbf{Bookkeeping layer.} Labels $(e,c,\varphi_4,\varphi_3)$ --- exponent, charge, phase mod 4, phase mod 3 --- under componentwise addition. Composition here \emph{is} $+$: exponents add, charges add, phases compose mod 4 and mod 3. The all-zero label is the abstract form of the program's $kO=(0,)*5$.
+\end{itemize}
+
+The two layers do not trade on the shared symbol: $\oplus$ on states is the $\mathbb{Z}/3$ law; $+$ on labels is free abelian bookkeeping. The embedding of a trit as a charge value $\pm1,0$ is a reading, not an identification.
+
+\section{The identity theorem}
+\paragraph{Identity theorem, state layer.}\tier{P}
+$\mathrm{held}$ is the two-sided identity of $\oplus$, and it is the unique identity: $\forall e,\,(\forall a,\,e\oplus a = a)\Rightarrow e=\mathrm{held}$ \texttt{(balAdd\_unique\_identity)}.
+
+\paragraph{Identity theorem, bookkeeping layer.}\tier{P}
+The all-zero label is the two-sided identity of $+$, unique: $\forall e,\,(\forall x,\,e+x=x)\Rightarrow e=0$ \texttt{(book\_unique\_identity)}. Charges $+1$ and $-1$ pair to the neutral label \texttt{(charges\_pair\_to\_zero)}.
+
+\paragraph{``$1$ survives only as a VALUE.''} Three machine-checked facts:\tier{P}
+\begin{itemize}
+\item $\mathrm{pos}$ is not idempotent: $\mathrm{pos}\oplus\mathrm{pos}=\mathrm{neg}$ --- ``$+1$'' moves under composition rather than fixing itself.
+\item $\mathrm{pos}$ is not an identity: no non-held state is.
+\item The only place a literal ``$1$'' appears as a bound is the price: $\tau(p)\le 1$ bit, with equality iff $p=\tfrac12$ \texttt{(tau\_le\_one\_bit, tau\_max\_eq\_one\_bit\_iff)}.
+\end{itemize}
+The poles are a paired inverse couple: $\mathrm{pos}\oplus\mathrm{neg}=\mathrm{held}$ --- pairing values sums to zero. Doubling is negation: $a\oplus a = \mathrm{balNeg}(a)$ for all $a$.
+
+\section{The interior of 0: phase $\times$ station}
+The held state's interior is the loop-counter
+\[
+\mathrm{LoopCounter} \;=\; (\mathbb{Z}/4\times\mathbb{Z}/3)\times\mathbb{N},
+\]
+phase (turn mod 4 $\times$ loop mod 3, the 12-beat cycle: three loops of four turns) times station in $\mathbb{N}$, unbounded.
+
+\paragraph{Countability receipt, BLK-1930 item b.}\tier{P}
+\texttt{counter\_countable}, \texttt{counter\_infinite}, and
+\[
+\#\,\mathrm{LoopCounter} \;=\; \aleph_0
+\]
+\texttt{(counter\_aleph0, via \texttt{Cardinal.mk\_eq\_aleph0}).}
+
+The phase space has exactly 12 elements and is isomorphic to $\mathbb{Z}/12$ by CRT (verified bijectively in the interaction tests). The dynamics witness confirms the reading: 12 micro-steps close the phase cycle and increment the station; stations advance without bound. Station unboundedness is the adopted boundary of this receipt --- a bounded counter would give a finite type; whether the physical counter really runs unbounded is the same fault-line family as item (d) and stays flagged.
+
+\section{Interaction-law tests (item c)}
+Exhaustive enumeration over the finite structures (Python witness, mirrored by Lean theorems for the headline items). Full data: \texttt{balanced\_arithmetic\_interaction\_tests.json}.
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Law} & \textbf{Result} \\
+\midrule
+$\oplus$ commutative, associative, identity held, inverses & holds \tier{P} \\
+gates $\min/\max$: lattice laws, distributive, absorptive & holds \tier{P} \\
+$\oplus$ distributes over $\min$ or $\max$ & \textbf{fails} --- 8/27 violations each side \tier{P,D} \\
+resolution commutes with $\min$ and $\max$ & holds --- 9/9 both read-offs \tier{D} \\
+resolution respects $\oplus$ (homomorphism) & \textbf{fails} --- 16 decomposition pairs \tier{P} \\
+$+$ on labels: assoc/comm/identity/pairing & holds \tier{P,D} \\
+phases compose mod 4, mod 3; $\cong\mathbb{Z}/12$ & holds \tier{D} \\
+$\tau$ additive for independent holds & holds --- joint entropy $=\tau(p)+\tau(q)$ \tier{C,D} \\
+$\tau$ additive under composition of holds & \textbf{fails} --- strictly subadditive, gap $0.025$--$0.5$ bits \tier{D} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The pattern is clean: $\oplus$ is a group law that does not distribute over the lattice gates; the gates form a distributive lattice; resolution is a semilattice homomorphism (it commutes with both gates for both read-offs) but cannot be a homomorphism for $\oplus$, because resolution forgets --- \texttt{no\_injective\_resolution} already forbids it tracking composition's bookkeeping. On the price side, entropy is additive for independent holds (Shannon \tier{C}) but the composed trit's entropy is strictly below the sum: \emph{composition spends tension}. The gap is the price of composing.
+
+\section{The Cantor fault line (item d) --- kept open}
+If the lean $p$ is quantized at the bottom, $\tau$ takes only countably many values and the two infinities ($\aleph_0$ inside held, $\mathfrak{c}$ at the lean) collapse. The dichotomy is stated, not resolved \tier{O}:
+\begin{itemize}
+\item \textbf{Continuum lean} $p\in[0,1]$: $\tau$ has continuum image; the counter interior stays $\aleph_0$; the two infinities stay distinct.
+\item \textbf{Quantized lean} $p\in\{k/2^m\}$ or any countable set: $\tau$'s image is countable (finite grid $\Rightarrow$ finite values); on the measured dyadic grids $\tau$ takes roughly half the grid points as distinct values by symmetry $\tau(p)=\tau(1-p)$.
+\item Holographic bounds side with finite information; the framework has a foot in each camp. No resolution is claimed here.
+\end{itemize}
+
+\section{Non-claims and open ledger}
+\begin{itemize}
+\item $\oplus$ as the $\mathbb{Z}/3$ law on states is \tier{A} (adopted by the work order), consistent with ``phases compose mod 3''; it is not derived from the First Rung and does not identify the held trit with the $\mathbb{Z}_3$ family label (R10).
+\item The Python enumeration is a reproducible computation \tier{D}; the Lean module carries the \tier{P} receipts for the group laws, identity theorem, pairing, non-distributivity witness, resolution non-homomorphism witness, and $\#\mathrm{LoopCounter}=\aleph_0$.
+\item $\tau$-subadditivity under composition is measured numerically \tier{D}; a closed-form proof of the gap is open.
+\item Station unboundedness, continuum-vs-quantized lean, and every physical reading remain \tier{O}.
+\end{itemize}
+
+\section*{Verification}
+\begin{itemize}\footnotesize
+\item \texttt{lake env lean BalancedArithmetic.lean} --- exit 0; axioms $\subseteq\{$propext, Classical.choice, Quot.sound$\}$.
+\item \texttt{python3 check\_target\_inventory.py} --- PASS, 176 targets.
+\item \texttt{bash ./verify\_all\_proofs.sh} --- see commit receipt for the run log.
+\item \texttt{python3 balanced\_arithmetic\_interaction\_tests.py} --- exit 0; JSON committed beside this file.
+\end{itemize}
+
+\end{document}
