@@ -272,7 +272,7 @@ lean_lib «ResNovaFormal» where
     `ChiralityOneUp,
     -- Balanced arithmetic founding identification aleph_0 = 0 (BLK-1930, 2026-12-04; adjacent).
     `BalancedArithmetic,
-    -- k[[X]] valuation template for balanced arithmetic (BLK-1930 follow-up; adjacent).
+    -- Power-series valuation template for balanced arithmetic (BLK-1930 follow-up; adjacent). NOTE: no right-bracket may appear in this comment — verify_all_proofs.sh extracts roots via a sed range terminated by the first right-bracket and would truncate the list.
     `BalancedArithmeticValuation,
     `Basic,
     `ChiralRepetitionCode,
