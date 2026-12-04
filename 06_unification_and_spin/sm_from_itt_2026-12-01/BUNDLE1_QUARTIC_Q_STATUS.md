@@ -175,3 +175,28 @@ supports. This is the concrete next build; the dga machinery above is
 the verified substrate it sits on.
 
 rank Q_μ, rank Q_top remain **[O] open**.
+
+## Update — Bottstein→Čech lifts + cup product machinery (2026-12-04)
+
+`cech_lift.py`: explicit Bottstein→Čech representatives. Lifts are SPARSE —
+S45 class = 8 terms, S54 μ-block = 80/120/120, S54 top = 20 (vs ~10⁷ ambient
+terms). `cech_cup.py`: ambient Čech cup product on A=∏P^{n_i} as tensor
+product of per-factor Alexander–Whitney products; validated on P¹
+H⁰×H⁰→H⁰ (recovers polynomial multiplication).
+
+### New finding — the Massey subtlety is now concrete
+
+Cup product of the *Bottstein lifts themselves* vanishes as a cochain
+(support 0) for the tested S45×S54μ pair. Two possible causes, both
+bounded:
+1. These particular symmetric representatives have identically-zero cup
+   products — the cohomology product is zero anyway (H²(O_X)=0), so zero
+   cochain is consistent but gives trivial m3. Massey needs
+   coboundary-shifted representatives so s⌣S45 is a *nonzero exact*
+   cochain with a nontrivial null-homotopy.
+2. The cup convention may need a different representative/ordering.
+
+Next concrete step: shift lifts by explicit Čech coboundaries (solve
+δc = target within the reachable patch) until products are nonzero-exact,
+then run the sparse Massey solve. All substrate (complex, lifts, cup,
+boundary) is built and committed.
