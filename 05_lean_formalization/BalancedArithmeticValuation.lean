@@ -1,6 +1,13 @@
 import Mathlib.RingTheory.PowerSeries.Order
 import Mathlib.RingTheory.PowerSeries.Trunc
 import Mathlib.Data.Set.Countable
+import Mathlib.Data.Countable.Basic
+import Mathlib.Data.Finsupp.Single
+import Mathlib.Data.Finsupp.Encodable
+import Mathlib.SetTheory.Cardinal.Basic
+import Mathlib.SetTheory.Cardinal.Continuum
+import Mathlib.SetTheory.Cardinal.Order
+import BalancedArithmetic
 
 /-!
 # Balanced Arithmetic — the `k[[X]]` valuation template [P skeleton]
@@ -30,6 +37,8 @@ namespace BalancedArithmeticValuation
 
 open PowerSeries
 open scoped PowerSeries
+open FirstRung
+open BalancedArithmetic
 
 set_option linter.unusedSectionVars false
 
@@ -149,6 +158,155 @@ theorem monomial_counter_countable :
     (Set.range fun n : ℕ => (X : R⟦X⟧) ^ n).Countable :=
   Set.countable_range _
 
+/-! ## The tropical layer: `order` takes values where `min`/`+` live -/
+
+/-- **Station of a sum: the ultrametric inequality [P].**
+    `min (order φ) (order ψ) ≤ order (φ + ψ)` — adding series can only
+    cancel leading terms, never produce a deeper station than the
+    shallower operand. On the tropical layer `(ℕ∞, min, +)` that
+    `order` takes values in, series addition is governed by `min`: the
+    min/max gates of balanced arithmetic live here. [P] -/
+theorem station_add_min_le (φ ψ : R⟦X⟧) :
+    min φ.order ψ.order ≤ (φ + ψ).order :=
+  PowerSeries.min_order_le_order_add φ ψ
+
+/-- **Distinct depths add exactly [P].** When the summands sit at
+    different stations no cancellation is possible and
+    `order (φ + ψ) = min` holds with equality — the tropical law is
+    exact off the diagonal. [P] -/
+theorem station_add_eq_min_of_ne (φ ψ : R⟦X⟧)
+    (h : φ.order ≠ ψ.order) :
+    (φ + ψ).order = φ.order ⊓ ψ.order :=
+  PowerSeries.order_add_of_order_ne φ ψ h
+
+/-! ## The bounded counter as a quotient: nilpotency [P] -/
+
+/-- **The bounded counter is nilpotent [P].** In the quotient
+    `R⟦X⟧/(X^N)` — the finite-horizon shadow of the valuation template —
+    the class of `X` satisfies `X^N = 0`: every station at or beyond the
+    cutoff is exactly zero. A finite horizon forces exact information
+    loss; this is the `k[[X]]/(X^N)` quotient made literal. [P] -/
+theorem stationQuotient_nilpotent (N : ℕ) :
+    (Ideal.Quotient.mk (Ideal.span {(X : R⟦X⟧) ^ N}) (X : R⟦X⟧)) ^ N = 0 := by
+  rw [← map_pow, Ideal.Quotient.eq_zero_iff_mem]
+  exact Ideal.mem_span_singleton.mpr (dvd_refl _)
+
+/-- **Coefficients below the cutoff are faithful [P].** If two series
+    agree in `R⟦X⟧/(X^N)` they agree on every coefficient below station
+    `N`: the bounded counter sees exactly the first `N` stations and
+    nothing beyond — finite-horizon resolution is lossless where it can
+    still see. [P] -/
+theorem stationQuotient_coeff_below {φ ψ : R⟦X⟧} {N : ℕ}
+    (h : Ideal.Quotient.mk (Ideal.span {(X : R⟦X⟧) ^ N}) φ =
+         Ideal.Quotient.mk (Ideal.span {(X : R⟦X⟧) ^ N}) ψ)
+    {n : ℕ} (hn : n < N) :
+    PowerSeries.coeff n φ = PowerSeries.coeff n ψ := by
+  rw [Ideal.Quotient.eq] at h
+  rw [Ideal.mem_span_singleton, PowerSeries.X_pow_dvd_iff] at h
+  have h2 := h n hn
+  rw [map_sub] at h2
+  exact sub_eq_zero.mp h2
+
+/-! ## The coefficient layer is `ZMod 3`: `balAdd` is `𝔽₃` addition [P] -/
+
+section TritDigits
+
+/-- The trit states as digits of `ZMod 3`: `neg ↦ 2`, `held ↦ 0`,
+    `pos ↦ 1` — held is the zero coefficient. [P] -/
+def tritDigit : Trit → ZMod 3
+  | .neg => 2
+  | .held => 0
+  | .pos => 1
+
+/-- **`balAdd` is `ZMod 3` addition [P].** Under the digit map the trit
+    composition law is literally addition in `𝔽₃`: the state layer of
+    balanced arithmetic is the coefficient field of the valuation
+    template — the orthogonal-layers prediction, machine-checked. [P] -/
+theorem balAdd_eq_zmod3_add : ∀ a b : Trit,
+    tritDigit (balAdd a b) = tritDigit a + tritDigit b := by
+  decide
+
+/-- Negation is `ZMod 3` negation: the poles are the `±1` coefficients
+    and held is `0`. [P] -/
+theorem tritDigit_balNeg : ∀ a : Trit,
+    tritDigit (balNeg a) = -tritDigit a := by
+  decide
+
+/-- The digit map is injective: distinct trits are distinct
+    coefficients. [P] -/
+theorem tritDigit_injective : Function.Injective tritDigit := by
+  decide
+
+/-- The digit map is surjective: every coefficient of `𝔽₃` is a trit
+    state — the state layer and the coefficient field have the same
+    three elements. [P] -/
+theorem tritDigit_surjective : Function.Surjective tritDigit := by
+  decide
+
+/-- The digit map is a bijection `Trit ≃ ZMod 3`. [P] -/
+theorem tritDigit_bijective : Function.Bijective tritDigit :=
+  ⟨tritDigit_injective, tritDigit_surjective⟩
+
+/-- The transport equivalence: balanced-arithmetic states ARE the
+    `𝔽₃` coefficients of the valuation template. [P] -/
+noncomputable def tritEquivZMod3 : Trit ≃ ZMod 3 :=
+  Equiv.ofBijective tritDigit tritDigit_bijective
+
+end TritDigits
+
+/-! ## The cardinality split: countable syntax, continuum semantics [P] -/
+
+/-- Power series are determined by their coefficients:
+    `R⟦X⟧ ≃ (ℕ → R)` — a series IS its coefficient stream. [P] -/
+noncomputable def powerSeriesEquiv : R⟦X⟧ ≃ (ℕ → R) where
+  toFun f n := PowerSeries.coeff n f
+  invFun g := PowerSeries.mk g
+  left_inv f := by
+    ext n
+    show PowerSeries.coeff n (PowerSeries.mk (fun m => PowerSeries.coeff m f)) =
+      PowerSeries.coeff n f
+    exact PowerSeries.coeff_mk n _
+  right_inv g := by
+    funext n
+    show PowerSeries.coeff n (PowerSeries.mk g) = g n
+    exact PowerSeries.coeff_mk n g
+
+/-- **The continuum of behaviors [P].** For the coefficient field
+    `k = ZMod 2`, `#k[[X]] = 𝔠`: coefficient streams `ℕ → k` are
+    continuum-many — the *semantics* of the valuation template is the
+    continuum, even though its syntax below is countable. [P] -/
+theorem card_powerSeries_zmod2 :
+    Cardinal.mk ((ZMod 2)⟦X⟧) = Cardinal.continuum := by
+  rw [Cardinal.mk_congr (powerSeriesEquiv (R := ZMod 2))]
+  rw [Cardinal.mk_pi, Cardinal.prod_const]
+  simp only [Cardinal.lift_id']
+  have h2 : Cardinal.mk (ZMod 2) = 2 := by
+    simp [Cardinal.mk_fintype, ZMod.card]
+  rw [h2, Cardinal.mk_eq_aleph0 ℕ]
+  exact Cardinal.two_power_aleph0
+
+/-- **The countable syntax [P].** Finitely-supported `ZMod 2`-coefficient
+    streams — the polynomial shadow `k[X]` sitting inside `k[[X]]` — are
+    countable: descriptions are countable even though the behaviors
+    they approximate are continuum-many. The Cantor fault line is a
+    level distinction: countable syntax, continuum semantics. [P] -/
+theorem card_polyShadow_zmod2 :
+    Cardinal.mk (ℕ →₀ (ZMod 2)) = Cardinal.aleph0 := by
+  haveI : Countable (Fin 2) :=
+    Function.Embedding.countable ⟨Fin.val, fun a b h => Fin.ext h⟩
+  haveI : Countable (ZMod 2) :=
+    Countable.of_equiv (Fin 2) (ZMod.finEquiv 2).toEquiv
+  haveI : Infinite (ℕ →₀ (ZMod 2)) := by
+    apply Infinite.of_injective (fun n => Finsupp.single n (1 : ZMod 2))
+    intro a b h
+    by_cases hab : a = b
+    · exact hab
+    · exfalso
+      have h2 := congrArg (fun f => f a) h
+      rw [Finsupp.single_eq_same, Finsupp.single_eq_of_ne hab] at h2
+      exact absurd h2 (by decide)
+  exact Cardinal.mk_eq_aleph0 _
+
 #print axioms station_adds
 #print axioms station_is_valuation
 #print axioms station_monomial
@@ -163,5 +321,19 @@ theorem monomial_counter_countable :
 #print axioms bounded_counter_degree
 #print axioms bounded_counter_composition
 #print axioms monomial_counter_countable
+#print axioms station_add_min_le
+#print axioms station_add_eq_min_of_ne
+#print axioms stationQuotient_nilpotent
+#print axioms stationQuotient_coeff_below
+#print axioms tritDigit
+#print axioms balAdd_eq_zmod3_add
+#print axioms tritDigit_balNeg
+#print axioms tritDigit_injective
+#print axioms tritDigit_surjective
+#print axioms tritDigit_bijective
+#print axioms tritEquivZMod3
+#print axioms powerSeriesEquiv
+#print axioms card_powerSeries_zmod2
+#print axioms card_polyShadow_zmod2
 
 end BalancedArithmeticValuation
