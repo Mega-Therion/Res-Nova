@@ -74,3 +74,27 @@ foundational axioms of Lean 4's type theory.
 - **Not a CI release gate.** Running Lean in CI requires multi-GB Mathlib
   download. The recorded PASS was local. Do not pretend CI runs Lean until
   someone walks `lake exe cache get` on a blank GitHub Actions runner.
+
+## O6 result (2026-12-05)
+
+Run by Vesper on a sandbox host from a blank project state (no `.lake` present before the run),
+against `main` at `fafd01f7`.
+
+```
+git clone https://github.com/Mega-Therion/Res-Nova.git
+cd Res-Nova/05_lean_formalization
+lake exe cache get          # exit 0, Mathlib 5eec30bc, 6.8 GB
+lake build                  # exit 0, 8,893 jobs, "Build completed successfully"
+bash verify_all_proofs.sh   # exit 0
+```
+
+- `verify_all_proofs.sh`: `TARGETS == lakefile roots (199 modules)`, 199 `OK`, 0 failures, exit 0.
+- Axioms: every reported theorem depends only on `[propext, Classical.choice, Quot.sound]`.
+- Toolchain `leanprover/lean4:v4.33.0-rc1`; Mathlib `5eec30bc56ed5a23be2e27c544a949ba0bceddeb`.
+
+What this establishes: the pinned project reproduces from a fresh clone with `lake exe cache get`
+and `lake build`, and the gate passes with standard axioms only.
+
+What it does not establish: a GitHub Actions runner. The run was on a sandbox host with network
+access to the Mathlib cache. Making Lean a CI release gate still requires a workflow that walks
+the same steps on a blank runner. That remains the CI half of O6.
