@@ -271,3 +271,50 @@ filter does not shrink the cone: the window-25 run reached the same
 
 Witnesses: `MASSEY_LAZY_PROBE.json`, `MASSEY_uL.json`, `MASSEY_uR.json`,
 `MASSEY_MU0_ASSEMBLE.json`.
+
+## Update — Q_μ residues on this defining system (2026-12-05)
+
+`qmu_fill.py` fills the 3×3 on the same point: CICY 6890, symmetry
+member 0, model 14, numpy seed 2026, g1 weights, prime 65521.
+Dims measured again: dim H¹(S45) = 1, dim H¹(μ) = 3. Six null-homotopies
+verify on round 0 with sorted columns, free variables 0, and the cochain
+−x (A x = −target):
+
+| i | \|wL\| = \|wR\| | columns | rows | \|uL\| | \|uR\| |
+|---|---:|---:|---:|---:|---:|
+| 0 | 6568 | 49764 | 377157 | 6740 | 6740 |
+| 1 | 8586 | 64244 | 446420 | 6152 | 6152 |
+| 2 | 8586 | 64244 | 446420 | 5532 | 5532 |
+
+μ2 needs the fill-in cap raised to 40,000,000. The nonzero count is
+1,139,884, the same shape as μ1; the default cap of 8,000,000 aborts
+on fill-in. Column order is unchanged.
+
+m₃(z_i, z_45, z_j) = z_i ⌣ uR_j + uL_i ⌣ z_j. All nine are cocycles.
+Q_ij is the coefficient of τ in m₃ ⌣ z_45. τ is the unique H³(O_X)
+generator produced by `quotient_basis` (S = (0,1,2,3,4), every exponent
+−1, coefficient 1) and `predecessors(τ)` is empty, so that coefficient
+is unchanged by coboundaries. The extractor was checked on a synthetic
+Alexander–Whitney pair that cups to τ with coefficient 1; `residue`
+returns 1.
+
+Ordered matrix, and the symmetrized matrix ((Q_ij + Q_ji) · 2⁻¹ mod P),
+are both the zero matrix. Both ranks are 0. The pair (μ2, μ1) cancels
+as a cochain: |m| = 0. The other eight cocycles have support
+11,098–22,886 and still residue 0 (no term of m ⌣ z_45 lands on τ).
+
+**[P]** On this defining system the ordered and the symmetrized Q_μ
+are the 3×3 zero matrix over F_65521, so both ranks are 0.
+
+**[P]** ⟨z_μ0, z_45, z_μ0⟩ remains a nonzero class in H² of the kO
+complex. The Serre residue of that cocycle cupped with z_45 is 0.
+
+**[O]** A second null-homotopy changes m by z_i ⌣ η + ζ ⌣ z_j for
+degree-1 cocycles η, ζ. The residue of that indeterminacy was not
+computed, so the value on the Massey coset is open. rank Q_top (of 2),
+the integer Massey product, and any other polynomial point stay open.
+These zeros are the uncollapsed Čech×Koszul residues. They are not a
+reading of the vacuum: Q_top is still missing, and the rank is the
+rank of this defining system.
+
+Witness: `QMU_F65521.json`. Run exit 0, about 601s.
