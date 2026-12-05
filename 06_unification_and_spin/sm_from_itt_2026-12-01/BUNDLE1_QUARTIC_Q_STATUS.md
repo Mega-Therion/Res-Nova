@@ -353,3 +353,22 @@ polynomial point stay open. This is not a vacuum reading: Q_top is
 still missing.
 
 Witness: `QMU_INDETERMINACY.json`. Run exit 0, about 71s.
+
+## Reconciliation — Muse earned-zero Q on the same g1 member (2026-12-05, devin-cli)
+
+The Hood artifact `artifacts/2026-12-03__muse__bundle1-quartic-q-earned-zero/`
+(`HOOD.json`; receipts `step1_results.md`, `stepD_full.log`, `stepD_results.json`;
+block refs BLK-1927/BLK-1929) reports the full Massey computation on the same
+kind of defining system used above — lift g1, trial 0, `bs.polys` rng(2026),
+`gsym=True`, field F_65521:
+
+- rank `Q_mu = 0/3` and rank `Q_top = 0/2`;
+- all ten null-homotopy solves `d u = w` verified exactly;
+- all 13 Massey pairings certified `lambda = 0` by explicit null-homotopies.
+
+Scope is unchanged and still narrow: this is the earned zero for the g1
+trial-0 member only. It is not the integer Massey product, not other
+polynomial points, and not by itself a vacuum reading. Within that scope,
+`Q_top` is no longer missing: both blocks have rank 0 on this defining
+system. Remaining `[O]`: integer lift, g2/other trials or members, and
+whether the m3 classes themselves vanish away from the S45 pairing.
