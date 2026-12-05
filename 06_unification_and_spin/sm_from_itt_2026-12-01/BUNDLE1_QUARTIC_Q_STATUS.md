@@ -233,3 +233,88 @@ system to ~10⁵–10⁶ columns — inside `sparse_solve` range with the fill-i
 cap. That is the concrete next build.
 
 rank Q_μ, rank Q_top remain **[O] open**.
+
+## Update — mu0 Massey class is nonzero over F_65521 (2026-12-05)
+
+Devin's lazy probe had a solution and a failed equality check. The
+solver returns x with A x = −target, so the cochain is −x. With that
+sign, `massieu_probe_lazy.py` verifies both null-homotopies on the
+first round (49,764 columns, 377,157 rows, 894,418 nonzeros, 0 bad rows):
+
+- d uL = wL = z_μ0 ⌣ z_45, |uL| = 6740, |wL| = 6568
+- d uR = wR = z_45 ⌣ z_μ0, |uR| = 6740, |wR| = 6568
+
+`massey_mu0_assemble.py` reloads those witnesses and checks them again
+against a fresh staircase (d u = w, both true). The two candidate
+Massey cochains for ⟨z_μ0, z_45, z_μ0⟩:
+
+- m₊ = z_μ0 ⌣ uR + uL ⌣ z_μ0 has support 14,034 and d m₊ = 0
+- m₋ = z_μ0 ⌣ uR − uL ⌣ z_μ0 has support 14,610 and |d m₋| = 6,672
+
+So only the plus combination is a cocycle. Every one of its 14,034
+terms has an empty predecessor set in the valid kO complex
+(`cech_staircase.predecessors`, the same enumeration that supplied the
+49,764 columns for wL). The degree-1 column cone is already closed and
+the system d u = m₊ is inconsistent (14,034 obstructed rows, 0
+columns). m₊ is not a coboundary.
+
+**[P]** In this F_65521 model (CICY 6890, symmetry member 0, model 14,
+seed 2026, the U(1) weights used above), the Massey class
+⟨z_μ0, z_45, z_μ0⟩ is nonzero.
+
+**[O]** That is one value, not the rank of Q. rank Q_μ (of 3) and
+rank Q_top (of 2) remain open, as does the extension from this prime
+and this polynomial point to the integer Massey product. The sector
+filter does not shrink the cone: the window-25 run reached the same
+1,620,607 columns at iteration 1 and aborted at the column cap
+(`/tmp/massieu_sector_w25.log`). That log was not re-run here.
+
+Witnesses: `MASSEY_LAZY_PROBE.json`, `MASSEY_uL.json`, `MASSEY_uR.json`,
+`MASSEY_MU0_ASSEMBLE.json`.
+
+## Update — Q_μ residues on this defining system (2026-12-05)
+
+`qmu_fill.py` fills the 3×3 on the same point: CICY 6890, symmetry
+member 0, model 14, numpy seed 2026, g1 weights, prime 65521.
+Dims measured again: dim H¹(S45) = 1, dim H¹(μ) = 3. Six null-homotopies
+verify on round 0 with sorted columns, free variables 0, and the cochain
+−x (A x = −target):
+
+| i | \|wL\| = \|wR\| | columns | rows | \|uL\| | \|uR\| |
+|---|---:|---:|---:|---:|---:|
+| 0 | 6568 | 49764 | 377157 | 6740 | 6740 |
+| 1 | 8586 | 64244 | 446420 | 6152 | 6152 |
+| 2 | 8586 | 64244 | 446420 | 5532 | 5532 |
+
+μ2 needs the fill-in cap raised to 40,000,000. The nonzero count is
+1,139,884, the same shape as μ1; the default cap of 8,000,000 aborts
+on fill-in. Column order is unchanged.
+
+m₃(z_i, z_45, z_j) = z_i ⌣ uR_j + uL_i ⌣ z_j. All nine are cocycles.
+Q_ij is the coefficient of τ in m₃ ⌣ z_45. τ is the unique H³(O_X)
+generator produced by `quotient_basis` (S = (0,1,2,3,4), every exponent
+−1, coefficient 1) and `predecessors(τ)` is empty, so that coefficient
+is unchanged by coboundaries. The extractor was checked on a synthetic
+Alexander–Whitney pair that cups to τ with coefficient 1; `residue`
+returns 1.
+
+Ordered matrix, and the symmetrized matrix ((Q_ij + Q_ji) · 2⁻¹ mod P),
+are both the zero matrix. Both ranks are 0. The pair (μ2, μ1) cancels
+as a cochain: |m| = 0. The other eight cocycles have support
+11,098–22,886 and still residue 0 (no term of m ⌣ z_45 lands on τ).
+
+**[P]** On this defining system the ordered and the symmetrized Q_μ
+are the 3×3 zero matrix over F_65521, so both ranks are 0.
+
+**[P]** ⟨z_μ0, z_45, z_μ0⟩ remains a nonzero class in H² of the kO
+complex. The Serre residue of that cocycle cupped with z_45 is 0.
+
+**[O]** A second null-homotopy changes m by z_i ⌣ η + ζ ⌣ z_j for
+degree-1 cocycles η, ζ. The residue of that indeterminacy was not
+computed, so the value on the Massey coset is open. rank Q_top (of 2),
+the integer Massey product, and any other polynomial point stay open.
+These zeros are the uncollapsed Čech×Koszul residues. They are not a
+reading of the vacuum: Q_top is still missing, and the rank is the
+rank of this defining system.
+
+Witness: `QMU_F65521.json`. Run exit 0, about 601s.

@@ -1,0 +1,36 @@
+{
+  "uL": {
+    "stats": {
+      "rounds": [
+        {
+          "round": 0,
+          "cols": 49764,
+          "rows": 377157,
+          "nnz": 894418,
+          "bad": 0
+        }
+      ],
+      "final_cols": 49764,
+      "verified": true,
+      "u_support": 6740
+    },
+    "has_u": true
+  },
+  "uR": {
+    "stats": {
+      "rounds": [
+        {
+          "round": 0,
+          "cols": 49764,
+          "rows": 377157,
+          "nnz": 894418,
+          "bad": 0
+        }
+      ],
+      "final_cols": 49764,
+      "verified": true,
+      "u_support": 6740
+    },
+    "has_u": true
+  }
+}
