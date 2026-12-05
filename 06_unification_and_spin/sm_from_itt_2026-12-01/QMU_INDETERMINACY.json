@@ -1,0 +1,314 @@
+{
+  "field": 65521,
+  "model": {
+    "cicy": 6890,
+    "sym": 1,
+    "model": 14,
+    "seed": 2026,
+    "lift": "g1"
+  },
+  "z45_bridges_onto_tau": 28,
+  "indeterminacy_can_move_Q": false,
+  "rows": [
+    {
+      "support": 182,
+      "valid_degree1": 0,
+      "invalid": 182,
+      "by_degree": {
+        "deg1_invalid": 182
+      },
+      "i": 0,
+      "order": "z_i cup eta",
+      "seconds": 9.0,
+      "known_cocycle_checks": [
+        {
+          "partner": "z45",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu0",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu1",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu2",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        }
+      ],
+      "kernel": {
+        "valid_terms": 0,
+        "vanishes_on_cocycles": true,
+        "reason": "no valid terms"
+      }
+    },
+    {
+      "support": 182,
+      "valid_degree1": 0,
+      "invalid": 182,
+      "by_degree": {
+        "deg1_invalid": 182
+      },
+      "i": 0,
+      "order": "zeta cup z_i",
+      "seconds": 8.7,
+      "known_cocycle_checks": [
+        {
+          "partner": "z45",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu0",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu1",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu2",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        }
+      ],
+      "kernel": {
+        "valid_terms": 0,
+        "vanishes_on_cocycles": true,
+        "reason": "no valid terms"
+      }
+    },
+    {
+      "support": 287,
+      "valid_degree1": 56,
+      "invalid": 231,
+      "by_degree": {
+        "deg1_invalid": 231,
+        "deg1_valid": 56
+      },
+      "i": 1,
+      "order": "z_i cup eta",
+      "seconds": 12.6,
+      "known_cocycle_checks": [
+        {
+          "partner": "z45",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu0",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu1",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu2",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        }
+      ],
+      "kernel": {
+        "valid_terms": 56,
+        "image_terms": 1153,
+        "equations": 4830,
+        "solvable": true,
+        "bad_rows": 0,
+        "seconds": 0.1,
+        "vanishes_on_cocycles": true,
+        "reason": "ell is d* lambda"
+      }
+    },
+    {
+      "support": 203,
+      "valid_degree1": 12,
+      "invalid": 191,
+      "by_degree": {
+        "deg1_invalid": 191,
+        "deg1_valid": 12
+      },
+      "i": 1,
+      "order": "zeta cup z_i",
+      "seconds": 12.1,
+      "known_cocycle_checks": [
+        {
+          "partner": "z45",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu0",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu1",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu2",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        }
+      ],
+      "kernel": {
+        "valid_terms": 12,
+        "image_terms": 310,
+        "equations": 1413,
+        "solvable": true,
+        "bad_rows": 0,
+        "seconds": 0.0,
+        "vanishes_on_cocycles": true,
+        "reason": "ell is d* lambda"
+      }
+    },
+    {
+      "support": 203,
+      "valid_degree1": 12,
+      "invalid": 191,
+      "by_degree": {
+        "deg1_invalid": 191,
+        "deg1_valid": 12
+      },
+      "i": 2,
+      "order": "z_i cup eta",
+      "seconds": 12.1,
+      "known_cocycle_checks": [
+        {
+          "partner": "z45",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu0",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu1",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu2",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        }
+      ],
+      "kernel": {
+        "valid_terms": 12,
+        "image_terms": 310,
+        "equations": 1413,
+        "solvable": true,
+        "bad_rows": 0,
+        "seconds": 0.0,
+        "vanishes_on_cocycles": true,
+        "reason": "ell is d* lambda"
+      }
+    },
+    {
+      "support": 287,
+      "valid_degree1": 56,
+      "invalid": 231,
+      "by_degree": {
+        "deg1_invalid": 231,
+        "deg1_valid": 56
+      },
+      "i": 2,
+      "order": "zeta cup z_i",
+      "seconds": 12.5,
+      "known_cocycle_checks": [
+        {
+          "partner": "z45",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu0",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu1",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        },
+        {
+          "partner": "zmu2",
+          "predicted": 0,
+          "measured": 0,
+          "hits": 0,
+          "match": true
+        }
+      ],
+      "kernel": {
+        "valid_terms": 56,
+        "image_terms": 1153,
+        "equations": 4830,
+        "solvable": true,
+        "bad_rows": 0,
+        "seconds": 0.1,
+        "vanishes_on_cocycles": true,
+        "reason": "ell is d* lambda"
+      }
+    }
+  ]
+}
