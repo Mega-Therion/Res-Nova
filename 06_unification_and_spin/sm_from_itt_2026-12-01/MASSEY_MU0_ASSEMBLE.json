@@ -1,0 +1,35 @@
+{
+  "defining_system_ok": true,
+  "wL": 6568,
+  "wR": 6568,
+  "uL": 6740,
+  "uR": 6740,
+  "a_cup_v": 7712,
+  "u_cup_c": 10230,
+  "signs": {
+    "+": {
+      "support": 14034,
+      "d_support": 0,
+      "cocycle": true
+    },
+    "-": {
+      "support": 14610,
+      "d_support": 6672,
+      "cocycle": false
+    }
+  },
+  "cocycle_sign": "+",
+  "m_support": 14034,
+  "m_nullhomotopy": {
+    "degree": 2,
+    "initial_cols": 0,
+    "terms_with_no_predecessor": 14034,
+    "predecessor_degree_hits": {},
+    "round": 0,
+    "obstructed": 14034,
+    "new_preds": 0,
+    "cols": 0,
+    "cone_closed": true,
+    "verified": false
+  }
+}
