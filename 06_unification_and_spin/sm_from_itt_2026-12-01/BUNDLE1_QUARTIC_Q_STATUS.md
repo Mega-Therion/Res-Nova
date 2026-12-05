@@ -200,3 +200,36 @@ Next concrete step: shift lifts by explicit Čech coboundaries (solve
 δc = target within the reachable patch) until products are nonzero-exact,
 then run the sparse Massey solve. All substrate (complex, lifts, cup,
 boundary) is built and committed.
+
+## Update — substrate verified green + Massey cone measured (2026-12-05, devin-cli)
+
+`verify_substrate_fixes.py` re-run fresh on this checkout: **ALL CHECKS
+PASSED, exit 0** — d²=0 term-wise on all lift patches, d_term ==
+boundary_sparse, full Leibniz identity (16/16 single-term, 14/14 random,
+30/30 aggregate on corrected pools), staircase corrections reproduce the
+recorded supports exactly (2224 / 280,380,380 / 140,140), and all five
+corrected-pool products are cocycles with wL = −wR exactly
+(6568/8586/8586/3708/3708 terms).
+
+`massieu_probe.py` + `MASSEY_PROBE.json`: first null-homotopy attempt for
+wL = z_mu0 ⌣ z_45 (deg-2 cocycle in the kO uncollapsed complex) via the
+unrestricted predecessor cone (`cech_staircase.predecessors` iterated):
+
+- iter 0: 6,568 rows / 49,764 candidate degree-1 columns — already ~8×
+  the product support.
+- iter 1: **377,157 rows / 1,620,607 columns** — a ~30×/stage explosion;
+  aborted at the 400k column cap. The Koszul predecessors (subtract any
+  equation monomial) and Čech predecessors (drop any chart) fan out over
+  the whole Laurent exponent lattice, so the naive reachable cone is NOT
+  local.
+
+Conclusion: the predecessor-cone solve needs a restriction the raw cone
+does not have. The complex splits by (Gamma char, g-phase) sector and wL
+is sector-pure, so the null-homotopy can be chosen sector-pure — adding a
+sector filter to `predecessors` should cut columns by ~|G| (~10–30×).
+Combined with an exponent window around supp(wL) (the lifts have bounded
+exponents; their null-homotopies plausibly do too) this may bring the
+system to ~10⁵–10⁶ columns — inside `sparse_solve` range with the fill-in
+cap. That is the concrete next build.
+
+rank Q_μ, rank Q_top remain **[O] open**.
