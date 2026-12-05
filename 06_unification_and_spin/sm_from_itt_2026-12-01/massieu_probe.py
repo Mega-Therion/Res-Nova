@@ -133,7 +133,9 @@ def cone_solve(G, kvec, polys, target, label='', max_cols=400_000,
     stats['solve_s'] = time.time() - t0
     if x is None:
         return None, stats
-    u = {sorted(cols)[c]: v for c, v in x.items()}
+    # A x = rhs = -target, so the cochain with d u = target is -x.
+    # Confirmed by massieu_probe_lazy.py: negated u verifies, raw x does not.
+    u = {sorted(cols)[c]: (-v) % P for c, v in x.items()}
     stats['u_support'] = len(u)
     return u, stats
 
