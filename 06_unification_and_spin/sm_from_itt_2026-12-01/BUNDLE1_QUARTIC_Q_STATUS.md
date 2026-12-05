@@ -318,3 +318,38 @@ reading of the vacuum: Q_top is still missing, and the rank is the
 rank of this defining system.
 
 Witness: `QMU_F65521.json`. Run exit 0, about 601s.
+
+## Update — indeterminacy does not move Q_μ (2026-12-05)
+
+A second null-homotopy adds degree-1 cocycles η, ζ of the kO complex.
+The Serre residue of Q_ij changes by
+⟨τ, (z_i ⌣ η) ⌣ z_45⟩ + ⟨τ, (ζ ⌣ z_j) ⌣ z_45⟩.
+
+Alexander–Whitney makes the partner of τ unique. Twenty-eight terms of
+this z_45 are right factors of a cup onto τ. The resulting linear forms,
+six of them, were checked against direct cups with z_45 and with each
+z_μi: predicted residue equals measured residue, and every one of those
+known cocycles pairs to 0.
+
+μ0 has no valid degree-1 term in either form (182 partners, all invalid
+for kO). μ1 and μ2 have valid degree-1 terms (56 and 12, the two orders
+swapped). Each of those forms is d*λ on the nose: the adjoint equation
+on the predecessor rows of d(support) solves with 0 bad rows
+(4,830 equations for the 56-term forms, 1,413 for the 12-term forms).
+A form in the image of d* vanishes on every cocycle.
+
+**[P]** On this F_65521 model, every degree-1 cocycle has Serre residue
+0 against these triple cups. Massey indeterminacy does not move any
+entry. The ordered and the symmetrized Q_μ are the zero matrix as
+classes, not only for the sorted-column defining system. Both ranks
+are 0.
+
+**[P]** ⟨z_μ0, z_45, z_μ0⟩ remains a nonzero class in H². Its Serre
+residue is 0, and every class in its indeterminacy coset has the same
+residue.
+
+**[O]** rank Q_top (of 2), the integer Massey product, and any other
+polynomial point stay open. This is not a vacuum reading: Q_top is
+still missing.
+
+Witness: `QMU_INDETERMINACY.json`. Run exit 0, about 71s.
