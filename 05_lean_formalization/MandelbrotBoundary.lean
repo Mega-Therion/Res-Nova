@@ -19,7 +19,8 @@ not the lean `1/2` where the odds meet.
 
 A parameter is labeled finite, escaping, or on the frontier. `0` and
 `-1` are finite. `2` escapes, and its escape height is `2`: the first
-index whose norm exceeds `2`.
+index whose norm exceeds `2`. One iterate past norm `2` forces the later
+norms to be unbounded, so a finite orbit never enters an escape level.
 -/
 
 namespace MandelbrotBoundary
@@ -243,11 +244,135 @@ theorem zero_has_no_escape_level (k : ℕ) : (0 : ℂ) ∉ escapeLevel k := by
   rw [orbit_zero] at hlt
   norm_num at hlt
 
+lemma norm_step_past_two {z c : ℂ} (hc : ‖c‖ ≤ ‖z‖) :
+    ‖z‖ * ‖z‖ - ‖c‖ ≤ ‖step z c‖ := by
+  have h := norm_add_le (z * z + c) (-c)
+  have heq : z * z + c + -c = z * z := by ring
+  rw [heq] at h
+  have hmul : ‖z * z‖ = ‖z‖ * ‖z‖ := norm_mul z z
+  have hneg : ‖-c‖ = ‖c‖ := norm_neg c
+  have hs : step z c = z * z + c := rfl
+  rw [hs]
+  linarith
+
+lemma step_grows {z c : ℂ} (hz : 2 < ‖z‖) (hc : ‖c‖ ≤ ‖z‖) : ‖z‖ < ‖step z c‖ := by
+  have hlow := norm_step_past_two hc
+  have hmul : ‖z‖ < ‖z‖ * ‖z‖ - ‖c‖ := by
+    nlinarith
+  linarith
+
+theorem exists_least_exceed (c : ℂ) :
+    ∀ k, 2 < ‖orbit c k‖ →
+      ∃ m, m ≤ k ∧ 2 < ‖orbit c m‖ ∧ ∀ j, j < m → ‖orbit c j‖ ≤ 2 := by
+  intro k
+  induction k using Nat.strong_induction_on with
+  | _ k ih =>
+    intro hk
+    by_cases hall : ∀ j < k, ‖orbit c j‖ ≤ 2
+    · exact ⟨k, le_rfl, hk, hall⟩
+    · push Not at hall
+      obtain ⟨j, hj, hjl⟩ := hall
+      obtain ⟨m, hm, hgt, hleast⟩ := ih j hj hjl
+      exact ⟨m, hm.trans (Nat.le_of_lt hj), hgt, hleast⟩
+
+theorem least_exceed_controls_parameter (c : ℂ) (m : ℕ)
+    (hm : 2 < ‖orbit c m‖) (hleast : ∀ j, j < m → ‖orbit c j‖ ≤ 2) :
+    ‖c‖ ≤ ‖orbit c m‖ := by
+  cases m with
+  | zero =>
+    simp [orbit] at hm
+    norm_num at hm
+  | succ m =>
+    cases m with
+    | zero =>
+      simp [orbit, step]
+    | succ m =>
+      have h1 : ‖orbit c 1‖ ≤ 2 := hleast 1 (by omega)
+      simp [orbit, step] at h1
+      linarith
+
+lemma one_le_pow_real {r : ℝ} (hr : 1 ≤ r) (n : ℕ) : 1 ≤ r ^ n := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    calc
+      (1 : ℝ) ≤ r ^ n := ih
+      _ ≤ r ^ n * r := by nlinarith
+      _ = r ^ (n + 1) := by rw [pow_succ]
+
+lemma tail_geometric (c : ℂ) (k : ℕ) (hk : 2 < ‖orbit c k‖) (hc : ‖c‖ ≤ ‖orbit c k‖) (n : ℕ) :
+    ‖orbit c k‖ * (‖orbit c k‖ - 1) ^ n ≤ ‖orbit c (k + n)‖ := by
+  induction n with
+  | zero =>
+    simp
+  | succ n ih =>
+    have hbase : ‖orbit c k‖ ≤ ‖orbit c (k + n)‖ := by
+      have hr : (1 : ℝ) ≤ ‖orbit c k‖ - 1 := by linarith
+      have hpow : (1 : ℝ) ≤ (‖orbit c k‖ - 1) ^ n := one_le_pow_real hr n
+      have hnn : 0 ≤ ‖orbit c k‖ := norm_nonneg _
+      nlinarith [ih]
+    have hcur : 2 < ‖orbit c (k + n)‖ := by linarith
+    have hc' : ‖c‖ ≤ ‖orbit c (k + n)‖ := by linarith
+    have hlow := norm_step_past_two (z := orbit c (k + n)) (c := c) hc'
+    have hstep : orbit c (k + n + 1) = step (orbit c (k + n)) c := by simp [orbit]
+    have hrle : ‖orbit c k‖ - 1 ≤ ‖orbit c (k + n)‖ - 1 := by linarith
+    have hpos : 0 ≤ ‖orbit c k‖ * (‖orbit c k‖ - 1) ^ n := by
+      have : 0 ≤ ‖orbit c k‖ := norm_nonneg _
+      have : 0 ≤ ‖orbit c k‖ - 1 := by linarith
+      positivity
+    have hmul : ‖orbit c k‖ * (‖orbit c k‖ - 1) ^ n * (‖orbit c k‖ - 1) ≤
+        ‖orbit c (k + n)‖ * (‖orbit c (k + n)‖ - 1) := by
+      nlinarith
+    have hidx : k + (n + 1) = k + n + 1 := by omega
+    rw [pow_succ, hidx, hstep]
+    linarith
+
+theorem exceeds_escapes (c : ℂ) (k : ℕ) (hk : 2 < ‖orbit c k‖) : orbitEscapes c := by
+  obtain ⟨m, _, hmgt, hleast⟩ := exists_least_exceed c k hk
+  have hc := least_exceed_controls_parameter c m hmgt hleast
+  have hr : 1 < ‖orbit c m‖ - 1 := by linarith
+  have hpos : 0 < ‖orbit c m‖ := by linarith
+  intro B
+  obtain ⟨n, hn⟩ := pow_unbounded_of_one_lt (B / ‖orbit c m‖) hr
+  refine ⟨m + n, ?_⟩
+  have hge := tail_geometric c m hmgt hc n
+  have hmul : B < ‖orbit c m‖ * (‖orbit c m‖ - 1) ^ n := by
+    have hdiv : ‖orbit c m‖ * (B / ‖orbit c m‖) = B := by
+      field_simp
+    have := mul_lt_mul_of_pos_left hn hpos
+    linarith
+  exact lt_of_lt_of_le hmul hge
+
+theorem finite_has_no_escape_level (c : ℂ) (k : ℕ) (h : staysFinite c) :
+    c ∉ escapeLevel k := by
+  intro hk
+  exact stays_not_escapes c h (exceeds_escapes c k hk.1)
+
+theorem escape_level_of_exceed (c : ℂ) (h : ∃ k, 2 < ‖orbit c k‖) :
+    ∃ k, c ∈ escapeLevel k ∧ ∀ k', c ∈ escapeLevel k' → k' = k := by
+  obtain ⟨k, hk⟩ := h
+  obtain ⟨m, _, hmgt, hleast⟩ := exists_least_exceed c k hk
+  refine ⟨m, ⟨hmgt, hleast⟩, ?_⟩
+  intro k' hk'
+  have hmk : ¬ k' < m := by
+    intro hlt
+    have hle := hleast k' hlt
+    have hgt := hk'.1
+    linarith
+  have hkm : ¬ m < k' := by
+    intro hlt
+    have hle := hk'.2 m hlt
+    linarith
+  omega
+
 #print axioms orbit_inverse_from_seed
 #print axioms fixed_points_meet_iff
 #print axioms fixed_point_meeting_is_not_the_lean_half
 #print axioms two_escapes
 #print axioms two_in_escape_level_two
+#print axioms exceeds_escapes
+#print axioms finite_has_no_escape_level
+#print axioms escape_level_of_exceed
 #print axioms orbit_inverse_is_the_parameter
 #print axioms parameter_set_holds_two_points
 

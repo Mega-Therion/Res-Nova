@@ -686,7 +686,8 @@ MandelbrotBoundary.lean          # the note's iteration with the classical seed 
                                  # The orbit inverse is C = Z_1. The set holds 0 and -1, so it
                                  # does not return one parameter. Fixed points meet at C = 1/4,
                                  # which is not lean 1/2. The label of 2 is escaping, at escape
-                                 # level 2. No stability claim.
+                                 # level 2. One iterate past norm 2 forces escape, so a finite
+                                 # orbit has no escape level. No stability claim.
 BenfordDigitHypothesis.lean      # the note's Benford masses. They sum to 1. The digit-1 bin
                                  # holds 1.2 and 1.5, so a digit does not return the ratio.
                                  # No claim that eigenvalue ratios follow the masses.
