@@ -481,4 +481,81 @@ Witnesses: `QMU_F65521.json`, `QMU_F65521_G1T1.json`,
 `Qtop_*` fields + `pairs_top` + `homotopies_top`).
 
 Remaining [O]: integer Massey product, kappa/T items, Q_top indeterminacy
-adjoint, other polynomial points, whether m3 classes vanish.
+adjoint (closed in the next update), other polynomial points, whether m3
+classes vanish.
+
+## Update — Q_top indeterminacy adjoint on all four members (2026-12-06, devin-cli)
+
+`qtop_indeterminacy.py` extends the `qmu_indeterminacy.py` check to the top
+phase block, mirroring it exactly: for each corrected representative
+`z_i = z_top[i]` (i = 0, 1) it builds the two linear forms on degree-1
+kO-cochains giving the Serre-residue change
+`<tau, (z_i cup eta) cup z45>` and `<tau, (zeta cup z_i) cup z45>` under a
+second null-homotopy (`uR -> uR + eta`, `uL -> uL + zeta`), via the same
+`bridges`/`left_factor`/`right_factor`/`linear_form` machinery (28
+z45->TAU bridge terms per member, same as the mu run). Each form is then
+tested against the adjoint equation `ell = d* lambda`: if solvable, the
+form vanishes on EVERY degree-1 cocycle, so Massey indeterminacy cannot
+move that Q_top entry — for any choice of null-homotopy, not just the
+sorted-column one. A witness-capturing variant of `kernel_status`
+(`kernel_witness` in the new script, same `solve_diag` call) records the
+valid degree-1 restriction, the image column terms, and the lambda
+solution (or bad rows) in the JSON.
+
+Setup per member reproduces `qmu_fill.py`'s shared rng stream
+(g1t0 -> g1t1 -> g2t0 -> g2t1, seed 2026), the sector `keep` filters
+(top_phase = s45_phase per lift), `quotient_basis` (dims re-verified:
+H45 = 1, Htop = 2 on all four), `lift_rep` + `staircase_correct`
+(|z45| = 2224, |ztop| = [140, 140] on all four — the g1t0 values match
+Muse's recorded staircase supports), exact `d_co == 0` cocycle checks in
+the k45/k54 complexes, and `predecessors(TAU) == empty`. Known-cocycle
+checks (predicted form value vs measured `residue(cup_co(...), z45)`)
+all match for partners z45, ztop0, ztop1. Per-member lambda coefficients
+differ across members (e.g. first lambda entry 6580 / 21602 / 28505 /
+46490), confirming the computations are member-distinct, not replayed.
+
+Results — identical shape on all four members, run exit 0 each
+(~25 s/member; command:
+`BUNDLE1_AGLP=<main-checkout sms202.m> <venv>/bin/python3 qtop_indeterminacy.py --members <list>`):
+
+| member | top0 "z_i cup eta" | top0 "zeta cup z_i" | top1 "z_i cup eta" | top1 "zeta cup z_i" |
+|---|---|---|---|---|
+| g1t0 | support 104, 0 valid deg-1 terms | same | support 104, 41 valid; ell = d* lambda, eqs 3744, bad 0 | same |
+| g1t1 | identical counts | identical | identical | identical |
+| g2t0 | identical counts | identical | identical | identical |
+| g2t1 | identical counts | identical | identical | identical |
+
+**[P-computational]** On this F_65521 defining-system sector, for all
+four members (g1t0, g1t1, g2t0, g2t1), every degree-1 indeterminacy form
+for the Q_top block either has no valid degree-1 kO terms or lies in
+im(d*). Therefore the Q_top = 0/2 earned zeros are invariant under Massey
+indeterminacy: they hold on the whole indeterminacy coset, for any
+null-homotopy choice, exactly as the Q_mu = 0/3 zeros do. Combined with
+the previous update, BOTH blocks on BOTH lift families now have
+indeterminacy-certified zeros on the full 2x2 member set.
+
+Caveats carried forward (unchanged):
+
+- This is still the F_65521 uncollapsed-Cech residue on one polynomial
+  point per member. The integer Massey product, other polynomial points,
+  the Muse-style explicit coboundary beta certificate (g1t0 only), and
+  whether the m3 classes themselves vanish away from the S45 pairing
+  remain [O].
+- The known-cocycle cross-checks used partners {z45, ztop0, ztop1};
+  zmu cocycles were not re-evaluated here (the form code path is the
+  same one already validated on zmu in QMU_INDETERMINACY.json).
+- Identical support SIZES across members remain expected (member-
+  independent chain groups + deterministic solver); member distinctness
+  rests on the previously verified pairwise-different ps coefficients
+  and cohomology bases, and here on pairwise-different lambda
+  coefficients.
+
+Witnesses: `QTOP_INDETERMINACY_F65521_G1T0.json`,
+`QTOP_INDETERMINACY_F65521_G1T1.json`,
+`QTOP_INDETERMINACY_F65521_G2T0.json`,
+`QTOP_INDETERMINACY_F65521_G2T1.json` (~930 KB each: full linear forms,
+known-cocycle checks, adjoint lambda witnesses). Script:
+`qtop_indeterminacy.py`. Runs exit 0.
+
+Remaining [O]: integer Massey product, kappa/T items, other polynomial
+points, whether m3 classes vanish.
