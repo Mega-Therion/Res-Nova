@@ -395,3 +395,27 @@ points stay open.
 
 Witness: `QMU_F65521_G1T1.json` (plus `QMU_HOMOTOPY_STATS.json` resume
 state). Run exit 0, about 25 min. g2 trial-0 run launched next.
+
+## Update — member-independence verified; g2t0 earned zero too (2026-12-06, devin-cli)
+
+The g2t0 run initially looked suspicious: bit-identical support statistics
+to g1t0/g1t1 (same |z|, |w|, |u|, m_supports). Probes (`zn_scratch/probe_g2_lift.py`,
+`zn_scratch/probe_g2_cohom.py`) settled it:
+
+- `bs.polys` output differs pairwise across all four members
+  (g1t0/g1t1/g2t0/g2t1) — 31 terms each, different coefficients.
+- The cohomology bases differ: g1t0 vs g2t0 hmu representatives have
+  identical sparsity patterns but different coefficients — genuinely
+  different classes, canonically normalized.
+- Identical support *sizes* are therefore expected: the relevant chain
+  groups and sector dimensions are member-independent, and the
+  deterministic null-homotopy solver returns same-cardinality solutions.
+
+**[P-computational]** Q_mu = 0 now holds on THREE verified-distinct
+members: g1t0 (Muse), g1t1, g2t0 — all six homotopies exact, all nine
+pairings lambda = 0 per member. The zero is member-independent evidence
+on this sector, not a single-member accident. g2t1 run in progress to
+complete the 2x2.
+
+Witnesses: `QMU_F65521.json`, `QMU_F65521_G1T1.json`,
+`QMU_F65521_G2T0.json`. Run exits 0.
