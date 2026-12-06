@@ -128,7 +128,7 @@ theorem invert_bundle (f : Finset α → ℤ) (S : Finset α) :
           ∑ x ∈ pairs with x.snd = U, (-1 : ℤ) ^ (S \ x.fst).card * f x.snd
         = ∑ x ∈ pairs, (-1 : ℤ) ^ (S \ x.fst).card * f x.snd := by
     exact sum_fiberwise_of_maps_to (s := pairs) (t := S.powerset)
-      (g := fun (x : (T : Finset α) × Finset α) => x.snd) hmem
+      (g := fun x => x.snd) hmem
       (fun x => (-1 : ℤ) ^ (S \ x.fst).card * f x.snd)
   rw [← hflat]
   have hzero : ∀ U ∈ S.powerset, U ≠ S →
