@@ -186,6 +186,7 @@ TARGETS=(
   ZetaRoundTripWall.lean
   InvertSieveUnique.lean
   ApproximateTritSieve.lean
+  MandelbrotBoundary.lean
   CellularAutomatonCarrier.lean
   Basic.lean
   ChiralRepetitionCode.lean
