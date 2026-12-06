@@ -193,6 +193,29 @@ any uniform offset. The quartile values carry the same effect, more weakly (19�
 **Not done:** a direct refit of route B with Salpeter masses. It was started and then stopped, because
 the machine ran low on memory. The trace above brackets its value.
 
+## Addendum 2026-12-06: the stopped Salpeter refit, completed [D]
+
+Script `salpeter_refit_routeB.py` → `SALPETER_REFIT_ROUTE_B.json`. Post-hoc, not
+pre-registered; the verdict is unchanged. Route B enters the observed SPS M/L in
+Salpeter minus `dimf = 0.24` dex (Salpeter → Chabrier). The direct refit sets
+`dimf = 0.0` on the same 500-galaxy matched sample, same JAM and gas settings,
+same estimator and grid. The Chabrier check row reproduces the frozen primary
+(â₀ = 4.408 × A0_REF, matching the 4.41 × above).
+
+| Run | â₀ / A0_REF | φ | Category | n_fit / n_dropped_f |
+|---|---|---|---|---|
+| Salpeter, PLcyl, μ_gas = 0.10 (primary settings) | 1.919 | 0.751 | HIGH | 464 / 36 |
+| Salpeter, PLcyl, μ_gas = 0.00 | 2.262 | 0.940 | HIGH | 479 / 21 |
+| Salpeter, PLsph, μ_gas = 0.10 | 1.909 | 0.744 | HIGH | 463 / 37 |
+| Chabrier check (dimf = 0.24, PLcyl, μ_gas = 0.10) | 4.408 | 1.708 | HIGH | 499 / 1 |
+
+**Reading.** The direct Salpeter refit lands inside the bracket the shift trace
+gave (1.36–2.69 ×) and confirms it: the lightest standard IMF still leaves route
+B at ~1.9 × the local value, category HIGH. No standard IMF closes the gap; the
+"not done" note above is now a measured [D] number rather than an estimate. The
+open question is unchanged: whether the residual is the stellar-dynamical
+modelling of disks or a departure from μ_std at R_e.
+
 ## Sources
 
 - Zhu K. et al. 2023, MNRAS 522, 6326 (MaNGA DynPop I).
