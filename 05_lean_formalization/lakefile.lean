@@ -290,6 +290,8 @@ lean_lib «ResNovaFormal» where
     `ZetaRoundTripWall,
     -- invert's weights are the unique exact sieve, so an exact trit inverse is impossible (adjacent).
     `InvertSieveUnique,
+    -- held sizes give an explicit sieve defect and one log reserve each (adjacent).
+    `ApproximateTritSieve,
     -- CA/lattice carrier candidate for the power-series slot map (BLK-1930 follow-up; adjacent).
     -- NOTE: no right-bracket may appear in this comment — verify_all_proofs.sh extracts roots via a sed range terminated by the first right-bracket and would truncate the list.
     `CellularAutomatonCarrier,

@@ -665,7 +665,7 @@ TritInclusionExclusion.lean      # BLK-2236/2246 aim-point: sign weights are the
                                  # IE sieve over Z; no exact sieve emits held 0, so a
                                  # trit-valued exact inversion is impossible [P].
                                  # logb 2 3 - logb 2 2 = logb 2 (3/2) reserve identity [P].
-                                 # Open [O]: approximate trit sieve retaining the reserve.
+                                 # The approximate sieve is ApproximateTritSieve.lean.
 InclusionExclusionInverse.lean   # bundle then invert returns f S. Nonempty remainder sums to 0.
                                  # Poles are the sign weights. Not a zeta claim.
 HeldOddsFixedPoint.lean          # at lean 1/2 the two odds equal 1, the fixed point of x |-> 1/x.
@@ -675,7 +675,11 @@ LegendreRoundTrip.lean           # H10 is the mu_derived round trip times x. DES
 ZetaRoundTripWall.lean           # the checked round trip stops at mu_derived. It is not 1/zeta.
 InvertSieveUnique.lean           # the weights inside invert are the unique exact sieve over Z.
                                  # None of them is the held value 0. An exact trit inverse is
-                                 # impossible. The approximate log2(3/2) sieve stays open.
+                                 # impossible.
+ApproximateTritSieve.lean        # hold a finite set of positive sizes. The integer defect is the
+                                 # signed choose-mass of those sizes. Each contributes one
+                                 # log2(3/2) reserve. The bundle inverse returns f S plus that
+                                 # held-layer error. The error is not the reserve.
 CellularAutomatonCarrier.lean     # BLK-1930 carrier-candidate rung: lattice configurations
                                  # MvPowerSeries (Fin 2) (ZMod 3) = Z/3[[space, time]];
                                  # trajSeries injective encoding of CA trajectories,

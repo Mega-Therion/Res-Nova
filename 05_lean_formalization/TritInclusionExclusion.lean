@@ -22,10 +22,10 @@ What this file proves `[P]`:
 
 What this file does NOT prove `[O]`:
 
-* That a trit-valued *approximate* sieve retaining `log2(3/2)` bits per
-  degenerate term exists as a usable transform. The reserve identity
-  above is an alphabet-capacity statement; connecting it to the
-  degenerate terms of a concrete bundle is the open rung.
+* A recovery that makes the held-layer error vanish. `ApproximateTritSieve`
+  writes held on a chosen finite set of sizes, gives the integer defect,
+  counts one `log2(3/2)` reserve per held size, and returns `f S` plus
+  that error. The reserve and the error stay different objects.
 * Any physical or information-geometric interpretation of the reserve.
 
 No claim about the Riemann zeta function.

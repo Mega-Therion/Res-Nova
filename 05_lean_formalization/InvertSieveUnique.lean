@@ -9,8 +9,8 @@ import TritInclusionExclusion
 exact sieve over `ℤ` equals those weights. `exact_sieve_ne_zero` says none
 of them is the held value `0`.
 
-So a trit-valued exact inverse is impossible. The approximate sieve that
-would keep the `log2(3/2)` reserve is still open, and it is not claimed here.
+So a trit-valued exact inverse is impossible. The approximate sieve, with
+its held-layer error and its separate reserve count, is `ApproximateTritSieve`.
 
 No claim about the Riemann zeta function.
 -/

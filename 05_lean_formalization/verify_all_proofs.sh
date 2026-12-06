@@ -185,6 +185,7 @@ TARGETS=(
   LegendreRoundTrip.lean
   ZetaRoundTripWall.lean
   InvertSieveUnique.lean
+  ApproximateTritSieve.lean
   CellularAutomatonCarrier.lean
   Basic.lean
   ChiralRepetitionCode.lean
