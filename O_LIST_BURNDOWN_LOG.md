@@ -10,6 +10,26 @@ external data absent from the repo (Gaia DR4, `eb21_cols.npz`, Planck/CAMB chain
 literature), items already run with recorded verdicts, and items owned by other
 agents (excluded). Computable-and-unrun items found so far: 1.
 
+### Inventory detail (surveyed 2026-12-06)
+
+- **PREREG sweep:** all 58 `PREREG*.md` files checked. Every executable one has a
+  result JSON/record except: wide-binary orientation + tidal wide-binary (need
+  `eb21_cols.npz`, absent), mass-stratified DIP (waits on Gaia DR4), FREE_CEILING
+  E4–E7 (needs cobaya + full Planck likelihood; neither installed nor fetched),
+  D5 MG evolution (needs N-body sim pipeline verdict already recorded), and the
+  sm_from_itt set (excluded/other agent).
+- **"Not done"/"stopped" sweep:** the only stopped computation in the tree was
+  the DynPop Salpeter refit (done above). Other "not done" notes are heavy
+  integrations (Vokrouhlický comet torque, disk W solve — actually later run as
+  `ngc5055_disk_w.py`), xAct/Cadabra perturbation checks, or items explicitly
+  deferred to RY (D7 box continuation).
+- **Script-without-output sweep:** remaining unpaired `.py` files are scratch
+  probes inside `exploration/d3_alpha`, `ctc_holonomy`, etc., whose results were
+  folded into parent TARGET docs under different output names; no named [O]
+  item maps to a rerun.
+- **Ledger sweep:** CANON/RULINGS/BASELINE_TRIAGE/AXIOM/OPEN_PROBLEMS/RESULTS
+  [O] rows are all parked-with-obstruction, ontology, or need new named attempts.
+
 ## Items attempted
 
 ### 1. DynPop route-B direct Salpeter refit — DONE [D]
