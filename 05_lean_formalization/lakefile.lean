@@ -280,6 +280,14 @@ lean_lib «ResNovaFormal» where
     `HeldOddsMu,
     -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
     `TritInclusionExclusion,
+    -- inclusion-exclusion inverse: invert of bundle returns f on S (adjacent).
+    `InclusionExclusionInverse,
+    -- the two directions meet at lean one half; mu_std there is one over square root of two (adjacent).
+    `HeldOddsFixedPoint,
+    -- H10 is the mu round trip times x; DESI returns the pair (adjacent).
+    `LegendreRoundTrip,
+    -- the proved round trip stops at mu_derived and is not one over zeta (adjacent).
+    `ZetaRoundTripWall,
     -- CA/lattice carrier candidate for the power-series slot map (BLK-1930 follow-up; adjacent).
     -- NOTE: no right-bracket may appear in this comment — verify_all_proofs.sh extracts roots via a sed range terminated by the first right-bracket and would truncate the list.
     `CellularAutomatonCarrier,

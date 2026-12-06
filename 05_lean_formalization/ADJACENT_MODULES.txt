@@ -666,6 +666,13 @@ TritInclusionExclusion.lean      # BLK-2236/2246 aim-point: sign weights are the
                                  # trit-valued exact inversion is impossible [P].
                                  # logb 2 3 - logb 2 2 = logb 2 (3/2) reserve identity [P].
                                  # Open [O]: approximate trit sieve retaining the reserve.
+InclusionExclusionInverse.lean   # bundle then invert returns f S. Nonempty remainder sums to 0.
+                                 # Poles are the sign weights. Not a zeta claim.
+HeldOddsFixedPoint.lean          # at lean 1/2 the two odds equal 1, the fixed point of x |-> 1/x.
+                                 # mu_std of that odds is 1/sqrt(2).
+LegendreRoundTrip.lean           # H10 is the mu_derived round trip times x. DESI returns the pair
+                                 # (f_B, f_gamma), not an odds reciprocal.
+ZetaRoundTripWall.lean           # the checked round trip stops at mu_derived. It is not 1/zeta.
 CellularAutomatonCarrier.lean     # BLK-1930 carrier-candidate rung: lattice configurations
                                  # MvPowerSeries (Fin 2) (ZMod 3) = Z/3[[space, time]];
                                  # trajSeries injective encoding of CA trajectories,

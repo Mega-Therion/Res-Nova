@@ -180,6 +180,10 @@ TARGETS=(
   HeldOddsMu.lean
   HeldResolutionOdds.lean
   TritInclusionExclusion.lean
+  InclusionExclusionInverse.lean
+  HeldOddsFixedPoint.lean
+  LegendreRoundTrip.lean
+  ZetaRoundTripWall.lean
   CellularAutomatonCarrier.lean
   Basic.lean
   ChiralRepetitionCode.lean
