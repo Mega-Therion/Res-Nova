@@ -201,8 +201,8 @@ def main():
     G1 = np.array([0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0])
     G2 = np.array([2, 2, 0, 0, 0, 0, 2, 2, 2, 0, 2, 0, 0])
     lifts = {
-        "g1": {"u": G1, "s45_phase": 0, "mu_phase": 2},
-        "g2": {"u": G2, "s45_phase": 2, "mu_phase": 0},
+        "g1": {"u": G1, "s45_phase": 0, "mu_phase": 2, "top_phase": 0},
+        "g2": {"u": G2, "s45_phase": 2, "mu_phase": 0, "top_phase": 2},
     }
     cfg = lifts[args.lift]
     u = cfg["u"]
@@ -226,11 +226,13 @@ def main():
 
     C45s = bq.Complex(G, k45, keep(cfg["s45_phase"]))
     C54mu = bq.Complex(G, k54, keep(cfg["mu_phase"]))
+    C54top = bq.Complex(G, k54, keep(cfg["top_phase"]))
     h45 = bq.quotient_basis(C45s, ps, 1)
     hmu = bq.quotient_basis(C54mu, ps, 1)
-    print(f"dims H45={len(h45)} Hmu={len(hmu)}", flush=True)
-    if len(h45) != 1 or len(hmu) != 3:
-        raise SystemExit("sector dimensions are not 1 and 3")
+    htop = bq.quotient_basis(C54top, ps, 1)
+    print(f"dims H45={len(h45)} Hmu={len(hmu)} Htop={len(htop)}", flush=True)
+    if len(h45) != 1 or len(hmu) != 3 or len(htop) != 2:
+        raise SystemExit("sector dimensions are not 1, 3, and 2")
 
     assert cs.predecessors(G, KO, ps, TAU) == set()
     L45 = mp.lift_rep(G, k45, C45s, h45[0])
@@ -241,9 +243,14 @@ def main():
         Lr = mp.lift_rep(G, k54, C54mu, v)
         z, _ = cs.staircase_correct(G, k54, ps, Lr, f"mu{i}")
         zmu.append(z)
+    ztop = []
+    for i, v in enumerate(htop):
+        Lr = mp.lift_rep(G, k54, C54top, v)
+        z, _ = cs.staircase_correct(G, k54, ps, Lr, f"top{i}")
+        ztop.append(z)
     print(
         f"staircases {time.time() - t0:.0f}s |z45|={len(z45)} "
-        f"|zmu|={[len(z) for z in zmu]}",
+        f"|zmu|={[len(z) for z in zmu]} |ztop|={[len(z) for z in ztop]}",
         flush=True,
     )
 
@@ -300,9 +307,65 @@ def main():
                 flush=True,
             )
 
+    # Q_top: same defining-system pairing on the top phase block (dim 2).
+    uLt, uRt = [], []
+    hstats_t = []
+    for i, z in enumerate(ztop):
+        wL = mp.cup_co(G, z, z45)
+        wR = mp.cup_co(G, z45, z)
+        print(
+            f"top{i} |wL|={len(wL)} cocycleL={not cs.d_co(G, KO, ps, wL)} "
+            f"|wR|={len(wR)} cocycleR={not cs.d_co(G, KO, ps, wR)}",
+            flush=True,
+        )
+        a, sa = null_homotopy(G, ps, wL, f"uLt{i}")
+        b, sb = null_homotopy(G, ps, wR, f"uRt{i}")
+        if a is None or b is None or not sa.get("verified") or not sb.get("verified"):
+            raise SystemExit(f"null-homotopy failed for top{i}: {sa} {sb}")
+        uLt.append(a)
+        uRt.append(b)
+        hstats_t.append({"i": i, "wL": len(wL), "wR": len(wR), "uL": sa, "uR": sb})
+        json.dump(
+            {"mu": hstats, "top": hstats_t},
+            open(os.path.join(PATCH, "QMU_HOMOTOPY_STATS.json"), "w"),
+            indent=2,
+        )
+
+    Qt = [[None] * 2 for _ in range(2)]
+    detailt = []
+    for i in range(2):
+        for j in range(2):
+            t0 = time.time()
+            left = mp.cup_co(G, ztop[i], uRt[j])
+            right = mp.cup_co(G, uLt[i], ztop[j])
+            m = add(left, right, 1)
+            dm = cs.d_co(G, KO, ps, m)
+            coeff, hits = residue(G, m, z45)
+            recd = {
+                "i": i,
+                "j": j,
+                "m_support": len(m),
+                "dm_support": len(dm),
+                "cocycle": not dm,
+                "Q": coeff,
+                "residue_hits": hits,
+                "seconds": round(time.time() - t0, 1),
+            }
+            Qt[i][j] = coeff
+            detailt.append(recd)
+            print(
+                f"Qtop[{i},{j}]={coeff} |m|={len(m)} cocycle={not dm} "
+                f"hits={hits} {recd['seconds']}s",
+                flush=True,
+            )
+
     sym = [
         [((Q[i][j] + Q[j][i]) * pow(2, P - 2, P)) % P for j in range(3)]
         for i in range(3)
+    ]
+    symt = [
+        [((Qt[i][j] + Qt[j][i]) * pow(2, P - 2, P)) % P for j in range(2)]
+        for i in range(2)
     ]
     report = {
         "field": P,
@@ -313,13 +376,19 @@ def main():
         "rank_symmetrized": rank_mod(sym),
         "pairs": detail,
         "homotopies": hstats,
+        "Qtop_ordered": Qt,
+        "rank_top_ordered": rank_mod(Qt),
+        "Qtop_symmetrized": symt,
+        "rank_top_symmetrized": rank_mod(symt),
+        "pairs_top": detailt,
+        "homotopies_top": hstats_t,
         "tau_predecessors": 0,
     }
     path = os.path.join(PATCH, args.out)
     json.dump(report, open(path, "w"), indent=2)
     print(
-        f"rank ordered {report['rank_ordered']}/3  "
-        f"symmetrized {report['rank_symmetrized']}/3",
+        f"rank mu ordered {report['rank_ordered']}/3 sym {report['rank_symmetrized']}/3 | "
+        f"rank top ordered {report['rank_top_ordered']}/2 sym {report['rank_top_symmetrized']}/2",
         flush=True,
     )
     print("wrote", path, flush=True)

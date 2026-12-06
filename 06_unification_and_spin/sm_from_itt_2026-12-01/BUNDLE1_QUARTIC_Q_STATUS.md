@@ -300,8 +300,16 @@ returns 1.
 
 Ordered matrix, and the symmetrized matrix ((Q_ij + Q_ji) · 2⁻¹ mod P),
 are both the zero matrix. Both ranks are 0. The pair (μ2, μ1) cancels
-as a cochain: |m| = 0. The other eight cocycles have support
+as a cochain: |m| = 0 — this is a property of THIS solver's homotopy
+choice (sorted-column null-homotopies), not of the Massey class: Muse's
+staircase representatives on the same member give nonzero, symmetric
+m₃ supports (3,312–70,744). The other eight cocycles have support
 11,098–22,886 and still residue 0 (no term of m ⌣ z_45 lands on τ).
+
+Note on certification strength (grok-cli audit, 2026-12-06): `residue`
+returning 0 means the TAU coordinate of m ⌣ z_45 is 0. It does not
+exhibit the coboundary β with dβ = m ⌣ z_45 − λ·(τ-term); Muse's
+stepD run did exactly that certification, for g1 trial 0 only.
 
 **[P]** On this defining system the ordered and the symmetrized Q_μ
 are the 3×3 zero matrix over F_65521, so both ranks are 0.
@@ -419,3 +427,58 @@ complete the 2x2.
 
 Witnesses: `QMU_F65521.json`, `QMU_F65521_G1T1.json`,
 `QMU_F65521_G2T0.json`. Run exits 0.
+
+## Update — certified Q_top earned zero on all four members; Q_mu completes the 2x2 (2026-12-06, devin-cli + grok-cli audit)
+
+`qmu_fill.py` now computes BOTH blocks in one pass (extension spec from
+grok-cli's read-only audit of the two Q methods, verified against the
+code before implementation): the top phase block is built as
+`Complex(G, k54, keep(top_phase))` with `top_phase` = s45_phase per lift
+(g1: 0, g2: 2, from `bundle1_quartic_Q.py`), representatives corrected by
+`lift_rep` + `staircase_correct`, null-homotopies in the kO complex via
+the same cone solver, pairing `m_ij = z_i cup uR_j + uL_i cup z_j`,
+Serre residue on TAU, symmetrized, rank over F_65521.
+
+Results, all four members, run exit 0 each:
+
+| member | rank Q_mu (ordered/sym) | rank Q_top (ordered/sym) |
+|---|---|---|
+| g1 t0 | 0/3, 0/3 | 0/2, 0/2 |
+| g1 t1 | 0/3, 0/3 | 0/2, 0/2 |
+| g2 t0 | 0/3, 0/3 | 0/2, 0/2 |
+| g2 t1 | 0/3, 0/3 | 0/2, 0/2 |
+
+Every top null-homotopy verified `d u == target` exactly; every pairing
+cochain is a cocycle (`dm_support = 0`); all residues 0. Cross-checks:
+
+- g1t0 |z_top| = [140, 140] — matches Muse's independent staircase
+  supports exactly (step1_results.md).
+- Q_mu matrices reproduce the previously committed values bit-for-bit.
+
+**[P-computational]** On this F_65521 defining-system sector, the earned
+zero now covers the FULL 2x2 member set for BOTH blocks: Q_mu = 0/3 and
+Q_top = 0/2, certified by explicit null-homotopies and TAU-residue
+pairings. This upgrades the earlier statement that only Muse's g1t0 had
+a certified Q_top: all four members now do, via the cone-solver method.
+
+Caveats carried forward (grok-cli audit, incorporated):
+
+- `residue = 0` certifies the TAU coordinate vanishes; exhibiting the
+  coboundary beta with d beta = m cup z45 - lambda*(tau term) is the
+  stronger Muse-style certificate, done for g1t0 only.
+- The indeterminacy adjoint (`qmu_indeterminacy.py`) is mu-only; the
+  same check on z_top classes is still [O].
+- `BUNDLE1_QUARTIC_Q.json`'s four `rank_top: 0` entries are the E1
+  empty-target artifact (no degree-1/2 cochains in CO), NOT earned
+  zeros — confirmed by grok-cli recompute; do not cite them as results.
+- Identical support SIZES across members are expected (member-independent
+  chain groups + deterministic solver); the members are verified
+  distinct via pairwise-different ps coefficients and cohomology basis
+  coefficients (probe_g2_*.py, import bug fixed 2026-12-06).
+
+Witnesses: `QMU_F65521.json`, `QMU_F65521_G1T1.json`,
+`QMU_F65521_G2T0.json`, `QMU_F65521_G2T1.json` (each now carries
+`Qtop_*` fields + `pairs_top` + `homotopies_top`).
+
+Remaining [O]: integer Massey product, kappa/T items, Q_top indeterminacy
+adjoint, other polynomial points, whether m3 classes vanish.
