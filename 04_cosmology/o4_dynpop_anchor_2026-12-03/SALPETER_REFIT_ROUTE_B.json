@@ -1,0 +1,101 @@
+{
+  "note": "POST-HOC completion of the Salpeter refit named as 'not done' in RECORD.md. dimf = 0.0 uses logMLobs_Re_SPS_Salp unconverted (Salpeter M/L); dimf = 0.24 is the frozen Chabrier primary (check row reproduces B_primary).",
+  "a0_ref": 1.0351975860627206e-10,
+  "a0_hz": 2.4672797016086325e-10,
+  "n_matched": 500,
+  "runs": [
+    {
+      "a0": 1.987007452493723e-10,
+      "ci68": [
+        1.9213927459578912e-10,
+        2.0524572348354335e-10
+      ],
+      "ci95": [
+        1.8492616918601638e-10,
+        2.1262558617581896e-10
+      ],
+      "at_edge": false,
+      "sig_best": 0.2,
+      "sig_grid_extended": false,
+      "n_fit": 464,
+      "n_dropped_f": 36,
+      "tag": "salpeter_PLcyl_mu0.10",
+      "jam": "PLcyl",
+      "dimf_salp_to_chab": 0.0,
+      "mu_gas_late": 0.1,
+      "a0_over_ref": 1.919447532766304,
+      "phi": 0.750742040268584,
+      "category": "HIGH"
+    },
+    {
+      "a0": 2.342128951154238e-10,
+      "ci68": [
+        2.2704277569949596e-10,
+        2.4172258782831353e-10
+      ],
+      "ci95": [
+        2.1993764055569624e-10,
+        2.4905627771369346e-10
+      ],
+      "at_edge": false,
+      "sig_best": 0.2,
+      "sig_grid_extended": false,
+      "n_fit": 479,
+      "n_dropped_f": 21,
+      "tag": "salpeter_PLcyl_mu0.00",
+      "jam": "PLcyl",
+      "dimf_salp_to_chab": 0.0,
+      "mu_gas_late": 0.0,
+      "a0_over_ref": 2.2624946026606487,
+      "phi": 0.9400639583019108,
+      "category": "HIGH"
+    },
+    {
+      "a0": 1.976013882354046e-10,
+      "ci68": [
+        1.9071155394708953e-10,
+        2.0425959699114035e-10
+      ],
+      "ci95": [
+        1.838045331494792e-10,
+        2.1165344198277122e-10
+      ],
+      "at_edge": false,
+      "sig_best": 0.2,
+      "sig_grid_extended": false,
+      "n_fit": 463,
+      "n_dropped_f": 37,
+      "tag": "salpeter_PLsph_mu0.10",
+      "jam": "PLsph",
+      "dimf_salp_to_chab": 0.0,
+      "mu_gas_late": 0.1,
+      "a0_over_ref": 1.9088277532307956,
+      "phi": 0.7443540877506314,
+      "category": "HIGH"
+    },
+    {
+      "a0": 4.56338159577831e-10,
+      "ci68": [
+        4.4796230433127137e-10,
+        4.670954736291092e-10
+      ],
+      "ci95": [
+        4.364743394518566e-10,
+        4.769753263948238e-10
+      ],
+      "at_edge": false,
+      "sig_best": 0.2,
+      "sig_grid_extended": false,
+      "n_fit": 499,
+      "n_dropped_f": 1,
+      "tag": "chabrier_PLcyl_mu0.10_check",
+      "jam": "PLcyl",
+      "dimf_salp_to_chab": 0.24,
+      "mu_gas_late": 0.1,
+      "a0_over_ref": 4.408222794582351,
+      "phi": 1.708037765687137,
+      "category": "HIGH"
+    }
+  ],
+  "epistemic_tag": "[D] diagnostic; verdict unchanged"
+}
