@@ -177,6 +177,8 @@ TARGETS=(
   ChiralityOneUp.lean
   BalancedArithmetic.lean
   BalancedArithmeticValuation.lean
+  HeldOddsMu.lean
+  HeldResolutionOdds.lean
   Basic.lean
   ChiralRepetitionCode.lean
   ConsonantalSubshift.lean

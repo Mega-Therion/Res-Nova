@@ -657,6 +657,10 @@ BalancedArithmeticValuation.lean # BLK-1930 follow-up: k[[X]] valuation template
                                  # X-adic order (adds under composition), resolution =
                                  # constantCoeff (kernel = held ideal (X)), bounded counter =
                                  # trunc n, monomials countable. PowerSeries skeleton, no carrier.
+HeldResolutionOdds.lean          # two directions through held: resUp/resDown agree on poles,
+                                 # complements on held; odds(1-p) = 1/odds(p).
+HeldOddsMu.lean                  # mu_derived reads those odds back to the lean and to 1-p.
+                                 # Retired constitutive ratio. Not 1/zeta.
 
 # --- 2026-12-02 import triage roll-in (64360f61): promoted from imports/chyren_2026-12-01; adjacent, not Table 2 ---
 Basic.lean

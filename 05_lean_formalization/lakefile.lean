@@ -274,6 +274,10 @@ lean_lib «ResNovaFormal» where
     `BalancedArithmetic,
     -- Power-series valuation template for balanced arithmetic (BLK-1930 follow-up; adjacent). NOTE: no right-bracket may appear in this comment — verify_all_proofs.sh extracts roots via a sed range terminated by the first right-bracket and would truncate the list.
     `BalancedArithmeticValuation,
+    -- Two directions through held: resUp and resDown invert the odds (adjacent).
+    `HeldResolutionOdds,
+    -- odds of the two directions read back through mu_derived (adjacent).
+    `HeldOddsMu,
     `Basic,
     `ChiralRepetitionCode,
     `ChyrenLogic.Basic,
