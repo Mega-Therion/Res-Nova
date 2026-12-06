@@ -679,7 +679,8 @@ InvertSieveUnique.lean           # the weights inside invert are the unique exac
 ApproximateTritSieve.lean        # hold a finite set of positive sizes. The integer defect is the
                                  # signed choose-mass of those sizes. Each contributes one
                                  # log2(3/2) reserve. The bundle inverse returns f S plus that
-                                 # held-layer error. The error is not the reserve.
+                                 # held-layer error, grouped by remainder size. The error is
+                                 # not the reserve. An empty held set returns f S.
 CellularAutomatonCarrier.lean     # BLK-1930 carrier-candidate rung: lattice configurations
                                  # MvPowerSeries (Fin 2) (ZMod 3) = Z/3[[space, time]];
                                  # trajSeries injective encoding of CA trajectories,

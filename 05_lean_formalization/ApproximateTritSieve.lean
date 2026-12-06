@@ -14,7 +14,9 @@ positive sizes and keeps the two consequences separate:
 * the alphabet reserve `log₂(3/2)`, counted once per held size.
 
 On the boolean lattice the same weights return `f S` plus that held-layer
-error. The error is not the reserve, and the reserve is not a zeta value.
+error. Grouped by size, each positive held `k` leaks by
+`(-(-1)^k)` times the sum of `bundle f` on the subsets whose remainder
+has size `k`. The error is not the reserve, and the reserve is not a zeta value.
 -/
 
 namespace ApproximateTritSieve
@@ -185,9 +187,68 @@ theorem approximate_inversion (H : Finset ℕ) (f : Finset α → ℤ) (S : Fins
       · simp [h0, hH]
   rw [hstep, sum_filter]
 
+/-- The positive sizes on which `approxWeight` writes held. -/
+def heldLayers (H : Finset ℕ) : Finset ℕ :=
+  H.erase 0
+
+theorem approximate_inversion_by_layer (H : Finset ℕ) (f : Finset α → ℤ) (S : Finset α) :
+    invertWith (approxWeight H) (bundle f) S =
+      f S +
+        ∑ k ∈ heldLayers H,
+          (-(-1 : ℤ) ^ k) *
+            ∑ T ∈ S.powerset.filter (fun T => (S \ T).card = k), bundle f T := by
+  rw [approximate_inversion]
+  let dom := S.powerset.filter (fun T => (S \ T).card ≠ 0 ∧ (S \ T).card ∈ H)
+  have hmem : ∀ T ∈ dom, (S \ T).card ∈ heldLayers H := by
+    intro T hT
+    obtain ⟨_, h0, hH⟩ := mem_filter.mp hT
+    exact mem_erase.mpr ⟨h0, hH⟩
+  have hflat :=
+    sum_fiberwise_of_maps_to (s := dom) (t := heldLayers H)
+      (g := fun T => (S \ T).card) hmem
+      (fun T => (-(-1 : ℤ) ^ (S \ T).card) * bundle f T)
+  have hfac : ∀ k,
+      ∑ T ∈ dom with (S \ T).card = k, (-(-1 : ℤ) ^ (S \ T).card) * bundle f T =
+        (-(-1 : ℤ) ^ k) * ∑ T ∈ dom with (S \ T).card = k, bundle f T := by
+    intro k
+    rw [mul_sum]
+    refine sum_congr rfl ?_
+    intro T hT
+    have hk := (mem_filter.mp hT).2
+    rw [hk, mul_comm]
+  have hdom : ∀ k ∈ heldLayers H,
+      (dom.filter (fun T => (S \ T).card = k)) =
+        S.powerset.filter (fun T => (S \ T).card = k) := by
+    intro k hk
+    ext T
+    constructor
+    · intro hT
+      obtain ⟨hTdom, hkT⟩ := mem_filter.mp hT
+      obtain ⟨hTS, _⟩ := mem_filter.mp hTdom
+      exact mem_filter.mpr ⟨hTS, hkT⟩
+    · intro hT
+      obtain ⟨hTS, hkT⟩ := mem_filter.mp hT
+      have hk0 : k ≠ 0 := (mem_erase.mp hk).1
+      have hkH : k ∈ H := (mem_erase.mp hk).2
+      refine mem_filter.mpr ⟨mem_filter.mpr ⟨hTS, ?_⟩, hkT⟩
+      rw [hkT]
+      exact ⟨hk0, hkH⟩
+  rw [← hflat]
+  refine congrArg (fun t => f S + t) ?_
+  refine sum_congr rfl ?_
+  intro k hk
+  rw [hfac, hdom k hk]
+
+theorem empty_held_returns_f (f : Finset α → ℤ) (S : Finset α) :
+    invertWith (approxWeight ∅) (bundle f) S = f S := by
+  rw [approximate_inversion_by_layer]
+  simp [heldLayers]
+
 #print axioms approx_defect
 #print axioms holding_breaks_exactness
 #print axioms retained_reserve
 #print axioms approximate_inversion
+#print axioms approximate_inversion_by_layer
+#print axioms empty_held_returns_f
 
 end ApproximateTritSieve
