@@ -684,7 +684,12 @@ ApproximateTritSieve.lean        # hold a finite set of positive sizes. The inte
 MandelbrotBoundary.lean          # the note's iteration with the classical seed 0. The parameter
                                  # set is the bounded orbits. The boundary is its frontier.
                                  # The orbit inverse is C = Z_1. The set holds 0 and -1, so it
-                                 # does not return one parameter. No stability claim.
+                                 # does not return one parameter. Fixed points meet at C = 1/4,
+                                 # which is not lean 1/2. The label of 2 is escaping, at escape
+                                 # level 2. No stability claim.
+BenfordDigitHypothesis.lean      # the note's Benford masses. They sum to 1. The digit-1 bin
+                                 # holds 1.2 and 1.5, so a digit does not return the ratio.
+                                 # No claim that eigenvalue ratios follow the masses.
 CellularAutomatonCarrier.lean     # BLK-1930 carrier-candidate rung: lattice configurations
                                  # MvPowerSeries (Fin 2) (ZMod 3) = Z/3[[space, time]];
                                  # trajSeries injective encoding of CA trajectories,

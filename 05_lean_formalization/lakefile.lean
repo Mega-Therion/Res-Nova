@@ -294,6 +294,8 @@ lean_lib «ResNovaFormal» where
     `ApproximateTritSieve,
     -- classical seed 0 names the note's Mandelbrot parameter set and its frontier (adjacent).
     `MandelbrotBoundary,
+    -- Benford masses from the same note sum to one; a digit bin is not a ratio (adjacent).
+    `BenfordDigitHypothesis,
     -- CA/lattice carrier candidate for the power-series slot map (BLK-1930 follow-up; adjacent).
     -- NOTE: no right-bracket may appear in this comment — verify_all_proofs.sh extracts roots via a sed range terminated by the first right-bracket and would truncate the list.
     `CellularAutomatonCarrier,

@@ -187,6 +187,7 @@ TARGETS=(
   InvertSieveUnique.lean
   ApproximateTritSieve.lean
   MandelbrotBoundary.lean
+  BenfordDigitHypothesis.lean
   CellularAutomatonCarrier.lean
   Basic.lean
   ChiralRepetitionCode.lean

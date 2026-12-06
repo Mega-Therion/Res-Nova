@@ -8,10 +8,18 @@ stay finite. It does not fix the seed. This file completes that formula
 with the classical seed `Z₀ = 0`. It does not claim vacuum stability,
 hyperbolicity, or a tachyon bound.
 
-The orbit map returns the whole sequence. Its inverse on the first step
-is `C = Z₁`. The parameter set contains more than one point, so the set
+The orbit map returns the whole sequence. From an arbitrary seed the
+inverse of the first step is `C = Z₁ - Z₀ * Z₀`. At seed `0` this is
+`C = Z₁`. The parameter set contains more than one point, so the set
 itself does not return a single parameter. The boundary is the frontier
 of that set.
+
+The two fixed points of one step meet at `C = 1/4`. That parameter is
+not the lean `1/2` where the odds meet.
+
+A parameter is labeled finite, escaping, or on the frontier. `0` and
+`-1` are finite. `2` escapes, and its escape height is `2`: the first
+index whose norm exceeds `2`.
 -/
 
 namespace MandelbrotBoundary
@@ -74,6 +82,172 @@ theorem parameter_set_holds_two_points :
 theorem orbit_inverse_is_the_parameter (c : ℂ) : orbit c 1 = c := by
   simp [orbit, step]
 
+/-- Orbit from a seed the note left free. -/
+def orbitFrom (z0 c : ℂ) : ℕ → ℂ
+  | 0 => z0
+  | k + 1 => step (orbitFrom z0 c k) c
+
+theorem orbit_eq_orbitFrom_zero (c : ℂ) (k : ℕ) : orbit c k = orbitFrom 0 c k := by
+  induction k with
+  | zero => simp [orbit, orbitFrom]
+  | succ k ih => simp [orbit, orbitFrom, step, ih]
+
+theorem orbit_inverse_from_seed (z0 c : ℂ) :
+    orbitFrom z0 c 1 - z0 * z0 = c := by
+  simp [orbitFrom, step]
+
+/-- A fixed point of one step at parameter `c`. -/
+def IsFixed (z c : ℂ) : Prop :=
+  step z c = z
+
+theorem fixed_points_at_quarter (z : ℂ) :
+    IsFixed z (1 / 4) ↔ z = 1 / 2 := by
+  constructor
+  · intro h
+    have hsq : (z - 1 / 2) * (z - 1 / 2) = 0 := by
+      simp only [IsFixed, step] at h
+      linear_combination h
+    have hz : z - 1 / 2 = 0 := mul_self_eq_zero.mp hsq
+    exact sub_eq_zero.mp hz
+  · intro h
+    simp [IsFixed, step, h]
+    ring
+
+theorem fixed_points_meet_iff (c : ℂ) :
+    (∃ z, IsFixed z c ∧ ∀ w, IsFixed w c → w = z) ↔ c = 1 / 4 := by
+  constructor
+  · intro ⟨z, hz, huniq⟩
+    have hc : c = z - z * z := by
+      simp only [IsFixed, step] at hz
+      linear_combination hz
+    have hzhalf : z = 1 / 2 := by
+      by_contra hne
+      let w := 1 - z
+      have hwne : w ≠ z := by
+        intro h
+        apply hne
+        have hsum : (1 : ℂ) = z + z := by
+          simpa [w] using congrArg (fun t => t + z) h
+        have htwo : (2 : ℂ) * z = 1 := by
+          simpa [two_mul, add_comm] using hsum.symm
+        have hhalf : (2 : ℂ) * (1 / 2) = 1 := by norm_num
+        exact mul_left_cancel₀ (by norm_num : (2 : ℂ) ≠ 0) (htwo.trans hhalf.symm)
+      have hw : IsFixed w c := by
+        simp only [IsFixed, step, w, hc]
+        ring
+      exact hwne (huniq w hw)
+    simp [hc, hzhalf]
+    ring
+  · intro hc
+    refine ⟨1 / 2, ?_, ?_⟩
+    · rw [hc]
+      exact (fixed_points_at_quarter (1 / 2)).2 rfl
+    · intro w hw
+      rw [hc] at hw
+      exact (fixed_points_at_quarter w).1 hw
+
+theorem fixed_point_meeting_is_not_the_lean_half :
+    (1 / 4 : ℝ) ≠ 1 / 2 := by
+  norm_num
+
+def staysFinite (c : ℂ) : Prop :=
+  orbitBounded c
+
+def orbitEscapes (c : ℂ) : Prop :=
+  ∀ B : ℝ, ∃ k, B < ‖orbit c k‖
+
+def onFrontier (c : ℂ) : Prop :=
+  c ∈ mandelbrotBoundary
+
+theorem stays_not_escapes (c : ℂ) (h : staysFinite c) : ¬ orbitEscapes c := by
+  intro he
+  obtain ⟨B, hB⟩ := h
+  obtain ⟨k, hk⟩ := he B
+  exact (not_lt_of_ge (hB k)) hk
+
+theorem zero_stays : staysFinite 0 :=
+  zero_is_bounded
+
+theorem neg_one_stays : staysFinite (-1) :=
+  neg_one_is_bounded
+
+lemma norm_step_two (z : ℂ) : ‖z‖ * ‖z‖ - 2 ≤ ‖step z 2‖ := by
+  have h := norm_add_le (z * z + 2) (-(2 : ℂ))
+  have heq : z * z + 2 + (-(2 : ℂ)) = z * z := by ring
+  rw [heq] at h
+  have hmul : ‖z * z‖ = ‖z‖ * ‖z‖ := norm_mul z z
+  have h2 : ‖(-(2 : ℂ))‖ = 2 := by simp
+  have hs : step z 2 = z * z + 2 := rfl
+  rw [hs]
+  linarith
+
+lemma grow_past_three (z : ℂ) (h : (3 : ℝ) ≤ ‖z‖) : ‖z‖ + 1 ≤ ‖step z 2‖ := by
+  have hlow := norm_step_two z
+  have hpoly : ‖z‖ + 1 ≤ ‖z‖ * ‖z‖ - 2 := by
+    nlinarith
+  linarith
+
+theorem orbit_two_two : orbit 2 2 = 6 := by
+  simp [orbit, step]
+  norm_num
+
+theorem two_grows (n : ℕ) : (6 + n : ℝ) ≤ ‖orbit 2 (n + 2)‖ := by
+  induction n with
+  | zero =>
+    simp [orbit_two_two]
+  | succ n ih =>
+    have h3 : (3 : ℝ) ≤ ‖orbit 2 (n + 2)‖ := by
+      have h6 : (6 : ℝ) ≤ ‖orbit 2 (n + 2)‖ := by
+        have := ih
+        linarith
+      linarith
+    have hnext := grow_past_three (orbit 2 (n + 2)) h3
+    have hstep : orbit 2 (n + 3) = step (orbit 2 (n + 2)) 2 := by
+      simp [orbit]
+    rw [hstep]
+    have hcast : (6 + (n + 1 : ℕ) : ℝ) = 6 + (n : ℝ) + 1 := by
+      push_cast
+      ring
+    linarith [hcast]
+
+theorem two_escapes : orbitEscapes 2 := by
+  intro B
+  obtain ⟨n, hn⟩ := exists_nat_gt (B - 6)
+  refine ⟨n + 2, ?_⟩
+  have h := two_grows n
+  exact lt_of_lt_of_le (by linarith) h
+
+/-- The layer of parameters whose orbit first exceeds norm `2` at index `k`. -/
+def escapeLevel (k : ℕ) : Set ℂ :=
+  {c | 2 < ‖orbit c k‖ ∧ ∀ j, j < k → ‖orbit c j‖ ≤ 2}
+
+theorem two_in_escape_level_two : (2 : ℂ) ∈ escapeLevel 2 := by
+  refine ⟨?_, ?_⟩
+  · rw [orbit_two_two]
+    have h6 : ‖(6 : ℂ)‖ = 6 := by norm_num
+    linarith
+  · intro j hj
+    cases j with
+    | zero =>
+      simp [orbit]
+    | succ j =>
+      cases j with
+      | zero =>
+        simp [orbit, step]
+      | succ j =>
+        omega
+
+theorem zero_has_no_escape_level (k : ℕ) : (0 : ℂ) ∉ escapeLevel k := by
+  intro h
+  have hlt : (2 : ℝ) < ‖orbit 0 k‖ := h.1
+  rw [orbit_zero] at hlt
+  norm_num at hlt
+
+#print axioms orbit_inverse_from_seed
+#print axioms fixed_points_meet_iff
+#print axioms fixed_point_meeting_is_not_the_lean_half
+#print axioms two_escapes
+#print axioms two_in_escape_level_two
 #print axioms orbit_inverse_is_the_parameter
 #print axioms parameter_set_holds_two_points
 
