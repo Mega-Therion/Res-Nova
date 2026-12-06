@@ -184,6 +184,7 @@ TARGETS=(
   HeldOddsFixedPoint.lean
   LegendreRoundTrip.lean
   ZetaRoundTripWall.lean
+  InvertSieveUnique.lean
   CellularAutomatonCarrier.lean
   Basic.lean
   ChiralRepetitionCode.lean

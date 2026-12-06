@@ -673,6 +673,9 @@ HeldOddsFixedPoint.lean          # at lean 1/2 the two odds equal 1, the fixed p
 LegendreRoundTrip.lean           # H10 is the mu_derived round trip times x. DESI returns the pair
                                  # (f_B, f_gamma), not an odds reciprocal.
 ZetaRoundTripWall.lean           # the checked round trip stops at mu_derived. It is not 1/zeta.
+InvertSieveUnique.lean           # the weights inside invert are the unique exact sieve over Z.
+                                 # None of them is the held value 0. An exact trit inverse is
+                                 # impossible. The approximate log2(3/2) sieve stays open.
 CellularAutomatonCarrier.lean     # BLK-1930 carrier-candidate rung: lattice configurations
                                  # MvPowerSeries (Fin 2) (ZMod 3) = Z/3[[space, time]];
                                  # trajSeries injective encoding of CA trajectories,
