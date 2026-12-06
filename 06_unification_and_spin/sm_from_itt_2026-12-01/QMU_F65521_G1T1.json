@@ -1,0 +1,229 @@
+{
+  "field": 65521,
+  "model": {
+    "cicy": 6890,
+    "sym": 1,
+    "model": 14,
+    "seed": 2026,
+    "lift": "g1",
+    "trial": 1
+  },
+  "Q_ordered": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "rank_ordered": 0,
+  "Q_symmetrized": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "rank_symmetrized": 0,
+  "pairs": [
+    {
+      "i": 0,
+      "j": 0,
+      "m_support": 14034,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 169.8
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "m_support": 14268,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 88.6
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "m_support": 18072,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 50.4
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "m_support": 21388,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 58.3
+    },
+    {
+      "i": 1,
+      "j": 1,
+      "m_support": 15136,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 56.9
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "m_support": 22886,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 56.2
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "m_support": 13180,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 52.3
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "m_support": 0,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 50.6
+    },
+    {
+      "i": 2,
+      "j": 2,
+      "m_support": 11098,
+      "dm_support": 0,
+      "cocycle": true,
+      "Q": 0,
+      "residue_hits": 0,
+      "seconds": 51.5
+    }
+  ],
+  "homotopies": [
+    {
+      "i": 0,
+      "wL": 6568,
+      "wR": 6568,
+      "uL": {
+        "rounds": [
+          {
+            "round": 0,
+            "cols": 49764,
+            "rows": 377157,
+            "bad": 0
+          }
+        ],
+        "verified": true,
+        "u_support": 6740
+      },
+      "uR": {
+        "rounds": [
+          {
+            "round": 0,
+            "cols": 49764,
+            "rows": 377157,
+            "bad": 0
+          }
+        ],
+        "verified": true,
+        "u_support": 6740
+      }
+    },
+    {
+      "i": 1,
+      "wL": 8586,
+      "wR": 8586,
+      "uL": {
+        "rounds": [
+          {
+            "round": 0,
+            "cols": 64244,
+            "rows": 446420,
+            "bad": 0
+          }
+        ],
+        "verified": true,
+        "u_support": 6152
+      },
+      "uR": {
+        "rounds": [
+          {
+            "round": 0,
+            "cols": 64244,
+            "rows": 446420,
+            "bad": 0
+          }
+        ],
+        "verified": true,
+        "u_support": 6152
+      }
+    },
+    {
+      "i": 2,
+      "wL": 8586,
+      "wR": 8586,
+      "uL": {
+        "rounds": [
+          {
+            "round": 0,
+            "cols": 64244,
+            "rows": 446420,
+            "bad": 0
+          }
+        ],
+        "verified": true,
+        "u_support": 5532
+      },
+      "uR": {
+        "rounds": [
+          {
+            "round": 0,
+            "cols": 64244,
+            "rows": 446420,
+            "bad": 0
+          }
+        ],
+        "verified": true,
+        "u_support": 5532
+      }
+    }
+  ],
+  "tau_predecessors": 0
+}

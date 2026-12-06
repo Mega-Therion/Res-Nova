@@ -10,6 +10,7 @@ and d uR = z_45 cup z_s'.
 Writes QMU_F65521.json. Does not compute Q_top.
 """
 
+import argparse
 import collections
 import json
 import os
@@ -183,6 +184,13 @@ def rank_mod(M):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--lift", choices=["g1", "g2"], default="g1")
+    ap.add_argument("--trial", type=int, default=0)
+    ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--out", default="QMU_F65521.json")
+    args = ap.parse_args()
+
     cicys, models = zs.load(mp.AGLP, need=(6890,))
     G = zs.Geom(cicys[6890], cicys[6890]["syms"][0])
     rec = [m for m in models if (m["cicy"], m["sym"], m["model"]) == (6890, 1, 14)][0]
@@ -190,18 +198,34 @@ def main():
     k45 = tuple(a - b for a, b in zip(L[3], L[4]))
     k54 = tuple(a - b for a, b in zip(L[4], L[3]))
     tw = zs.add_char(zs.eq_twist(rec, 3), zs.eq_twist(rec, 4))
-    U13 = np.array([0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0])
-    rng = np.random.default_rng(2026)
-    ps = bs.polys(G, U13, rng, gsym=True)
+    G1 = np.array([0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+    G2 = np.array([2, 2, 0, 0, 0, 0, 2, 2, 2, 0, 2, 0, 0])
+    lifts = {
+        "g1": {"u": G1, "s45_phase": 0, "mu_phase": 2},
+        "g2": {"u": G2, "s45_phase": 2, "mu_phase": 0},
+    }
+    cfg = lifts[args.lift]
+    u = cfg["u"]
+    # Reproduce bundle1_quartic_Q.py's shared rng stream: g1 t0, g1 t1, g2 t0, g2 t1.
+    order = [("g1", 0), ("g1", 1), ("g2", 0), ("g2", 1)]
+    target = order.index((args.lift, args.trial))
+    rng = np.random.default_rng(args.seed)
+    ps = None
+    for idx, (lname, _trial) in enumerate(order[: target + 1]):
+        step_u = lifts[lname]["u"]
+        cand = bs.polys(G, step_u, rng, gsym=True)
+        if idx == target:
+            ps = cand
+    assert ps is not None
 
     def keep(ph):
         return lambda a, S: (
             zs.add_char(G.gchar(a, S), tw) == (0,) * len(G.gam)
-            and int(np.dot(U13, G.form_of(a, S)) % zs.MOD) == ph
+            and int(np.dot(u, G.form_of(a, S)) % zs.MOD) == ph
         )
 
-    C45s = bq.Complex(G, k45, keep(0))
-    C54mu = bq.Complex(G, k54, keep(2))
+    C45s = bq.Complex(G, k45, keep(cfg["s45_phase"]))
+    C54mu = bq.Complex(G, k54, keep(cfg["mu_phase"]))
     h45 = bq.quotient_basis(C45s, ps, 1)
     hmu = bq.quotient_basis(C54mu, ps, 1)
     print(f"dims H45={len(h45)} Hmu={len(hmu)}", flush=True)
@@ -282,7 +306,7 @@ def main():
     ]
     report = {
         "field": P,
-        "model": {"cicy": 6890, "sym": 1, "model": 14, "seed": 2026, "lift": "g1"},
+        "model": {"cicy": 6890, "sym": 1, "model": 14, "seed": args.seed, "lift": args.lift, "trial": args.trial},
         "Q_ordered": Q,
         "rank_ordered": rank_mod(Q),
         "Q_symmetrized": sym,
@@ -291,7 +315,7 @@ def main():
         "homotopies": hstats,
         "tau_predecessors": 0,
     }
-    path = os.path.join(PATCH, "QMU_F65521.json")
+    path = os.path.join(PATCH, args.out)
     json.dump(report, open(path, "w"), indent=2)
     print(
         f"rank ordered {report['rank_ordered']}/3  "

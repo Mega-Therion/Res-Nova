@@ -372,3 +372,26 @@ polynomial points, and not by itself a vacuum reading. Within that scope,
 `Q_top` is no longer missing: both blocks have rank 0 on this defining
 system. Remaining `[O]`: integer lift, g2/other trials or members, and
 whether the m3 classes themselves vanish away from the S45 pairing.
+
+## Update — second g1 trial, Q_μ earned zero again (2026-12-05, devin-cli)
+
+`qmu_fill.py` was extended with `--lift {g1,g2} --trial {0,1} --seed --out`,
+reproducing the shared rng stream order of `bundle1_quartic_Q.py`
+(g1t0 → g1t1 → g2t0 → g2t1). The g1 trial-1 member was run end to end:
+
+- dims H45=1, Hmu=3; staircase lifts |z45|=2224, |zmu|=[280,380,380];
+- all six null-homotopies `d u = w` verified exactly (mu0: |u|=6740/6740;
+  mu1: |u|=6152/6152; mu2: |u|=5532/5532);
+- all nine Massey pairings certified `lambda = 0`, `dm_support = 0`;
+- ordered rank 0/3, symmetrized rank 0/3.
+
+**[P]** On the g1 trial-1 `F_65521` member, `Q_mu` is the zero matrix as
+classes for this defining system — the second independent trial member to
+earn the zero. `Q_top` was not recomputed for trial 1 by this script;
+the trial-0 `Q_top = 0/2` stands from Muse's artifact.
+
+**[O]** g2 trials, the integer Massey product, and other polynomial
+points stay open.
+
+Witness: `QMU_F65521_G1T1.json` (plus `QMU_HOMOTOPY_STATS.json` resume
+state). Run exit 0, about 25 min. g2 trial-0 run launched next.
