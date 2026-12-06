@@ -1,0 +1,29 @@
+{
+  "dataset": "SPARC-175 Rotmod_LTG (manifest-pinned *_rotmod.dat)",
+  "n_galaxies": 171,
+  "n_points": 3375,
+  "units": "SI (m/s^2)",
+  "conventions": {
+    "YD": 0.5,
+    "YB": 0.7,
+    "fd": 1.0,
+    "sigma_note": "velocity errors only; distance and M/L uncertainties excluded"
+  },
+  "a0_anchors": {
+    "A0_HORIZON_cH0_2pi": {
+      "n_points": 3375,
+      "a0_m_s2": 1.0421152108506952e-10,
+      "chi2_nu_baryons": 342.2202,
+      "chi2_nu_mu_std": 3083.9062,
+      "chi2_nu_mu_dual_X": 3524.8371
+    },
+    "A0_MOND_1.2e-10": {
+      "n_points": 3375,
+      "a0_m_s2": 1.2e-10,
+      "chi2_nu_baryons": 342.2202,
+      "chi2_nu_mu_std": 4374.0443,
+      "chi2_nu_mu_dual_X": 4937.4133
+    }
+  },
+  "report_sha256": "c620ad0cc2c344c10ba17f2c68699123be506fd238789b0a913f27f9eee43824"
+}
