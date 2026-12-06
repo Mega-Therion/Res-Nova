@@ -278,6 +278,11 @@ lean_lib «ResNovaFormal» where
     `HeldResolutionOdds,
     -- odds of the two directions read back through mu_derived (adjacent).
     `HeldOddsMu,
+    -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
+    `TritInclusionExclusion,
+    -- CA/lattice carrier candidate for the power-series slot map (BLK-1930 follow-up; adjacent).
+    -- NOTE: no right-bracket may appear in this comment — verify_all_proofs.sh extracts roots via a sed range terminated by the first right-bracket and would truncate the list.
+    `CellularAutomatonCarrier,
     `Basic,
     `ChiralRepetitionCode,
     `ChyrenLogic.Basic,

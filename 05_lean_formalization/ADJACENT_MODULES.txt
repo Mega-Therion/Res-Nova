@@ -661,6 +661,18 @@ HeldResolutionOdds.lean          # two directions through held: resUp/resDown ag
                                  # complements on held; odds(1-p) = 1/odds(p).
 HeldOddsMu.lean                  # mu_derived reads those odds back to the lean and to 1-p.
                                  # Retired constitutive ratio. Not 1/zeta.
+TritInclusionExclusion.lean      # BLK-2236/2246 aim-point: sign weights are the UNIQUE exact
+                                 # IE sieve over Z; no exact sieve emits held 0, so a
+                                 # trit-valued exact inversion is impossible [P].
+                                 # logb 2 3 - logb 2 2 = logb 2 (3/2) reserve identity [P].
+                                 # Open [O]: approximate trit sieve retaining the reserve.
+CellularAutomatonCarrier.lean     # BLK-1930 carrier-candidate rung: lattice configurations
+                                 # MvPowerSeries (Fin 2) (ZMod 3) = Z/3[[space, time]];
+                                 # trajSeries injective encoding of CA trajectories,
+                                 # genProfile/boundaryColumn/initialProfile resolution maps
+                                 # landing in (ZMod 3)[[X]], order = total-degree station,
+                                 # truncTotal finite-window determinacy. Analysis-stage
+                                 # candidate construction; no physical-system claim [O].
 
 # --- 2026-12-02 import triage roll-in (64360f61): promoted from imports/chyren_2026-12-01; adjacent, not Table 2 ---
 Basic.lean

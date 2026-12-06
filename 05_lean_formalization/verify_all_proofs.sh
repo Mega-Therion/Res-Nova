@@ -179,6 +179,8 @@ TARGETS=(
   BalancedArithmeticValuation.lean
   HeldOddsMu.lean
   HeldResolutionOdds.lean
+  TritInclusionExclusion.lean
+  CellularAutomatonCarrier.lean
   Basic.lean
   ChiralRepetitionCode.lean
   ConsonantalSubshift.lean
