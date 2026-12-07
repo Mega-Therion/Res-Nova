@@ -289,3 +289,10 @@ The PR's Jacobi theorem is stated for Hilbert-coordinate observables and the Hil
 - [ ] Obtain maintainer approval and merge; do not resolve reviewer threads or merge on behalf of the contributor.
 
 The linked GitHub connection remains unable to write to the upstream Physlib repository; the earlier public comment attempt returned HTTP 403. This update is a source-grounded review and proof plan, not an upstream contribution or a claim of compilation.
+
+
+### 13.5 Merge and issue-link status from the public PR page
+
+A fresh public-page inspection confirms PR #2131 is still open. GitHub states that at least one approving review is required before merge; the visible reviewer state is “left review comments,” consistent with the connector's COMMENTED submissions. The PR has six commits and the latest displayed commit is ab1ea80. The PR page shows the awaiting-author label was removed, and the current visible labels are large and t-classical-mechanics. Issue #1893 itself still displays no linked branches or pull requests, so the active PR is not visibly associated with that issue's Development panel. Do not assume merging #2131 will automatically close #1893 until the issue relationship is linked or the maintainer confirms the intended tracking.
+
+The public Physlib guidance says the best route to reach maintainers is Lean Zulip and recommends small, self-contained PRs. Accordingly, the most appropriate next step is a concise maintainer question on Zulip or in the existing PR conversation, followed by a very small theorem-only addition if maintainers agree. This integration cannot publish that question to the upstream repository.
