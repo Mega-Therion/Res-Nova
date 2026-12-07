@@ -296,3 +296,50 @@ The linked GitHub connection remains unable to write to the upstream Physlib rep
 A fresh public-page inspection confirms PR #2131 is still open. GitHub states that at least one approving review is required before merge; the visible reviewer state is “left review comments,” consistent with the connector's COMMENTED submissions. The PR has six commits and the latest displayed commit is ab1ea80. The PR page shows the awaiting-author label was removed, and the current visible labels are large and t-classical-mechanics. Issue #1893 itself still displays no linked branches or pull requests, so the active PR is not visibly associated with that issue's Development panel. Do not assume merging #2131 will automatically close #1893 until the issue relationship is linked or the maintainer confirms the intended tracking.
 
 The public Physlib guidance says the best route to reach maintainers is Lean Zulip and recommends small, self-contained PRs. Accordingly, the most appropriate next step is a concise maintainer question on Zulip or in the existing PR conversation, followed by a very small theorem-only addition if maintainers agree. This integration cannot publish that question to the upstream repository.
+
+## 14. Follow-up pack prepared for review — discussion draft + uncompiled patch (2026-12-07)
+
+Prepared by Muse (subagent) for Safa's review, on Ryan's order "do the pr and stuff"
+(do the work, do NOT post anything upstream). Nothing in this section was posted upstream.
+
+### 14.1 What was prepared
+
+Follow-up pack filed under the publish goal's files area,
+`physlib-pr2131-functional-coordinates-2026-12-07/`:
+
+- `maintainer-discussion-draft.md` — focused maintainer discussion (PR #2131 comment
+  draft): proposes the three functional-coordinate lemmas, cites the PR's verification
+  numbers (12,938 build tasks, 14 repository checks, 10 downstream examples, 25
+  declaration axiom audits, plus independently confirmed CI run 46682246457), keeps
+  general Jacobi explicitly conditional, asks whether the maintainers want the lemmas in
+  #2131 or as a follow-up. Status: DRAFT, not posted.
+- `functional-coordinate-lemmas.patch` — unified diff, purely additive, 103 lines, one
+  hunk, against PR head `ab1ea80a` (file blob
+  `aefc86aec9fbb76d945342ea42cac89c4f42a72b`, verified). Inserts three private ambient
+  lemmas + three public lemmas + the reverse-mixed corollary (from antisymmetry) into
+  `PoissonBracket.lean`, section A, after `poissonBracket_antisymm`, before
+  `poissonBracket_zero_right`.
+- `functional-coordinate-lemmas.lean` — the inserted code as a standalone excerpt.
+- `compile-receipt-2026-12-07.md` — toolchain receipt + API-name verification + risk
+  points + remaining gates.
+
+### 14.2 Compile status — UNCOMPILED (read this first)
+
+The patch has NOT been compile-checked. Lean 4.36.0 + Lake 5.0.0 were installed via elan
+and verified working (`lean --version`, `lake --version`), and every Mathlib API name
+the patch depends on was verified by source-text read at the pinned revision
+`fc4f59e…` (`ContinuousLinearMap.fderiv`, `fderiv_const_apply`,
+`ContinuousLinearMap.applyₗ`, `map_zero`/`sub_zero`). But `lake build` on the PR
+checkout was NOT run: the cloned PR content failed an execution-risk check, and
+building/testing it is prohibited without explicit user approval. **No lemma in the
+patch is proved. Do not submit it upstream until the build passes.**
+
+### 14.3 Gate updates (relative to §13.4)
+
+- [ ] Compile a small theorem-only patch against the exact Physlib toolchain and
+  manifest. — Patch drafted; compile blocked pending execution-risk clearance for the
+  PR checkout. Toolchain is ready.
+- [ ] Ask maintainers (through an authorized account) whether they want the three public
+  lemmas added to PR #2131 or as a follow-up. — Discussion drafted; not posted.
+  Posting needs an authorized GitHub identity (our integration gets HTTP 403 upstream)
+  and should wait for the compile check.
