@@ -204,3 +204,12 @@ Recommended non-duplicative reviewer question (do not post without user authoriz
 > Does the new \`HamiltonianSystem.poissonBracket\` on \(E^*\times E\) satisfy the coordinate-functional part of issue #1893 as intended, or should the API also expose the canonical pairing lemma \(\{q_\ell,p_v\}=\ell(v)\) for \(\ell\in E^*\), \(v\in E\)? Relatedly, is the Hilbert-space-only Jacobi theorem the intended scope, or should Jacobi also be proved for the general dual-coordinate bracket?
 
 No separate theorem has been coded or claimed here. The generality question should be resolved with maintainers before spending effort on another implementation.
+
+
+## 10. Why the earlier upstream PR closed unmerged
+
+The earlier Physlib PR #1894 is closed and \`merged: false\`. Its public discussion contains one substantive maintainer response (2026-10-21): the reviewer said the work exposed deficiencies in Hamiltonian-system foundations because the results looked like standalone mathematics with little physics context. The reviewer offered two routes: (1) define a Hamiltonian-system structure and update the work around it, or (2) move the results to PhyslibAlpha; the first was described as more beneficial.
+
+This history explains the architecture of PR #2131. Its current source moves the primary bracket onto \`HamiltonianSystem\`, defines observables on the open system domain, and then proves the Hilbert-coordinate Jacobi identity and a first-integral corollary. That is a direct response to the prior structural criticism. It is a strong design improvement compared with simply transplanting the earlier proof.
+
+The current PR still needs maintainer approval, but the earlier closure was not evidence that the Jacobi mathematics itself was rejected. The documented reason was the missing physical/system abstraction. The newer PR explicitly tries to address that.
