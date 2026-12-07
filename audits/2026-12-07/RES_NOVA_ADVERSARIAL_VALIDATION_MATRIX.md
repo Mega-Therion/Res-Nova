@@ -76,6 +76,44 @@ This is an exact scalar/rapidity identity [D], also checked by the repository's 
 
 The historical 05_lean_formalization/Hamilgrangian.lean (2026-08-28) defines F_dual=x²/2−x+ln(1+x) and μ_dual=x/(1+x). The baseline triage ledger marks it **Archive** because this is the retired branch. Do not cite that file as a Lean proof of the current μ_std Hamilgrangian. The live rapidity calculus is in MuStdUniqueness.lean and the scope note. Also keep H_rap distinct from the ordinary convex Legendre transform H_Leg(p); they arise from different operations and use different variables.
 
+### 3.3 Endpoint expansion: why the live Minkowski limit is singular
+
+A direct symbolic expansion of the already-registered live Legendre potential makes the endpoint issue concrete. Write \(a=\tilde a_0>0\), \(\mu_{\max}=(2-K_B)\lambda_s>0\), and \(z=\sqrt{\mathcal Y}/a\). The exact inverse constitutive map is
+\[
+\mu=\frac{\mu_{\max}z}{\sqrt{1+z^2}}
+=\frac{\mu_{\max}\sqrt{\mathcal Y}}{\sqrt{a^2+\mathcal Y}}.
+\]
+Substituting this into the auxiliary potential
+\[
+U_\mu(\mu)=a^2\left[\mu-\mu_{\max}\operatorname{artanh}(\mu/\mu_{\max})\right]
+\]
+gives the exact identities
+\[
+U_\mu=a^2\mu_{\max}
+\left[\frac{z}{\sqrt{1+z^2}}-\operatorname{arsinh}z\right],
+\qquad
+\mu\mathcal Y+U_\mu
+=\mu_{\max}a^2\left[z\sqrt{1+z^2}-\operatorname{arsinh}z\right]
+=2\mu_{\max}a^2 F_{\rm std}(z).
+\]
+The small-\(\mathcal Y\) series are
+\[
+U_\mu=-\frac{\mu_{\max}}{3a}\mathcal Y^{3/2}
++\frac{3\mu_{\max}}{10a^3}\mathcal Y^{5/2}
+-\frac{15\mu_{\max}}{56a^5}\mathcal Y^{7/2}
++O(\mathcal Y^4),
+\]
+\[
+\mu\mathcal Y+U_\mu
+=\frac{2\mu_{\max}}{3a}\mathcal Y^{3/2}
+-\frac{\mu_{\max}}{5a^3}\mathcal Y^{5/2}
++\frac{3\mu_{\max}}{28a^5}\mathcal Y^{7/2}
++O(\mathcal Y^4).
+\]
+This independently reproduces the committed \(U_\mu\) formula and the current \(F_{\rm std}\) constitutive contribution. It also shows exactly why \(U_{\mu\mu}(0)=0\): the auxiliary potential begins cubically in \(\mu\), equivalently as \(\mathcal Y^{3/2}\). Since \(\mathcal Y\) is quadratic in first-order spatial perturbations, this constitutive correction begins at cubic order in perturbation amplitude and supplies no quadratic term of its own. **Do not omit the separate explicit \(-(2-K_B)\mathcal Y\) term in the covariant AeST action:** the statement here concerns the \(J_{\rm std}(\mathcal Y)\) constitutive correction / its auxiliary representation, not the entire scalar-sector quadratic action. The endpoint's rank loss and non-analytic constitutive correction therefore require a dedicated live-branch \(H^{(2)}\) and Dirac-consistency analysis; they do not by themselves prove instability or inconsistency.
+
+This was checked algebraically by the exact inverse substitution and Taylor expansion (SymPy), not by a spacetime perturbation solver or a new Lean theorem.
+
 ### 3.3 Correct next technical sequence
 
 1. From the pinned action and canonical Hamiltonian, reproduce BSZ (77a–h) for the vector sector and reconcile the bB^ν coefficient without relying on Fu et al.'s unresolved printed 2bB^ν.
