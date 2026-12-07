@@ -118,6 +118,7 @@ These are source-confirmed building blocks at the inspected Physlib snapshot:
    - `fderiv_uncurry`, splitting a derivative on a product into the two partial derivatives;
    - `fderiv_swap`, commuting mixed derivatives under joint `ContDiff ℝ 2`.
 2. The pinned Mathlib file [`FDeriv/Symmetric.lean`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean) provides `ContDiffAt.isSymmSndFDerivAt`, `IsSymmSndFDerivAt.eq`, and `IsSymmSndFDerivAt.iteratedFDeriv_cons`.
+   - The exact theorem signature includes `hn : minSmoothness ℝ 2 ≤ n`; for the intended `n = 2` real-valued setting, this is the ordinary `C²` Hessian-symmetry result. The source was re-opened at the pinned commit and this signature was confirmed.
 3. `Physlib/Mathematics/Calculus/AdjFDeriv.lean` provides `gradient_eq_adjFDeriv` and `adjFDeriv_uncurry`. The latter decomposes the adjoint derivative of an uncurried function into the two slice adjoint derivatives. These are the natural bridge between the product-space gradient and Physlib's existing partial-gradient definition.
 4. The existing `PoissonBracket.lean` already has antisymmetry, bilinearity, Leibniz rules, canonical coordinate brackets, and the Hamiltonian evolution identity. The Jacobi theorem should be added without changing those conventions.
 
