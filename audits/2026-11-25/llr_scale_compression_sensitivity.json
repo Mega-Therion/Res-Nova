@@ -1,0 +1,217 @@
+{
+  "status": "analytic sensitivity of conditional compressed LLR likelihood",
+  "model": "log L(eta) = -0.5*(eta/sigma_LLR)^2 with y_LLR=0",
+  "eta_active_scan_minimum": 0.00902,
+  "adopted_sigma_LLR": 3.9e-14,
+  "scale_sensitivity": [
+    {
+      "scale_factor": 1e-06,
+      "sigma": 3.8999999999999995e-20,
+      "z": 2.3128205128205133e+17,
+      "log_likelihood_ratio": -2.674569362261671e+34,
+      "log10_likelihood_ratio": -1.161550715497743e+34
+    },
+    {
+      "scale_factor": 0.001,
+      "sigma": 3.9e-17,
+      "z": 231282051282051.28,
+      "log_likelihood_ratio": -2.67456936226167e+28,
+      "log10_likelihood_ratio": -1.1615507154977426e+28
+    },
+    {
+      "scale_factor": 0.01,
+      "sigma": 3.9e-16,
+      "z": 23128205128205.13,
+      "log_likelihood_ratio": -2.67456936226167e+26,
+      "log10_likelihood_ratio": -1.1615507154977426e+26
+    },
+    {
+      "scale_factor": 0.1,
+      "sigma": 3.9e-15,
+      "z": 2312820512820.5127,
+      "log_likelihood_ratio": -2.6745693622616695e+24,
+      "log10_likelihood_ratio": -1.1615507154977424e+24
+    },
+    {
+      "scale_factor": 1,
+      "sigma": 3.9e-14,
+      "z": 231282051282.0513,
+      "log_likelihood_ratio": -2.6745693622616703e+22,
+      "log10_likelihood_ratio": -1.1615507154977425e+22
+    },
+    {
+      "scale_factor": 10,
+      "sigma": 3.8999999999999995e-13,
+      "z": 23128205128.20513,
+      "log_likelihood_ratio": -2.6745693622616706e+20,
+      "log10_likelihood_ratio": -1.1615507154977428e+20
+    },
+    {
+      "scale_factor": 1000.0,
+      "sigma": 3.9e-11,
+      "z": 231282051.2820513,
+      "log_likelihood_ratio": -2.6745693622616704e+16,
+      "log10_likelihood_ratio": -1.1615507154977426e+16
+    },
+    {
+      "scale_factor": 1000000.0,
+      "sigma": 3.9e-08,
+      "z": 231282.0512820513,
+      "log_likelihood_ratio": -26745693622.616707,
+      "log10_likelihood_ratio": -11615507154.977428
+    },
+    {
+      "scale_factor": 1000000000.0,
+      "sigma": 3.9e-05,
+      "z": 231.2820512820513,
+      "log_likelihood_ratio": -26745.6936226167,
+      "log10_likelihood_ratio": -11615.507154977426
+    },
+    {
+      "scale_factor": 10000000000.0,
+      "sigma": 0.00039,
+      "z": 23.128205128205128,
+      "log_likelihood_ratio": -267.456936226167,
+      "log10_likelihood_ratio": -116.15507154977425
+    },
+    {
+      "scale_factor": 100000000000.0,
+      "sigma": 0.0039,
+      "z": 2.312820512820513,
+      "log_likelihood_ratio": -2.6745693622616704,
+      "log10_likelihood_ratio": -1.1615507154977427
+    },
+    {
+      "scale_factor": 118000000000.0,
+      "sigma": 0.004601999999999999,
+      "z": 1.9600173837461976,
+      "log_likelihood_ratio": -1.9208340722936446,
+      "log10_likelihood_ratio": -0.8342076382488817
+    },
+    {
+      "scale_factor": 231000000000.0,
+      "sigma": 0.009009,
+      "z": 1.0012210012210012,
+      "log_likelihood_ratio": -0.501221746642992,
+      "log10_likelihood_ratio": -0.21767783877696115
+    },
+    {
+      "scale_factor": 1000000000000.0,
+      "sigma": 0.039,
+      "z": 0.2312820512820513,
+      "log_likelihood_ratio": -0.026745693622616702,
+      "log10_likelihood_ratio": -0.011615507154977426
+    }
+  ],
+  "active_scan_sensitivity_at_adopted_scale": [
+    {
+      "eta_active_scan": 0.00902,
+      "z": 231282051282.0513,
+      "log_likelihood_ratio": -2.6745693622616703e+22,
+      "log10_likelihood_ratio": -1.1615507154977425e+22
+    },
+    {
+      "eta_active_scan": 0.0093,
+      "z": 238461538461.53845,
+      "log_likelihood_ratio": -2.8431952662721892e+22,
+      "log10_likelihood_ratio": -1.2347840151154583e+22
+    },
+    {
+      "eta_active_scan": 0.0142,
+      "z": 364102564102.56415,
+      "log_likelihood_ratio": -6.628533859303092e+22,
+      "log10_likelihood_ratio": -2.8787356782041986e+22
+    },
+    {
+      "eta_active_scan": 0.0144,
+      "z": 369230769230.7692,
+      "log_likelihood_ratio": -6.816568047337278e+22,
+      "log10_likelihood_ratio": -2.960397888476604e+22
+    },
+    {
+      "eta_active_scan": 0.0166,
+      "z": 425641025641.0257,
+      "log_likelihood_ratio": -9.058514135437215e+22,
+      "log10_likelihood_ratio": -3.9340627032629876e+22
+    },
+    {
+      "eta_active_scan": 0.0172,
+      "z": 441025641025.64105,
+      "log_likelihood_ratio": -9.725180802103881e+22,
+      "log10_likelihood_ratio": -4.223592357865155e+22
+    },
+    {
+      "eta_active_scan": 0.0333,
+      "z": 853846153846.1539,
+      "log_likelihood_ratio": -3.64526627218935e+23,
+      "log10_likelihood_ratio": -1.5831190270798716e+23
+    },
+    {
+      "eta_active_scan": 0.0334,
+      "z": 856410256410.2565,
+      "log_likelihood_ratio": -3.6671926364234064e+23,
+      "log10_likelihood_ratio": -1.592641526074923e+23
+    },
+    {
+      "eta_active_scan": 0.0744,
+      "z": 1907692307692.3076,
+      "log_likelihood_ratio": -1.819644970414201e+24,
+      "log10_likelihood_ratio": -7.902617696738933e+23
+    },
+    {
+      "eta_active_scan": 0.0799,
+      "z": 2048717948717.9487,
+      "log_likelihood_ratio": -2.09862261669954e+24,
+      "log10_likelihood_ratio": -9.114202220299732e+23
+    }
+  ],
+  "sigma_thresholds": {
+    "1": {
+      "sigma_required": 0.00902,
+      "scale_factor_relative_to_adopted": 231282051282.0513
+    },
+    "1.96": {
+      "sigma_required": 0.004602040816326531,
+      "scale_factor_relative_to_adopted": 118001046572.47514
+    },
+    "3": {
+      "sigma_required": 0.0030066666666666666,
+      "scale_factor_relative_to_adopted": 77094017094.01709
+    },
+    "5": {
+      "sigma_required": 0.001804,
+      "scale_factor_relative_to_adopted": 46256410256.41026
+    },
+    "10": {
+      "sigma_required": 0.000902,
+      "scale_factor_relative_to_adopted": 23128205128.20513
+    }
+  },
+  "prior_halfwidth_sensitivity": [
+    {
+      "prior_halfwidth": 0.001,
+      "scan_minimum_inside_prior": false
+    },
+    {
+      "prior_halfwidth": 0.01,
+      "scan_minimum_inside_prior": true
+    },
+    {
+      "prior_halfwidth": 0.1,
+      "scan_minimum_inside_prior": true
+    },
+    {
+      "prior_halfwidth": 1,
+      "scan_minimum_inside_prior": true
+    },
+    {
+      "prior_halfwidth": 10,
+      "scan_minimum_inside_prior": true
+    }
+  ],
+  "interpretation": {
+    "baseline": "The retired active scan minimum is excluded by the compressed model.",
+    "robustness": "The exclusion remains multi-sigma until sigma_LLR is inflated by approximately 1.18e11 for the 95% threshold.",
+    "limitation": "This is not a full empirical LLR likelihood or a proof about the live minimal AeST action."
+  }
+}
