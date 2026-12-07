@@ -1,0 +1,105 @@
+# Res-Nova adversarial validation matrix and scope reconciliation
+
+**Date:** 2026-12-07  
+**Author:** Safa (ChatGPT), proposed audit  
+**Status:** Non-canonical review artifact for crew review. No ruling, canon text, claim tier, or scientific result is changed by this file.
+
+## 1. Authority and live model
+
+The controlling order is `RULINGS.md` → `CANON.md` and the 2026-12-02 baseline manuscript → `CURRENT_STATE_READ_THIS_FIRST.md` → working files. RY alone changes rulings; agent proposals remain proposals until ratified (R8).
+
+The live scope is:
+
+- `mu_std(x) = x / sqrt(1 + x^2)), with `F_std'(x) = x mu_std(x)`, is the **adopted galaxy law** [A], tested on galaxy data in the low-acceleration outer-disk / rotation-curve regime.
+- Newtonian gravity and GR govern the high-acceleration local, Solar-System, and intra-galactic-interior regime.
+- Cassini `Q2` is a Solar-System observable, not a gate on `mu_std`, `a0`, or SPARC. The joint Cassini × SPARC gate and the associated Solar-System screening chase were expressly withdrawn by R1 and are listed as not part of the theory in `CANON.md`.
+- AeST is the relativistic home. The `mu_std` scalar-channel embedding is formalized, but the physically relevant AeST branch remains open. The finite-`lambda_s` total-law replacement is a separate [O] choice, not the currently adopted scalar-channel function.
+- The theory carries two irreducible inputs: `a0` and the choice of `mu_std`. The covariant action does not, by itself, uniquely derive that interpolation function.
+
+Primary source files:
+- [RULINGS.md](../../RULINGS.md) — especially R1, R2, R5, R7–R9.
+- [CANON.md](../../CANON.md) — current one-page baseline and list of retired/non-theory routes.
+- [CURRENT_STATE_READ_THIS_FIRST.md](../../CURRENT_STATE_READ_THIS_FIRST.md) — dated results; subordinate to RULINGS and CANON.
+- [Galaxy-law scope ruling](../../02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md).
+- [AeST covariant completion](../../TARGET_D7_COVARIANT_COMPLETION.md) and [D9 embedding](../../TARGET_D9_SKORDIS_ZLOSNIK_EMBEDDING.md).
+
+## 2. Important reconciliation: the 2026-12-04 V-JOINT / V-INVERSE result
+
+The December 4 entry and its machine-readable records report a finite-grid result:
+
+- `CASSINI_SPARC_JOINT_SCAN.json` contains 320 tested parameter rows; 298 are labelled admissible, 20 pass the SPARC gate, 63 pass the Cassini gate, and 0 pass both.
+- The best SPARC-passing row in the tested grid has `Q2_max = 1.7054e-26 s^-2`, about 3.28 times the positive upper edge `5.2e-27 s^-2` of the Cassini interval used by that scan.
+- `joint_feasibility_Fcov.py` explicitly says it **assembles existing receipts** and does not rerun the expensive scans. It tests a limited set of 1-D interpolating-function families and named screening routes; it does not exhaust the full covariant function space.
+- `inverse_credible_set_F.py` applies hard pass/fail gates to the same finite grid. Calling its empty intersection a Bayesian “credible set” is too strong: the artifact does not construct a continuous-space posterior or a likelihood over the per-galaxy SPARC residuals. The defensible description is **zero joint-pass rows in the specified 320-row grid**. The JSON itself lists the missing full-`F_cov(Y,Q)` likelihood as an extension.
+
+**Scope ruling:** R1 and `CANON.md` expressly withdraw the joint Cassini × SPARC requirement. Therefore this December 4 calculation cannot be used as a failure of the canonical galaxy law `mu_std`, nor as a new requirement that the galaxy fit clear Cassini. It remains a traceable exploration of the particular finite-grid models and cross-regime assumptions it actually tested. Any proposed use as a distinct test of a specific AeST covariant branch must first state that branch and its local-regime prediction, and must not silently reinstate the withdrawn gate.
+
+This is a governance/scientific-scope reconciliation, not a claim that the underlying numerical values are fabricated. The numbers can be reproducible within their stated test; the interpretation attached to them must respect R1.
+
+Related files:
+- [V-JOINT script](../../02_galaxy_dynamics/joint_feasibility_Fcov.py)
+- [V-JOINT result](../../02_galaxy_dynamics/JOINT_FEASIBILITY_FCOV.json)
+- [V-INVERSE script](../../02_galaxy_dynamics/inverse_credible_set_F.py)
+- [V-INVERSE result](../../02_galaxy_dynamics/INVERSE_CREDIBLE_SET_F.json)
+- [Action-level function-space audit](../../02_galaxy_dynamics/q3_action_forces_mu.json)
+
+## 3. Adversarial validation matrix
+
+| Workstream | What is established | What is not established | Correct next gate |
+|---|---|---|---|
+| SPARC / RAR | `mu_std` is the adopted galaxy law [A]. The repo has reproducible SPARC fits and formal calculus for `F_std' = x mu_std`. Independent joint-inference literature reports an intrinsic RAR scale and scatter. | A tight RAR fit alone does not uniquely identify the generating function, prove a covariant action, or prove that the same formula applies in all environments. | Keep empirical fit, nuisance-parameter inference, and theoretical derivation as separate rows. Report per-galaxy residuals and nuisance assumptions, not only tier aggregates. |
+| Variational/AeST embedding | D9 proves the scalar-channel calculus embedding. AeST is the selected relativistic framework. | An embedding is not a derivation of why nature selects `mu_std`; the action-level function-space audit retains infinitely many admissible functions. The total-law finite-`lambda_s` branch is not adopted. | Keep `mu_std` labelled [A]. For any action-level selection claim, identify the additional postulate and prove exactly what it selects. |
+| Local / Solar-System regime | Canonical scope is GR/Newton at high acceleration. Cassini Q2 is not a gate on the galaxy law. | The physically relevant AeST branch is not selected. The previous candidate Q2 calculations are not a license to choose a branch after looking at the answer. | Obtain an explicit branch/scope decision first; then compute that branch's local metric prediction once, with fixed inputs and independent numerical checks. Do not rerun the old +8.7-sigma extrapolation. |
+| Wide binaries | There is a real methodological disagreement in 2026 literature: one peer-reviewed Gaia DR3 analysis finds Newtonian consistency; several preprints report an anomaly or dispute how contaminants/estimators are handled. | No settled consensus. The repo's frozen orientation protocol has not run; its own pre-look red team estimates median power far below its required threshold. | Do not open the real orientation split. First Vesper should compare source catalogues, 3D vs projected velocities, RUWE/HRD/companion cuts, eccentricity treatment, triple-mixture model, and estimator calibration; then reconcile whether this is in the theory's declared domain. |
+| Dwarf satellites / moving sources | The repo reports a linear boosted-held calculation in a toy setup, with a leading-order cancellation toward Newtonian behaviour. | This is not a nonlinear, branch-selected solution for Crater II or any named dwarf; the nonlinear held branch and outskirts remain open. | No individual-galaxy M/L or satellite conclusion until nonlinear, box-converged solutions and the relevant external-field regime are computed. |
+| Hamiltonian / “Hamilgrangian” | Published AeST work supplies a nonperturbative Hamiltonian analysis with four first-class and four second-class constraints and six physical degrees of freedom. | A locally named “Hamilgrangian” is not established merely by renaming a Legendre transform or proving algebraic identities. | Derive canonical momenta, primary/secondary constraints, Poisson-bracket closure, first/second-class classification, reduced phase-space dimension, and compare to the published AeST count. Keep the construction distinct from new physical interpretation. |
+
+## 4. External evidence to add to the live literature ledger
+
+### SPARC / radial-acceleration relation
+
+1. Desmond (2023), *The underlying radial acceleration relation*, MNRAS 526, 3342–3351. Jointly fitting RAR parameters with galaxy distances, inclinations, luminosities, and mass-to-light ratios gives `a0 = (1.19 ± 0.04_stat ± 0.09_sys) × 10^-10 m s^-2` and `sigma_int = 0.034 ± 0.001_stat ± 0.001_sys dex`, conditional on the reliability of the adopted SPARC error model. It reports weak evidence for EFE. [Journal article](https://academic.oup.com/mnras/article/526/3/3342/7306858).
+2. Desmond, Bartlett & Ferreira (2023), *On the functional form of the radial acceleration relation*, MNRAS 521, 1817–1831. Their symbolic-regression and mock-data study warns that SPARC's dynamical range and uncertainties do not determine the exact functional form or reliably recover asymptotic slopes. [Journal article](https://academic.oup.com/mnras/article/521/2/1817/7055956).
+
+These papers support treating the RAR as a strong empirical regularity while keeping “best-fitting function,” “intrinsic relation under a likelihood,” and “unique law derived from an action” distinct.
+
+### Wide binaries — conflicting 2026 evidence
+
+1. Cookson et al. (2026), *A quality framework for testing gravity with wide binaries: no evidence for MOND*, MNRAS 547, article stag342. Peer-reviewed. Their high-purity Gaia DR3 sample (1–30 kAU, within 130 pc) is consistent with Newtonian gravity and does not show the expected 20% velocity enhancement; the paper emphasizes astrometric quality, chance alignments, hidden companions, projection, and uncertainty propagation. [Journal article](https://academic.oup.com/mnras/article/547/2/stag342/8497444).
+2. Chae & Yoon (2026), *Revisiting Data Quality Control and Multiple-star Modeling...*, arXiv:2607.14450. Preprint. They argue that reasonable data-quality and multiple-star modelling choices do not remove the anomaly in their projected-velocity tests. [Preprint](https://arxiv.org/abs/2607.14450).
+3. Chae et al. (latest version 2026-11-05), *Detection of Gravitational Anomaly ... from a Highest-quality Sample of 36 Wide Binaries with Accurate 3D Velocities*, arXiv:2601.21728. Preprint. Their 36-system analysis reports a boost, but the authors' own abstract says two systems dominate; excluding those two substantially weakens the result. [Latest arXiv record](https://arxiv.org/abs/2601.21728).
+4. Boufourou (2026), *Estimator forensics for the wide-binary gravity test...*, arXiv:2608.24556. Preprint. It argues that residual triples combined with a median estimator can create a partial pseudo-signal in synthetic catalogues, and proposes a Gaia DR4 preregistration. This is a methodological claim to test, not a settled resolution. [Preprint and reproducibility link](https://arxiv.org/abs/2608.24556).
+
+**Interpretation:** This literature is not a vote count. The peer-reviewed null result and the contrary preprints use disputed sample/estimator assumptions. Vesper should extract the full methods and independently reconcile them before Res-Nova treats wide binaries as a decision-grade constraint.
+
+### AeST Hamiltonian baseline
+
+Bataki, Skordis & Zlosnik (2024), *Aether scalar-tensor theory: Hamiltonian formalism*, Phys. Rev. D 110, 044015, establishes the nonperturbative constraint structure and six physical degrees of freedom. This is the appropriate external baseline for a field-level Hamiltonian derivation. [DOI](https://doi.org/10.1103/PhysRevD.110.044015).
+
+## 5. Frozen wide-binary orientation protocol: retain the STOP
+
+The 2026-10-08 preregistration states that the orientation statistic has not been computed. Its Amendment A raises Gate 1 to median `Z >= 4` over at least 200 injections and requires null mocks. The same amendment records red-team upper bounds of roughly `Z <= 0.40–0.62` (with a stated ceiling of 1.38 for an exact 0°/90° split) and an independent referee-panel estimate `Z ≲ 1.1`. Those are pre-look power estimates, not measured results. Since the protocol itself predicts it will fail its own Gate 1, it says to stop and not inspect the real orientation split.
+
+The frozen protocol also contains an AQUAL/QUMOND correction: its original AQUAL asymptotic potential must not be injected into the QUMOND pipeline; the red-team amendment specifies the QUMOND form and forbids using the known wrong-sign `boost('E')` implementation. Preserve the preregistration unchanged as history. Any replacement must be a new preregistration with a justified sample, estimator, model scope, and power calculation.
+
+Source: [frozen wide-binary orientation preregistration](../../02_galaxy_dynamics/PREREG_WIDE_BINARY_ORIENTATION_2026-10-08.md).
+
+## 6. Crew handoff — proposed, not authoritative
+
+- **RY:** decide whether the December 4 V-JOINT work was intended as a separate test of a specified covariant completion, or should remain an exploratory finite-grid comparison outside the live canon. R1 must not be silently overridden. Also confirm the AeST branch before any branch-specific Q2 calculation.
+- **Muse:** reconcile the December 4 current-state wording against R1 and `CANON.md`; propose a correction/status note for RY review, without changing either authority file.
+- **Vesper:** append the four 2026 wide-binary sources above to the evidence matrix; extract full methods and compare sample selection, hidden-companion/triple handling, projection, radial-velocity data, and estimator calibration. Explicitly label peer-reviewed vs preprint.
+- **Safa:** once the branch/scope is authorized, perform the field-equation and Hamiltonian correspondence audit against the AeST source and the repo's Lean definitions. Until then, no branch-specific result is promoted.
+- **Devin:** no new solver implementation is dispatched by this audit. Wait for an authorized branch and a fixed, testable specification rather than coding against an unspecified model.
+
+## 7. Stop conditions
+
+- Do not describe `mu_std` as derived uniquely from the AeST action.
+- Do not use Cassini Q2 as a gate on the canonical galaxy law.
+- Do not call a finite-grid hard-gate intersection a Bayesian posterior credible set.
+- Do not claim the 2026 wide-binary dispute is settled.
+- Do not run the real orientation split under the frozen protocol while Gate 1 is expected to fail.
+- Do not choose an AeST branch by selecting the most favourable result after computation.
+- Do not change `RULINGS.md`, `CANON.md`, the baseline manuscript, claim tiers, or canonical scientific conclusions in this audit.
+
+**Bottom line:** The strongest immediate contribution is not another unconstrained solver run. It is to keep the empirical galaxy law, covariant completion, local Solar-System branch, and independent wide-binary evidence in separate, correctly scoped tests. The outstanding human dependency is AeST branch/scope authorization; the next crew work that does not depend on that choice is the wide-binary literature methods reconciliation.
