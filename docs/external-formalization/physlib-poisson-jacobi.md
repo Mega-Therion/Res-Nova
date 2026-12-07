@@ -343,3 +343,27 @@ patch is proved. Do not submit it upstream until the build passes.**
   lemmas added to PR #2131 or as a follow-up. — Discussion drafted; not posted.
   Posting needs an authorized GitHub identity (our integration gets HTTP 403 upstream)
   and should wait for the compile check.
+
+## 15. Compile check — PASSED 2026-12-07
+
+- Baseline (unpatched PR #2131 checkout at `ab1ea80`): `lake exe cache get` fetched
+  9117/9117 Mathlib cache files; `lake build
+  Physlib.ClassicalMechanics.HamiltonianMechanics.PoissonBracket` exit 0
+  (6639 jobs, 5m25s). The unpatched file builds clean.
+- Patch first build: exit 1, one error only — line 253, "No goals to be solved":
+  the trailing `simp` in the reverse-mixed corollary ran after `rw` had already
+  closed the goal.
+- Fix: deleted that one `simp` line (patch's own lines only, no PR code touched).
+  Second patched build: exit 0 (24s).
+- The three public lemmas, three private ambient lemmas, and the reverse-mixed
+  corollary are now Lean-checked against PR #2131 head `ab1ea80` (Lean 4.36.0,
+  Lake 5.0.0). Patch: 102 insertions, 0 deletions, one hunk; verified to apply
+  cleanly to a fresh copy of the base file, reproducing the built file
+  byte-for-byte. No `sorry`, no `axiom`; all new declarations are `lemma`.
+- Gate updates (relative to §14.3): compile gate DONE. Still open: repo lint gates
+  (`lint_all`, `theorem_lint`, `lint-style.sh`) not run; no test files reference
+  `PoissonBracket`, so no suite run was possible; maintainer scope answer pending
+  (discussion drafted, not posted); PR #2131 still needs an approving review.
+- Filed via the push-files route (no local clone): the branch clone hit write
+  errors during the cache download and the /tmp tmpfs (512M) filled, so the
+  local-clone route was not usable for this section.
