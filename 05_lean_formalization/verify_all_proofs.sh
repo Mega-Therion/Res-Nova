@@ -216,6 +216,9 @@ TARGETS=(
   SpectralGap.lean
   StiefelProjector.lean
   T14Constructor.lean
+  ThreeWallCorridor.lean
+  ThreeWallCorridorBound.lean
+  ThreeWallCorridorConstructor.lean
   ThetaStar.lean
   Threshold.lean
   TorsionfulModularHamiltonian.lean

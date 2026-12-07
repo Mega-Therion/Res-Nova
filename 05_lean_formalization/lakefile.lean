@@ -348,6 +348,14 @@ lean_lib «ResNovaFormal» where
     `SpectralGap,
     `StiefelProjector,
     `T14Constructor,
+    -- Three-Wall Constrained Emergence: Muse's corridor schema (BLK-2388/2389)
+    -- plus the two bound instantiations (trit First-Rung pricing; T14 kernel
+    -- possibility). NOTE: no right-bracket may appear in this comment —
+    -- verify_all_proofs.sh extracts roots via a sed range terminated by the
+    -- first right-bracket and would truncate the list.
+    `ThreeWallCorridor,
+    `ThreeWallCorridorBound,
+    `ThreeWallCorridorConstructor,
     `ThetaStar,
     `Threshold,
     `TorsionfulModularHamiltonian,
