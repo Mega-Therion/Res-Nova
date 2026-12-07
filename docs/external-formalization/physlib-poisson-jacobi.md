@@ -183,3 +183,24 @@ This is actual CI compilation evidence for the PR head, not our local compilatio
 ### What this changes
 
 The key deliverable is no longer to write another Jacobi theorem. That theorem already exists in a live upstream contribution and compiles on its branch. The productive next work is to track PR #2131, assess whether its reviewer feedback is fully satisfied, and only produce additional mathematics for a clearly remaining issue. The independent derivation and exact polynomial checks in this note are useful cross-checks, not a reason to create a competing PR.
+
+
+## 9. Residual scope question from the upstream PR review (2026-12-07)
+
+The current PR head defines the domain-aware bracket for a general real normed space \(E\), using momentum in \(E^*\) and the dual pairing. However, the named Jacobi theorem in the changed file is stated after entering the Hilbert-space section (\`[InnerProductSpace ℝ X] [CompleteSpace X]\`) and uses the Riesz representation map \`poissonSharp\`. The restricted-domain Jacobi corollary is likewise stated for that Hilbert-space system.
+
+The PR does **not** visibly add a separately named general-\(E\) canonical functional-coordinate lemma of the form
+
+\[
+\{q_\ell,p_v\}=\ell(v),\qquad \ell\in E^*,\ v\in E,
+\]
+
+with same-sector pairings zero. In the existing source, the named \(\{q_i,p_j\}=\delta_{ij}\) identities are for \`EuclideanSpace ℝ ι\`. The new dual-coordinate bracket can evaluate such linear observables, but the public API's intended statement and proof are not explicitly surfaced as a general functional-coordinate theorem in the PR diff inspected.
+
+This is a **review question**, not a demonstrated defect: “co-ordinate functionals” in issue #1893 may mean the already-supported Euclidean coordinate observables, or may mean the more general \(E^*\times E\) functional pairing. The PR's dual-coordinate refactor moves toward the latter, but maintainers should state whether an explicit pairing lemma and/or a general-\(E\) Jacobi theorem is required.
+
+Recommended non-duplicative reviewer question (do not post without user authorization):
+
+> Does the new \`HamiltonianSystem.poissonBracket\` on \(E^*\times E\) satisfy the coordinate-functional part of issue #1893 as intended, or should the API also expose the canonical pairing lemma \(\{q_\ell,p_v\}=\ell(v)\) for \(\ell\in E^*\), \(v\in E\)? Relatedly, is the Hilbert-space-only Jacobi theorem the intended scope, or should Jacobi also be proved for the general dual-coordinate bracket?
+
+No separate theorem has been coded or claimed here. The generality question should be resolved with maintainers before spending effort on another implementation.
