@@ -101,14 +101,14 @@ The small-\(\mathcal Y\) series are
 U_\mu=-\frac{\mu_{\max}}{3a}\mathcal Y^{3/2}
 +\frac{3\mu_{\max}}{10a^3}\mathcal Y^{5/2}
 -\frac{15\mu_{\max}}{56a^5}\mathcal Y^{7/2}
-+O(\mathcal Y^4),
++O(\mathcal Y^{9/2}),
 \]
 \[
 \mu\mathcal Y+U_\mu
 =\frac{2\mu_{\max}}{3a}\mathcal Y^{3/2}
 -\frac{\mu_{\max}}{5a^3}\mathcal Y^{5/2}
 +\frac{3\mu_{\max}}{28a^5}\mathcal Y^{7/2}
-+O(\mathcal Y^4).
++O(\mathcal Y^{9/2}).
 \]
 This independently reproduces the committed \(U_\mu\) formula and the current \(F_{\rm std}\) constitutive contribution. It also shows exactly why \(U_{\mu\mu}(0)=0\): the auxiliary potential begins cubically in \(\mu\), equivalently as \(\mathcal Y^{3/2}\). Since \(\mathcal Y\) is quadratic in first-order spatial perturbations, this constitutive correction begins at cubic order in perturbation amplitude and supplies no quadratic term of its own. **Do not omit the separate explicit \(-(2-K_B)\mathcal Y\) term in the covariant AeST action:** the statement here concerns the \(J_{\rm std}(\mathcal Y)\) constitutive correction / its auxiliary representation, not the entire scalar-sector quadratic action. The endpoint's rank loss and non-analytic constitutive correction therefore require a dedicated live-branch \(H^{(2)}\) and Dirac-consistency analysis; they do not by themselves prove instability or inconsistency.
 
