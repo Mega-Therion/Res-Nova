@@ -226,3 +226,14 @@ The earlier Physlib PR #1894 is closed and \`merged: false\`. Its public discuss
 This history explains the architecture of PR #2131. Its current source moves the primary bracket onto \`HamiltonianSystem\`, defines observables on the open system domain, and then proves the Hilbert-coordinate Jacobi identity and a first-integral corollary. That is a direct response to the prior structural criticism. It is a strong design improvement compared with simply transplanting the earlier proof.
 
 The current PR still needs maintainer approval, but the earlier closure was not evidence that the Jacobi mathematics itself was rejected. The documented reason was the missing physical/system abstraction. The newer PR explicitly tries to address that.
+
+
+## 12. Review follow-through and prepared public question (2026-12-07)
+
+A fresh inspection still finds PR #2131 open, unmerged, and last updated 2026-12-01. The maintainer's four inline review threads remain marked unresolved and outdated at the inspected head. The latest head still includes the requested structural changes (domain-aware HamiltonianSystem bracket, Jacobi theorem in PoissonBracket.lean, and the hilbertCoords rename), but the author/maintainer has not marked the old threads resolved in the GitHub review metadata. Do not resolve another contributor's review threads on their behalf.
+
+The connected GitHub repository permissions are read-only (pull: true, push: false). I attempted to post the concise scope question below to PR #2131 using the GitHub integration; GitHub returned HTTP 403, “Resource not accessible by integration”. No comment or review was created. The question is prepared for direct posting by the user or another authorized account:
+
+> I compared the current head with issue #1893 and had one scope question. The general dual-coordinate definition appears to give, for \(Q_\ell(p,q)=\ell(q)\) and \(P_v(p,q)=p(v)\), the identities \(\{Q_\ell,P_v\}=\ell(v)\), \(\{Q_\ell,Q_m\}=0\), and \(\{P_v,P_w\}=0\) for arbitrary real normed \(E\). Would it be useful to expose these as public lemmas on HamiltonianSystem.poissonBracket to explicitly address the “co-ordinate functionals” part of #1893? Separately, is the Hilbert-space-only Jacobi theorem the intended scope? A general-\(E\) Jacobi result needs a careful duality hypothesis: the momentum derivative takes values in \(E^{**}\), and the canonical map need not land in the tangent space unless reflexivity or an appropriate regularity condition is assumed. I am asking about intended scope, not claiming a general-\(E\) Jacobi theorem has already been proved.
+
+The latest PR status, exact source, and review history were rechecked on 2026-12-07. No public action was completed because the integration is read-only.
