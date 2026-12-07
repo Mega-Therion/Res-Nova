@@ -237,3 +237,55 @@ The connected GitHub repository permissions are read-only (pull: true, push: fal
 > I compared the current head with issue #1893 and had one scope question. The general dual-coordinate definition appears to give, for \(Q_\ell(p,q)=\ell(q)\) and \(P_v(p,q)=p(v)\), the identities \(\{Q_\ell,P_v\}=\ell(v)\), \(\{Q_\ell,Q_m\}=0\), and \(\{P_v,P_w\}=0\) for arbitrary real normed \(E\). Would it be useful to expose these as public lemmas on HamiltonianSystem.poissonBracket to explicitly address the “co-ordinate functionals” part of #1893? Separately, is the Hilbert-space-only Jacobi theorem the intended scope? A general-\(E\) Jacobi result needs a careful duality hypothesis: the momentum derivative takes values in \(E^{**}\), and the canonical map need not land in the tangent space unless reflexivity or an appropriate regularity condition is assumed. I am asking about intended scope, not claiming a general-\(E\) Jacobi theorem has already been proved.
 
 The latest PR status, exact source, and review history were rechecked on 2026-12-07. No public action was completed because the integration is read-only.
+
+
+## 13. Current-head audit and the remaining coordinate-functional API (2026-12-07)
+
+I re-fetched Physlib PR #2131 and its exact head source after the earlier review note. The PR remains open, unmerged, and marked mergeable. Its head is still ab1ea80a1868e922fa7f11ee1173150ec5147038; the base is 74dc1613b0d09d41deea6675c12799c51872b503. The changed source file Physlib/ClassicalMechanics/HamiltonianMechanics/PoissonBracket.lean has blob SHA aefc86aec9fbb76d945342ea42cac89c4f42a72b.
+
+The PR description now reports four independently building branches, 12,938 build tasks, 14 repository checks, 10 downstream examples, and 25 declaration axiom audits. Treat those totals as the PR author's reported verification. The connector independently re-confirmed the previously inspected successful GitHub Actions run 46682246457 (“Style linters”) for the head, including the PoissonBracket module and downstream PhyslibAlpha build; it did not independently reproduce every aggregate number in the description. The PR has two recorded review submissions, both COMMENTED, not approvals. Four inline threads remain unresolved and marked outdated. The maintainer's 26 November comment explicitly asks whether the bracket can be defined in a more general case. The author later removed the awaiting-author label with the documented -awaiting-author comment; that does not resolve the inline threads or constitute approval.
+
+Issue #1893 remains open, with zero comments, and its body requests exactly two items: Jacobi identity and Poisson brackets for coordinate functionals. The current PR directly implements the Jacobi part and the general covector-position bracket infrastructure. It does not yet expose named public coordinate-functional bracket lemmas in the source inspected.
+
+### 13.1 Exact API facts from the PR head
+
+The current source defines, privately, HamiltonianSystem.poissonBracketInDualCoords on (E →L[ℝ] ℝ) → E → ℝ, with p in E* and q in E. It defines the public domain-restricted S.poissonBracket for S : HamiltonianSystem 𝓘(ℝ,E) ⟨E⟩. Its helper poissonBracket_restrictDualCoords is also private. The existing public poissonBracket_restrictObservable is specifically the Hilbert-coordinate restriction lemma. The Euclidean canonical relations are public, but they are stated only for EuclideanSpace ℝ ι.
+
+For ℓ,m in E* and v,w in E, define the domain observables by composing the coordinate projections with PhaseSpace.normedSpaceDiffeomorph E:
+
+Q_ℓ(x) = ℓ((e(x.1)).2) and P_v(x) = (e(x.1)).1(v), where e = PhaseSpace.normedSpaceDiffeomorph E.
+
+The natural public theorem family is:
+
+- S.poissonBracket Q_ℓ P_v = const(ℓ(v))
+- S.poissonBracket Q_ℓ Q_m = 0
+- S.poissonBracket P_v P_w = 0
+
+The reverse mixed bracket follows from antisymmetry. These are equalities of functions S.domain → ℝ, so the right side of the mixed relation is the constant function on the domain.
+
+### 13.2 Proof audit: why these identities are valid for arbitrary real normed E
+
+In the ambient dual coordinates, the derivatives are:
+
+- D_q Q_ℓ = ℓ, D_p Q_ℓ = 0
+- D_p P_v = ev_v in E**, D_q P_v = 0
+
+The mixed bracket is therefore ev_v(ℓ) = ℓ(v). This uses only the canonical evaluation embedding E → E**, not surjectivity of that embedding. The same-type brackets vanish because one of the two partial derivatives in each term is zero. Thus reflexivity is not needed for these linear-functional identities. This is deliberately narrower than, and does not establish, a general-E Jacobi theorem.
+
+The proof route inside the current file is direct: instantiate its private restriction lemma with f(p,q)=ℓ(q), g(p,q)=p(v) (or the same-type pairs), then simplify the Fréchet derivatives of continuous linear maps. The public lemmas should be added in the same file and namespace, where the private helper is accessible. The proof should be compiled against the PR's pinned Lean 4.36.0 / Mathlib v4.36.0 before any claim of formalization. No candidate Lean code is represented here as compiled.
+
+### 13.3 General Jacobi scope remains a separate question
+
+The PR's Jacobi theorem is stated for Hilbert-coordinate observables and the Hilbert Hamiltonian-system constructor. The general normed-space bracket definition alone does not extend that proof to arbitrary E: its cotangent-coordinate duality involves E**, and the canonical skew map need not land in the tangent phase space without additional structure. Keep the general-E Jacobi question separate from the functional-coordinate identities above. A reflexive-space extension is a plausible research direction, not a result established by this audit.
+
+### 13.4 Actions and remaining gates
+
+- [x] Re-fetch the PR metadata, head source, review submissions, inline threads, changed-file list, issue #1893, and the known CI run.
+- [x] Confirm issue #1893 is still open and un-commented.
+- [x] Identify the exact public API gap: general dual-coordinate bracket exists, but public named functional-coordinate identities are absent in the inspected head.
+- [x] Derive the three functional-coordinate identities for arbitrary real normed E without assuming reflexivity.
+- [ ] Compile a small theorem-only patch against the exact Physlib toolchain and manifest.
+- [ ] Ask maintainers (through an authorized account) whether they want the three public lemmas added to PR #2131 or as a follow-up.
+- [ ] Obtain maintainer approval and merge; do not resolve reviewer threads or merge on behalf of the contributor.
+
+The linked GitHub connection remains unable to write to the upstream Physlib repository; the earlier public comment attempt returned HTTP 403. This update is a source-grounded review and proof plan, not an upstream contribution or a claim of compilation.
