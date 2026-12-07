@@ -64,6 +64,19 @@ The Hamiltonian work is already materially advanced. The remaining gap is not �
 3. **The live Minkowski endpoint is not closed.** [Muse's Minkowski-branch constraints note](https://github.com/Mega-Therion/The-Hood/blob/main/artifacts/2026-11-17__muse__bsz-minkowski-branch-constraints/BSZ_MINKOWSKI_BRANCH_CONSTRAINTS_2026-11-17.md) distinguishes BSZ's frozen-μ example from the live model, whose background is (μ̄,ν̄)=(0,0). At that endpoint Uμμ=0 and C^{AB} drops rank. The later Lean additions derive the vanishing first derivatives / absence of a **linear** tertiary constraint and a second-order cone relation. That does not yet constitute a complete nonlinear Dirac-algorithm closure or the live branch's quadratic Hamiltonian and stability analysis. The note lists the live H^(2), background degeneracy, galactic-background stability, and independent bracket/Dirac-bracket algebra as open.
 4. **The vector-equation coefficient is the key interface test.** Safa's [direct action-variation audit](../../audits/2026-11-17/aest-vector-variation-factor-audit.md) finds the normalized vector Euler equation from the pinned action has coefficient b=2−K_B multiplying B^ν, while Fu et al. (2024) Eq. (4) prints 2b. It is [O], not a resolved publication correction. The BSZ Hamiltonian is derived from the action, not from Fu's printed equation. The decisive cross-check is therefore to derive Hamilton's equations BSZ (77a–h) and verify the action-derived bB^ν term; do not silently use the printed 2bB^ν coefficient or edit the published source equation.
 
+### 3.1.1 Independent perturbative cross-check of the vector coefficient
+
+The 2022 Minkowski-stability paper does not print a second full covariant vector Euler equation, so it is not an independent covariant equation source. It does, however, supply an action-level perturbative cross-check of the disputed interaction.
+
+- Skordis & Złośnik (2021), Eq. (5), prints the interaction \(+2(2-K_B)J^\mu\nabla_\mu\phi\) in the live action.
+- Skordis & Złośnik (2022), Eq. (1), repeats the same action term. Its scalar-sector quadratic action, Eq. (24), contains the mixed term \(+2(2-K_B)\nabla(\dot\alpha+\Psi)\cdot\nabla\chi\); its canonical momentum Eq. (35) contains the corresponding \(+2(2-K_B)k^2\chi\) contribution.
+- Varying that quadratic mixed term with respect to \(\alpha\), together with the vector kinetic term, gives the unnormalized Euler coefficient \(2(2-K_B)\) on the mixed spatial-gradient contribution. Dividing the complete Euler equation by the same common factor of two used to normalize the Maxwell term gives coefficient \(2-K_B=b\), matching (V-action), not \(2b\).
+- Fu et al. (2024), Eq. (4), instead prints the normalized Maxwell coefficient \(K_B\) alongside \(2(2-K_B)\) on the \(B^\nu\) bracket. Thus the 2022 action-level perturbative treatment supports the action-derived normalization at linear order, while the 2024 printed Eq. (4) remains the outlier.
+
+This is a consistency check of the quadratic action and its first variation, not a new independent full nonlinear covariant derivation. It strengthens the case that the discrepancy is a coefficient typo in the 2024 printed vector equation, but it does not authorize silently editing that paper or promote the correction to [C]. The [O] status remains until the authors or a formal erratum confirm it.
+
+Primary references: [Skordis & Złośnik (2021), arXiv:2007.00082, Eq. (5)](https://arxiv.org/pdf/2007.00082) · [Skordis & Złośnik (2022), arXiv:2109.13287, Eqs. (1), (24), (35)](https://arxiv.org/pdf/2109.13287) · [Fu et al. (2024), Chinese Physics C 48, 045105, Eqs. (1), (4)](https://cpc.ihep.ac.cn/fileZGWLC/journal/article/zgwlc/2024/4/PDF/CPC-2023-0465.pdf).
+
 ### 3.2 What “Hamilgrangian” means in the live branch
 
 The current [2026-12-01 scope note](../../01_foundational_action/HAMILGRANGIAN_MU_STD_RAPIDITY_SCOPE_2026-12-01.md) makes the distinction precise. For x=sinh ψ, μ_std=tanh ψ, and
