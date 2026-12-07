@@ -1,6 +1,6 @@
 # Physlib Poisson-bracket Jacobi identity — source audit and proof plan
 
-**Status (2026-12-07):** The mathematical reduction below is derived and checked algebraically. The Lean implementation is **not compiled, not submitted upstream, and not a formal proof yet**. This note is separate from Res-Nova's theory claims; it records a possible contribution to the external Physlib library.
+**Status (2026-12-07):** The mathematical reduction below is derived and independently checked algebraically. This note does not contain our own Lean implementation. Since the initial audit, an existing upstream implementation has been found in open Physlib PR #2131; its current head compiles the Jacobi theorem under Lean 4.36.0 in GitHub Actions. The PR remains open and unmerged. This document is now an independent mathematical/API review and handoff record—not a proposed duplicate implementation.
 
 ## 1. Exact target and source baseline
 
@@ -150,4 +150,36 @@ The issue's phrase “co-ordinate functionals” may mean these finite-dimension
 - Wolfram's earlier exact-polynomial check used three generic bivariate phase-space polynomials with all monomials of total degree at most three; the cyclic expression simplified identically to zero. This is a useful symbolic sanity check, not a proof for arbitrary \(C^2\) observables.
 - An independent local SymPy run used exact integer coefficients and a fixed seed (`20261207`) to test four randomized polynomial triples in each of one, two, and three canonical degrees of freedom, with monomials through total degree four. All 12 cyclic Jacobi residuals were the zero polynomial. This is finite randomized test coverage, not a general theorem.
 
-**Gate before any upstream submission:** compile the helper lemmas and theorem with the exact Physlib `v4.36.0` manifest, run the relevant Physlib test/build target, inspect the diff, then seek maintainer review. Until those steps pass, this remains a mathematically derived, proof-ready plan—not a formally verified Lean result.
+**Gate before any upstream submission:** do not submit a duplicate. First review and follow the existing PR #2131, whose current CI run builds the changed `PoissonBracket.lean` under the exact Lean 4.36.0 / Mathlib v4.36.0 pin. A separate contribution is warranted only if maintainers identify a remaining issue or the PR fails to merge and the maintainer team invites a replacement.
+
+
+## 8. Existing upstream implementation discovered — do not duplicate (2026-12-07)
+
+A live search found **Physlib PR #2131, “Poisson-bracket Jacobi identity and Hamiltonian-system corollary”**:
+https://github.com/leanprover-community/physlib/pull/2131
+
+- State: open, not draft, mergeable, not merged.
+- Base: \`leanprover-community/physlib:master\`.
+- Head: \`hkjtsgmc79-boop/physlib:feat/jacobi-next\`.
+- Inspected head SHA: \`ab1ea80a1868e922fa7f11ee1173150ec5147038\`.
+- The PR changes \`PoissonBracket.lean\`, \`HamiltonianMechanics/Basic.lean\`, \`PhaseSpace/Basic.lean\`, the Hamiltonian API map, and related PhyslibAlpha examples.
+- It implements \`poissonBracket_jacobi\` for jointly \`ContDiff ℝ 2\` observables, a restricted-domain \`HamiltonianSystem.poissonBracket_jacobi\`, and a \`poissonBracket_firstIntegrals\` corollary. The proof uses a constant canonical Poisson map (\`poissonSharp\`), proves its skew pairing identity, expresses a nested bracket using two Hessians, then invokes Mathlib's second-derivative symmetry to cancel the cyclic terms.
+- It also refactors the API so the domain-aware bracket lives on \`HamiltonianSystem\`; the Hilbert-coordinate bracket is named \`poissonBracketInHilbertCoords\`, and the general normed-space coordinate construction uses momentum covectors in the continuous dual. This is a serious attempt to address both parts of issue #1893. Whether its generalized dual-coordinate API fully matches maintainers' intended meaning of “co-ordinate functionals” is a review question, not something to assume.
+- The PR's body credits Art Mountain's earlier PR #1894. That earlier PR #1894 is now closed and was not merged. PR #2131 is the active successor to inspect.
+- Maintainer review comments on PR #2131 requested: make the bracket depend on \`HamiltonianSystem\`; keep the Jacobi result in \`PoissonBracket.lean\`; avoid unnecessary standalone mathematical helpers; and consider a more general dual-coordinate definition. The current head implements the first two directly, keeps the new helper declarations private in the target file, and adds the covector-coordinate formulation.
+- The two recorded review submissions are \`COMMENTED\`, not \`APPROVED\`; the fetched inline review threads were marked outdated and unresolved at inspection. Therefore the PR has not cleared final maintainer review, despite successful builds.
+
+### CI evidence on the current PR head
+
+GitHub Actions run \`46682246457\` (“Style linters”), triggered for the PR head on 2026-12-01, completed successfully. Its Lean-based job log explicitly records:
+
+- \`Built Physlib.ClassicalMechanics.HamiltonianMechanics.PoissonBracket\` (3.2s).
+- \`Build completed successfully (10589 jobs).\`
+- It then builds the changed dependent PhyslibAlpha modules, including CentralForce and Liouville-integrability modules, and records \`Build completed successfully (10834 jobs).\`
+- The Python style-linter and spelling-check jobs also completed successfully.
+
+This is actual CI compilation evidence for the PR head, not our local compilation. The separate PR description claims broader branch/check/axiom-audit totals; those broader totals have not been independently audited here. Our environment still has no Lean/Lake/Elan, so we did not rebuild the contributor branch locally.
+
+### What this changes
+
+The key deliverable is no longer to write another Jacobi theorem. That theorem already exists in a live upstream contribution and compiles on its branch. The productive next work is to track PR #2131, assess whether its reviewer feedback is fully satisfied, and only produce additional mathematics for a clearly remaining issue. The independent derivation and exact polynomial checks in this note are useful cross-checks, not a reason to create a competing PR.
