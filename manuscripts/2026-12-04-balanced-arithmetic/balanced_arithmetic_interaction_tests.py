@@ -150,10 +150,17 @@ def main():
         out["laws"][f"{name}_absorptive"] = all(
             tand(a, tor(a, b)) == a and tor(a, tand(a, b)) == a
             for a, b in itertools.product(TRITS, repeat=2))
-        # lattice distributivity: min distributes over max and vice versa
-        out["laws"][f"{name}_distributes_over_other"] = all(
-            (tand(a, tor(b, c)) == tor(tand(a, b), tand(a, c)))
-            for a, b, c in itertools.product(TRITS, repeat=3))
+        # lattice distributivity: each gate distributes over the other.
+        # The prior loop hard-coded min-over-max for both keys, so max-over-min
+        # was never evaluated. Select the dual identity for the tor iteration.
+        if g is tand:
+            out["laws"][f"{name}_distributes_over_other"] = all(
+                tand(a, tor(b, c)) == tor(tand(a, b), tand(a, c))
+                for a, b, c in itertools.product(TRITS, repeat=3))
+        else:
+            out["laws"][f"{name}_distributes_over_other"] = all(
+                tor(a, tand(b, c)) == tand(tor(a, b), tor(a, c))
+                for a, b, c in itertools.product(TRITS, repeat=3))
     out["laws"]["gate_identities"] = {
         "tand_identity": POS,   # min(x, +1) = x
         "tor_identity": NEG,    # max(x, -1) = x
