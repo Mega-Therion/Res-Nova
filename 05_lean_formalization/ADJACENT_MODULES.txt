@@ -727,6 +727,11 @@ SecondOrderTorsionEntropy.lean
 SpectralGap.lean
 StiefelProjector.lean
 T14Constructor.lean
+ThreeWallCorridor.lean           # Muse BLK-2389 corridor schema (stdlib only; step/poss/cost uninterpreted).
+ThreeWallCorridorBound.lean      # Devin CLI: trit corridor, cost = First Rung order gap; below one bit
+                                 # every affordable history is constant, at one bit it branches.
+ThreeWallCorridorConstructor.lean # Devin CLI: poss = ker Hol (T14); no kernel generator => dead corridor;
+                                 # two kernel generators => two branches. Unit step price adopted.
 ThetaStar.lean
 Threshold.lean
 TorsionfulModularHamiltonian.lean

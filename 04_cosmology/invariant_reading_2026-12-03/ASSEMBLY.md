@@ -77,7 +77,8 @@ moves. The density per volume does not, for w = −1.
 
 ## Non-claims
 
-This page does not derive ρ_Λ, does not derive a₀, does not revive μ_dual,
+This page does not derive ρ_Λ, does not derive a₀, does not revive the falsified
+interpolating function,
 does not amend `CANON.md`, and does not promote the Hamilgrangian channel
 reading from [O] to a degree of freedom. The pre-registration and the sample
 definition are written and left as written. Their scores are separate records:
