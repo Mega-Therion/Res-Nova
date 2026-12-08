@@ -1,0 +1,85 @@
+{
+  "status": "exploratory_conditional_toy_simulator",
+  "warning": "These residuals are not a validated AeST prediction and do not constitute a D7 satellite exclusion.",
+  "model": "Newtonian two-body orbit plus phenomenological range-controlled correction",
+  "inputs": {
+    "altitude_km": 700.0,
+    "radius_m": 7078136.3,
+    "orbits": 2.0,
+    "samples_per_orbit": 360,
+    "live_scalar_range_m": 0.00010999999999999999,
+    "correction_range_m": Infinity,
+    "held_alpha": 0.0,
+    "mu_earth_m3_s2": 398600441800000.0
+  },
+  "live_bounds": {
+    "eta_active_conditional_95": [
+      -7.6643e-14,
+      7.6592e-14
+    ],
+    "scalar_range_m": [
+      0.00011,
+      0.0001181
+    ],
+    "minimal_single_metric_active_benchmark": 0.0
+  },
+  "branches": [
+    {
+      "name": "gr_minimal_universal",
+      "status": "live benchmark",
+      "alpha_min": 0.0,
+      "alpha_max": 0.0,
+      "alpha_used": 0.0,
+      "range_m": 0.00010999999999999999,
+      "correction_note": "Minimal single-metric AeST benchmark: universal matter coupling, so the composition-dependent active residual is zero.",
+      "max_abs_radial_residual_m": 0.0,
+      "rms_radial_residual_m": 0.0,
+      "max_abs_speed_residual_m_s": 0.0,
+      "period_s": 5926.378191990977
+    },
+    {
+      "name": "dragged_live_bound_low",
+      "status": "exploratory conditional envelope",
+      "alpha_min": -7.6643e-14,
+      "alpha_max": -7.6643e-14,
+      "alpha_used": -7.6643e-14,
+      "range_m": 0.00010999999999999999,
+      "correction_note": "Toy universal orbital correction evaluated at the lower endpoint of the stored conditional active summary interval.",
+      "max_abs_radial_residual_m": 1.082196831703186e-06,
+      "rms_radial_residual_m": 6.554160812904798e-07,
+      "max_abs_speed_residual_m_s": 1.1450538295321167e-09,
+      "period_s": 5926.378191990977
+    },
+    {
+      "name": "dragged_live_bound_high",
+      "status": "exploratory conditional envelope",
+      "alpha_min": 7.6592e-14,
+      "alpha_max": 7.6592e-14,
+      "alpha_used": 7.6592e-14,
+      "range_m": 0.00010999999999999999,
+      "correction_note": "Toy universal orbital correction evaluated at the upper endpoint of the stored conditional active summary interval.",
+      "max_abs_radial_residual_m": 1.084059476852417e-06,
+      "rms_radial_residual_m": 6.535319982613264e-07,
+      "max_abs_speed_residual_m_s": 1.1477823136374354e-09,
+      "period_s": 5926.378191990977
+    },
+    {
+      "name": "held_unresolved_placeholder",
+      "status": "open D7 branch placeholder",
+      "alpha_min": 0.0,
+      "alpha_max": 0.0,
+      "alpha_used": 0.0,
+      "range_m": 0.00010999999999999999,
+      "correction_note": "No finalized held-branch posterior is present; alpha is an explicit user-overridable placeholder and defaults to zero.",
+      "max_abs_radial_residual_m": 0.0,
+      "rms_radial_residual_m": 0.0,
+      "max_abs_speed_residual_m_s": 0.0,
+      "period_s": 5926.378191990977
+    }
+  ],
+  "provenance": {
+    "authority_map": "../../CURRENT_STATE_READ_THIS_FIRST.md",
+    "sensitivity_report": "LLR_COMPRESSION_SENSITIVITY_AND_AEST_OBSERVATIONAL_TESTS.md",
+    "comparison_report": "LLR_MICROSCOPE_ACTIVE_PASSIVE_COMPARISON.md"
+  }
+}
