@@ -56,8 +56,8 @@
       "quotation_type": "paraphrase",
       "source_locator": "CLAIM_EVIDENCE_LEDGER.md#CLM-02",
       "falsifiability": {
-        "test": null,
-        "scope": null,
+        "test": "MuProjection.quadratic_law_root_unique proves uniqueness among positive roots; MuProjection.mu_simple_eq_cos proves the projection identity; MuProjection.laws_differ distinguishes x/(1+x) from x/sqrt(1+x^2).",
+        "scope": "The two positive-root quadratic boundary candidates and the projection identity formalized in 05_lean_formalization/MuProjection.lean.",
         "result": "not_run"
       },
       "last_verified_commit": "934b7eee88ac4f4cb028cc096c63ecf37fbed897"
@@ -343,8 +343,8 @@
       "quotation_type": "paraphrase",
       "source_locator": "CLAIM_EVIDENCE_LEDGER.md#CLM-11",
       "falsifiability": {
-        "test": "Measurement of an astrophysical black hole in unperturbed equilibrium with spin a* > 0.95 where accretion disk truncation outside the ISCO and coronal reflection Comptonization biases are conclusively ruled out (e.g., resolving the Cygnus X-1 Miller-Jones et al. 2021 and GRS 1915+105 tension).",
-        "scope": "Astrophysical black hole spin spectroscopy (X-ray reflection & continuum fitting) and gravitational wave ringdown.",
+        "test": "SovereignSpinCeiling.two_theta_sub_theta_sq, sovereign_spin_ceiling_eq, and sovereign_spin_ceiling_enclosure prove the algebraic ceiling and its 0.914–0.915 enclosure; the astrophysical spin measurement remains an independent empirical test.",
+        "scope": "Formal algebraic ceiling in 05_lean_formalization/SovereignSpinCeiling.lean plus independent astrophysical black-hole spin measurements.",
         "result": "inconclusive"
       },
       "last_verified_commit": "934b7eee88ac4f4cb028cc096c63ecf37fbed897"
@@ -411,7 +411,7 @@
     },
     {
       "id": "CLM-14",
-      "wording": "Legendre dual: p = x^2/(1+x), x(p) = (p + sqrt(p^2+4p))/2, H_dual(p) = p x(p) - F(x(p)) strictly convex with H'' = 1/F''.",
+      "wording": "For x > 0, the constitutive flux p(x) = x^2/(1+x) satisfies p(x)(1+x) = x^2, which is the algebraic Legendre inversion identity formalized in Hamilgrangian.lean.",
       "state": "formally-verified",
       "assurance_level": "formal-algebraic",
       "formal_artifacts": [
@@ -420,20 +420,20 @@
       "computational_artifacts": [],
       "data_artifacts": [],
       "assumptions": [
-        "F is strictly convex on the domain, so the Legendre transform is well defined."
+        "x > 0 and p(x) is the constitutive flux p(x) = x^2/(1+x)."
       ],
       "verification_commands": [
         "cd 05_lean_formalization && bash verify_all_proofs.sh"
       ],
       "independent_witness": "assurance/evidence/res_nova_verify_final.log",
-      "limitations": "Establishes the transform and its convexity. No physical interpretation of the conjugate momentum is established here. Retired branch: F_dual / mu_dual = x/(1+x) was falsified on 2026-09-12 (TARGET_D7_COVARIANT_COMPLETION.md sec.4). This record is mathematics about that function and gives no physical support to the live theory (mu_std).",
+      "limitations": "Establishes the algebraic identity p(x)(1+x) = x^2 only. The explicit inverse formula, strict convexity of a separately defined H_dual, and H'' = 1/F'' require additional declarations. No physical interpretation of the conjugate momentum is established here. Retired branch: F_dual / mu_dual = x/(1+x) was falsified on 2026-09-12 (TARGET_D7_COVARIANT_COMPLETION.md sec.4). This record is mathematics about that function and gives no physical support to the live theory (mu_std).",
       "status_owner": "Res-Nova formalization maintainers",
       "claim_type": "algebraic-identity",
       "quotation_type": "paraphrase",
       "source_locator": "CLAIM_EVIDENCE_LEDGER.md#CLM-14",
       "falsifiability": {
-        "test": null,
-        "scope": null,
+        "test": "Hamilgrangian.legendre_quadratic proves p_flux(x)(1+x)=x^2 for x>0; the explicit inverse, strict convexity, and second-derivative identity are not asserted by this record.",
+        "scope": "The positive-domain algebraic identity formalized by Hamilgrangian.legendre_quadratic.",
         "result": "not_run"
       },
       "last_verified_commit": "934b7eee88ac4f4cb028cc096c63ecf37fbed897"
@@ -491,8 +491,8 @@
       "quotation_type": "paraphrase",
       "source_locator": "PillarIV_AntiDriftGate.lean (corrected theorem set)",
       "falsifiability": {
-        "test": null,
-        "scope": null,
+        "test": "PillarIV.mu_one, PillarIV.gksl_steady_state_exists, PillarIV.steady_state_is_fixed_point, PillarIV.trace_steady_state, and PillarIV.twoChannelUnion_strictMonoOn are the Lean declarations supporting the stated subclaims; the retracted anti-drift iff is excluded.",
+        "scope": "The GKSL steady-state, unit-trace, threshold, and two-channel monotonicity results in 05_lean_formalization/PillarIV_AntiDriftGate.lean.",
         "result": "not_run"
       },
       "last_verified_commit": "934b7eee88ac4f4cb028cc096c63ecf37fbed897"
@@ -1256,7 +1256,7 @@
     },
     {
       "id": "CLM-D9-02",
-      "wording": "The live interpolating function embeds into AeST by calculus: J_std(Y) = F_std(sqrt Y) gives 2 J'(Y) = mu_std(sqrt Y) and J'(Y) > 0 for Y > 0.",
+      "wording": "For Y > 0, the AeST scalar embedding satisfies J_std'(Y) = mu_std(sqrt Y)/2 and J_std'(Y) > 0, as formalized by the derivative and positivity theorems in SZStdEmbedding.lean.",
       "state": "formally-verified",
       "assurance_level": "lean-verified",
       "claim_type": "mathematical-theorem",
@@ -1277,8 +1277,8 @@
       "quotation_type": "paraphrase",
       "source_locator": "TARGET_D9_SKORDIS_ZLOSNIK_EMBEDDING.md (status 2026-09-27); SZStdEmbedding.lean",
       "falsifiability": {
-        "test": "substitutability: replace mu_std by an arbitrary function and require the proof to fail",
-        "scope": "SZStdEmbedding.lean",
+        "test": "SZStdEmbedding.hasDerivAt_Jstd proves J_std'(Y) = mu_std(sqrt Y)/2 and SZStdEmbedding.Jstd_deriv_pos proves positivity for Y > 0; a disposable mutation replacing muStd must fail at these obligations.",
+        "scope": "The derivative and positivity obligations for J_std in 05_lean_formalization/SZStdEmbedding.lean, including the planned mutation fixture.",
         "result": "not_run"
       },
       "last_verified_commit": "4d2b8cf37fd3a9c599733475a8c8a143032f3cf2",

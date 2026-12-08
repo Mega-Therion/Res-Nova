@@ -1,0 +1,245 @@
+name: fresh-clone-nightly-issue-302
+
+# Fresh-clone reproduction for Res-Nova issue #302.
+# Configure repository variable RES_NOVA_TARGET_AUTHORIZATION_REF before enabling
+# scheduled runs. The value is an approval/reference identifier, not a secret.
+
+on:
+  schedule:
+    - cron: "37 7 * * *"
+  workflow_dispatch:
+    inputs:
+      record:
+        description: "Record only: write a receipt without comparing to the known-good receipt"
+        required: false
+        default: false
+        type: boolean
+      target_authorization_ref:
+        description: "Approved target authorization reference for this run"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  # Required only by the scheduled failure-alert step below.
+  issues: write
+
+concurrency:
+  group: fresh-clone-nightly-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fresh-clone-repro:
+    name: Fresh-clone Lean reproduction and receipt
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    container:
+      image: ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+    defaults:
+      run:
+        shell: bash
+    env:
+      ELAN_VERSION: v4.2.4
+      ELAN_SHA256: 42b94d4244e8353142c456ec0e4ca6528fd898a6c604d4059f494e706e431f63
+      OUT: _fresh_clone
+      TARGET_AUTHORIZATION_REF: ${{ inputs.target_authorization_ref || vars.RES_NOVA_TARGET_AUTHORIZATION_REF }}
+
+    steps:
+      - name: Install container prerequisites
+        id: prereqs
+        run: |
+          set -euo pipefail
+          export DEBIAN_FRONTEND=noninteractive
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            build-essential ca-certificates curl git python3 tar xz-utils zstd
+          rm -rf /var/lib/apt/lists/*
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - name: Verify external-target authorization bundle
+        id: target
+        run: |
+          set -euo pipefail
+          : "${TARGET_AUTHORIZATION_REF:?Set workflow_dispatch.target_authorization_ref or repository variable RES_NOVA_TARGET_AUTHORIZATION_REF}"
+          mkdir -p "$OUT"
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          payload = {
+              "issue": "#302",
+              "authorization_ref": os.environ["TARGET_AUTHORIZATION_REF"],
+              "github_run_id": os.environ["GITHUB_RUN_ID"],
+              "github_sha": os.environ["GITHUB_SHA"],
+              "runner_os": os.environ.get("RUNNER_OS", "unknown"),
+              "runner_arch": os.environ.get("RUNNER_ARCH", "unknown"),
+              "recorded_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "network_requirements": ["github", "Elan release archive", "package repositories", "Mathlib cache"],
+              "artifact_retention": "GitHub Actions artifact retention",
+              "credential_policy": "public repository read; no PAT or registry credential for public route",
+          }
+          Path(os.environ["OUT"], "target-authorization.json").write_text(json.dumps(payload, indent=2) + "\n")
+          PY
+
+      - name: Fresh checkout without persisted credentials
+        id: checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Assert a fresh tree
+        id: fresh
+        run: |
+          set -euo pipefail
+          stale="$(find . -name .lake -prune -print)"
+          for d in "$HOME/.elan" "$HOME/.cache/mathlib"; do
+            if [ -e "$d" ]; then stale="$stale $d"; fi
+          done
+          if [ -n "$stale" ]; then
+            echo "::error title=Not a fresh clone::found before build:$stale"
+            exit 1
+          fi
+
+      - name: Record execution identity
+        id: identity
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT"
+          {
+            echo "github_sha=$GITHUB_SHA"
+            echo "github_run_id=$GITHUB_RUN_ID"
+            echo "github_run_attempt=$GITHUB_RUN_ATTEMPT"
+            echo "image=ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b"
+            echo "elan_version=$ELAN_VERSION"
+            echo "elan_sha256=$ELAN_SHA256"
+            git rev-parse HEAD
+          } | tee "$OUT/identity.txt"
+
+      - name: Receipt tool self-test
+        id: selftest
+        run: python3 scripts/lean_receipt.py --self-test
+
+      - name: Install pinned Elan release
+        id: elan
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          curl -sSfL --retry 3 -o "$tmp/elan.tar.gz" \
+            "https://github.com/leanprover/elan/releases/download/${ELAN_VERSION}/elan-x86_64-unknown-linux-gnu.tar.gz"
+          printf '%s  %s\n' "$ELAN_SHA256" "$tmp/elan.tar.gz" | sha256sum -c -
+          tar -xzf "$tmp/elan.tar.gz" -C "$tmp"
+          "$tmp/elan-init" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch exact Mathlib cache
+        id: cache
+        timeout-minutes: 30
+        working-directory: 05_lean_formalization
+        run: |
+          set -euo pipefail
+          test "$(cat lean-toolchain)" = 'leanprover/lean4:v4.33.0-rc1'
+          test "$(python3 -c 'import json; print(json.load(open("lake-manifest.json"))["packages"][0]["rev"])')" = '5eec30bc56ed5a23be2e27c544a949ba0bceddeb'
+          lean --version
+          lake --version
+          lake exe cache get 2>&1 | tee "../../$OUT/cache.log"
+
+      - name: Run trusted Lean proof gate
+        id: gate
+        timeout-minutes: 100
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT/receipt"
+          (cd 05_lean_formalization && bash verify_all_proofs.sh) 2>&1 | tee "$OUT/gate.log"
+
+      - name: Build and compare deterministic receipt
+        id: receipt
+        env:
+          RECORD: ${{ inputs.record }}
+        run: |
+          set -euo pipefail
+          if [ "$RECORD" = "true" ]; then
+            mode=(--write)
+          else
+            mode=(--write --check)
+          fi
+          python3 scripts/lean_receipt.py "${mode[@]}" --log "$OUT/gate.log" --out "$OUT/receipt"
+
+      - name: Write status manifest and artifact hashes
+        id: status
+        if: always()
+        env:
+          STEPS_JSON: ${{ toJSON(steps) }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          out = Path(os.environ["OUT"])
+          steps = json.loads(os.environ.get("STEPS_JSON", "{}"))
+          stages = []
+          for name, step in steps.items():
+              stages.append({"name": name, "outcome": step.get("outcome", "unknown"), "conclusion": step.get("conclusion", "unknown")})
+          artifacts = {}
+          for path in sorted(out.rglob("*")):
+              if path.is_file() and path.name not in {"status.json", "status.json.tmp"}:
+                  artifacts[str(path.relative_to(out))] = hashlib.sha256(path.read_bytes()).hexdigest()
+          status = {
+              "schema_version": "phase1-run-status-1",
+              "issue": "#302",
+              "commit": os.environ["GITHUB_SHA"],
+              "image": "ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b",
+              "ended_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "stages": stages,
+              "artifacts": artifacts,
+          }
+          tmp = out / "status.json.tmp"
+          tmp.write_text(json.dumps(status, indent=2) + "\n")
+          tmp.replace(out / "status.json")
+          PY
+
+      - name: Upload complete issue #302 evidence
+        id: upload
+        if: always() && steps.gate.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fresh-clone-lean-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: error
+          retention-days: 14
+          path: |
+            ${{ env.OUT }}/target-authorization.json
+            ${{ env.OUT }}/identity.txt
+            ${{ env.OUT }}/cache.log
+            ${{ env.OUT }}/gate.log
+            ${{ env.OUT }}/receipt/LEAN_RECEIPT.txt
+            ${{ env.OUT }}/receipt/LEAN_RECEIPT.sha256
+            ${{ env.OUT }}/status.json
+
+      - name: Alert scheduled failures
+        if: failure() && github.event_name == 'schedule'
+        uses: actions/github-script@v7
+        env:
+          STEPS_JSON: ${{ toJSON(steps) }}
+        with:
+          script: |
+            const title = 'Fresh-clone Lean reproduction diverged';
+            const steps = JSON.parse(process.env.STEPS_JSON || '{}');
+            const order = ['prereqs', 'target', 'checkout', 'fresh', 'identity', 'selftest', 'elan', 'cache', 'gate', 'receipt', 'status', 'upload'];
+            const outcome = id => (steps[id] && steps[id].outcome) || 'not run';
+            const failed = order.find(id => outcome(id) === 'failure') || 'unknown';
+            const { owner, repo } = context.repo;
+            const runUrl = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
+            const body = [
+              `Scheduled issue #302 fresh-clone validation failed on \`${context.sha.slice(0, 12)}\`.`,
+              '', `- Run: ${runUrl}`, `- First failing stage: \`${failed}\``,
+              `- Stages: ${order.map(id => `${id}=${outcome(id)}`).join(', ')}`,
+              '', 'Preserve the uploaded status manifest, receipt pair, gate log, and identity record.'
+            ].join('\n');
+            const open = await github.paginate(github.rest.issues.listForRepo, {owner, repo, state: 'open', per_page: 100});
+            const existing = open.find(i => !i.pull_request && i.title === title);
+            if (existing) {
+              await github.rest.issues.createComment({owner, repo, issue_number: existing.number, body});
+            } else {
+              await github.rest.issues.create({owner, repo, title, body});
+            }
