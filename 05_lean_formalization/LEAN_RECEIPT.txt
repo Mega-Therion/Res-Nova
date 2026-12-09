@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 219
+targets-verified: 220
 target: AGLPIndex.lean
 target: AQUALWeakForm.lean
 target: AQUALWeakFormDraft.lean
@@ -79,6 +79,7 @@ target: Decoherence.lean
 target: DiagonalConeIndex.lean
 target: DispersionQuadrature.lean
 target: DoubletTripletSplit.lean
+target: DriftConeDuality.lean
 target: DualChannelDerivation.lean
 target: E6LightSlots.lean
 target: E6TwentySevenSU5.lean
@@ -229,7 +230,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 867
+axiom-footprints: 872
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.aestCurlEnergy_nonneg' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_factor' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_zero_of_matched' depends on axioms: [propext]
@@ -504,6 +505,11 @@ axioms: DispersionQuadrature.lean 'DispersionQuadrature.q3d_strict_decreasing_in
 axioms: DispersionQuadrature.lean 'DispersionQuadrature.sq_eq_zero_iff' depends on axioms: [propext]
 axioms: DispersionQuadrature.lean 'DispersionQuadrature.sq_nonneg_int' depends on axioms: [propext, Quot.sound]
 axioms: DispersionQuadrature.lean 'DispersionQuadrature.sq_pos_of_ne_zero' depends on axioms: [propext]
+axioms: DriftConeDuality.lean 'DriftConeDuality.canonical_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: DriftConeDuality.lean 'DriftConeDuality.cos_drift_eq_sin_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: DriftConeDuality.lean 'DriftConeDuality.drift_sine_sq_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: DriftConeDuality.lean 'DriftConeDuality.gate_eq_one_sub_sin_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: DriftConeDuality.lean 'DriftConeDuality.sin_drift_eq_cos_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Branching.lean 'ResNova.E8Branching.branch27_three_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Branching.lean 'ResNova.E8Branching.branch_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Branching.lean 'ResNova.E8Branching.d5_gram_eq_four_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
