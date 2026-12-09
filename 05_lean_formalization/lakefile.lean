@@ -269,6 +269,11 @@ lean_lib «ResNovaFormal» where
     `ExpanderQuantumChannel,
     `OrbifoldUCPBridge,
     `MestreNagaoConcentration,
+    -- ADDED 2026-12-09 (BLK-2582). Measure-concentration successor rungs to
+    -- MestreNagaoConcentration: Chebyshev T3, weighted exponential Markov
+    -- (Chernoff), one-sided Cantelli tail, Hasse-normalized weighted tail
+    -- concentration and its unweighted tail-count corollary.
+    `MeasureConcentrationRungs,
     -- New Inward Bridge directions (2026-12-02; adjacent, not Table 2).
     `ExpanderTomographyBridge,
     `SymplecticSpinGlassBridge,

@@ -742,6 +742,10 @@ LensingMetricGeometry.lean       # R3.WLENS <-> math.DG: general d(Sbar)/dR = 2(
 ExpanderQuantumChannel.lean      # F4.RH <-> quant-ph: doubly stochastic transition, Ramanujan spectral gap, exponential l2 mixing decay
 OrbifoldUCPBridge.lean           # R1.ORB9 <-> math.OA: Z9 character orthogonality, Z9->Z3 triality quotient, UCP twirling projection
 MestreNagaoConcentration.lean    # F4.BSD <-> math.PR: Hasse-normalized Chebyshev T2, weighted Markov/Chebyshev, Mestre-Nagao Cauchy-Schwarz
+MeasureConcentrationRungs.lean   # ADDED 2026-12-09 (BLK-2582). Successor measure-concentration rungs:
+                                 # Chebyshev T3 bounded on [-1,1], weighted exponential Markov
+                                 # (Chernoff), one-sided Cantelli tail, Hasse-normalized weighted
+                                 # tail concentration + unweighted tail-count corollary.
 ExpanderTomographyBridge.lean    # Angle 4+6 coupled: Ramanujan expander QFI attenuation and discrete Cramer-Rao growth
 SymplecticSpinGlassBridge.lean   # math.SG <-> cond-mat.dis-nn: BBP spectral outlier transition and symplectic spectral Lipschitz stability
 CategoryChaosCopulaBridge.lean   # math.CT <-> nlin.CD: Copula operad KL / Gibbs inequality and mutual information non-negativity
