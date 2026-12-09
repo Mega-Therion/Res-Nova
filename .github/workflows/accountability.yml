@@ -56,3 +56,6 @@ jobs:
         env:
           RES_NOVA: ${{ github.workspace }}
         run: python3 scripts/check_proof_gate.py
+      - name: proof gate two-tier regression test (Res-Nova only)
+        if: github.repository == 'Mega-Therion/Res-Nova'
+        run: python3 scripts/test_two_tier_gate.py
