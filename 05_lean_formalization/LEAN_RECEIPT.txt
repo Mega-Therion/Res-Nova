@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 214
+targets-verified: 216
 target: AGLPIndex.lean
 target: AQUALWeakForm.lean
 target: AQUALWeakFormDraft.lean
@@ -133,6 +133,7 @@ target: MandelbrotBoundary.lean
 target: MasterEquationCore.lean
 target: MasterEquationSpec.lean
 target: MestreNagaoConcentration.lean
+target: MobiusHolonomy.lean
 target: ModelIdentity.lean
 target: ModelIdentityBindings.lean
 target: MuNDuality.lean
@@ -184,6 +185,7 @@ target: SU2FiniteFaithfulness.lean
 target: SU2MatrixEnvelope.lean
 target: SZStdEmbedding.lean
 target: SchoenBundle.lean
+target: ScrewHolonomy.lean
 target: SecondOrderTorsionEntropy.lean
 target: ShadowLadderStreams.lean
 target: SingleMetricSlipCancellation.lean
@@ -224,7 +226,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 833
+axiom-footprints: 852
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.aestCurlEnergy_nonneg' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_factor' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_zero_of_matched' depends on axioms: [propext]
@@ -567,13 +569,22 @@ axioms: GKSLMinimaxBridge.lean 'ResNova.GKSLMinimaxBridge.qfiAttenuation_hasDeri
 axioms: GODActionKinematics.lean 'GODTheory.aqual_simple_mu_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GODActionKinematics.lean 'GODTheory.btfr_algebraic_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GODActionKinematics.lean 'GODTheory.dual_channel_poly_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.capArea_div_hemisphereArea_eq_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.capArea_eq_gate_mul_hemisphereArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.capArea_half_pi_eq_hemisphereArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.coneHalfAngleFromGate_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.deriv_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.gate_coneHalfAngleFromGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.gate_eq_capArea_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.gate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.height_eq_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.kappa_eq_sin_coneHalfAngleFromGate' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.kappa_gate_eq_sin' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.kappa_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.kappa_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.normalizedSolidAngle_eq_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.solidAngle_eq_two_pi_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GateHolonomySusceptibility.lean 'ResNova.GateHolonomy.susceptibility_eq_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: GenerationCycleChirality.lean 'GenerationCycle.cycle_orientation_asymmetry' depends on axioms: [propext, Quot.sound]
 axioms: GenerationCycleChirality.lean 'GenerationCycle.orientation_disagrees_everywhere' depends on axioms: [propext]
@@ -659,6 +670,11 @@ axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.mestreNa
 axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.mestreNagao_hasse_l2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.weighted_chebyshev_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.weighted_markov_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: MobiusHolonomy.lean 'MobiusHolonomy.act_comp' does not depend on any axioms
+axioms: MobiusHolonomy.lean 'MobiusHolonomy.axes_are_independent' does not depend on any axioms
+axioms: MobiusHolonomy.lean 'MobiusHolonomy.c2_universally_direction_blind' does not depend on any axioms
+axioms: MobiusHolonomy.lean 'MobiusHolonomy.involution_is_not_triviality' does not depend on any axioms
+axioms: MobiusHolonomy.lean 'MobiusHolonomy.mobius_involution_real' does not depend on any axioms
 axioms: ModelIdentity.lean 'ResNova.ModelIdentity.canonical_a0SI' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ModelIdentity.lean 'ResNova.ModelIdentity.canonical_established_items' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ModelIdentity.lean 'ResNova.ModelIdentity.canonical_generationTargetZ' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -862,6 +878,11 @@ axioms: RimOffset.lean 'Leibniz.RimOffset.rim_quad_coeff' depends on axioms: [pr
 axioms: RimOffset.lean 'Leibniz.RimOffset.rim_quad_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: RimOffset.lean 'Leibniz.RimOffset.rim_ratio_at_one_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: RimOffset.lean 'Leibniz.RimOffset.rim_ratio_from_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: ScrewHolonomy.lean 'ScrewHolonomy.closure_iff' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHolonomy.lean 'ScrewHolonomy.loops_eq_add' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHolonomy.lean 'ScrewHolonomy.nonclosure_independent_of_start' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHolonomy.lean 'ScrewHolonomy.reverse_pitch_undoes' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHolonomy.lean 'ScrewHolonomy.screw_never_closes' depends on axioms: [propext, Quot.sound]
 axioms: SingleMetricSlipCancellation.lean 'ResNova.SingleMetricSlipCancellation.aest_self_stress_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SingleMetricSlipCancellation.lean 'ResNova.SingleMetricSlipCancellation.aqual_on_shell_aniso' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SingleMetricSlipCancellation.lean 'ResNova.SingleMetricSlipCancellation.deltaMond_slip_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
