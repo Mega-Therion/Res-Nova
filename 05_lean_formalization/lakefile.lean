@@ -269,6 +269,16 @@ lean_lib «ResNovaFormal» where
     `ExpanderQuantumChannel,
     `OrbifoldUCPBridge,
     `MestreNagaoConcentration,
+    -- ADDED 2026-12-09 (BLK-2582). Measure-concentration successor rungs to
+    -- MestreNagaoConcentration: Chebyshev T3, weighted exponential Markov
+    -- (Chernoff), one-sided Cantelli tail, Hasse-normalized weighted tail
+    -- concentration and its unweighted tail-count corollary.
+    `MeasureConcentrationRungs,
+    -- ADDED 2026-12-09 (Devin dispatch, RY-commissioned). Spherical cap measure
+    -- concentration: exact cap fractions (S1, S2, S3), consistency with the
+    -- cap/hemisphere normalisation, monotone shrinkage in dimension, geometric
+    -- decay in the polar exponent, and the S2 cosine second moment.
+    `SphericalCapConcentration,
     -- New Inward Bridge directions (2026-12-02; adjacent, not Table 2).
     `ExpanderTomographyBridge,
     `SymplecticSpinGlassBridge,
