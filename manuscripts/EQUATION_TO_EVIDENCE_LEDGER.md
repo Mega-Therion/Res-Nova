@@ -32,3 +32,28 @@
 4. Do not mix branches or parameters across tests.
 5. Report every failed preregistered test and all post-hoc changes.
 6. If C2/C3 or full covariant constraints remain open, publish only a narrower benchmark/variational paper with explicit limitations.
+
+---
+
+## Refresh — 2026-12-09 (devin_cli, publication-track completion)
+
+The rows above govern the variational/SPARC manuscript and remain in force.
+This refresh adds the evidence rows for the December batch papers. Pinned
+receipts: canon gate `scripts/check_canon.py` exit 0 (2026-12-09); builds
+verified on current trees the same day.
+
+| Claim / equation | Tier | Pinned evidence | What it establishes | What it does not / release gate |
+|---|---|---|---|---|
+| First Rung pass/compose rule; balanced trits {−1,0,+1}, x+x+x=0 | [P] for the algebra; [H]/[O] for the continuation corridor | `manuscripts/2026-12-03-first-rung-monograph/` xelatex ×2 exit 0 (2026-12-09); proof inventory in-repo | A compact algebraic kernel is machine-checked | The corridor/analytic continuation is hypothesis-lane; no upgrade by prose; paired conceptual relation to Balanced Arithmetic documented in both papers |
+| Balanced Arithmetic interaction laws; canonical honest scan | [P] for tested laws; scan null result is a negative result | interaction tests exit 0 (2026-12-09); `manuscripts/2026-12-04-balanced-arithmetic/` xelatex ×2 exit 0 | The tested interaction layer typechecks; the canonical scan found no solutions, reported as such | The scan's null result is not evidence of absence beyond the scanned family; ⊕ is adopted [A], not derived from the First Rung (R10 boundary stated in-text) |
+| I.T.T. chiral band: |κ − 1/√2| ≤ (δρ)²/2 from |x| ≤ x²/2 | [P] | `manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.tex`; Lean band lemmas; canon gate exit 0 | The band is elementary algebra machine-checked | Does not measure ρ or select a value of κ |
+| I.T.T. a₀ working measurement 1.1607×10⁻¹⁰ m/s², bootstrap [0.972, 1.295]×10⁻¹⁰ | [D] | `02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json` treatment T1, re-read 2026-12-02 | The scale is measured, not fitted per galaxy | No dataset selects the horizon value; horizon reading is a consistency observation only [O] |
+| I.T.T. horizon KMS matching a = cH with 2π cancelling | [P] algebra | `HorizonScale.lean` in gate | Machine-checked algebra | The thermal-period 2π in a₀ = cH₀/2π is open [O]; the coincidence is not a derivation |
+| E8 → SO(10) branching: 248 = 45 ⊕ 120 ⊕ 16 ⊕ 16̄ ⊕ 1 with four-16/four-anti-16 spinor count | [P] | `hood/artifacts/2026-12-06__muse__branching-paper-package/E8Branching/` lake build exit 0, 3005 jobs, zero sorry, standard axioms only; `#print axioms` verified 2026-12-09; paper pdflatex ×2 exit 0, 5pp | The branching arithmetic and spinor census are machine-checked | Weight-level formalization only: it establishes the representation arithmetic, not a physical embedding of the Standard Model; must ship framed as formalization-of-record |
+| Two-hands selection: z²⁵ symmetry, K=2 favored among tested K | [P] for symmetry algebraic checks; [O] for K | I.T.T. manuscript §selection; canon R-series | The one-loop coefficient is real for every tested K ≥ 2 | K=2 is a conjecture: the vacuum consists of uncontracted loops; analytic continuation is a hypothesis [H]; reading capacity N ln 3 as achieved throughput is forbidden [X] |
+
+## Refresh release rules
+
+7. Batch papers ship with their tier ledger visible in-text; no tier inflation at deposit time.
+8. The E8 branching paper is pdflatex; the successor series is xelatex — release checklists must name the engine per paper.
+9. Superseded Zenodo DOIs in bibliographies are permanent correct citations of supersession; sibling DOI cross-references are optional post-deposit mechanics, never a gate.
