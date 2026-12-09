@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 221
+targets-verified: 220
 target: AGLPIndex.lean
 target: AQUALWeakForm.lean
 target: AQUALWeakFormDraft.lean
@@ -135,7 +135,6 @@ target: ListInitialAlgebra.lean
 target: MandelbrotBoundary.lean
 target: MasterEquationCore.lean
 target: MasterEquationSpec.lean
-target: MeasureConcentrationRungs.lean
 target: MestreNagaoConcentration.lean
 target: MobiusHolonomy.lean
 target: ModelIdentity.lean
@@ -231,7 +230,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 877
+axiom-footprints: 872
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.aestCurlEnergy_nonneg' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_factor' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_zero_of_matched' depends on axioms: [propext]
@@ -684,11 +683,6 @@ axioms: MandelbrotBoundary.lean 'MandelbrotBoundary.orbit_inverse_is_the_paramet
 axioms: MandelbrotBoundary.lean 'MandelbrotBoundary.parameter_set_holds_two_points' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MandelbrotBoundary.lean 'MandelbrotBoundary.two_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MandelbrotBoundary.lean 'MandelbrotBoundary.two_in_escape_level_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-axioms: MeasureConcentrationRungs.lean 'ResNova.MeasureConcentration.chebyshev_T3_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
-axioms: MeasureConcentrationRungs.lean 'ResNova.MeasureConcentration.hasse_tail_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-axioms: MeasureConcentrationRungs.lean 'ResNova.MeasureConcentration.mestreNagao_weighted_tail_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
-axioms: MeasureConcentrationRungs.lean 'ResNova.MeasureConcentration.weighted_cantelli_one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
-axioms: MeasureConcentrationRungs.lean 'ResNova.MeasureConcentration.weighted_exponential_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.chebyshev_T2_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.hasse_normalized_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: MestreNagaoConcentration.lean 'ResNova.MestreNagaoConcentration.mestreNagao_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
