@@ -41,6 +41,25 @@ MobiusHolonomy.lean              # ADDED 2026-12-09. The involution kernel of
                                  # NOT claimed: topology, fiber bundles, screw
                                  # pitch, any physical system, any numerical
                                  # constant of the chiral band.
+ScrewHolonomy.lean               # ADDED 2026-12-09. The translational-holonomy
+                                 # kernel of a screw identification: the angular
+                                 # coordinate closes while the axial coordinate
+                                 # does not. Proved: closed form loops p n t =
+                                 # t + n*p; iterations compose additively; the
+                                 # nonclosure is exactly n pitches AND
+                                 # independent of the starting point (the
+                                 # holonomy property: the defect belongs to the
+                                 # loop, not the observer); exact closure iff
+                                 # zero pitch or zero loops; circular recurrence
+                                 # is the degenerate exact case; a genuine screw
+                                 # NEVER closes; reverse pitch undoes exactly
+                                 # (contrast axis with the Moebius kernel).
+                                 # PROVED [P], pure Lean core, NO Mathlib,
+                                 # axioms [propext, Quot.sound] only.
+                                 # NOT claimed: geometry of the angular
+                                 # coordinate, continuity/topology, chirality
+                                 # classification, any physical system, any
+                                 # numerical constant.
 TrialityG2.lean                  # G2 = triality-fixed subalgebra, finite facts
 TrialityFixedSubalgebra.lean     # exact characterisation of the fixed subspace
 ChiralCellularDuality.lean       # chiral cell structure

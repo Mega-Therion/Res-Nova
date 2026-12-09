@@ -44,6 +44,7 @@ lean_lib «ResNovaFormal» where
     `ChiralPartner,
     `ChiralHolonomyOrientation,
     `MobiusHolonomy,
+    `ScrewHolonomy,
     `GenerationCycleChirality,
     `CosmologicalSector,
     `CovariantCompletion,

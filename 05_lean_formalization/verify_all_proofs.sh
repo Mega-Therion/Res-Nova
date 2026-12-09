@@ -84,6 +84,7 @@ TARGETS=(
   ChiralPartner.lean
   ChiralHolonomyOrientation.lean
   MobiusHolonomy.lean
+  ScrewHolonomy.lean
   GenerationCycleChirality.lean
   CosmologicalSector.lean
   CovariantCompletion.lean
