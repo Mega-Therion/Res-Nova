@@ -48,6 +48,7 @@ lean_lib «ResNovaFormal» where
     `ScrewHandedness,
     `Holocentricity,
     `CeilingSeparation,
+    `DriftConeDuality,
     `GenerationCycleChirality,
     `CosmologicalSector,
     `CovariantCompletion,

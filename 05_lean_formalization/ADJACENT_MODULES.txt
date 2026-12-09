@@ -102,6 +102,20 @@ CeilingSeparation.lean           # ADDED 2026-12-09. The exact separation of the
                                  # standard axioms. NOT claimed: WHY 7/10 is the
                                  # canonical input, provenance of canonical
                                  # kappa, any physical reading of either value.
+DriftConeDuality.lean            # ADDED 2026-12-09. The complementary-angle
+                                 # duality fusing the two readings of the ceiling:
+                                 # with drift delta := pi/2 - phi, cos(delta) = sin(phi)
+                                 # (cognitive similarity IS the ceiling amplitude),
+                                 # sin(delta) = cos(phi), and the gate input is
+                                 # exactly 1 - sin(delta). canonical_chain: at the
+                                 # seed cos(phi) = 3/10, one hypothesis yields the
+                                 # whole chain - gate = 7/10, kappa(gate) = canonical
+                                 # ceiling, similarity = canonical ceiling, drift
+                                 # sine = 3/10. PROVED [P] translations on Mathlib,
+                                 # standard axioms. NOT claimed: WHY cos(phi) = 3/10,
+                                 # the empirical ADCCL value, any physical or
+                                 # cognitive validation. The exactification is a
+                                 # hypothesis, not a derivation.
 TrialityG2.lean                  # G2 = triality-fixed subalgebra, finite facts
 TrialityFixedSubalgebra.lean     # exact characterisation of the fixed subspace
 ChiralCellularDuality.lean       # chiral cell structure

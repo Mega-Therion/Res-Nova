@@ -88,6 +88,7 @@ TARGETS=(
   ScrewHandedness.lean
   Holocentricity.lean
   CeilingSeparation.lean
+  DriftConeDuality.lean
   GenerationCycleChirality.lean
   CosmologicalSector.lean
   CovariantCompletion.lean
