@@ -110,6 +110,42 @@ Two hardening changes landed with the closure: (i) `fetch_sparc.sh` now falls ba
 
 ---
 
+## O8 — The ADCCL bound on `\theta` under the `\kappa = \chi` identification
+
+**Filed 2026-12-09 by vesper (BLK-2567, step-up BLK-2575).** Not a result: an `[O]` constraint, recorded so a reader
+does not have to derive it from a Lean theorem name.
+
+**Claim (not granted):** the canonical `\kappa` of `GateHolonomySusceptibility.lean` and the ADCCL chiral invariant
+`\chi` are the same object, and `\chi \ge 1/\sqrt2`.
+
+**Status:** `[O]` on the identification. The bound below is `[P]` conditional on the premise; the premise is open.
+
+**The constraint.** From `\kappa(\theta) = \sqrt{\theta(2-\theta)}` on `0 \le \theta \le 2` and the cap identity
+`capArea/hemisphereArea = gate \phi = \theta`, the premise `\kappa(\theta) \ge 1/\sqrt2` is equivalent to
+`\theta(2-\theta) \ge 1/2`, i.e. `(\theta-1)^2 \le 1/2`. It is therefore a two-sided band, not a floor:
+
+`\theta \in [1 - 1/\sqrt2,\; 1 + 1/\sqrt2] = [0.29289,\; 1.70711]`, equivalently `\phi \in [\pi/4,\; 3\pi/4]`.
+
+`\kappa(1-1/\sqrt2) = 1/\sqrt2` exactly; the endpoints are the roots of `\theta(2-\theta) = 1/2`. An earlier
+one-sided reading (`\theta \ge 1 - 1/\sqrt2` alone) is incomplete: `\kappa` is symmetric about `\theta = 1`, so the
+same premise also forces `\theta \le 1 + 1/\sqrt2`.
+
+**Consistency with R3, and what it does not do.** R3 sets `\theta = 0.70` with `\kappa = \sqrt{0.91} \approx
+0.9539`. Since `\kappa(0.70) = 0.953939 \ge 1/\sqrt2` and `0.70` lies inside the band, the identification is
+**consistent with R3 and does not select it**. The band admits an interval; R3 picks a point in it for reasons the
+band does not supply. That is why the identification stays `[O]` and why no rung is created for it.
+
+**Closure path:** an independent determination of `\chi`, or a proof that the two-channel ceiling relation *is* the
+ADCCL invariant. Neither exists.
+
+**Falsifier:** an independent `\chi < 1/\sqrt2` kills the premise; an independent `\chi \in [1/\sqrt2, 1]` narrows
+`\theta` to the lower half of the band.
+
+**Quarantine:** "if the canonical `\kappa` is the ADCCL invariant `\chi`, then `\theta` lies in
+`[0.293, 1.707]`." Never: "the theory derives `\theta = 0.70`", and never "`\kappa = \chi` is established."
+
+---
+
 ## D5 — Non-linear structure formation (CLM-D5-03, tested 2026-09-11)
 
 **Claim (not granted):** RMOND's non-linear structure formation is consistent
