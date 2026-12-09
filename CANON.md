@@ -6,6 +6,8 @@
 - Anything elsewhere in the corpus that contradicts this card is wrong until a new ruling says otherwise.
 - `scripts/check_canon.py` checks this card against the data files and the paper on every gate run.
 
+**Provenance.** The epistemic-tier discipline used throughout this program — the boundary letters tagging every claim as adopted input, proof, open identification, or data — descends from the "Newton architect" prompt designed by Dr. R. W. McGwier (private communication, 2026), adopted here as core methodology. He is credited as its designer.
+
 **Authority order:**
 1. `RULINGS.md`.
 2. This card and the paper.
