@@ -85,6 +85,9 @@ TARGETS=(
   ChiralHolonomyOrientation.lean
   MobiusHolonomy.lean
   ScrewHolonomy.lean
+  ScrewHandedness.lean
+  Holocentricity.lean
+  CeilingSeparation.lean
   GenerationCycleChirality.lean
   CosmologicalSector.lean
   CovariantCompletion.lean

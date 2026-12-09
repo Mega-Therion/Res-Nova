@@ -60,6 +60,48 @@ ScrewHolonomy.lean               # ADDED 2026-12-09. The translational-holonomy
                                  # coordinate, continuity/topology, chirality
                                  # classification, any physical system, any
                                  # numerical constant.
+ScrewHandedness.lean             # ADDED 2026-12-09. The chirality structure of
+                                 # screw pitch: sign is handedness. Proved:
+                                 # mirror is involutive on the SPACE OF SCREWS;
+                                 # mirror flips handedness exactly; a nontrivial
+                                 # screw and its mirror are different recurrences
+                                 # (functions); positive pitch strictly advances,
+                                 # negative pitch strictly retreats (monotone,
+                                 # no hidden oscillation); handedness trichotomy;
+                                 # mirror negates nonclosure loop-for-loop; the
+                                 # sign of the failure-to-close IS the handedness.
+                                 # PROVED [P], pure Lean core, NO Mathlib,
+                                 # axioms [propext, Quot.sound]. NOT claimed:
+                                 # spatial orientation, right-hand rule, physical
+                                 # chirality, any handedness preference.
+Holocentricity.lean              # ADDED 2026-12-09. The center-independence
+                                 # kernel of homogeneous measurement, the first
+                                 # theorem of the holocentric vocabulary: in a
+                                 # space whose symmetries act transitively on
+                                 # centers, every symmetry-invariant measurement
+                                 # is identical at all centers. Witnessed by a
+                                 # three-center rotational toy whose measurement
+                                 # is NONCONSTANT in angle yet invariant across
+                                 # centers (the cap-law shape); contrapositive
+                                 # witness: non-invariant measurements can still
+                                 # privilege centers. PROVED [P], pure Lean core,
+                                 # NO Mathlib, zero-axiom footprint. NOT claimed:
+                                 # continuous geometry, measure theory, any
+                                 # physical cosmology, any evidence the world
+                                 # IS homogeneous.
+CeilingSeparation.lean           # ADDED 2026-12-09. The exact separation of the
+                                 # two ceiling families, machine-checked against
+                                 # re-collision: kappa(7/10) = sqrt(91/100)
+                                 # (canonical) vs kappa(1/sqrt2) = sqrt(sqrt2 -
+                                 # 1/2) (spectral), strictly ordered
+                                 # canonical < spectral since (141/100)^2 < 2;
+                                 # inputs distinct; anchor ordering ln2 < 7/10
+                                 # < 1/sqrt2 exact. Uses the canonical kappa of
+                                 # GateHolonomySusceptibility, not a duplicate.
+                                 # PROVED [arith] real arithmetic on Mathlib,
+                                 # standard axioms. NOT claimed: WHY 7/10 is the
+                                 # canonical input, provenance of canonical
+                                 # kappa, any physical reading of either value.
 TrialityG2.lean                  # G2 = triality-fixed subalgebra, finite facts
 TrialityFixedSubalgebra.lean     # exact characterisation of the fixed subspace
 ChiralCellularDuality.lean       # chiral cell structure
