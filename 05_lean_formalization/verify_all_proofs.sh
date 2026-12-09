@@ -176,7 +176,8 @@ TARGETS=(
   ExpanderQuantumChannel.lean
   OrbifoldUCPBridge.lean
   MestreNagaoConcentration.lean \
-  MeasureConcentrationRungs.lean
+  MeasureConcentrationRungs.lean \
+  SphericalCapConcentration.lean
   ExpanderTomographyBridge.lean
   SymplecticSpinGlassBridge.lean
   CategoryChaosCopulaBridge.lean
