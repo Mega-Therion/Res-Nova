@@ -23,6 +23,24 @@ ChiralHolonomyOrientation.lean   # GUT/E8 programme: orientation clause of the
                                  # loop reversal differs from loop traversal.
                                  # Companion to ChiralCellularDuality (whose
                                  # involution is the degenerate case).
+MobiusHolonomy.lean              # ADDED 2026-12-09. The involution kernel of
+                                 # Moebius-type holonomy: involution is not
+                                 # triviality. One loop flips every fiber point
+                                 # (fixed-point-free), two loops restore exactly,
+                                 # reversed traversal coincides with forward.
+                                 # C2 group model with fiber action; act_comp
+                                 # homomorphism. The two-axis classification:
+                                 # direction-blindness (involutivity) and
+                                 # fiber-reversal (fixed-point-freeness) are
+                                 # INDEPENDENT, proved by four finite witnesses
+                                 # (axes_are_independent). Companion positive
+                                 # counterweight to ChiralHolonomyOrientation's
+                                 # negative result. PROVED [P], pure Lean core,
+                                 # NO Mathlib, key theorems depend on NO axioms
+                                 # at all (finite decidable computation).
+                                 # NOT claimed: topology, fiber bundles, screw
+                                 # pitch, any physical system, any numerical
+                                 # constant of the chiral band.
 TrialityG2.lean                  # G2 = triality-fixed subalgebra, finite facts
 TrialityFixedSubalgebra.lean     # exact characterisation of the fixed subspace
 ChiralCellularDuality.lean       # chiral cell structure

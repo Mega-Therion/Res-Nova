@@ -83,6 +83,7 @@ TARGETS=(
   ChiralResidue.lean
   ChiralPartner.lean
   ChiralHolonomyOrientation.lean
+  MobiusHolonomy.lean
   GenerationCycleChirality.lean
   CosmologicalSector.lean
   CovariantCompletion.lean
