@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 216
+targets-verified: 219
 target: AGLPIndex.lean
 target: AQUALWeakForm.lean
 target: AQUALWeakFormDraft.lean
@@ -36,6 +36,7 @@ target: CP2SpincIndex.lean
 target: CartanTrialityGenerations.lean
 target: CassiniSymmetronWindow.lean
 target: CategoryChaosCopulaBridge.lean
+target: CeilingSeparation.lean
 target: CellularAutomatonCarrier.lean
 target: ChiralCellularDuality.lean
 target: ChiralCrackSketch.lean
@@ -110,6 +111,7 @@ target: HeldOddsFixedPoint.lean
 target: HeldOddsMu.lean
 target: HeldResolutionOdds.lean
 target: HillVortexCore.lean
+target: Holocentricity.lean
 target: HolonomyCasimirCode.lean
 target: HopfThales.lean
 target: HorizonScale.lean
@@ -185,6 +187,7 @@ target: SU2FiniteFaithfulness.lean
 target: SU2MatrixEnvelope.lean
 target: SZStdEmbedding.lean
 target: SchoenBundle.lean
+target: ScrewHandedness.lean
 target: ScrewHolonomy.lean
 target: SecondOrderTorsionEntropy.lean
 target: ShadowLadderStreams.lean
@@ -226,7 +229,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 852
+axiom-footprints: 867
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.aestCurlEnergy_nonneg' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_factor' depends on axioms: [propext]
 axioms: AeSTCurlVortexBalance.lean 'AeSTCurlVortexBalance.balanceResidual_zero_of_matched' depends on axioms: [propext]
@@ -443,6 +446,11 @@ axioms: CassiniSymmetronWindow.lean 'ResNova.CassiniSymmetronWindow.window_nonem
 axioms: CategoryChaosCopulaBridge.lean 'ResNova.CategoryChaosCopulaBridge.copulaMutualInfo_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: CategoryChaosCopulaBridge.lean 'ResNova.CategoryChaosCopulaBridge.klDivergence_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: CategoryChaosCopulaBridge.lean 'ResNova.CategoryChaosCopulaBridge.kl_term_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: CeilingSeparation.lean 'ChiralCeilingSeparation.anchor_ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: CeilingSeparation.lean 'ChiralCeilingSeparation.canonical_lt_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: CeilingSeparation.lean 'ChiralCeilingSeparation.kappa_floor_eq_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: CeilingSeparation.lean 'ChiralCeilingSeparation.kappa_seven_tenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: CeilingSeparation.lean 'ChiralCeilingSeparation.separation_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: CellularAutomatonCarrier.lean 'CellularAutomatonCarrier.boundaryColumn_trajSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: CellularAutomatonCarrier.lean 'CellularAutomatonCarrier.coeff_timeSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: CellularAutomatonCarrier.lean 'CellularAutomatonCarrier.coeff_timeSeries_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -613,6 +621,11 @@ axioms: HillVortexCore.lean 'HillVortexCore.hill_ur_equator_zero' depends on axi
 axioms: HillVortexCore.lean 'HillVortexCore.hill_utheta_from_formal_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HillVortexCore.lean 'HillVortexCore.hill_vortex_core_iff_double_sq' depends on axioms: [propext, Quot.sound]
 axioms: HillVortexCore.lean 'HillVortexCore.int_mul_sub_distrib' depends on axioms: [propext]
+axioms: Holocentricity.lean 'Holocentricity.cap_law_angle_sensitive' does not depend on any axioms
+axioms: Holocentricity.lean 'Holocentricity.cap_law_center_independent' does not depend on any axioms
+axioms: Holocentricity.lean 'Holocentricity.holocentric_witness_summary' does not depend on any axioms
+axioms: Holocentricity.lean 'Holocentricity.label_measure_not_invariant' does not depend on any axioms
+axioms: Holocentricity.lean 'Holocentricity.measure_center_independent' does not depend on any axioms
 axioms: HorizonScale.lean 'ResNova.HorizonScale.canonical_hemisphere_and_two_fold_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HorizonScale.lean 'ResNova.HorizonScale.freeman_density_from_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HorizonScale.lean 'ResNova.HorizonScale.freeman_surface_density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -878,6 +891,11 @@ axioms: RimOffset.lean 'Leibniz.RimOffset.rim_quad_coeff' depends on axioms: [pr
 axioms: RimOffset.lean 'Leibniz.RimOffset.rim_quad_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: RimOffset.lean 'Leibniz.RimOffset.rim_ratio_at_one_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: RimOffset.lean 'Leibniz.RimOffset.rim_ratio_from_coeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: ScrewHandedness.lean 'ScrewHandedness.leftHanded_retreats' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHandedness.lean 'ScrewHandedness.mirror_involutive' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHandedness.lean 'ScrewHandedness.nonclosure_sign_is_handedness' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHandedness.lean 'ScrewHandedness.rightHanded_advances' depends on axioms: [propext, Quot.sound]
+axioms: ScrewHandedness.lean 'ScrewHandedness.screw_ne_mirror' depends on axioms: [propext, Quot.sound]
 axioms: ScrewHolonomy.lean 'ScrewHolonomy.closure_iff' depends on axioms: [propext, Quot.sound]
 axioms: ScrewHolonomy.lean 'ScrewHolonomy.loops_eq_add' depends on axioms: [propext, Quot.sound]
 axioms: ScrewHolonomy.lean 'ScrewHolonomy.nonclosure_independent_of_start' depends on axioms: [propext, Quot.sound]
