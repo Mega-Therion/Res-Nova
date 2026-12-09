@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Verify the unreduced live AeST vector/scalar Legendre rank at the endpoint.
+"""Verify the frozen-auxiliary Jacobian and background identities.
 
-This checks the exact finite-dimensional velocity Hessian and auxiliary
-potential derivatives. It does not claim full field-theoretic Dirac closure.
+The rank-three matrix below is at fixed nu=0 and is NOT the physical reduced
+Legendre rank. See verify_aest_auxiliary_elimination_endpoint.py for the
+auxiliary-eliminated rank-four result.
 """
 from __future__ import annotations
 
@@ -53,11 +54,11 @@ def main() -> None:
     assert sp.factor(mismatch - Q0**2 * bar_nu**2 / (2 * K2 - bar_nu)) == 0
 
     print("[PASS] full 4x4 velocity-Hessian determinant = K_B^3 Xi")
-    print("[PASS] exact live endpoint Hessian has rank 3 and null sigma direction")
-    print("[PASS] nearby A_i != 0 stratum is regular when b K_B A^2 != 0")
+    print("[PASS] frozen-nu partial Jacobian has rank 3 (not the physical reduced rank)")
+    print("[PASS] frozen-nu Jacobian is regular on the tested nearby A_i != 0 stratum")
     print("[PASS] endpoint auxiliary derivatives impose Y=0 and Q^2=Q0^2")
     print("[PASS] finite bar_nu violates the live Minkowski Ubar condition")
-    print("[SCOPE] no full functional Dirac closure or DOF count claimed")
+    print("[SCOPE] fixed-auxiliary comparison only; physical reduced rank is verified separately")
 
 
 if __name__ == "__main__":
