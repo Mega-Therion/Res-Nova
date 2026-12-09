@@ -30,6 +30,11 @@ def run_checks() -> dict:
     U_mu = a_t**2 * (mu - mu_max * sp.atanh(mu / mu_max))
     assert sp.simplify(sp.diff(U_mu, mu) + y_of_mu) == 0
 
+    U_mu_series = sp.series(U_mu, mu, 0, 7)
+    U_mu_poly = U_mu_series.removeO()
+    assert sp.simplify(U_mu_poly.coeff(mu, 3) + a_t**2 / (3 * mu_max**2)) == 0
+    assert sp.simplify(U_mu_poly.coeff(mu, 5) + a_t**2 / (5 * mu_max**4)) == 0
+
     # On the regular positive branch, mu*Y + U_mu = b*J_std(Y).
     mu_of_s = mu_max * s / sp.sqrt(a_t**2 + s**2)
     V_from_legendre = mu_of_s * s**2 + U_mu.subs(mu, mu_of_s)
@@ -84,6 +89,7 @@ def run_checks() -> dict:
         "mu_of_Y": str(mu_expected),
         "Y_of_mu": str(y_of_mu),
         "U_mu": str(U_mu),
+        "U_mu_low_mu_series": str(U_mu_series),
         "on_shell_auxiliary_H_term": str(V_exact),
         "V_low_gradient_series": str(V_series),
         "J_std_low_Y_series_in_sqrtY": str(J_std_series),
