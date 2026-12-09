@@ -135,16 +135,24 @@ GateHolonomySusceptibility.lean  # ADDED 2026-09-24. The substrate-holonomy
                                  # susceptibility. Results presented in
                                  # HAMILGRANGIAN_CANONICAL.tex
                                  # (sec:substrate-holonomy), not Table 2.
-                                 # PROVED [P], 8 theorems, no sorry, standard
+                                 # PROVED [P], 17 theorems, no sorry, standard
                                  # axioms: kappa(1-cos phi) = sin phi;
                                  # d/dphi (1-cos phi) = kappa(1-cos phi) EXACTLY;
-                                 # kappa is the UNIQUE such function; and the
-                                 # Pythagorean kappa^2+(1-theta)^2 = 1.
+                                 # kappa is the UNIQUE such function; the
+                                 # Pythagorean kappa^2+(1-theta)^2 = 1; the cap
+                                 # area is theta times hemisphere area 2*pi*r^2;
+                                 # radius cancels in (A/r^2)/(2pi)=theta; and
+                                 # phi=arccos(1-theta) round-trips in both
+                                 # directions on the principal cone range.
                                  # Sabotage-tested (kappa := sqrt(th(3-th)) fails).
+                                 # [C] the spherical-cap area formula is standard
+                                 # imported geometry encoded as a definition, not
+                                 # derived from measure theory in Lean.
                                  # [conj] the identification theta := Omega/2pi.
-                                 # [O] why the base angle is arccos(1-ln2), and
-                                 # whether alpha_fs is an angle increment --
-                                 # NEITHER is used in any proof here.
+                                 # [O] why the base angle is arccos(1-ln2), the
+                                 # numerical theta selection, and whether alpha_fs
+                                 # is an angle increment -- NONE is used in any
+                                 # proof here.
 # MuStdDuality.lean moved into Table 2 of res_nova_manuscript.tex on 2026-12-02: the
 # manuscript cites it as a result, so it is no longer adjacent.
 
