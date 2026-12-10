@@ -1,0 +1,97 @@
+{
+  "base_commit": "1cadf243af423f52e3be9eba65085ebe4ee4e450",
+  "completion_scores": {
+    "external_replacement_theory": 0.075,
+    "full_itt_program": 0.3602,
+    "narrow_formal_galaxy_chain": 0.68
+  },
+  "edge_count": 88,
+  "graph_metrics": {
+    "edge_status_counts": {
+      "computed": 6,
+      "conditional": 3,
+      "declared": 1,
+      "interpretive": 3,
+      "measured": 11,
+      "mixed": 9,
+      "open": 35,
+      "proved": 20
+    },
+    "edge_type_counts": {
+      "algebraic_contact": 3,
+      "blocker": 3,
+      "conditional_derivation": 4,
+      "consistency_test": 3,
+      "constraint": 1,
+      "construction": 12,
+      "embedding": 2,
+      "empirical_test": 11,
+      "foundation": 8,
+      "interpretation": 1,
+      "measurement": 3,
+      "open_bridge": 20,
+      "quarantined_analogy": 1,
+      "target_requirement": 16
+    },
+    "longest_constructive_path": {
+      "bottleneck_strength": 0.45,
+      "endpoint": "aest_endpoint_symbolic",
+      "length_edges": 10,
+      "length_nodes": 11,
+      "path": [
+        "first_rung_finite",
+        "first_rung_tension",
+        "first_rung_order",
+        "balanced_arithmetic",
+        "held_resolution_odds",
+        "held_odds_fixed_point",
+        "held_odds_mu_std",
+        "mu_std_declared",
+        "aest_sz_embedding",
+        "aest_scalar_correspondence",
+        "aest_endpoint_symbolic"
+      ]
+    },
+    "node_kind_counts": {
+      "cosmological_test": 3,
+      "covariant_computation": 2,
+      "covariant_formal": 5,
+      "empirical": 7,
+      "formal_theorem": 5,
+      "geometry_formal": 4,
+      "interpretation": 1,
+      "law_input": 4,
+      "observational_test": 5,
+      "open_problem": 15,
+      "substrate_formal": 7,
+      "target": 1,
+      "unification_computation": 4,
+      "unification_formal": 2
+    },
+    "node_status_counts": {
+      "adjacent_math": 5,
+      "closed_math": 13,
+      "conditional": 8,
+      "consistency_pass": 5,
+      "declared_input": 4,
+      "empirical_support": 5,
+      "mixed": 8,
+      "open": 16,
+      "target": 1
+    },
+    "node_tier_counts": {
+      "A": 4,
+      "C": 1,
+      "D": 16,
+      "MIXED": 8,
+      "O": 17,
+      "P": 19
+    }
+  },
+  "graph_sha256": "9d5c318c278f36b2c06c630fd781f305567d26f4c68e0a23eb9972c3d61f5197",
+  "hinge_count": 9,
+  "node_count": 65,
+  "spine_count": 6,
+  "status": "PASS",
+  "validation_errors": []
+}
