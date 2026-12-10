@@ -294,6 +294,8 @@ lean_lib «ResNovaFormal» where
     `HeldResolutionOdds,
     -- odds of the two directions read back through mu_derived (adjacent).
     `HeldOddsMu,
+    -- live mu_std reads direction odds as a normalized two-component lean vector; algebra only.
+    `HeldOddsMuStd,
     -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
     `TritInclusionExclusion,
     -- inclusion-exclusion inverse: invert of bundle returns f on S (adjacent).

@@ -780,6 +780,11 @@ InclusionExclusionInverse.lean   # bundle then invert returns f S. Nonempty rema
                                  # Poles are the sign weights. Not a zeta claim.
 HeldOddsFixedPoint.lean          # at lean 1/2 the two odds equal 1, the fixed point of x |-> 1/x.
                                  # mu_std of that odds is 1/sqrt(2).
+HeldOddsMuStd.lean               # First Rung/live-galaxy-law bridge: live mu_std reads
+                                 # the two direction odds as a normalized two-component
+                                 # lean vector and repackages the same algebra in
+                                 # celerity/rapidity form. Exact algebra only; no physical
+                                 # identification or derivation of Postulate R.
 LegendreRoundTrip.lean           # H10 is the mu_derived round trip times x. DESI returns the pair
                                  # (f_B, f_gamma), not an odds reciprocal.
 ZetaRoundTripWall.lean           # the checked round trip stops at mu_derived. It is not 1/zeta.

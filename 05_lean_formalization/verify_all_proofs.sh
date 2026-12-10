@@ -186,6 +186,7 @@ TARGETS=(
   BalancedArithmetic.lean
   BalancedArithmeticValuation.lean
   HeldOddsMu.lean
+  HeldOddsMuStd.lean
   HeldResolutionOdds.lean
   TritInclusionExclusion.lean
   InclusionExclusionInverse.lean
