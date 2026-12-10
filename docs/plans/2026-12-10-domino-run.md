@@ -1,13 +1,13 @@
 # Plan: Domino Run — maximum load-bearing theory chain
 <!-- metadata (living artifact — append, never overwrite; created is immutable) -->
 - created: 2026-12-10T09:25:00Z
-- modified: [2026-12-10T09:25:00Z, 2026-12-10T10:20:00Z, 2026-12-10T10:27:31Z]
+- modified: [2026-12-10T09:25:00Z, 2026-12-10T10:20:00Z, 2026-12-10T10:27:31Z, 2026-12-10T10:31:55Z]
 - agents: [Devin (devin_cli)]
 - session_ids: [devin-cli-domino-run-2026-12-10]
-- commits: [63f511e9, 9c6f6a5f]
+- commits: [63f511e9, 9c6f6a5f, 554c4296]
 - back_refs: [CANON.md, RULINGS.md, CURRENT_STATE_READ_THIS_FIRST.md, OPEN_PROBLEMS_AND_TESTS.md, CORPUS_DEPENDENCY_MAP.md, manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.tex]
-- forward_refs: []
-- status: IN_PROGRESS
+- forward_refs: [https://github.com/Mega-Therion/Res-Nova/pull/318]
+- status: COMPLETE
 
 ## Purpose
 Construct the strongest evidence-bound “domino run” through the Res-Nova corpus: a proof-carrying dependency graph and critical path from substrate/foundational pieces through the live galaxy law, covariant embedding, empirical tests, cosmology, and Standard Model/unification sectors.
@@ -77,13 +77,13 @@ Validation commands:
 - `python3 scripts/verify_domino_chain.py --fast --out docs/domino_atlas/domino_chain_receipt.json`
 
 ### Phase 4 — Full gate, integration, and completion estimate
-Status: [~]
+Status: [x]
 Run the repository gate as far as feasible, inspect all diffs, write the completion estimate, commit, push, and open a PR.
 Tasks:
 - [x] Run `verify_all_proofs.sh` or the maximal feasible gate and capture the log.
 - [x] Run `git diff --check` and relevant repository guards.
 - [x] Update this plan in place and write the final completion estimate into `DOMINO_ATLAS.md`.
-- [~] Commit only intentional files, push `domino/run-2026-12-10`, and open a PR.
+- [x] Commit only intentional files, push `domino/run-2026-12-10`, and open a PR.
 Testing strategy: full or maximal proof gate plus clean diff review and reproducible artifact regeneration.
 Validation commands:
 - `cd 05_lean_formalization && bash ./verify_all_proofs.sh`
@@ -100,6 +100,7 @@ Validation commands:
 
 ## Amendments
 <!-- append-only history of changes made after the plan was first executed -->
+- 2026-12-10T10:31Z — PR #318 opened at https://github.com/Mega-Therion/Res-Nova/pull/318. Phase 4 is complete at the level honestly available on this host: branch pushed, repository guards green, and the explicit full sequential proof-gate limitation carried into the PR body rather than hidden.
 - 2026-12-10T10:27Z — Commits `63f511e9` and `9c6f6a5f` created in two logical units. Maximal local verification completed: targeted spine harness PASS (14/14 commands, 6/6 data checks), full `lake build ResNovaFormal` PASS (8917 jobs, exit 0), local gate PASS, claim gate PASS (261 `[P]` claims, 0 errors), current-state freshness PASS, commit identity PASS (2/2 signed), and diff checks PASS. The full sequential `verify_all_proofs.sh` was not rerun end-to-end on this memory-constrained host; this limitation must stay explicit in the final report.
 - 2026-12-10T10:20Z — Spine harness PASS: 14/14 commands exit 0 and 6/6 data checks pass in `docs/domino_atlas/domino_chain_receipt.json`. Lean verification uses `lake build` integration mode because direct per-file re-elaboration was memory/time-prohibitive on this host; `HeldOddsMuStd` was also directly compiled once with exit 0 and standard axioms. Local gate initially exposed a manuscript-inventory scoping failure for the new adjacent module; fixed by registering it in `ADJACENT_MODULES.txt`, after which `check_manuscript_inventory.py` passed.
 
