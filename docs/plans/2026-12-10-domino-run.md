@@ -39,7 +39,7 @@ Build a current machine-readable dependency graph with typed nodes, typed edges,
 - `docs/domino_atlas/domino_receipt.json` — generated validation receipt.
 
 ## Implementation Phases
-<!-- execute top-to-bottom; states: [ ] idle, [~] in progress, [x] done, [F] failed/blocked -->
+<!-- execute top-to-bottom; states: [ ] idle, [~] in progress, [x] done, F means failed/blocked -->
 ### Phase 1 — Baseline and formal bridge
 Status: [x]
 Establish the dependency-graph schema from canon and current ledgers; implement `HeldOddsMuStd.lean`; register it exactly once in `lakefile.lean` and `verify_all_proofs.sh`; compile it in isolation.
