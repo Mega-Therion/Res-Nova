@@ -786,6 +786,11 @@ ChiralFisherPotential.lean       # Binary-entropy curvature equals minus Bernoul
                                  # zero-normalized potential of the Fisher-weighted
                                  # quadratic lean. Calculus only. No dynamical necessity
                                  # and no acceleration identification.
+PoincareStep.lean                # The reservoir is the vacuum. Odds are a/a_H.
+                                 # The normalized lean equals the Unruh temperature
+                                 # ratio and mu_std of that ratio. The thermal
+                                 # rapidity is one radian on the circle of length 2π.
+                                 # a_H = c H_0 is not a theorem of this file.
 DeSitterGudermannianBridge.lean  # If tanh of the rapidity is 1/(2*pi), the celerity is
                                  # 1/sqrt(4*pi^2-1) and mu_std of it is 1/(2*pi).
                                  # The 1/(2*pi) latitude is an input. No a0 derivation.

@@ -189,6 +189,7 @@ TARGETS=(
   HeldOddsMuStd.lean
   ChiralFisherPotential.lean
   DeSitterGudermannianBridge.lean
+  PoincareStep.lean
   HeldResolutionOdds.lean
   TritInclusionExclusion.lean
   InclusionExclusionInverse.lean

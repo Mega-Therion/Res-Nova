@@ -301,6 +301,8 @@ lean_lib «ResNovaFormal» where
     `ChiralFisherPotential,
     -- conditional identity: latitude 1/(2*pi) pairs with celerity 1/sqrt(4*pi^2-1).
     `DeSitterGudermannianBridge,
+    -- Poincaré's reservoir named as the vacuum: odds a/a_H, response = μ_std, thermal rapidity 1/(2π).
+    `PoincareStep,
     -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
     `TritInclusionExclusion,
     -- inclusion-exclusion inverse: invert of bundle returns f on S (adjacent).
