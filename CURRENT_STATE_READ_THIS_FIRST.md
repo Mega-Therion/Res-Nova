@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the low half's a₀ underpredicts the high half's dark fraction by 0.08 [D], adjacent:** The low half with f > 0 refits at 2.191. Applied to the 138 high-half galaxies with f > 0, predicted f = 1 − μ_std(g/a₀) has quartiles 0.111, 0.157, 0.183. Observed quartiles are 0.103, 0.237, 0.394. The gap, observed minus predicted, has quartiles −0.043, 0.081, 0.225. The median galaxy is darker than that a₀ allows. A quarter of the galaxies are less dark than the prediction. `predicted_f.py` exit 0. **NOT claimed:** the low half's a₀ is the high half's law. Canon unchanged.
+
 **2026-12-11 — the low half with f > 0 fits at 2.19 [D], adjacent:** Galaxies at or below the median acceleration with Salpeter f > 0. n = 201, none dropped, median g 1.702e-10, median f 0.333. Joint 2.191, 95% [2.015, 2.370]. The interval excludes 1. The high half with f > 0 was 4.358, 95% [3.910, 4.831], median f 0.237. The two intervals do not overlap. `low_f_positive.py` exit 0. **NOT claimed:** the two halves share one a₀. Canon unchanged.
 
 **2026-12-11 — the high half splits at f = 0 into 4.36 and the grid floor [D], adjacent:** The 250 galaxies above the median acceleration. f > 0: 138 galaxies, median f 0.237, joint 4.358, 95% [3.910, 4.831], none dropped, 1 outside. f ≤ 0: 112 galaxies, median f −0.214, 99 in the fit, the maximum sits on the low grid edge at 0.100, 95% upper bound 0.405, 1 outside. `f_zero_split.py` exit 0. **NOT claimed:** f = 0 is a new μ. Canon unchanged.
