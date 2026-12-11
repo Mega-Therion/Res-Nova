@@ -54,6 +54,10 @@ These are closed; their records are in `CURRENT_STATE_READ_THIS_FIRST.md` and `B
 - the joint Cassini × SPARC requirement and the solar-system screening chase;
 - the unscreened hydrostatic AeST cluster route at R₂₀₀.
 
+## Registered MaNGA sample (2026-12-11)
+
+R13 records the registered forward fits on the RC100-matched late types. The intervals in the ledger place the ratio to the declared scale above 1. `GapSignSelection.lean` is the [P] direction of a gap. Line 5 remains the SPARC measurement.
+
 ## How the canon changes
 
 1. R.W. Yett rules, and the ruling is recorded in `RULINGS.md`.

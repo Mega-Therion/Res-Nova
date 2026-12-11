@@ -109,6 +109,8 @@ TARGETS=(
   ExchangeStep.lean
   PoincareStress.lean
   LatitudeNotTheStress.lean
+  GapSignSelection.lean
+  RegisteredRatioReceipt.lean
   CornerCharge.lean
   TraceAnomaly.lean
   ConicalCasimir.lean
