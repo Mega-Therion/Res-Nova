@@ -2,25 +2,25 @@
   "base_commit": "1cadf243af423f52e3be9eba65085ebe4ee4e450",
   "completion_scores": {
     "external_replacement_theory": 0.075,
-    "full_itt_program": 0.3602,
-    "narrow_formal_galaxy_chain": 0.68
+    "full_itt_program": 0.3714,
+    "narrow_formal_galaxy_chain": 0.703
   },
-  "edge_count": 88,
+  "edge_count": 93,
   "graph_metrics": {
     "edge_status_counts": {
       "computed": 6,
-      "conditional": 3,
+      "conditional": 4,
       "declared": 1,
       "interpretive": 3,
       "measured": 11,
       "mixed": 9,
-      "open": 35,
-      "proved": 20
+      "open": 37,
+      "proved": 22
     },
     "edge_type_counts": {
-      "algebraic_contact": 3,
+      "algebraic_contact": 4,
       "blocker": 3,
-      "conditional_derivation": 4,
+      "conditional_derivation": 6,
       "consistency_test": 3,
       "constraint": 1,
       "construction": 12,
@@ -29,7 +29,7 @@
       "foundation": 8,
       "interpretation": 1,
       "measurement": 3,
-      "open_bridge": 20,
+      "open_bridge": 22,
       "quarantined_analogy": 1,
       "target_requirement": 16
     },
@@ -58,20 +58,20 @@
       "covariant_formal": 5,
       "empirical": 7,
       "formal_theorem": 5,
-      "geometry_formal": 4,
+      "geometry_formal": 5,
       "interpretation": 1,
       "law_input": 4,
       "observational_test": 5,
       "open_problem": 15,
-      "substrate_formal": 7,
+      "substrate_formal": 8,
       "target": 1,
       "unification_computation": 4,
       "unification_formal": 2
     },
     "node_status_counts": {
       "adjacent_math": 5,
-      "closed_math": 13,
-      "conditional": 8,
+      "closed_math": 14,
+      "conditional": 9,
       "consistency_pass": 5,
       "declared_input": 4,
       "empirical_support": 5,
@@ -85,12 +85,12 @@
       "D": 16,
       "MIXED": 8,
       "O": 17,
-      "P": 19
+      "P": 21
     }
   },
-  "graph_sha256": "9d5c318c278f36b2c06c630fd781f305567d26f4c68e0a23eb9972c3d61f5197",
+  "graph_sha256": "9a8330e1ca1def69e1a441fcbd05ff52e779a30c614c98356f20953f6451c3a0",
   "hinge_count": 9,
-  "node_count": 65,
+  "node_count": 67,
   "spine_count": 6,
   "status": "PASS",
   "validation_errors": []

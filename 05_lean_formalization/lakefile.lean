@@ -296,6 +296,11 @@ lean_lib «ResNovaFormal» where
     `HeldOddsMu,
     -- live mu_std reads direction odds as a normalized two-component lean vector; algebra only.
     `HeldOddsMuStd,
+    -- binary-entropy curvature is Bernoulli Fisher information; the zero-normalized
+    -- potential for the Fisher-weighted quadratic lean is auxPot. Calculus only.
+    `ChiralFisherPotential,
+    -- conditional identity: latitude 1/(2*pi) pairs with celerity 1/sqrt(4*pi^2-1).
+    `DeSitterGudermannianBridge,
     -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
     `TritInclusionExclusion,
     -- inclusion-exclusion inverse: invert of bundle returns f on S (adjacent).

@@ -187,6 +187,8 @@ TARGETS=(
   BalancedArithmeticValuation.lean
   HeldOddsMu.lean
   HeldOddsMuStd.lean
+  ChiralFisherPotential.lean
+  DeSitterGudermannianBridge.lean
   HeldResolutionOdds.lean
   TritInclusionExclusion.lean
   InclusionExclusionInverse.lean

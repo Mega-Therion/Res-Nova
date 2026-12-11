@@ -10,8 +10,8 @@ The corpus is not one continuous domino run yet. It is several strong partial ru
 
 | Scope | Estimate | Meaning |
 |---|---:|---|
-| Narrow formal galaxy-law/AeST chain | **68.0%** | substrate-contact mathematics → conditional μ_std mathematics → AeST embedding/endpoint checks → galaxy scoring |
-| Full ITT / Res-Nova unified program | **36.0%** | original first-principles unified ambition across substrate, gravity, observation, cosmology, and particle physics |
+| Narrow formal galaxy-law/AeST chain | **70.3%** | substrate-contact mathematics → conditional μ_std mathematics → AeST embedding/endpoint checks → galaxy scoring |
+| Full ITT / Res-Nova unified program | **37.1%** | original first-principles unified ambition across substrate, gravity, observation, cosmology, and particle physics |
 | Externally accepted replacement theory | **7.5%** | independent replication, predictive lensing/cluster/cosmology, peer-review acceptance |
 
 These are transparent weighted maturity scores, not probabilities of truth. Treat the point estimates as centers of broad bands: roughly 30–40% for the full program, 60–75% for the narrow chain, and below 10% for external replacement status. The full-program estimate remains bottlenecked by open physical identifications; the new algebraic bridge raises confidence in the formal inventory much more than it raises physical completion.
@@ -155,14 +155,14 @@ A surprisingly long structural run, ending at vacuum/coupling computations.
 
 ## Completion rubric
 
-### full_itt_program — 36.0%
+### full_itt_program — 37.1%
 
 The original first-principles unified ambition across substrate, gravity, galaxies, observation, cosmology, and particle physics.
 
 | Category | Weight | Score | Why |
 |---|---:|---:|---|
-| substrate/foundational ontology | 15 | 0.20 | Finite/order/odds machinery is real and now has exact algebraic contact, but the physical identification is still missing. |
-| formal galaxy-law mathematics | 13 | 0.62 | Conditional uniqueness and reciprocity are strong; Postulate R, the chiral coordinate, normalization, and shape remain inputs. |
+| substrate/foundational ontology | 15 | 0.24 | Entropy curvature, the chiral Fisher factor, and the unique auxiliary potential are machine-checked. The physical identification is still missing. |
+| formal galaxy-law mathematics | 13 | 0.66 | Conditional uniqueness, reciprocity, Fisher-weighted auxPot, and the conditional 2π latitude scale are machine-checked. Postulate R and shape selection remain inputs. |
 | relativistic completion/stability | 15 | 0.45 | Embedding and endpoint algebra are strong; nonlinear stability and functional algebra remain open. |
 | galaxy dynamics empirical core | 12 | 0.58 | SPARC is competitive and systematic, but strict fits are weak and replication is absent. |
 | observation/lensing/cluster/local low-acceleration | 10 | 0.18 | Blind lensing combined endpoint failed; clusters, a₀(z), wide binaries, and Oort/local screening are open, mixed, or confounded. |
@@ -170,14 +170,14 @@ The original first-principles unified ambition across substrate, gravity, galaxi
 | SM/unification | 15 | 0.34 | Gauge structure/families are strong; the bundle choice, vacuum, matter parity, and couplings are open. |
 | independent replication/peer review | 5 | 0.03 | Internal reproducibility exists; external validation essentially does not. |
 
-### narrow_formal_galaxy_chain — 68.0%
+### narrow_formal_galaxy_chain — 70.3%
 
 The narrower chain from substrate-contact mathematics through μ_std, AeST embedding, endpoint algebra, and galaxy scoring.
 
 | Category | Weight | Score | Why |
 |---|---:|---:|---|
-| substrate algebraic contact | 20 | 0.25 | The new normalized-lean theorem is exact contact but not physical derivation. |
-| conditional law mathematics | 30 | 0.85 | Postulate R, uniqueness, reciprocity, and temperature-ratio algebra are machine-checked. |
+| substrate algebraic contact | 20 | 0.32 | Normalized-lean contact plus Fisher curvature of binary entropy. Still not a physical derivation. |
+| conditional law mathematics | 30 | 0.88 | Postulate R, uniqueness, reciprocity, the Fisher-weighted potential, and the conditional 2π scale are machine-checked. |
 | covariant embedding | 20 | 0.90 | 2J′=μ_std is derived by calculus in Lean. |
 | endpoint Hamiltonian/stability | 20 | 0.65 | Recent endpoint scripts are green but carry explicit nonlinear/functional-algebra caveats. |
 | galaxy empirical scoring | 10 | 0.65 | Tier 1 is competitive; strict tier and replication remain weak. |
@@ -205,6 +205,8 @@ Externally accepted replacement for dark matter/dark energy/ΛCDM-like cosmology
 | `held_resolution_odds` — Two directions through held | substrate_formal | P | closed_math | 1.00 |
 | `held_odds_fixed_point` — Held odds fixed point | substrate_formal | P | closed_math | 1.00 |
 | `held_odds_mu_std` — Live μ_std normalized-lean bridge | substrate_formal | P | closed_math | 1.00 |
+| `chiral_fisher_potential` — Fisher curvature of the auxiliary potential | substrate_formal | P | closed_math | 1.00 |
+| `desitter_gudermannian_scale` — Conditional 2π latitude scale | geometry_formal | P | conditional | 1.00 |
 | `substrate_physical_identification` — Substrate-to-physics identification | open_problem | O | open | 0.08 |
 | `gate_holonomy` — Gate-holonomy susceptibility | geometry_formal | P | adjacent_math | 0.90 |
 | `ceiling_separation` — Ceiling separation arithmetic | geometry_formal | P | adjacent_math | 0.95 |
@@ -271,25 +273,25 @@ Externally accepted replacement for dark matter/dark energy/ΛCDM-like cosmology
   "base_commit": "1cadf243af423f52e3be9eba65085ebe4ee4e450",
   "completion_scores": {
     "external_replacement_theory": 0.075,
-    "full_itt_program": 0.3602,
-    "narrow_formal_galaxy_chain": 0.68
+    "full_itt_program": 0.3714,
+    "narrow_formal_galaxy_chain": 0.703
   },
-  "edge_count": 88,
+  "edge_count": 93,
   "graph_metrics": {
     "edge_status_counts": {
       "computed": 6,
-      "conditional": 3,
+      "conditional": 4,
       "declared": 1,
       "interpretive": 3,
       "measured": 11,
       "mixed": 9,
-      "open": 35,
-      "proved": 20
+      "open": 37,
+      "proved": 22
     },
     "edge_type_counts": {
-      "algebraic_contact": 3,
+      "algebraic_contact": 4,
       "blocker": 3,
-      "conditional_derivation": 4,
+      "conditional_derivation": 6,
       "consistency_test": 3,
       "constraint": 1,
       "construction": 12,
@@ -298,7 +300,7 @@ Externally accepted replacement for dark matter/dark energy/ΛCDM-like cosmology
       "foundation": 8,
       "interpretation": 1,
       "measurement": 3,
-      "open_bridge": 20,
+      "open_bridge": 22,
       "quarantined_analogy": 1,
       "target_requirement": 16
     },
@@ -327,20 +329,20 @@ Externally accepted replacement for dark matter/dark energy/ΛCDM-like cosmology
       "covariant_formal": 5,
       "empirical": 7,
       "formal_theorem": 5,
-      "geometry_formal": 4,
+      "geometry_formal": 5,
       "interpretation": 1,
       "law_input": 4,
       "observational_test": 5,
       "open_problem": 15,
-      "substrate_formal": 7,
+      "substrate_formal": 8,
       "target": 1,
       "unification_computation": 4,
       "unification_formal": 2
     },
     "node_status_counts": {
       "adjacent_math": 5,
-      "closed_math": 13,
-      "conditional": 8,
+      "closed_math": 14,
+      "conditional": 9,
       "consistency_pass": 5,
       "declared_input": 4,
       "empirical_support": 5,
@@ -354,12 +356,12 @@ Externally accepted replacement for dark matter/dark energy/ΛCDM-like cosmology
       "D": 16,
       "MIXED": 8,
       "O": 17,
-      "P": 19
+      "P": 21
     }
   },
-  "graph_sha256": "9d5c318c278f36b2c06c630fd781f305567d26f4c68e0a23eb9972c3d61f5197",
+  "graph_sha256": "9a8330e1ca1def69e1a441fcbd05ff52e779a30c614c98356f20953f6451c3a0",
   "hinge_count": 9,
-  "node_count": 65,
+  "node_count": 67,
   "spine_count": 6,
   "status": "PASS",
   "validation_errors": []

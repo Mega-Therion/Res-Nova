@@ -40,15 +40,15 @@
       "categories": [
         {
           "name": "substrate/foundational ontology",
-          "score": 0.2,
+          "score": 0.24,
           "weight": 15,
-          "why": "Finite/order/odds machinery is real and now has exact algebraic contact, but the physical identification is still missing."
+          "why": "Entropy curvature, the chiral Fisher factor, and the unique auxiliary potential are machine-checked. The physical identification is still missing."
         },
         {
           "name": "formal galaxy-law mathematics",
-          "score": 0.62,
+          "score": 0.66,
           "weight": 13,
-          "why": "Conditional uniqueness and reciprocity are strong; Postulate R, the chiral coordinate, normalization, and shape remain inputs."
+          "why": "Conditional uniqueness, reciprocity, Fisher-weighted auxPot, and the conditional 2\u03c0 latitude scale are machine-checked. Postulate R and shape selection remain inputs."
         },
         {
           "name": "relativistic completion/stability",
@@ -93,15 +93,15 @@
       "categories": [
         {
           "name": "substrate algebraic contact",
-          "score": 0.25,
+          "score": 0.32,
           "weight": 20,
-          "why": "The new normalized-lean theorem is exact contact but not physical derivation."
+          "why": "Normalized-lean contact plus Fisher curvature of binary entropy. Still not a physical derivation."
         },
         {
           "name": "conditional law mathematics",
-          "score": 0.85,
+          "score": 0.88,
           "weight": 30,
-          "why": "Postulate R, uniqueness, reciprocity, and temperature-ratio algebra are machine-checked."
+          "why": "Postulate R, uniqueness, reciprocity, the Fisher-weighted potential, and the conditional 2\u03c0 scale are machine-checked."
         },
         {
           "name": "covariant embedding",
@@ -202,6 +202,46 @@
     {
       "note": "Closing the hinge requires a physical variable identification, not more algebra alone.",
       "source": "held_odds_mu_std",
+      "status": "open",
+      "strength": 0.1,
+      "target": "substrate_physical_identification",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Binary-entropy curvature is Bernoulli Fisher information, then the chiral coordinate.",
+      "source": "first_rung_tension",
+      "status": "proved",
+      "strength": 0.7,
+      "target": "chiral_fisher_potential",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "On the live branch the stationary slope is the Fisher-weighted lean. Selection stays open.",
+      "source": "chiral_fisher_potential",
+      "status": "proved",
+      "strength": 0.4,
+      "target": "mu_std_declared",
+      "type": "algebraic_contact"
+    },
+    {
+      "note": "Uniqueness is for a declared response principle, not a derived physical law.",
+      "source": "chiral_fisher_potential",
+      "status": "open",
+      "strength": 0.12,
+      "target": "substrate_physical_identification",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The 2\u03c0 latitude is assumed. The paired celerity and \u03bc_std value then follow.",
+      "source": "desitter_gudermannian_scale",
+      "status": "conditional",
+      "strength": 0.35,
+      "target": "mu_std_declared",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "A horizon reading of 1/(2\u03c0) is not derived here.",
+      "source": "desitter_gudermannian_scale",
       "status": "open",
       "strength": 0.1,
       "target": "substrate_physical_identification",
@@ -1039,6 +1079,48 @@
       "tier": "P",
       "verification": [
         "cd 05_lean_formalization && lake env lean HeldOddsMuStd.lean"
+      ]
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "binEntropy_curvature_eq_neg_fisher, auxPot_unique",
+          "path": "05_lean_formalization/ChiralFisherPotential.lean"
+        }
+      ],
+      "id": "chiral_fisher_potential",
+      "kind": "substrate_formal",
+      "label": "Fisher curvature of the auxiliary potential",
+      "nonclaims": [
+        "Does not make Fisher-weighted response dynamically necessary and does not identify the lean with an acceleration."
+      ],
+      "status": "closed_math",
+      "summary": "Negative binary-entropy curvature is Bernoulli Fisher information. The chiral coordinate m=2p-1 multiplies it by four, and auxPot is the unique zero-normalized potential whose slope is the Fisher-weighted quadratic lean.",
+      "tier": "P",
+      "verification": [
+        "cd 05_lean_formalization && lake env lean ChiralFisherPotential.lean"
+      ]
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "sinh_artanh_two_pi_latitude, gudermannian_two_pi_latitude",
+          "path": "05_lean_formalization/DeSitterGudermannianBridge.lean"
+        }
+      ],
+      "id": "desitter_gudermannian_scale",
+      "kind": "geometry_formal",
+      "label": "Conditional 2\u03c0 latitude scale",
+      "nonclaims": [
+        "The factor 1/(2\u03c0) is an input. This does not derive a0 or identify acceleration with celerity."
+      ],
+      "status": "conditional",
+      "summary": "If tanh of the rapidity is the input 1/(2\u03c0), the celerity is 1/\u221a(4\u03c0\u00b2-1), \u03bc_std of that celerity is 1/(2\u03c0), and the Gudermannian equates the circular latitude with arctan of the celerity.",
+      "tier": "P",
+      "verification": [
+        "cd 05_lean_formalization && lake env lean DeSitterGudermannianBridge.lean"
       ]
     },
     {
