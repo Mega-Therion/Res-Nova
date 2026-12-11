@@ -834,6 +834,9 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+AetherShear.lean                 # The aether shear coefficient is c13.
+                                 # c_T^2 = 1/(1-c13) equals 1 exactly when
+                                 # the coefficient vanishes.
 DynamicalWaveSpeed.lean          # The dynamical angle is a scalar with
                                  # c13 = 0, so c_T^2 = 1/(1-c13) equals 1.
                                  # A nonzero shear coupling moves it off 1.

@@ -114,6 +114,7 @@ TARGETS=(
   ConicalCasimir.lean
   SameTwoPi.lean
   DynamicalWaveSpeed.lean
+  AetherShear.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

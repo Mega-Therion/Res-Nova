@@ -115,6 +115,8 @@ lean_lib «ResNovaFormal» where
     `SameTwoPi,
     -- The dynamical angle is a minimally coupled scalar, so c13 = 0 and the tensor speed is 1.
     `DynamicalWaveSpeed,
+    -- Aether shear enters as c13. The tensor speed is 1 exactly when that coefficient vanishes.
+    `AetherShear,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,
