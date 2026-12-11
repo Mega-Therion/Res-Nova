@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the high half splits at f = 0 into 4.36 and the grid floor [D], adjacent:** The 250 galaxies above the median acceleration. f > 0: 138 galaxies, median f 0.237, joint 4.358, 95% [3.910, 4.831], none dropped, 1 outside. f ≤ 0: 112 galaxies, median f −0.214, 99 in the fit, the maximum sits on the low grid edge at 0.100, 95% upper bound 0.405, 1 outside. `f_zero_split.py` exit 0. **NOT claimed:** f = 0 is a new μ. Canon unchanged.
+
 **2026-12-11 — the high-acceleration half is less dark [D], adjacent:** Same 500 matched late types, same median g 2.645e-10. Low half: median f 0.279, quartiles 0.056, 0.279, 0.447, one-point median a₀/A0_REF 1.810 on 201 galaxies. High half: median f 0.028, quartiles −0.193, 0.028, 0.252, one-point median 2.890 on 138 galaxies. The g ratio of the medians is 2.15. The one-point ratio is 1.60. The joint-fit ratio was 1.62. The high half is not darker. `median_f_split.py` exit 0. **NOT claimed:** the dark fraction explains the rise. Canon unchanged.
 
 **2026-12-11 — inside the window the fit rises from 1.90 to 3.08 [D], adjacent:** The 500 matched late types, split at their median acceleration 2.645e-10 m/s². No mass shift. Low half, median g 1.749e-10: joint 1.897, 95% [1.745, 2.059], 242 galaxies. High half, median g 3.762e-10: joint 3.078, 95% [2.791, 3.383], 237 galaxies. Neither interval contains 1. The single-sample fit of 2.26 sits between them. `median_g_split.py` exit 0. **NOT claimed:** a₀ rises as a new law. Canon unchanged.
