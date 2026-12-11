@@ -89,6 +89,8 @@ lean_lib «ResNovaFormal» where
     `HorizonCircle,
     -- KMS, the entropy maximum, Fisher stationarity, and the SU(5) Wilson line do not force that rapidity.
     `RapidityNotForced,
+    -- One radian of rapidity and one radian of gudermannian sit above the KMS horizon. The circle fraction sits below it.
+    `DescentPegs,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md

@@ -101,6 +101,7 @@ TARGETS=(
   HorizonScale.lean
   HorizonCircle.lean
   RapidityNotForced.lean
+  DescentPegs.lean
   ITActionClosure.lean
   MuProjection.lean
   MuStdUniqueness.lean
