@@ -18,6 +18,9 @@ system. That frozen θ is the e_hat passed to Y_s.
 This is a Newtonian unit-angle field. It does not fix the speed of
 gravitational waves. A relativistic aether built from the same idea would
 have to be checked against c_T = 1 separately.
+
+The chosen scalar deletes the host. That subtraction returns |g_int|² for
+every direction of g_e, so the solved angle does not enter Y.
 """
 
 from __future__ import annotations
@@ -96,6 +99,18 @@ def frozen_direction_feeds_Y(theta_max: float, s: float = S_CASSINI) -> dict:
     }
 
 
+def host_deleted_ignores_direction() -> float:
+    """|g − g_e|² equals |g_int|² for every direction of g_e."""
+    g_int = np.array([0.3, 0.0, -0.5]) * 1.9e-10
+    target = float(np.dot(g_int, g_int))
+    worst = 0.0
+    for ang in np.linspace(0.0, np.pi, 9):
+        g_e = 1.9e-10 * np.array([np.sin(ang), 0.0, np.cos(ang)])
+        got = float(Y_s(g_int + g_e, g_e))
+        worst = max(worst, abs(got - target) / target)
+    return worst
+
+
 def main() -> None:
     rows = []
     previous = None
@@ -111,6 +126,10 @@ def main() -> None:
     # The dynamical field is usable when the freeze is tighter than 10^-2 rad.
     if rows[0][1] > 1e-2:
         raise SystemExit("weak coupling did not freeze the galactic direction")
+    spread = host_deleted_ignores_direction()
+    print(f"host-deleted Y spread over direction: {spread:.3e}")
+    if spread > 1e-12:
+        raise SystemExit("host deletion still depends on the external direction")
     print("dynamical_external CHECK_OK")
 
 

@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the solved angle drops out of the chosen scalar [P] for the identity, [O] for a dynamical split, adjacent:** `Y_s(g, g_e)` with `s` omitted equals `|g_int|²` for every direction of `g_e`. `dynamical_external.py` checks nine directions and finds a relative spread below `10^{-12}`. The boundary-value angle therefore does not supply the internal/external split. The split remains the hand subtraction. Canon unchanged.
+
 **2026-12-11 — one dwarf wants the host back [D], adjacent:** On the 45-dwarf sample at M/L_V = 2 and V_MW = 200 km/s, the external-field formula beats the host-deleted dispersion for 1 galaxy. Crater II: observed 2.34 km/s, host-deleted 3.85, external-field 2.02, Δχ² = −2.97. The other 44 do not. Canon unchanged.
 
 **2026-12-11 — chosen scalar deletes the host [D], adjacent:** `Y_s(g, g_e)` with `s` omitted returns `|g − g_e|²`. An explicit `s` still runs the alignment family, so `s = 0` there keeps both magnitudes. The host-free dwarf chi-squared is 306.1. The quadrature scalar that kept `|g_e|²` scored 1062.7 and is not the chosen operator. Canon unchanged.

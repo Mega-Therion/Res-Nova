@@ -119,9 +119,10 @@ OPERATOR_MATRIX = [
         "status": "BUILT_EFFECTIVE",
         "tier": "[D] effective operator; [O] dynamical direction",
         "receipt": "02_galaxy_dynamics/shear_selective.py",
-        "note": "s=0.533 gives Q2 = 3.39e-27, +0.996σ on the Park band. Isolated "
-        "galaxies have g_e=0 so Y_s=|g|^2. The direction ê is a "
-        "fixed background, not a dynamical aether.",
+        "note": "Operating choice is host deletion: Y_s with s omitted returns "
+        "|g-g_e|^2, and that value does not depend on the direction. "
+        "s=0.533 remains the Cassini 1σ ceiling, not the value in use. "
+        "The covariant parent of the subtraction is still open.",
     },
     {
         "operator": "F_cov_bivariate_general",
