@@ -85,6 +85,8 @@ lean_lib «ResNovaFormal» where
     `DiagonalConeIndex,
     `Hamilgrangian,
     `HorizonScale,
+    -- KMS horizon a_H = c H, distinguished acceleration a_* = c H / sqrt(4 π^2 - 1).
+    `HorizonCircle,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md

@@ -1,0 +1,122 @@
+import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import HorizonScale
+import PoincareStep
+
+/-!
+# The thermal circle on the KMS horizon
+
+`HorizonScale` proves that equating the Unruh temperature to the Gibbons–Hawking
+temperature gives `a = c H`. The factor `2π` cancels, so `a = c H / (2π)` is
+not that equilibrium.
+
+`PoincareStep` names a different use of the same circle. The distinguished
+rapidity advances one radian on a circle of length `2π`, so `tanh ψ = 1/(2π)`
+and `sinh ψ = 1/√(4π² − 1)`.
+
+This module sets the horizon acceleration to the KMS value `a_H = c H` and
+proves the distinguished acceleration is
+
+```text
+a_* = c H / √(4π² − 1)
+```
+
+and that `μ_std(a_*/a_H) = 1/(2π)`. It also proves `a_*` is not the old divisor
+`c H / (2π)`. The Freeman surface density at `a_*` is therefore not the density
+`HorizonScale` writes by feeding that old divisor into `Σ = a / (2π G)`.
+Matching either number to a measured galactic `a₀` or surface density is a
+comparison with data, not a theorem of this file.
+-/
+
+namespace ResNova.HorizonCircle
+
+open Real PoincareStep ResNova.MuStdDuality
+
+/-- Acceleration whose Unruh temperature equals the Gibbons–Hawking temperature. -/
+noncomputable def kmsAcceleration (c H : ℝ) : ℝ := c * H
+
+/-- Acceleration at one radian of boost on that horizon's thermal circle. -/
+noncomputable def circleAcceleration (c H : ℝ) : ℝ :=
+  kmsAcceleration c H * sinh thermalRapidity
+
+theorem circle_acceleration_eq (c H : ℝ) :
+    circleAcceleration c H = (c * H) / sqrt (4 * Real.pi ^ 2 - 1) := by
+  unfold circleAcceleration kmsAcceleration
+  rw [thermalRapidity_sinh]
+  ring
+
+theorem circle_ne_two_pi_divisor {c H : ℝ} (hc : 0 < c) (hH : 0 < H) :
+    circleAcceleration c H ≠ (c * H) / (2 * Real.pi) := by
+  rw [circle_acceleration_eq]
+  intro h
+  have hpos : 0 < c * H := mul_pos hc hH
+  have hsqrt : 0 < sqrt (4 * Real.pi ^ 2 - 1) := by
+    have hpi : (3 : ℝ) < Real.pi := pi_gt_three
+    exact sqrt_pos.mpr (by nlinarith)
+  have h2 : 0 < 2 * Real.pi := by positivity
+  have hscale : (2 : ℝ) * Real.pi = sqrt (4 * Real.pi ^ 2 - 1) := by
+    have hsne : sqrt (4 * Real.pi ^ 2 - 1) ≠ 0 := hsqrt.ne'
+    have h2ne : 2 * Real.pi ≠ 0 := h2.ne'
+    have hposne : c * H ≠ 0 := hpos.ne'
+    field_simp [hsne, h2ne, hposne] at h
+    simpa [mul_comm] using h
+  have hsq : (2 * Real.pi) ^ 2 = 4 * Real.pi ^ 2 - 1 := by
+    calc (2 * Real.pi) ^ 2 = sqrt (4 * Real.pi ^ 2 - 1) ^ 2 := by rw [hscale]
+      _ = 4 * Real.pi ^ 2 - 1 := by
+        rw [sq_sqrt]
+        have hpi : (3 : ℝ) < Real.pi := pi_gt_three
+        nlinarith
+  nlinarith [hscale, hsq]
+
+theorem circle_over_two_pi_divisor {c H : ℝ} (hc : 0 < c) (hH : 0 < H) :
+    circleAcceleration c H / ((c * H) / (2 * Real.pi))
+      = (2 * Real.pi) / sqrt (4 * Real.pi ^ 2 - 1) := by
+  rw [circle_acceleration_eq]
+  have hpos : 0 < c * H := mul_pos hc hH
+  have hsqrt : sqrt (4 * Real.pi ^ 2 - 1) ≠ 0 := by
+    have hpi : (3 : ℝ) < Real.pi := pi_gt_three
+    exact (sqrt_pos.mpr (by nlinarith)).ne'
+  have h2 : 2 * Real.pi ≠ 0 := by positivity
+  field_simp [hpos.ne', hsqrt, h2]
+
+theorem mu_at_circle {c H : ℝ} (hc : 0 < c) (hH : 0 < H) :
+    mu_std (circleAcceleration c H / kmsAcceleration c H) = (1 : ℝ) / (2 * Real.pi) := by
+  have hne : kmsAcceleration c H ≠ 0 := by
+    unfold kmsAcceleration
+    positivity
+  unfold circleAcceleration
+  rw [show kmsAcceleration c H * sinh thermalRapidity / kmsAcceleration c H
+      = sinh thermalRapidity by field_simp [hne]]
+  exact thermalRapidity_mu
+
+theorem freeman_density_at_circle (c H G : ℝ) (hG : 0 < G) :
+    ResNova.HorizonScale.freeman_surface_density (circleAcceleration c H) G
+      = (c * H) / (2 * Real.pi * G * sqrt (4 * Real.pi ^ 2 - 1)) := by
+  unfold ResNova.HorizonScale.freeman_surface_density
+  rw [circle_acceleration_eq]
+  have hpi : (3 : ℝ) < Real.pi := pi_gt_three
+  have hsqrt : sqrt (4 * Real.pi ^ 2 - 1) ≠ 0 := (sqrt_pos.mpr (by nlinarith)).ne'
+  have hden : 2 * Real.pi * G ≠ 0 := by positivity
+  field_simp [hsqrt, hden]
+
+theorem freeman_circle_ne_divisor {c H G : ℝ} (hc : 0 < c) (hH : 0 < H) (hG : 0 < G) :
+    ResNova.HorizonScale.freeman_surface_density (circleAcceleration c H) G
+      ≠ ResNova.HorizonScale.freeman_surface_density ((c * H) / (2 * Real.pi)) G := by
+  intro hEq
+  have hpi : (0 : ℝ) < Real.pi := by linarith [pi_gt_three]
+  have hCircle :=
+    ResNova.HorizonScale.freeman_surface_density_relation (circleAcceleration c H) G hG hpi
+  have hOld :=
+    ResNova.HorizonScale.freeman_surface_density_relation ((c * H) / (2 * Real.pi)) G hG hpi
+  have hAccel : circleAcceleration c H = (c * H) / (2 * Real.pi) := by
+    calc circleAcceleration c H
+        = ResNova.HorizonScale.freeman_surface_density (circleAcceleration c H) G
+            * (2 * Real.pi * G) := hCircle.symm
+      _ = ResNova.HorizonScale.freeman_surface_density ((c * H) / (2 * Real.pi)) G
+            * (2 * Real.pi * G) := by rw [hEq]
+      _ = (c * H) / (2 * Real.pi) := hOld
+  exact circle_ne_two_pi_divisor hc hH hAccel
+
+end ResNova.HorizonCircle

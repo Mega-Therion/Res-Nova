@@ -99,6 +99,7 @@ TARGETS=(
   DiagonalConeIndex.lean
   Hamilgrangian.lean
   HorizonScale.lean
+  HorizonCircle.lean
   ITActionClosure.lean
   MuProjection.lean
   MuStdUniqueness.lean
