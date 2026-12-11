@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the median gap is 0.65 of one galaxy's error and 3.1 times the uncertainty on the median [D], adjacent:** Same 138 high-half galaxies, low-half a₀ 2.191. The dark-fraction error has median 0.127. The ratio (observed − predicted) / error has quartiles −0.273, 0.652, 2.257. The median is 0.652. The standard deviation of 4000 bootstrap medians is 0.209, so the median is 3.11 times that uncertainty. `gap_over_error.py` exit 0. **NOT claimed:** the gap is a new μ. Canon unchanged.
+
 **2026-12-11 — the low half's a₀ underpredicts the high half's dark fraction by 0.08 [D], adjacent:** The low half with f > 0 refits at 2.191. Applied to the 138 high-half galaxies with f > 0, predicted f = 1 − μ_std(g/a₀) has quartiles 0.111, 0.157, 0.183. Observed quartiles are 0.103, 0.237, 0.394. The gap, observed minus predicted, has quartiles −0.043, 0.081, 0.225. The median galaxy is darker than that a₀ allows. A quarter of the galaxies are less dark than the prediction. `predicted_f.py` exit 0. **NOT claimed:** the low half's a₀ is the high half's law. Canon unchanged.
 
 **2026-12-11 — the low half with f > 0 fits at 2.19 [D], adjacent:** Galaxies at or below the median acceleration with Salpeter f > 0. n = 201, none dropped, median g 1.702e-10, median f 0.333. Joint 2.191, 95% [2.015, 2.370]. The interval excludes 1. The high half with f > 0 was 4.358, 95% [3.910, 4.831], median f 0.237. The two intervals do not overlap. `low_f_positive.py` exit 0. **NOT claimed:** the two halves share one a₀. Canon unchanged.
