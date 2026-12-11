@@ -9,8 +9,9 @@ check that 1 lies outside the printed interval, and that each lower endpoint
 sits at or below its upper endpoint.
 
 The scripts are `median_g_split.py`, `low_f_positive.py`, `leverage_twenty.py`,
-`gap_sign_split.py`, `drop_gap.py`, and `drop_gap_parts.py`. The light-side
-line from `gap_sign_split.py` contributes its printed upper endpoint only.
+`gap_sign_split.py`, `drop_gap.py`, `drop_gap_parts.py`, and `drop_quartile.py`.
+The light-side line from `gap_sign_split.py` contributes its printed upper
+endpoint only.
 -/
 
 namespace ResNova.RegisteredRatioReceipt
@@ -61,6 +62,10 @@ theorem median_split_low_excludes_one :
 
 theorem median_split_high_excludes_one :
     (1 : ℚ) < 2791 / 1000 ∧ (2791 : ℚ) / 1000 ≤ 3383 / 1000 := by
+  norm_num
+
+theorem drop_quartile_excludes_one :
+    (1 : ℚ) < 1001 / 1000 ∧ (1001 : ℚ) / 1000 ≤ 1231 / 1000 := by
   norm_num
 
 end ResNova.RegisteredRatioReceipt
