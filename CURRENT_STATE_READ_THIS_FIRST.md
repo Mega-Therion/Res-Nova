@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — dwarfs scored on the quadrature scalar [D], adjacent:** `02_galaxy_dynamics/dwarf_quadrature.py` uses `Y = |g_int|² + |g_e|²`. A dwarf at effectively infinite distance returns the corpus isolated dispersion. On 45 dwarfs at M/L_V = 2 and V_MW = 200 km/s the chi-squared is 1062.7. The host-free mixture is 306.1, the full external-field formula is 625.2, and Newtonian is 1628.4. The angle-free scalar is worse than both of those MOND scores. Canon unchanged.
+
 **2026-12-11 — alignment fixed at zero [D], adjacent:** `CHOSEN_S = 0` in `02_galaxy_dynamics/shear_selective.py`. `Y_s`, `split_identity`, and `y_argument` use that value unless a caller passes another `s`. The Cassini ceiling `S_CASSINI = 0.533` stays as the measured bound. At the chosen value the external-field cross term is absent, the solar quadrupole vanishes, and an isolated galaxy is unchanged. Canon unchanged.
 
 **2026-12-11 — dwarf alignment scan [D], adjacent:** `02_galaxy_dynamics/dwarf_alignment_scan.py` evaluates the dwarf chi-squared on `s = 0, 0.05, …, 1`. At M/L_V = 2 and V_MW = 200 km/s the minimum is `s = 0`, chi-squared 306.1, inside the Cassini ceiling `s ≤ 0.534`. All nine brackets M/L_V ∈ {1, 2, 3} and V_MW ∈ {180, 200, 220} have the same minimum. Chi-squared at full alignment remains 625.2. **NOT claimed:** a minimum finer than the 0.05 grid. Canon unchanged.
