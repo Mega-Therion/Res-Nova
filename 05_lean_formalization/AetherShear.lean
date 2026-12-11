@@ -18,6 +18,14 @@ open ResNova.TensorSpeed ResNova.DynamicalWaveSpeed
 def c13OfShear (shearCoefficient : ℝ) : ℝ :=
   shearCoefficient
 
+/-- The value fixed by the wave-speed bound. -/
+def chosenShear : ℝ := 0
+
+theorem chosen_shear_is_luminal :
+    c_T_sq (c13OfShear chosenShear) = 1 := by
+  unfold c13OfShear chosenShear
+  exact c_T_sq_at_zero
+
 theorem shear_speed_sq (shearCoefficient : ℝ) :
     c_T_sq (c13OfShear shearCoefficient) = 1 / (1 - shearCoefficient) := by
   rfl

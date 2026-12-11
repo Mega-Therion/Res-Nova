@@ -18,6 +18,9 @@ import numpy as np
 
 GW_BOUND = 1e-15
 
+# GW170817 forces this. A nonzero value moves c_T off 1.
+SHEAR_COEFFICIENT = 0.0
+
 
 def shear(grad_v: np.ndarray) -> np.ndarray:
     """Traceless symmetric part of ∂_i v_j."""
@@ -49,7 +52,9 @@ def main() -> None:
         or abs(shear_lagrangian(1.0, pure) - 2 * 0.3**2) > 1e-12
     ):
         raise SystemExit((np.trace(sigma), shear_lagrangian(1.0, pure)))
-    if c_T(0.0) != 1.0:
+    if SHEAR_COEFFICIENT != 0.0:
+        raise SystemExit("the theory's shear coefficient is fixed at zero")
+    if c_T(SHEAR_COEFFICIENT) != 1.0:
         raise SystemExit("c_σ = 0 is not luminal")
     # |1/sqrt(1-c) - 1| < 1e-15. For small c the deviation is about |c|/2.
     ceiling = 2e-15
@@ -57,7 +62,7 @@ def main() -> None:
         raise SystemExit((c_T(ceiling) - 1.0))
     if abs(c_T(1e-6) - 1.0) < GW_BOUND:
         raise SystemExit("a ppm shear coupling should violate GW170817")
-    print(f"c_sigma=0 -> c_T={c_T(0.0):.1f}")
+    print(f"SHEAR_COEFFICIENT={SHEAR_COEFFICIENT} -> c_T={c_T(SHEAR_COEFFICIENT):.1f}")
     print(f"|c_T({ceiling:.0e})-1|={abs(c_T(ceiling)-1):.3e}")
     print(f"|c_T(1e-6)-1|={abs(c_T(1e-6)-1):.3e}")
     print("aether_shear CHECK_OK")

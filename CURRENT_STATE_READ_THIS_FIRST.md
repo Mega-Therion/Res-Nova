@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — shear coefficient fixed at zero [P], adjacent:** `chosenShear = 0` in `AetherShear.lean`, and `SHEAR_COEFFICIENT = 0` in `aether_shear.py`. The speed formula then gives `c_T = 1`. The traceless shear tensor remains defined. Its coupling in the action is the zero value. Canon unchanged.
+
 **2026-12-11 — aether shear [P] for the speed formula, adjacent:** `05_lean_formalization/AetherShear.lean` identifies the shear coefficient with `c₁₃`. Then `c_T² = 1/(1−c₁₃)` equals 1 if and only if the coefficient is 0, when the denominator is nonzero. `02_galaxy_dynamics/aether_shear.py` builds the traceless symmetric shear of `∂v`. A pure expansion has zero shear. `c_σ = 0` gives `c_T = 1`. `|c_σ| = 2×10^{-15}` stays inside `|c_T−1| < 10^{-15}`. `c_σ = 10^{-6}` does not. `lake build AetherShear` completed, 1947 jobs. Inventory PASS at 221 targets. Canon unchanged.
 
 **2026-12-11 — tensor speed of the dynamical angle [P] for the corpus formula at c₁₃ = 0, adjacent:** `05_lean_formalization/DynamicalWaveSpeed.lean` completes the angle field by a minimally coupled scalar. That completion has `c₁₃ = 0`. The corpus formula `c_T² = 1/(1−c₁₃)` then gives `c_T = 1`. A nonzero shear coefficient moves the speed off 1. `lake build DynamicalWaveSpeed` completed, 1946 jobs. Inventory PASS at 220 targets. `dynamical_wave_speed.py` gives `|c_T − 1| = 0`. **NOT claimed:** this for an Einstein-aether completion that turns the angle into a unit vector with shear. Canon unchanged.
