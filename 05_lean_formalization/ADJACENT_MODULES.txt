@@ -823,6 +823,22 @@ CoherenceCone.lean               # The Rindler cone angle is 2 pi times the
                                  # positive solution for nonzero horizon
                                  # acceleration. The cone-angle/heat-carriage
                                  # postulate is not derived here.
+JunctionBit.lean                 # Names the chirality stress-energy carrier,
+                                 # its exchange current, and the leaf boundary
+                                 # datum. A bit is a source when its bulk
+                                 # addend is nonzero, a constraint when the
+                                 # addend vanishes and the datum differs from
+                                 # the bulk law, and redundant when the addend
+                                 # vanishes and the datum repeats the law.
+                                 # Deleting the common KMS factor 2 pi from
+                                 # both temperatures leaves a = c H unchanged,
+                                 # so that factor is redundant. The one-sided
+                                 # divisor c H / (2 pi) is a constraint. The
+                                 # latitude artanh(1/(2 pi)) is a constraint
+                                 # against the KMS ratio 1. An integer winding
+                                 # 2 pi n is a different constraint from both.
+                                 # No spacetime component law is derived here.
+                                 # The latitude stays an input.
 GraphCurvature.lean              # Graph curvature of mu_std is
                                  # 3|x|(1+x^2)^2 / ((1+(1+x^2)^3) sqrt of
                                  # that same denominator). On the positive

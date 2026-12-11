@@ -97,6 +97,8 @@ lean_lib «ResNovaFormal» where
     `CoherenceCone,
     -- Graph curvature of mu_std peaks once on the positive ray, strictly between celerity one half and one.
     `GraphCurvature,
+    -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
+    `JunctionBit,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
