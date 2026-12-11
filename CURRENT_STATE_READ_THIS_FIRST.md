@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — one dwarf wants the host back [D], adjacent:** On the 45-dwarf sample at M/L_V = 2 and V_MW = 200 km/s, the external-field formula beats the host-deleted dispersion for 1 galaxy. Crater II: observed 2.34 km/s, host-deleted 3.85, external-field 2.02, Δχ² = −2.97. The other 44 do not. Canon unchanged.
+
 **2026-12-11 — chosen scalar deletes the host [D], adjacent:** `Y_s(g, g_e)` with `s` omitted returns `|g − g_e|²`. An explicit `s` still runs the alignment family, so `s = 0` there keeps both magnitudes. The host-free dwarf chi-squared is 306.1. The quadrature scalar that kept `|g_e|²` scored 1062.7 and is not the chosen operator. Canon unchanged.
 
 **2026-12-11 — dwarfs scored on the quadrature scalar [D], adjacent:** `02_galaxy_dynamics/dwarf_quadrature.py` uses `Y = |g_int|² + |g_e|²`. A dwarf at effectively infinite distance returns the corpus isolated dispersion. On 45 dwarfs at M/L_V = 2 and V_MW = 200 km/s the chi-squared is 1062.7. The host-free mixture is 306.1, the full external-field formula is 625.2, and Newtonian is 1628.4. The angle-free scalar is worse than both of those MOND scores. Canon unchanged.
