@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — NFW fraction and stellar fraction share one receipt [D], adjacent:** On 236 matched late types where both fractions lie in (0, 1), median f_stars = 0.296 and median f_NFW = 0.215. The gap f_NFW − f_stars by acceleration quartile is +0.184, −0.078, −0.036, −0.031. The halo fit and the stars agree after the lowest bin. The climb sits in that bin: f_NFW 0.609 against f_stars 0.436. `nfw_versus_stars.py` exit 0. **NOT claimed:** the halo fit is the baryon fraction. Canon unchanged.
+
 **2026-12-11 — the stellar-to-JAM factor is nearly flat [D], adjacent:** Factor = μ_std baryon fraction divided by M_bar/M_JAM, on the 500 matched late types, cylindrical g. Salpeter: n = 479, median 1.08, quartiles 1.16, 1.13, 1.10, 0.95. Route B: n = 499, median 1.68, quartiles 1.78, 1.74, 1.71, 1.49. Quartile max/min is 1.22 and 1.19. The NFW a₀ quartiles on the same match ran 4.39 to 1.40. `baryon_factor.py` exit 0. **NOT claimed:** Salpeter is the galaxy law, and not claimed: the NFW fraction's climb is this factor. Canon unchanged.
 
 **2026-12-11 — μ_std never asks for more baryons than the JAM mass [D], adjacent:** On cylindrical JAM accelerations, the baryon fraction `μ_std(g/a0)` is at most 1. Required baryon mass above the JAM mass: 0 of 500 matched, 0 of 1885 window late types. Stars heavier than that budget: Salpeter 224/500 (44.8%) and 721/1885 (38.2%); route B, Chabrier plus 10% gas, 26/500 (5.2%) and 92/1885 (4.9%). Every matched galaxy has a finite `λ_Re`; the earlier 356 was the NFW-fraction cut. `impossible_baryons.py` exit 0. Canon unchanged.
