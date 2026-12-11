@@ -108,6 +108,7 @@ TARGETS=(
   PoincareAddition.lean
   ExchangeStep.lean
   PoincareStress.lean
+  LatitudeNotTheStress.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

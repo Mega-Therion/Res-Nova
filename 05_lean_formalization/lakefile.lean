@@ -103,6 +103,8 @@ lean_lib «ResNovaFormal» where
     `ExchangeStep,
     -- Abraham's 4/3 plus Poincaré's binding stress -1/3 books the momentum onto the energy. Both factors are inputs.
     `PoincareStress,
+    -- That booked value is the asymptote of mu_std. It is not the circle latitude 1/(2π), and neither input factor is either.
+    `LatitudeNotTheStress,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

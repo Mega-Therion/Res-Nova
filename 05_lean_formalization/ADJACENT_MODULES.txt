@@ -834,6 +834,12 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+LatitudeNotTheStress.lean        # The booked factor 1 is the asymptote
+                                 # of mu_std. No finite celerity reaches
+                                 # it. 4/3, -1/3, and 1 all differ from
+                                 # the circle latitude 1/(2π). The stress
+                                 # booking does not set the latitude.
+                                 # The latitude stays an input.
 PoincareStress.lean              # Abraham's electromagnetic factor 4/3
                                  # plus the Poincaré binding stress -1/3
                                  # equals 1. At c = 1 the booked momentum
