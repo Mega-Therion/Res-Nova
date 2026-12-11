@@ -110,6 +110,8 @@ TARGETS=(
   PoincareStress.lean
   LatitudeNotTheStress.lean
   CornerCharge.lean
+  TraceAnomaly.lean
+  ConicalCasimir.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

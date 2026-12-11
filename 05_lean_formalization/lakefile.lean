@@ -107,6 +107,10 @@ lean_lib «ResNovaFormal» where
     `LatitudeNotTheStress,
     -- A corner boost charge linear in the angle vanishes only at zero boost. Unit charge forces one radian, and the Euclidean 2π cancels between the two horizon temperatures.
     `CornerCharge,
+    -- A flat trace anomaly is zero. A shared quartic coefficient cancels, leaving (a/H)^4, which is not the circle latitude.
+    `TraceAnomaly,
+    -- The conical Casimir factor vanishes only at opening 2π. That opening is not one radian and is not 1/(2π).
+    `ConicalCasimir,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

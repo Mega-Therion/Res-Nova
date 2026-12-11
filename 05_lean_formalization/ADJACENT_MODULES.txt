@@ -834,6 +834,17 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+ConicalCasimir.lean              # The cone factor 2π/β - β/(2π) is zero
+                                 # only at the smooth opening 2π. One
+                                 # radian is not that opening. 2π is not
+                                 # the circle latitude. No heat kernel is
+                                 # evaluated. The latitude stays an input.
+TraceAnomaly.lean                # A flat corner has zero trace anomaly.
+                                 # A shared quartic coefficient cancels
+                                 # between two horizons and leaves (a/H)^4.
+                                 # That quartic at the circle celerity is
+                                 # not 1/(2π). No heat kernel is evaluated.
+                                 # The latitude stays an input.
 CornerCharge.lean                # The Einstein-Hilbert corner boost charge
                                  # Q = ψ A / (8π) is linear in the boost.
                                  # It vanishes only at zero boost. Unit
