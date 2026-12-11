@@ -20,6 +20,8 @@ import numpy as np
 
 # Inside the Park 1σ band: at g_e = 1.9e-10, s = 0.533 gives +0.996σ.
 S_CASSINI = 0.533
+# Dwarf chi-squared is lowest here, and this value is inside the Cassini ceiling.
+CHOSEN_S = 0.0
 
 
 def _as_vec(v) -> np.ndarray:
@@ -35,7 +37,7 @@ def external_direction(g_e) -> np.ndarray:
     return np.divide(g_e, mag, out=np.zeros_like(g_e), where=mag > 0)
 
 
-def Y_s(g, g_e, s: float) -> np.ndarray:
+def Y_s(g, g_e, s: float = CHOSEN_S) -> np.ndarray:
     """Alignment-weighted square magnitude. Scalar if g and g_e are single vectors."""
     g = _as_vec(g)
     g_e = _as_vec(g_e)
@@ -53,14 +55,14 @@ def Y_s(g, g_e, s: float) -> np.ndarray:
     return float(out[0]) if single else out
 
 
-def split_identity(g_int, g_e, s: float) -> float:
+def split_identity(g_int, g_e, s: float = CHOSEN_S) -> float:
     """|g_int|^2 + |g_e|^2 + 2 s g_int·g_e, the expanded form of Y_s."""
     g_int = _as_vec(g_int)
     g_e = _as_vec(g_e)
     return float(np.dot(g_int, g_int) + np.dot(g_e, g_e) + 2.0 * s * np.dot(g_int, g_e))
 
 
-def y_argument(g, g_e, s: float, a0: float) -> float:
+def y_argument(g, g_e, s: float = CHOSEN_S, a0: float = 1.0) -> float:
     """Positive square root of Y_s, in units of a0. This is the argument of ν."""
     if a0 <= 0:
         raise ValueError("a0 must be positive")
@@ -91,9 +93,11 @@ def self_check() -> None:
         > 1e-30
     ):
         raise AssertionError("s=1 is the full magnitude")
+    if abs(Y_s(g_int + g_ext, g_ext) - split_identity(g_int, g_ext, CHOSEN_S)) > 1e-12:
+        raise AssertionError("default s is not the chosen value")
 
 
 if __name__ == "__main__":
     self_check()
     print("shear_selective CHECK_OK")
-    print(f"S_CASSINI={S_CASSINI}")
+    print(f"CHOSEN_S={CHOSEN_S}  S_CASSINI={S_CASSINI}")
