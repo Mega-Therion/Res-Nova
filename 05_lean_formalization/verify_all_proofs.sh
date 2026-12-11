@@ -106,6 +106,7 @@ TARGETS=(
   CoherenceCone.lean
   GraphCurvature.lean
   PoincareAddition.lean
+  ExchangeStep.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

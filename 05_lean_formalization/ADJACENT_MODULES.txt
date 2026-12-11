@@ -834,6 +834,13 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+ExchangeStep.lean                # The exchange across one contact is the
+                                 # drop in energy. A nonzero drop is a source.
+                                 # A held energy with a foreign leaf datum is
+                                 # a constraint. A held energy whose datum
+                                 # repeats the energy is redundant. No
+                                 # spacetime component law is derived. The
+                                 # latitude stays an input.
 JunctionBit.lean                 # Names the chirality stress-energy carrier,
                                  # its exchange current, and the leaf boundary
                                  # datum. A bit is a source when its bulk

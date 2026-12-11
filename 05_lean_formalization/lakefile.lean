@@ -99,6 +99,8 @@ lean_lib «ResNovaFormal» where
     `GraphCurvature,
     -- Collinear rapidities add. The Galilean sum agrees only when one rapidity vanishes or the two cancel. The circle latitude is not a rotation.
     `PoincareAddition,
+    -- One contact exchanges the energy drop. A drop is a source. A held energy with a foreign datum is a constraint. A repeated datum is redundant.
+    `ExchangeStep,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,
