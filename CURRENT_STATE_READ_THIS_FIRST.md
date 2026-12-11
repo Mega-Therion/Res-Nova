@@ -12,6 +12,10 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — a boundary energy does not curve the tensor-price triangle [D], adjacent:** The open test in `tensor_prices_2026-12-03/README.md` asked whether a boundary term on the CAT(0) price could supply positive curvature. An additive boundary energy leaves the side lengths of an interior triangle unchanged, so the Euclidean comparison defect stays 0. `boundary_term.py` exit 0. **NOT claimed:** a boundary term that changes the metric. Canon unchanged.
+
+**2026-12-11 — the angle-dropout line below described the retired subtraction:** With the host kept, `Y_s` at `s = 1` depends on the external direction. The relative spread over nine directions is 0.864. The sentence that `s` omitted equals `|g_int|²` is the old operator. Canon unchanged.
+
 **2026-12-11 — the host stays [D], adjacent:** The chosen scalar is `Y_s` at `s = 1`, the full magnitude `|g|²`. The hand subtraction `|g − g_e|²` is no longer the operating call. On the 45-dwarf sample that choice is the external-field column, chi-squared 625.2, against 306.1 with the host removed. At `s = 1` the solar quadrupole is `Q2 = 16.661×10^{-27}` s⁻², `+8.37σ` from the Park band. `S_CASSINI = 0.533` remains the 1σ ceiling, not the value in use. Canon unchanged.
 
 **2026-12-11 — constant μ is the free function that splits [P] for additivity, [D] for the scan, adjacent:** Host subtraction is exact for every mass pair exactly when the mass-to-acceleration map is additive. `constant_mu_splits` says a constant `μ` has defect zero. On the same two-bump grid the Newtonian defect is `3×10^{-15}`. The relative defects are `μ_std` 0.550, simple `μ` 0.492, deep MOND 0.586, and `μ_n` at n = 4 and 8 are 0.580 and 0.586. `n = 1` and `n = 2` repeat the simple and `μ_std` values. `host_free_function.py` exit 0. `lake build HostParent` completed, 1948 jobs. **NOT claimed:** a discontinuous additive function is a free function. Canon unchanged.
