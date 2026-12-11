@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — 0.15 dex on all 500 leaves 1 outside [D], adjacent:** The RC100-matched late types, radius window off. Unshifted, the joint fit is 2.262, 95% [2.125, 2.406], 479 galaxies, 21 dropped. At 0.15 dex it is 1.250, 95% [1.125, 1.379], 366 galaxies, 134 dropped. Every drop is a dark fraction at or below −0.5. The interval does not contain 1. `imf_full_015.py` exit 0. **NOT claimed:** 0.15 dex is the galaxy law. Canon unchanged.
+
 **2026-12-11 — 0.15 dex puts 1 inside the radius-window interval [D], adjacent:** Same 50 galaxies, window fixed. At 0.15 dex the joint fit is 1.239, 95% [0.938, 1.547], and 1 is inside. At 0.20 dex it is 0.927, 95% [0.630, 1.214], and 1 is inside. Both fits keep all 50. The keep gate drops nobody. The one-point formula, which requires f in (0, 1), keeps 23 at both steps. Their quartiles are 1.298, 2.028, 2.799 at 0.15 dex and 1.018, 1.643, 2.229 at 0.20 dex. Median baryon factors 0.892 and 0.795. `imf_larger_window.py` exit 0. **NOT claimed:** a heavier IMF is the galaxy law. Canon unchanged.
 
 **2026-12-11 — 0.10 dex on the radius window leaves the fit at 1.58 [D], adjacent:** The 50 gas-on window galaxies, window held fixed. Multiplying the Salpeter share by 10^0.10 puts the median baryon factor at 1.001. The joint fit moves from 2.430, 95% [2.049, 2.904], to 1.581, 95% [1.269, 1.927]. All 50 stay in the fit. The one-point formula is finite for 36 of them, with quartiles 0.966, 1.594, 2.455. The interval does not contain 1. `imf_step_window.py` exit 0. **NOT claimed:** the 0.10 dex step is the galaxy law. Canon unchanged.
