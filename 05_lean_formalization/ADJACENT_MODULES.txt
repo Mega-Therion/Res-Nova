@@ -823,6 +823,17 @@ CoherenceCone.lean               # The Rindler cone angle is 2 pi times the
                                  # positive solution for nonzero horizon
                                  # acceleration. The cone-angle/heat-carriage
                                  # postulate is not derived here.
+PoincareAddition.lean            # Collinear rapidities add. The latitude of
+                                 # the sum is the relativistic velocity sum.
+                                 # That equals the Galilean sum only when one
+                                 # rapidity vanishes or the two cancel. The
+                                 # response of the composed celerity is the
+                                 # composed latitude. The circle latitude is
+                                 # not idempotent, and its composition is not
+                                 # the Galilean double. A circular pair stays
+                                 # on the unit circle. A nonzero hyperbolic
+                                 # pair leaves it. The latitude stays an input.
+                                 # No galactic scale is identified.
 JunctionBit.lean                 # Names the chirality stress-energy carrier,
                                  # its exchange current, and the leaf boundary
                                  # datum. A bit is a source when its bulk

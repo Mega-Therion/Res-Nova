@@ -97,6 +97,8 @@ lean_lib «ResNovaFormal» where
     `CoherenceCone,
     -- Graph curvature of mu_std peaks once on the positive ray, strictly between celerity one half and one.
     `GraphCurvature,
+    -- Collinear rapidities add. The Galilean sum agrees only when one rapidity vanishes or the two cancel. The circle latitude is not a rotation.
+    `PoincareAddition,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

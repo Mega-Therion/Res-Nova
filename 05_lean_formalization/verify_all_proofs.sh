@@ -105,6 +105,7 @@ TARGETS=(
   ResponseMarks.lean
   CoherenceCone.lean
   GraphCurvature.lean
+  PoincareAddition.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean
