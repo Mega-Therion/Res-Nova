@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the dispersion split is not a second channel [D], route closed:** On the same 5599-galaxy window, subtracting the linear dependence of log a₀ on log M_dyn inside each g_bar bin leaves residual median gaps +0.025, −0.029, −0.105, and +0.013 dex. The errors are 0.015, 0.013, 0.015, and 0.016. One bin is quiet. The other three are not the same sign. The registered same-sign SPLIT does not survive the virial mass the route already uses. `virial_residual.py` exit 0. Whether the route's overall offset from SPARC is stellar modelling or a departure from μ_std stays open. Canon unchanged.
+
 **2026-12-11 — counted hot gas does not explain the early-type slope [D], route closed:** On `POM1V2_HOTGAS_SLOPE_2026-12-03.json` the Q-only chi-squared is 21.0 and the halo brings it to 17.58, a drop of 3.42, under the pre-registered gate of 4. The predicted slope is −0.173. Verdict FAIL. `hotgas_slope_closed.py` exit 0. The slope itself stays unexplained. Canon unchanged apart from R12.
 
 **2026-12-11 — R12 recorded:** a constant host is free fall. `RULINGS.md`, `CANON.md` line 2.
