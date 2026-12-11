@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the RC100 match does not create the offset [D], adjacent:** Late types in the same acceleration and stellar-mass window, scored with the NFW dark fraction over the μ_std fraction. Matched: n = 356, median ratio 2.87, and 6.7% lie within 0.2 of 1. Unmatched: n = 1158, median ratio 2.52, and 8.7% lie within 0.2 of 1. The window holds 1906 late types. `match_control.py` exit 0. Canon unchanged.
+
 **2026-12-11 — the baryon share of the JAM mass does not land on μ_std [D], adjacent:** Replacing the NFW dark fraction with `1 − M_bar/M_JAM` on the 500 matched late types. Salpeter, no gas: 336 galaxies inside `0 < f < 1`, median ratio 2.65, fast-end prediction 2.51. Route B, Chabrier plus 10% gas: 481 galaxies, median ratio 6.39, fast-end prediction 6.79. Fourteen route-B galaxies have more baryon mass than their JAM mass. The NFW fast end was 1.86. Changing the definition does not bring the fast end to 1. `baryon_share.py` exit 0. Canon unchanged.
 
 **2026-12-11 — the fast-rotator end stays high [D], adjacent:** On the 356 galaxies with finite λ_Re, log(f_NFW/f_μ) fit against λ_Re and log10 g has slope −1.71 per unit λ_Re. R² is 0.119 with both terms and 0.106 with g alone, so diskiness adds 0.013. At the 90th percentile λ_Re = 0.855 and the sample's median acceleration, the fit predicts a dark-fraction ratio 1.86. `disk_floor.py` exit 0. **NOT claimed:** that floor is a new μ. Canon unchanged.
