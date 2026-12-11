@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the baryon share of the JAM mass does not land on μ_std [D], adjacent:** Replacing the NFW dark fraction with `1 − M_bar/M_JAM` on the 500 matched late types. Salpeter, no gas: 336 galaxies inside `0 < f < 1`, median ratio 2.65, fast-end prediction 2.51. Route B, Chabrier plus 10% gas: 481 galaxies, median ratio 6.39, fast-end prediction 6.79. Fourteen route-B galaxies have more baryon mass than their JAM mass. The NFW fast end was 1.86. Changing the definition does not bring the fast end to 1. `baryon_share.py` exit 0. Canon unchanged.
+
 **2026-12-11 — the fast-rotator end stays high [D], adjacent:** On the 356 galaxies with finite λ_Re, log(f_NFW/f_μ) fit against λ_Re and log10 g has slope −1.71 per unit λ_Re. R² is 0.119 with both terms and 0.106 with g alone, so diskiness adds 0.013. At the 90th percentile λ_Re = 0.855 and the sample's median acceleration, the fit predicts a dark-fraction ratio 1.86. `disk_floor.py` exit 0. **NOT claimed:** that floor is a new μ. Canon unchanged.
 
 **2026-12-11 — diskiness moves the residual and does not remove it [D], adjacent:** Of the 500 matched late types, 356 have a finite λ_Re. Inside each acceleration quartile the fast and slow halves have dark-fraction ratios 3.71/2.51, 1.74/2.03, 1.52/2.93, and 3.38/4.09. The largest gap is 1.42 against a sample median ratio of 2.87. The sign flips. Every half stays above 1. A function of acceleration alone does not produce a gap that size, and splitting on λ_Re does not land either half on μ_std. `disk_split.py` exit 0. Canon unchanged.
