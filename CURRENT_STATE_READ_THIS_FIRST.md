@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — dwarf alignment scan [D], adjacent:** `02_galaxy_dynamics/dwarf_alignment_scan.py` evaluates the dwarf chi-squared on `s = 0, 0.05, …, 1`. At M/L_V = 2 and V_MW = 200 km/s the minimum is `s = 0`, chi-squared 306.1, inside the Cassini ceiling `s ≤ 0.534`. All nine brackets M/L_V ∈ {1, 2, 3} and V_MW ∈ {180, 200, 220} have the same minimum. Chi-squared at full alignment remains 625.2. **NOT claimed:** a minimum finer than the 0.05 grid. Canon unchanged.
+
 **2026-12-11 — dwarf dispersions at the Cassini alignment [D], adjacent:** `02_galaxy_dynamics/dwarf_alignment_test.py` mixes the isolated and external-field dispersions with the same `s` used for the solar quadrupole. On 45 Milky Way dwarfs at M/L_V = 2 and V_MW = 200 km/s, chi-squared is 306.1 at `s = 0`, 400.2 at `s = 0.533`, and 625.2 at `s = 1`. The `s = 1` value matches the corpus MOND column. Newtonian chi-squared is 1628.4. The external-field subset (8 dwarfs, eta > 0.3) has the same order: 76.5, 113.7, 206.1. **NOT claimed:** a refit of M/L, or that `s = 0` is the dwarf optimum beyond this three-point comparison. Canon unchanged.
 
 **2026-12-11 — shear coefficient fixed at zero [P], adjacent:** `chosenShear = 0` in `AetherShear.lean`, and `SHEAR_COEFFICIENT = 0` in `aether_shear.py`. The speed formula then gives `c_T = 1`. The traceless shear tensor remains defined. Its coupling in the action is the zero value. Canon unchanged.
