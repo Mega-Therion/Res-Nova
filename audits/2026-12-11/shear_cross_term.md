@@ -11,6 +11,14 @@ The QUMOND integrand uses `y² = η_N² + v⁴ + 2 s η_N v² ξ`. The parameter
 | 0.20 | 0.469 | −0.63σ |
 | 0.00 | 0 | −0.89σ |
 
-`s = 1` reproduces the earlier unscreened value. Half the alignment, `s = 0.5`, is already inside 1σ of the Park band. Dropping the alignment kills the quadrupole.
+`s = 1` reproduces the earlier unscreened value. The largest `s` still inside the Park band is `0.534` at 1σ and `0.649` at 2σ, for both `g_e = 1.9×10^{-10}` and `2.4×10^{-10}`.
+
+The same factor is the scalar
+
+```text
+Y_s = |g|² − 2(1−s)(ê·g)|g_e| + 2(1−s)|g_e|²
+```
+
+with `ê` the external-field direction. At `s = 1` this is the full acceleration invariant. Isolated galaxies have `g_e = 0`, so `Y_s = |g|²` for every `s`.
 
 NOT claimed: a covariant shear operator, a change to the SPARC fit, or a pass of every external-field test. This is the size of the cross term Cassini allows.

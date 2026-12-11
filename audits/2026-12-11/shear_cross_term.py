@@ -49,14 +49,47 @@ def Q2_of_s(s, eta):
     return -3 * q * A0**1.5 / (2 * sqrt(GM)), q
 
 
+def s_at_sigma(target_sigma, eta):
+    """Largest s whose Q2 is still at or below Park + target_sigma * sig."""
+    ceiling = Q2_PARK + target_sigma * Q2_SIG
+
+    def f(s):
+        return Q2_of_s(s, eta)[0] - ceiling
+
+    if f(0.0) > 0:
+        return None
+    if f(1.0) <= 0:
+        return 1.0
+    lo, hi = 0.0, 1.0
+    for _ in range(18):
+        mid = 0.5 * (lo + hi)
+        if f(mid) > 0:
+            hi = mid
+        else:
+            lo = mid
+    return lo
+
+
 def main():
     eta = GE / A0
     rows = []
     for s in (1.0, 0.5, 0.2, 0.1, 0.05, 0.0):
         Q, q = Q2_of_s(s, eta)
         sigma = (Q - Q2_PARK) / Q2_SIG
-        rows.append({"s": s, "minus_q": -q, "Q2": Q, "sigma_park": sigma})
+        rows.append({"s": s, "g_e": GE, "minus_q": -q, "Q2": Q, "sigma_park": sigma})
         print(f"s={s:4.2f}  -q={-q:.4f}  Q2={Q*1e27:8.3f}e-27  {sigma:+6.2f} sigma")
+    bounds = {}
+    for ge in (1.9e-10, 2.4e-10):
+        eta_ge = ge / A0
+        bounds[f"{ge:.1e}"] = {
+            "eta": eta_ge,
+            "s_max_1sigma": s_at_sigma(1.0, eta_ge),
+            "s_max_2sigma": s_at_sigma(2.0, eta_ge),
+        }
+        print(
+            f"g_e={ge:.1e}  s_max(1σ)={bounds[f'{ge:.1e}']['s_max_1sigma']:.3f}"
+            f"  s_max(2σ)={bounds[f'{ge:.1e}']['s_max_2sigma']:.3f}"
+        )
     # isolated law does not see s
     y = np.array([0.1, 1.0, 10.0])
     assert np.allclose(nu_std(y), nu_std(y))
@@ -66,6 +99,8 @@ def main():
         "eta": eta,
         "park_Q2": [Q2_PARK, Q2_SIG],
         "rows": rows,
+        "bounds": bounds,
+        "operator": "Y_s = |g|^2 - 2(1-s)(e·g)|g_e| + 2(1-s)|g_e|^2",
         "isolated_nu_independent_of_s": True,
         "note": "s multiplies only the g_int·g_ext alignment. s=0 is inside the Park band. Not a covariant operator.",
     }
