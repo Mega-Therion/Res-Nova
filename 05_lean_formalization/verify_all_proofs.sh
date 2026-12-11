@@ -103,6 +103,7 @@ TARGETS=(
   RapidityNotForced.lean
   DescentPegs.lean
   ResponseMarks.lean
+  CoherenceCone.lean
   ITActionClosure.lean
   MuProjection.lean
   MuStdUniqueness.lean

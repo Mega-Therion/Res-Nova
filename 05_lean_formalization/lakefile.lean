@@ -93,6 +93,8 @@ lean_lib «ResNovaFormal» where
     `DescentPegs,
     -- Log slope of mu_std is one half at unit celerity. Bend mass of the second derivative peaks at celerity one half.
     `ResponseMarks,
+    -- One-radian Rindler cone angle, KMS wavelength matching, and the circle celerity are algebraically equivalent. The cone-angle postulate remains an input.
+    `CoherenceCone,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
