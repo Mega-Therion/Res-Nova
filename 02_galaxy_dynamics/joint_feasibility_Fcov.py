@@ -20,6 +20,7 @@ Constraint receipts (all pre-registered / exit-0 artifacts):
   [D] AeST lambda_s profiling            data prefer lambda_s = 0
   [O] shear-selective operator           unconstructed; only open door
 """
+
 import json
 from pathlib import Path
 
@@ -90,7 +91,7 @@ OPERATOR_MATRIX = [
         "tier": "[D]",
         "receipt": "audits/2026-11-18/galileon_screening_requirement.py",
         "note": "Q2 generated at y~O(1) (eta~1.8), not Solar-System y~3e8; "
-                "perfect screen above y_cut=30 changes Q2 by 0.031%",
+        "perfect screen above y_cut=30 changes Q2 by 0.031%",
     },
     {
         "operator": "higher_derivative_screening",
@@ -112,14 +113,15 @@ OPERATOR_MATRIX = [
     },
     {
         "operator": "shear_selective_operator",
-        "desc": "traceless tidal shear / aether shear sigma_munu "
-                "suppressing l=2 while preserving l=0",
-        "constraints_tested": ["Cassini_Q2", "SPARC"],
-        "status": "OPEN",
-        "tier": "[O]",
-        "receipt": "galileon-screening-result.md section 5",
-        "note": "the ONLY surviving direction per corpus no-go; "
-                "no such operator exists in corpus, none constructed",
+        "desc": "Y_s on a fixed external-field direction: full magnitude "
+        "at s=1, alignment dropped as s falls",
+        "constraints_tested": ["Cassini_Q2", "isolated_mu_std"],
+        "status": "BUILT_EFFECTIVE",
+        "tier": "[D] effective operator; [O] dynamical direction",
+        "receipt": "02_galaxy_dynamics/shear_selective.py",
+        "note": "s=0.533 gives Q2 = 3.39e-27, +0.996σ on the Park band. Isolated "
+        "galaxies have g_e=0 so Y_s=|g|^2. The direction ê is a "
+        "fixed background, not a dynamical aether.",
     },
     {
         "operator": "F_cov_bivariate_general",
@@ -129,7 +131,7 @@ OPERATOR_MATRIX = [
         "tier": "[O]",
         "receipt": "this scan covered only 1-D slices",
         "note": "320 rows are 1-parameter slices; the joint problem "
-                "over full F-space is the open computation",
+        "over full F-space is the open computation",
     },
 ]
 
@@ -173,7 +175,9 @@ def main():
     }
     OUT.write_text(json.dumps(result, indent=2) + "\n")
     print(f"wrote {OUT}")
-    print(f"scan_verdict={scan_verdict}  families={ {k: v['n_joint'] for k, v in families.items()} }")
+    print(
+        f"scan_verdict={scan_verdict}  families={ {k: v['n_joint'] for k, v in families.items()} }"
+    )
     for fam, g in gaps.items():
         print(f"  gap[{fam}]: {g}")
     print(f"open_doors={result['open_doors']}")
