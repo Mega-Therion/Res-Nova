@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — μ_std never asks for more baryons than the JAM mass [D], adjacent:** On cylindrical JAM accelerations, the baryon fraction `μ_std(g/a0)` is at most 1. Required baryon mass above the JAM mass: 0 of 500 matched, 0 of 1885 window late types. Stars heavier than that budget: Salpeter 224/500 (44.8%) and 721/1885 (38.2%); route B, Chabrier plus 10% gas, 26/500 (5.2%) and 92/1885 (4.9%). Every matched galaxy has a finite `λ_Re`; the earlier 356 was the NFW-fraction cut. `impossible_baryons.py` exit 0. Canon unchanged.
+
 **2026-12-11 — seeing does not carry the offset [D], adjacent:** On 1497 late types in the window, the NFW dark-fraction ratio has median 2.58. At fixed acceleration the partial Spearman is +0.062 with angular `R_e` (p = 0.017), +0.016 with signal-to-noise (p = 0.54), and −0.047 with physical `R_e` (p = 0.068). Inside acceleration quartiles the large-minus-small angular gaps are +0.32, +0.64, +0.23, and −0.55, while the quartile medians themselves run from 1.72 to 4.71. `seeing_check.py` exit 0. Canon unchanged.
 
 **2026-12-11 — the RC100 match does not create the offset [D], adjacent:** Late types in the same acceleration and stellar-mass window, scored with the NFW dark fraction over the μ_std fraction. Matched: n = 356, median ratio 2.87, and 6.7% lie within 0.2 of 1. Unmatched: n = 1158, median ratio 2.52, and 8.7% lie within 0.2 of 1. The window holds 1906 late types. `match_control.py` exit 0. Canon unchanged.
