@@ -122,8 +122,8 @@ OPERATOR_MATRIX = [
         "note": "Operating choice is host deletion: Y_s with s omitted returns "
         "|g-g_e|^2. Its covariant parent is the two-scalar norm "
         "|dPhi - dChi|^2 in HostParent.lean, with c_T = 1. "
-        "The same linear source cancels. AQUAL subtraction of the host "
-        "solution misses the isolated dwarf by 0.55 of its peak.",
+        "Exact host subtraction is additivity of the mass map. Constant "
+        "mu splits. mu_std misses by 0.55 of the dwarf peak on the test grid.",
     },
     {
         "operator": "F_cov_bivariate_general",

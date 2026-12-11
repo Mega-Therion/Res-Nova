@@ -15,8 +15,9 @@ Both fields are minimally coupled scalars, so the aether coefficient `c₁₃`
 is 0 and `c_T² = 1/(1 − c₁₃)` equals 1.
 
 The same linear source on both fields leaves `Φ − χ` source-free. The dwarf
-density is that source difference. The identification `∇χ = g_host` is still
-a boundary condition, and the nonlinear equation does not preserve the split.
+density is that source difference. Exact subtraction for every mass pair is
+additivity of the mass-to-acceleration map. Constant `μ` is additive. The
+nonlinear equation does not preserve the split.
 -/
 
 namespace ResNova.HostParent
@@ -52,6 +53,24 @@ theorem same_source_cancels (s : ℝ) : sourceDifference s s = 0 := by
 theorem dwarf_is_the_source_difference (host dwarf : ℝ) :
     sourceDifference (host + dwarf) host = dwarf := by
   unfold sourceDifference
+  ring
+
+/-- Failure of `f(host + dwarf) = f(host) + f(dwarf)`. -/
+def splitDefect (f : ℝ → ℝ) (host dwarf : ℝ) : ℝ :=
+  f (host + dwarf) - f host - f dwarf
+
+/-- A zero defect at every pair is additivity. -/
+theorem zero_defect_is_additive (f : ℝ → ℝ)
+    (hdef : ∀ host dwarf, splitDefect f host dwarf = 0) (host dwarf : ℝ) :
+    f (host + dwarf) = f host + f dwarf := by
+  have h := hdef host dwarf
+  unfold splitDefect at h
+  linarith
+
+/-- Constant `μ` sends enclosed mass to a multiple of itself, and the defect vanishes. -/
+theorem constant_mu_splits (k host dwarf : ℝ) :
+    splitDefect (fun m => k * m) host dwarf = 0 := by
+  unfold splitDefect
   ring
 
 /-- The two-scalar parent has no aether shear. -/
