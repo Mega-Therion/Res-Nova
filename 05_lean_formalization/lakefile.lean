@@ -105,6 +105,10 @@ lean_lib «ResNovaFormal» where
     `PoincareStress,
     -- That booked value is the asymptote of mu_std. It is not the circle latitude 1/(2π), and neither input factor is either.
     `LatitudeNotTheStress,
+    -- A positive gap against a reference scale is matched only above that scale. Algebra of mu_std.
+    `GapSignSelection,
+    -- Arithmetic on the 2026-12-11 registered-fit endpoints. The endpoints are transcribed rationals.
+    `RegisteredRatioReceipt,
     -- A corner boost charge linear in the angle vanishes only at zero boost. Unit charge forces one radian, and the Euclidean 2π cancels between the two horizon temperatures.
     `CornerCharge,
     -- A flat trace anomaly is zero. A shared quartic coefficient cancels, leaving (a/H)^4, which is not the circle latitude.

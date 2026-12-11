@@ -107,3 +107,11 @@ The constant-field external-field scores stay in the ledger as the extrapolation
 
 - **Source:** his instruction of 2026-12-11 to adopt that split and to record it in the canon.
 - **Does not claim:** one free function of g does both the galaxy law and the removal of a constant host.
+
+## R13. The registered MaNGA ratio is a ledger result (2026-12-11)
+
+μ_std stays the adopted shape. On the RC100-matched late types, the registered forward joint ratio to the declared scale is a [D] result of the ledger entries dated 2026-12-11. Those printed intervals place 1 outside the fit. The direction of a gap is the lemma in `GapSignSelection.lean`: a fraction above the prediction at a reference scale stays above the prediction at every smaller positive scale, and a fraction below the prediction stays below it at every larger scale. `RegisteredRatioReceipt.lean` checks the transcribed endpoints.
+
+The SPARC number on the canon card remains the SPARC measurement. The MaNGA counts, ranks, and bootstrap lines stay in `CURRENT_STATE_READ_THIS_FIRST.md`.
+
+- **Source:** his instruction of 2026-12-11 to formalize this chain and record it in the canon.
