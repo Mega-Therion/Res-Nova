@@ -87,6 +87,8 @@ lean_lib «ResNovaFormal» where
     `HorizonScale,
     -- KMS horizon a_H = c H, distinguished acceleration a_* = c H / sqrt(4 π^2 - 1).
     `HorizonCircle,
+    -- KMS, the entropy maximum, Fisher stationarity, and the SU(5) Wilson line do not force that rapidity.
+    `RapidityNotForced,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md

@@ -100,6 +100,7 @@ TARGETS=(
   Hamilgrangian.lean
   HorizonScale.lean
   HorizonCircle.lean
+  RapidityNotForced.lean
   ITActionClosure.lean
   MuProjection.lean
   MuStdUniqueness.lean

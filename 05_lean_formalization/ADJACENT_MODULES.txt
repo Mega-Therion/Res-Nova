@@ -786,6 +786,13 @@ ChiralFisherPotential.lean       # Binary-entropy curvature equals minus Bernoul
                                  # zero-normalized potential of the Fisher-weighted
                                  # quadratic lean. Calculus only. No dynamical necessity
                                  # and no acceleration identification.
+RapidityNotForced.lean           # The circle rapidity stays the definition
+                                 # artanh(1/(2*pi)). KMS equilibrium is not the
+                                 # circle acceleration. Binary entropy is one bit
+                                 # only at lean 1/2, where mu_std is 1/sqrt(2).
+                                 # Fisher stationarity holds at the circle celerity
+                                 # and at celerity 1. The SU(5) Wilson line is a
+                                 # sign tuple whose commutant dimension is 12.
 HorizonCircle.lean               # KMS gives a_H = c H. The rapidity with
                                  # tanh psi = 1/(2*pi) gives
                                  # a_* = c H / sqrt(4*pi^2 - 1), and
