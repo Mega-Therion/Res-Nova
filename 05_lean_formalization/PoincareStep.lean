@@ -19,10 +19,12 @@ He called both a fiction. This module names them and proves what follows.
   `a / √(a² + a_H²)`. That ratio is `μ_std(a/a_H)`, and it is also the
   normalized up-lean of `p`. The odds reading and the temperature reading
   are the same number.
-* The Unruh thermal circle has length `2π`. The distinguished rapidity is the
-  one that advances one radian on that circle, so `tanh ψ = 1/(2π)`.
-  The celerity and `μ_std` at that rapidity are then the identities in
-  `DeSitterGudermannianBridge`.
+* If the thermal response `μ_std` is the sine of the Rindler/de Sitter mixing
+  angle, the cone angle on one thermal period is `2π μ_std`. A one-radian cone
+  angle gives `tanh ψ = μ_std = 1/(2π)`. The distinguished rapidity is then
+  `artanh(1/(2π))`, and the celerity and `μ_std` there are the identities in
+  `DeSitterGudermannianBridge`. The one-radian condition is an input here; it
+  is not rapidity one radian.
 
 `a_H` is the horizon acceleration that defines the ratio. Setting it equal to
 `c H_0` is a further cosmological identification, not a theorem of this file.
@@ -41,7 +43,7 @@ noncomputable def accelerationRatio (a aH : ℝ) : ℝ := a / aH
 /-- Lean whose odds are the acceleration ratio. -/
 noncomputable def vacuumLean (a aH : ℝ) : ℝ := a / (a + aH)
 
-/-- One radian of boost on the Unruh circle of length `2π`. -/
+/-- Rapidity whose thermal response is the circle fraction `1/(2π)`. -/
 noncomputable def thermalRapidity : ℝ := artanh ((1 : ℝ) / (2 * Real.pi))
 
 theorem mu_std_eq_muStd (x : ℝ) : mu_std x = muStd x := by

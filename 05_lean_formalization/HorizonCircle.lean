@@ -14,9 +14,10 @@ import PoincareStep
 temperature gives `a = c H`. The factor `2π` cancels, so `a = c H / (2π)` is
 not that equilibrium.
 
-`PoincareStep` names a different use of the same circle. The distinguished
-rapidity advances one radian on a circle of length `2π`, so `tanh ψ = 1/(2π)`
-and `sinh ψ = 1/√(4π² − 1)`.
+`PoincareStep` names a different use of the same circle. If the cone angle
+is `2π μ_std`, a one-radian cone angle gives `tanh ψ = 1/(2π)` and
+`sinh ψ = 1/√(4π² − 1)`. That one-radian condition is an input; it is not
+rapidity one radian.
 
 This module sets the horizon acceleration to the KMS value `a_H = c H` and
 proves the distinguished acceleration is
@@ -42,7 +43,7 @@ open Real PoincareStep ResNova.MuStdDuality
 /-- Acceleration whose Unruh temperature equals the Gibbons–Hawking temperature. -/
 noncomputable def kmsAcceleration (c H : ℝ) : ℝ := c * H
 
-/-- Acceleration at one radian of boost on that horizon's thermal circle. -/
+/-- Acceleration whose response on that horizon's thermal circle is `1/(2π)`. -/
 noncomputable def circleAcceleration (c H : ℝ) : ℝ :=
   kmsAcceleration c H * sinh thermalRapidity
 
