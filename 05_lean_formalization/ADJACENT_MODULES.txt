@@ -780,6 +780,173 @@ InclusionExclusionInverse.lean   # bundle then invert returns f S. Nonempty rema
                                  # Poles are the sign weights. Not a zeta claim.
 HeldOddsFixedPoint.lean          # at lean 1/2 the two odds equal 1, the fixed point of x |-> 1/x.
                                  # mu_std of that odds is 1/sqrt(2).
+ChiralFisherPotential.lean       # Binary-entropy curvature equals minus Bernoulli Fisher
+                                 # information. The chiral coordinate multiplies that
+                                 # information by four. auxPot is the unique
+                                 # zero-normalized potential of the Fisher-weighted
+                                 # quadratic lean. Calculus only. No dynamical necessity
+                                 # and no acceleration identification.
+RapidityNotForced.lean           # The circle rapidity stays the definition
+                                 # artanh(1/(2*pi)). KMS equilibrium is not the
+                                 # circle acceleration. Binary entropy is one bit
+                                 # only at lean 1/2, where mu_std is 1/sqrt(2).
+                                 # Fisher stationarity holds at the circle celerity
+                                 # and at celerity 1. The SU(5) Wilson line is a
+                                 # sign tuple whose commutant dimension is 12.
+DescentPegs.lean                 # One radian of rapidity and one radian of
+                                 # gudermannian are different latitudes, and
+                                 # neither is 1/(2*pi). Both celerities are
+                                 # strictly above 1, so both accelerations sit
+                                 # above the KMS horizon a_H = c H. The circle
+                                 # celerity is strictly below 1, so the circle
+                                 # acceleration sits below that horizon.
+                                 # The latitude stays an input.
+ResponseMarks.lean               # mu_std has derivative (1+x^2)^(-3/2)
+                                 # and second derivative -3x(1+x^2)^(-5/2).
+                                 # The log slope x mu'/mu equals 1/(1+x^2),
+                                 # and equals 1/2 only at celerity plus or
+                                 # minus 1. Bend mass x(1+x^2)^(-5/2) is
+                                 # stationary on the positive ray only at
+                                 # 1/2, and that point is a strict maximum.
+                                 # The circle celerity is below 1/2. Its log
+                                 # slope is (4 pi^2 - 1)/(4 pi^2), which is
+                                 # not 1/(2 pi). These are marks of the shape.
+                                 # The latitude stays an input. Graph
+                                 # curvature is not computed here.
+CoherenceCone.lean               # The Rindler cone angle is 2 pi times the
+                                 # channel mixing sine. That sine is mu_std
+                                 # of a/a_H. Cone angle one radian, response
+                                 # 1/(2 pi), circle celerity, and matching the
+                                 # full KMS wavelength to the Rindler radius
+                                 # are all equivalent algebra. Matching the
+                                 # shorter e-folding length instead has no
+                                 # positive solution for nonzero horizon
+                                 # acceleration. The cone-angle/heat-carriage
+                                 # postulate is not derived here.
+PoincareAddition.lean            # Collinear rapidities add. The latitude of
+                                 # the sum is the relativistic velocity sum.
+                                 # That equals the Galilean sum only when one
+                                 # rapidity vanishes or the two cancel. The
+                                 # response of the composed celerity is the
+                                 # composed latitude. The circle latitude is
+                                 # not idempotent, and its composition is not
+                                 # the Galilean double. A circular pair stays
+                                 # on the unit circle. A nonzero hyperbolic
+                                 # pair leaves it. The latitude stays an input.
+                                 # No galactic scale is identified.
+TidalAction.lean                 # The host push cancels in a finite
+                                 # difference of the acceleration. The
+                                 # separation energy is (1/2) ξ t ξ.
+                                 # A constant g is not an argument.
+HostParent.lean                  # Host deletion is |∂Φ − ∂χ|². One
+                                 # covector is not a scalar under a turn
+                                 # that leaves the external vector fixed.
+                                 # Both covectors turning together leave
+                                 # the square unchanged. c13 = 0, so the
+                                 # tensor speed is 1. ∇χ = g_host is not
+                                 # derived.
+AetherShear.lean                 # The aether shear coefficient is c13.
+                                 # c_T^2 = 1/(1-c13) equals 1 exactly when
+                                 # the coefficient vanishes.
+DynamicalWaveSpeed.lean          # The dynamical angle is a scalar with
+                                 # c13 = 0, so c_T^2 = 1/(1-c13) equals 1.
+                                 # A nonzero shear coupling moves it off 1.
+SameTwoPi.lean                   # The cone closes at the same 2π that
+                                 # normalizes temperature. Dividing only one
+                                 # horizon by that period is an extra rule.
+                                 # It is not a derivation of cH/(2π) and it
+                                 # names no galactic scale.
+ConicalCasimir.lean              # The cone factor 2π/β - β/(2π) is zero
+                                 # only at the smooth opening 2π. One
+                                 # radian is not that opening. 2π is not
+                                 # the circle latitude. No heat kernel is
+                                 # evaluated. The latitude stays an input.
+TraceAnomaly.lean                # A flat corner has zero trace anomaly.
+                                 # A shared quartic coefficient cancels
+                                 # between two horizons and leaves (a/H)^4.
+                                 # That quartic at the circle celerity is
+                                 # not 1/(2π). No heat kernel is evaluated.
+                                 # The latitude stays an input.
+CornerCharge.lean                # The Einstein-Hilbert corner boost charge
+                                 # Q = ψ A / (8π) is linear in the boost.
+                                 # It vanishes only at zero boost. Unit
+                                 # charge forces one radian, whose tanh is
+                                 # not 1/(2π). The Euclidean 2π cancels in
+                                 # the ratio of the two horizon temperatures.
+                                 # The latitude stays an input.
+LatitudeNotTheStress.lean        # The booked factor 1 is the asymptote
+                                 # of mu_std. No finite celerity reaches
+                                 # it. 4/3, -1/3, and 1 all differ from
+                                 # the circle latitude 1/(2π). The stress
+                                 # booking does not set the latitude.
+                                 # The latitude stays an input.
+PoincareStress.lean              # Abraham's electromagnetic factor 4/3
+                                 # plus the Poincaré binding stress -1/3
+                                 # equals 1. At c = 1 the booked momentum
+                                 # is the inertial density times velocity.
+                                 # The electromagnetic term alone is larger.
+                                 # The factors are inputs. No Maxwell
+                                 # integral is performed. The latitude stays
+                                 # an input. No galactic scale is identified.
+ExchangeStep.lean                # The exchange across one contact is the
+                                 # drop in energy. A nonzero drop is a source.
+                                 # A held energy with a foreign leaf datum is
+                                 # a constraint. A held energy whose datum
+                                 # repeats the energy is redundant. No
+                                 # spacetime component law is derived. The
+                                 # latitude stays an input.
+JunctionBit.lean                 # Names the chirality stress-energy carrier,
+                                 # its exchange current, and the leaf boundary
+                                 # datum. A bit is a source when its bulk
+                                 # addend is nonzero, a constraint when the
+                                 # addend vanishes and the datum differs from
+                                 # the bulk law, and redundant when the addend
+                                 # vanishes and the datum repeats the law.
+                                 # Deleting the common KMS factor 2 pi from
+                                 # both temperatures leaves a = c H unchanged,
+                                 # so that factor is redundant. The one-sided
+                                 # divisor c H / (2 pi) is a constraint. The
+                                 # latitude artanh(1/(2 pi)) is a constraint
+                                 # against the KMS ratio 1. An integer winding
+                                 # 2 pi n is a different constraint from both.
+                                 # No spacetime component law is derived here.
+                                 # The latitude stays an input.
+GraphCurvature.lean              # Graph curvature of mu_std is
+                                 # 3|x|(1+x^2)^2 / ((1+(1+x^2)^3) sqrt of
+                                 # that same denominator). On the positive
+                                 # ray it is stationary only where
+                                 # 4u^4 - 5u^3 - 5u + 4 = 0 for u = 1+x^2.
+                                 # That root lies in (5/4, 2), so the
+                                 # celerity lies strictly between 1/2 and 1.
+                                 # The critical point is a strict maximum.
+                                 # It sits strictly above the circle
+                                 # celerity and strictly above 1/(2 pi).
+                                 # The latitude stays an input. A galactic
+                                 # match is not a theorem here.
+HorizonCircle.lean               # KMS gives a_H = c H. The rapidity with
+                                 # tanh psi = 1/(2*pi) gives
+                                 # a_* = c H / sqrt(4*pi^2 - 1), and
+                                 # mu_std(a_*/a_H) = 1/(2*pi). This is not the
+                                 # old divisor c H / (2*pi). Freeman density at
+                                 # a_* is not the density of that old divisor.
+                                 # The ratio of those accelerations is above 1.012.
+                                 # The paper15 slip factor on its neighborhood
+                                 # is below 1.012, so the two are not one correction.
+                                 # A galactic match is data, not a theorem here.
+PoincareStep.lean                # The reservoir is the vacuum. Odds are a/a_H.
+                                 # The normalized lean equals the Unruh temperature
+                                 # ratio and mu_std of that ratio. The thermal
+                                 # rapidity is artanh(1/(2π)); a one-radian cone
+                                 # angle is a separate input, not rapidity one radian.
+                                 # a_H = c H_0 is not a theorem of this file.
+DeSitterGudermannianBridge.lean  # If tanh of the rapidity is 1/(2*pi), the celerity is
+                                 # 1/sqrt(4*pi^2-1) and mu_std of it is 1/(2*pi).
+                                 # The 1/(2*pi) latitude is an input. No a0 derivation.
+HeldOddsMuStd.lean               # First Rung/live-galaxy-law bridge: live mu_std reads
+                                 # the two direction odds as a normalized two-component
+                                 # lean vector and repackages the same algebra in
+                                 # celerity/rapidity form. Exact algebra only; no physical
+                                 # identification or derivation of Postulate R.
 LegendreRoundTrip.lean           # H10 is the mu_derived round trip times x. DESI returns the pair
                                  # (f_B, f_gamma), not an odds reciprocal.
 ZetaRoundTripWall.lean           # the checked round trip stops at mu_derived. It is not 1/zeta.

@@ -99,6 +99,25 @@ TARGETS=(
   DiagonalConeIndex.lean
   Hamilgrangian.lean
   HorizonScale.lean
+  HorizonCircle.lean
+  RapidityNotForced.lean
+  DescentPegs.lean
+  ResponseMarks.lean
+  CoherenceCone.lean
+  GraphCurvature.lean
+  PoincareAddition.lean
+  ExchangeStep.lean
+  PoincareStress.lean
+  LatitudeNotTheStress.lean
+  CornerCharge.lean
+  TraceAnomaly.lean
+  ConicalCasimir.lean
+  SameTwoPi.lean
+  DynamicalWaveSpeed.lean
+  AetherShear.lean
+  HostParent.lean
+  TidalAction.lean
+  JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean
   MuStdUniqueness.lean
@@ -186,6 +205,10 @@ TARGETS=(
   BalancedArithmetic.lean
   BalancedArithmeticValuation.lean
   HeldOddsMu.lean
+  HeldOddsMuStd.lean
+  ChiralFisherPotential.lean
+  DeSitterGudermannianBridge.lean
+  PoincareStep.lean
   HeldResolutionOdds.lean
   TritInclusionExclusion.lean
   InclusionExclusionInverse.lean

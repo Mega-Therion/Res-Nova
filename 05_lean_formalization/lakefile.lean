@@ -85,6 +85,44 @@ lean_lib «ResNovaFormal» where
     `DiagonalConeIndex,
     `Hamilgrangian,
     `HorizonScale,
+    -- KMS horizon a_H = c H, distinguished acceleration a_* = c H / sqrt(4 π^2 - 1).
+    `HorizonCircle,
+    -- KMS, the entropy maximum, Fisher stationarity, and the SU(5) Wilson line do not force that rapidity.
+    `RapidityNotForced,
+    -- One radian of rapidity and one radian of gudermannian sit above the KMS horizon. The circle fraction sits below it.
+    `DescentPegs,
+    -- Log slope of mu_std is one half at unit celerity. Bend mass of the second derivative peaks at celerity one half.
+    `ResponseMarks,
+    -- One-radian Rindler cone angle, KMS wavelength matching, and the circle celerity are algebraically equivalent. The cone-angle postulate remains an input.
+    `CoherenceCone,
+    -- Graph curvature of mu_std peaks once on the positive ray, strictly between celerity one half and one.
+    `GraphCurvature,
+    -- Collinear rapidities add. The Galilean sum agrees only when one rapidity vanishes or the two cancel. The circle latitude is not a rotation.
+    `PoincareAddition,
+    -- One contact exchanges the energy drop. A drop is a source. A held energy with a foreign datum is a constraint. A repeated datum is redundant.
+    `ExchangeStep,
+    -- Abraham's 4/3 plus Poincaré's binding stress -1/3 books the momentum onto the energy. Both factors are inputs.
+    `PoincareStress,
+    -- That booked value is the asymptote of mu_std. It is not the circle latitude 1/(2π), and neither input factor is either.
+    `LatitudeNotTheStress,
+    -- A corner boost charge linear in the angle vanishes only at zero boost. Unit charge forces one radian, and the Euclidean 2π cancels between the two horizon temperatures.
+    `CornerCharge,
+    -- A flat trace anomaly is zero. A shared quartic coefficient cancels, leaving (a/H)^4, which is not the circle latitude.
+    `TraceAnomaly,
+    -- The conical Casimir factor vanishes only at opening 2π. That opening is not one radian and is not 1/(2π).
+    `ConicalCasimir,
+    -- The cone's smooth opening and the thermal divisor are the same 2π. Dividing only one horizon by it is an extra rule.
+    `SameTwoPi,
+    -- The dynamical angle is a minimally coupled scalar, so c13 = 0 and the tensor speed is 1.
+    `DynamicalWaveSpeed,
+    -- Aether shear enters as c13. The tensor speed is 1 exactly when that coefficient vanishes.
+    `AetherShear,
+    -- Host deletion is the norm of two covectors. One covector is not enough, and the two-scalar parent is luminal.
+    `HostParent,
+    -- A constant host push cancels in the finite difference. The separation action sees only the tide.
+    `TidalAction,
+    -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
+    `JunctionBit,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
@@ -294,6 +332,15 @@ lean_lib «ResNovaFormal» where
     `HeldResolutionOdds,
     -- odds of the two directions read back through mu_derived (adjacent).
     `HeldOddsMu,
+    -- live mu_std reads direction odds as a normalized two-component lean vector; algebra only.
+    `HeldOddsMuStd,
+    -- binary-entropy curvature is Bernoulli Fisher information; the zero-normalized
+    -- potential for the Fisher-weighted quadratic lean is auxPot. Calculus only.
+    `ChiralFisherPotential,
+    -- conditional identity: latitude 1/(2*pi) pairs with celerity 1/sqrt(4*pi^2-1).
+    `DeSitterGudermannianBridge,
+    -- Poincaré's reservoir named as the vacuum: odds a/a_H, response = μ_std, thermal rapidity 1/(2π).
+    `PoincareStep,
     -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
     `TritInclusionExclusion,
     -- inclusion-exclusion inverse: invert of bundle returns f on S (adjacent).

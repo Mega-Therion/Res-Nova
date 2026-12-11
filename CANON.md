@@ -17,7 +17,7 @@
 ## The theory in eleven lines
 
 1. **The galaxy law.** μ_std(x) = x/√(1+x²), with x = |∇Φ|/a₀ and F_std′ = x·μ_std. It governs the low-acceleration regime and is scored on galaxies. Its shape is an adopted input [A].
-2. **The high-acceleration regime** is Newtonian gravity and GR. Cassini Q₂ is not a gate on μ_std, and μ_std is neither said to fail it nor to clear it (R1).
+2. **The high-acceleration regime** is Newtonian gravity and GR. Cassini Q₂ is not a gate on μ_std, and μ_std is neither said to fail it nor to clear it (R1). A host acceleration that is constant across a system is free fall and is not an argument of μ_std; separations there feel the tide (R12).
 3. **One postulate.** Fisher angle = slope angle ⇔ celerity x = sinh ψ ⇔ the rapidity postulate [P] (`PostulateReduction.lean`). In field form it is the equilibrium of the chirality field s = tanh ψ, with potential V = ½(ψ − tanh ψ) [P] (`PostulateRAnalyticNoGo.lean`).
 4. **A temperature ratio.** μ_std(a/a_H) = T_Minkowski/T_deSitter. The algebra is [P]; the physical identification is [O].
 5. **The scale.** a₀ = cH₀/2π is declared [A], and its 2π is open [O]. The SPARC measurement is a₀ = 1.1607×10⁻¹⁰ m s⁻² [D], which implies H₀ = 75.1 km s⁻¹ Mpc⁻¹.
