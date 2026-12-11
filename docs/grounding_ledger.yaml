@@ -844,3 +844,21 @@ modules:
     denotes: "the decoherence rate of a pure-dephasing qubit as the spectral gap of its GKSL (Lindblad) generator: off-diagonal modes decay as exp(lambda t), and |Re lambda| of the slowest nonzero mode is the inverse coherence time"
     observable: "qubit coherence time T2 under pure dephasing"
     falsifier: "a pure-dephasing qubit whose measured coherence decay differs from the generator's spectral gap"
+
+  - module: GapSignSelection
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the sign of a dark-fraction residual under mu_std: at fixed acceleration g > 0 the predicted fraction 1 - mu_std(g/a) increases with the scale, so a residual above the prediction at a reference scale stays above it at every smaller positive scale, and a residual below the prediction stays below it at every larger scale"
+    observable: "Salpeter stellar-mass share on the RC100-matched MaNGA late types, read as f = 1 - share and compared with 1 - mu_std(g/a)"
+    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inequality for this function is proved"
+
+  - module: RegisteredRatioReceipt
+    tier: ARITH
+    theorems: 13
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none. Rational arithmetic on the three-decimal endpoints copied from the 2026-12-11 registered-fit scripts, including the quartile drop. It checks that 1 lies outside each printed interval and does not derive a scale."
+    observable: "none"
+    falsifier: "none"
