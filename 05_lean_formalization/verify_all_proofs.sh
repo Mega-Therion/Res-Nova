@@ -104,6 +104,7 @@ TARGETS=(
   DescentPegs.lean
   ResponseMarks.lean
   CoherenceCone.lean
+  GraphCurvature.lean
   ITActionClosure.lean
   MuProjection.lean
   MuStdUniqueness.lean

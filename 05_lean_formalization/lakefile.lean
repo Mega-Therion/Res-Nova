@@ -95,6 +95,8 @@ lean_lib «ResNovaFormal» where
     `ResponseMarks,
     -- One-radian Rindler cone angle, KMS wavelength matching, and the circle celerity are algebraically equivalent. The cone-angle postulate remains an input.
     `CoherenceCone,
+    -- Graph curvature of mu_std peaks once on the positive ray, strictly between celerity one half and one.
+    `GraphCurvature,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
