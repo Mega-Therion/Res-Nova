@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — the open floor does not move the unshifted fit [D], adjacent:** No mass shift, 500 matched late types. The lowest dark fraction is −1.714. The registered floor f > −0.5 gives 2.262, 95% [2.125, 2.406], 479 galaxies. A floor below that minimum keeps all 500 and gives 2.244, 95% [1.890, 2.527]. Both intervals exclude 1. The 21 galaxies the registered gate drops are not what holds the fit at 2.26. `imf_open_floor.py` exit 0. **NOT claimed:** an open floor is the galaxy law. Canon unchanged.
+
 **2026-12-11 — lowering the keep floor lets 1 in [D], adjacent:** Same 500 matched late types at 0.15 dex. The registered floor f > −0.5 gives 1.250, 95% [1.125, 1.379], 366 galaxies, and 1 is outside. Floor f > −1 gives 0.923, 95% [0.718, 1.160], 471 galaxies, and 1 is inside. A floor below the sample minimum, f_min = −2.834, keeps all 500 and gives 0.815, 95% [0.671, 1.035], and 1 is inside. The upper edge is 0.95 throughout. `imf_keep_floor.py` exit 0. **NOT claimed:** a lower keep floor is the galaxy law. Canon unchanged.
 
 **2026-12-11 — 0.15 dex on all 500 leaves 1 outside [D], adjacent:** The RC100-matched late types, radius window off. Unshifted, the joint fit is 2.262, 95% [2.125, 2.406], 479 galaxies, 21 dropped. At 0.15 dex it is 1.250, 95% [1.125, 1.379], 366 galaxies, 134 dropped. Every drop is a dark fraction at or below −0.5. The interval does not contain 1. `imf_full_015.py` exit 0. **NOT claimed:** 0.15 dex is the galaxy law. Canon unchanged.
