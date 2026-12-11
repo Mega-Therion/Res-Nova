@@ -792,6 +792,9 @@ HorizonCircle.lean               # KMS gives a_H = c H. The rapidity with
                                  # mu_std(a_*/a_H) = 1/(2*pi). This is not the
                                  # old divisor c H / (2*pi). Freeman density at
                                  # a_* is not the density of that old divisor.
+                                 # The ratio of those accelerations is above 1.012.
+                                 # The paper15 slip factor on its neighborhood
+                                 # is below 1.012, so the two are not one correction.
                                  # A galactic match is data, not a theorem here.
 PoincareStep.lean                # The reservoir is the vacuum. Odds are a/a_H.
                                  # The normalized lean equals the Unruh temperature
