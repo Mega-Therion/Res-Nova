@@ -30,7 +30,8 @@ theorem mu_std_lt_one (x : ℝ) : mu_std x < 1 := by
   have hsq : x ^ 2 < 1 + x ^ 2 := by linarith
   have hsqrt : |x| < Real.sqrt (1 + x ^ 2) := by
     rw [← sq_lt_sq₀, sq_sqrt hpos.le]
-    · exact hsq
+    · rw [sq_abs]
+      exact hsq
     · exact abs_nonneg x
     · exact Real.sqrt_nonneg _
   exact lt_of_le_of_lt (le_abs_self x) hsqrt
