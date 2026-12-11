@@ -107,6 +107,7 @@ TARGETS=(
   GraphCurvature.lean
   PoincareAddition.lean
   ExchangeStep.lean
+  PoincareStress.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

@@ -834,6 +834,14 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+PoincareStress.lean              # Abraham's electromagnetic factor 4/3
+                                 # plus the Poincaré binding stress -1/3
+                                 # equals 1. At c = 1 the booked momentum
+                                 # is the inertial density times velocity.
+                                 # The electromagnetic term alone is larger.
+                                 # The factors are inputs. No Maxwell
+                                 # integral is performed. The latitude stays
+                                 # an input. No galactic scale is identified.
 ExchangeStep.lean                # The exchange across one contact is the
                                  # drop in energy. A nonzero drop is a source.
                                  # A held energy with a foreign leaf datum is

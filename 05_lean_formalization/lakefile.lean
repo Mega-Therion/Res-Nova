@@ -101,6 +101,8 @@ lean_lib «ResNovaFormal» where
     `PoincareAddition,
     -- One contact exchanges the energy drop. A drop is a source. A held energy with a foreign datum is a constraint. A repeated datum is redundant.
     `ExchangeStep,
+    -- Abraham's 4/3 plus Poincaré's binding stress -1/3 books the momentum onto the energy. Both factors are inputs.
+    `PoincareStress,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,
