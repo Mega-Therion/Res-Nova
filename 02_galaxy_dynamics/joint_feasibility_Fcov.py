@@ -119,11 +119,9 @@ OPERATOR_MATRIX = [
         "status": "BUILT_EFFECTIVE",
         "tier": "[D] effective operator; [O] dynamical direction",
         "receipt": "02_galaxy_dynamics/shear_selective.py",
-        "note": "Operating choice is host deletion: Y_s with s omitted returns "
-        "|g-g_e|^2. Its covariant parent is the two-scalar norm "
-        "|dPhi - dChi|^2 in HostParent.lean, with c_T = 1. "
-        "Exact host subtraction is additivity of the mass map. Constant "
-        "mu splits. mu_std misses by 0.55 of the dwarf peak on the test grid.",
+        "note": "Operating choice keeps the host: Y_s at s=1 is |g|^2. "
+        "Dwarf chi-squared 625.2. Cassini Q2 at s=1 is +8.37σ. "
+        "Constant mu is what subtracts the host exactly, and it is not in use.",
     },
     {
         "operator": "F_cov_bivariate_general",
