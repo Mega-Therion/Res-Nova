@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — seeing does not carry the offset [D], adjacent:** On 1497 late types in the window, the NFW dark-fraction ratio has median 2.58. At fixed acceleration the partial Spearman is +0.062 with angular `R_e` (p = 0.017), +0.016 with signal-to-noise (p = 0.54), and −0.047 with physical `R_e` (p = 0.068). Inside acceleration quartiles the large-minus-small angular gaps are +0.32, +0.64, +0.23, and −0.55, while the quartile medians themselves run from 1.72 to 4.71. `seeing_check.py` exit 0. Canon unchanged.
+
 **2026-12-11 — the RC100 match does not create the offset [D], adjacent:** Late types in the same acceleration and stellar-mass window, scored with the NFW dark fraction over the μ_std fraction. Matched: n = 356, median ratio 2.87, and 6.7% lie within 0.2 of 1. Unmatched: n = 1158, median ratio 2.52, and 8.7% lie within 0.2 of 1. The window holds 1906 late types. `match_control.py` exit 0. Canon unchanged.
 
 **2026-12-11 — the baryon share of the JAM mass does not land on μ_std [D], adjacent:** Replacing the NFW dark fraction with `1 − M_bar/M_JAM` on the 500 matched late types. Salpeter, no gas: 336 galaxies inside `0 < f < 1`, median ratio 2.65, fast-end prediction 2.51. Route B, Chabrier plus 10% gas: 481 galaxies, median ratio 6.39, fast-end prediction 6.79. Fourteen route-B galaxies have more baryon mass than their JAM mass. The NFW fast end was 1.86. Changing the definition does not bring the fast end to 1. `baryon_share.py` exit 0. Canon unchanged.
