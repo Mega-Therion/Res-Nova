@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — dwarf dispersions at the Cassini alignment [D], adjacent:** `02_galaxy_dynamics/dwarf_alignment_test.py` mixes the isolated and external-field dispersions with the same `s` used for the solar quadrupole. On 45 Milky Way dwarfs at M/L_V = 2 and V_MW = 200 km/s, chi-squared is 306.1 at `s = 0`, 400.2 at `s = 0.533`, and 625.2 at `s = 1`. The `s = 1` value matches the corpus MOND column. Newtonian chi-squared is 1628.4. The external-field subset (8 dwarfs, eta > 0.3) has the same order: 76.5, 113.7, 206.1. **NOT claimed:** a refit of M/L, or that `s = 0` is the dwarf optimum beyond this three-point comparison. Canon unchanged.
+
 **2026-12-11 — shear coefficient fixed at zero [P], adjacent:** `chosenShear = 0` in `AetherShear.lean`, and `SHEAR_COEFFICIENT = 0` in `aether_shear.py`. The speed formula then gives `c_T = 1`. The traceless shear tensor remains defined. Its coupling in the action is the zero value. Canon unchanged.
 
 **2026-12-11 — aether shear [P] for the speed formula, adjacent:** `05_lean_formalization/AetherShear.lean` identifies the shear coefficient with `c₁₃`. Then `c_T² = 1/(1−c₁₃)` equals 1 if and only if the coefficient is 0, when the denominator is nonzero. `02_galaxy_dynamics/aether_shear.py` builds the traceless symmetric shear of `∂v`. A pure expansion has zero shear. `c_σ = 0` gives `c_T = 1`. `|c_σ| = 2×10^{-15}` stays inside `|c_T−1| < 10^{-15}`. `c_σ = 10^{-6}` does not. `lake build AetherShear` completed, 1947 jobs. Inventory PASS at 221 targets. Canon unchanged.
