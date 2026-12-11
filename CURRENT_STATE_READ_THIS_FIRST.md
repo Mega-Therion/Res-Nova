@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — a boundary condition that changes geodesic curvature forces mean curvature [P] for Gauss-Bonnet on the disk, [D] for the number, adjacent:** The host stays in the galaxy scalar. On a disk, mean K = (2π − τ) / Area. Full turning τ = 2π gives mean K = 0. Halving the turning on the unit disk gives mean K = 1. The horizon ratio stays T/κ = 1/(2π). `boundary_backreaction.py` exit 0. **NOT claimed:** this derives a0, and not claimed: the host is removed. Canon unchanged.
+
 **2026-12-11 — a boundary energy does not curve the tensor-price triangle [D], adjacent:** The open test in `tensor_prices_2026-12-03/README.md` asked whether a boundary term on the CAT(0) price could supply positive curvature. An additive boundary energy leaves the side lengths of an interior triangle unchanged, so the Euclidean comparison defect stays 0. `boundary_term.py` exit 0. **NOT claimed:** a boundary term that changes the metric. Canon unchanged.
 
 **2026-12-11 — the angle-dropout line below described the retired subtraction:** With the host kept, `Y_s` at `s = 1` depends on the external direction. The relative spread over nine directions is 0.864. The sentence that `s` omitted equals `|g_int|²` is the old operator. Canon unchanged.
