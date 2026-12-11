@@ -14,8 +14,9 @@ the chosen scalar when `∇χ` is the host field.
 Both fields are minimally coupled scalars, so the aether coefficient `c₁₃`
 is 0 and `c_T² = 1/(1 − c₁₃)` equals 1.
 
-This does not force `∇χ` to equal the host field. That identification is a
-boundary condition.
+The same linear source on both fields leaves `Φ − χ` source-free. The dwarf
+density is that source difference. The identification `∇χ = g_host` is still
+a boundary condition, and the nonlinear equation does not preserve the split.
 -/
 
 namespace ResNova.HostParent
@@ -36,6 +37,21 @@ theorem one_vector_is_not_scalar :
 theorem joint_quarter_turn (gx gy ex ey : ℝ) :
     chosenY (-gy) gx (-ey) ex = chosenY gx gy ex ey := by
   unfold chosenY
+  ring
+
+/-- Source of `Φ − χ` when each field is sourced linearly. -/
+def sourceDifference (sPhi sChi : ℝ) : ℝ :=
+  sPhi - sChi
+
+/-- The same source on both fields leaves `Φ − χ` source-free. -/
+theorem same_source_cancels (s : ℝ) : sourceDifference s s = 0 := by
+  unfold sourceDifference
+  ring
+
+/-- Splitting the density leaves the dwarf as the source of `Φ − χ`. -/
+theorem dwarf_is_the_source_difference (host dwarf : ℝ) :
+    sourceDifference (host + dwarf) host = dwarf := by
+  unfold sourceDifference
   ring
 
 /-- The two-scalar parent has no aether shear. -/
