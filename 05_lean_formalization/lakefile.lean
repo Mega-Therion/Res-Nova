@@ -119,6 +119,8 @@ lean_lib «ResNovaFormal» where
     `AetherShear,
     -- Host deletion is the norm of two covectors. One covector is not enough, and the two-scalar parent is luminal.
     `HostParent,
+    -- A constant host push cancels in the finite difference. The separation action sees only the tide.
+    `TidalAction,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

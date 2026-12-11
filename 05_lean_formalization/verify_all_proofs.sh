@@ -116,6 +116,7 @@ TARGETS=(
   DynamicalWaveSpeed.lean
   AetherShear.lean
   HostParent.lean
+  TidalAction.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

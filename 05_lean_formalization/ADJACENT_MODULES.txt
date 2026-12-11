@@ -834,6 +834,10 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+TidalAction.lean                 # The host push cancels in a finite
+                                 # difference of the acceleration. The
+                                 # separation energy is (1/2) ξ t ξ.
+                                 # A constant g is not an argument.
 HostParent.lean                  # Host deletion is |∂Φ − ∂χ|². One
                                  # covector is not a scalar under a turn
                                  # that leaves the external vector fixed.
