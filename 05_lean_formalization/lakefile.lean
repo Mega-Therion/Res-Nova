@@ -113,6 +113,8 @@ lean_lib «ResNovaFormal» where
     `ConicalCasimir,
     -- The cone's smooth opening and the thermal divisor are the same 2π. Dividing only one horizon by it is an extra rule.
     `SameTwoPi,
+    -- The dynamical angle is a minimally coupled scalar, so c13 = 0 and the tensor speed is 1.
+    `DynamicalWaveSpeed,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

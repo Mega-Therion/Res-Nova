@@ -113,6 +113,7 @@ TARGETS=(
   TraceAnomaly.lean
   ConicalCasimir.lean
   SameTwoPi.lean
+  DynamicalWaveSpeed.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

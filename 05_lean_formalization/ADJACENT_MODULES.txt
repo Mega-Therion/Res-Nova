@@ -834,6 +834,9 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+DynamicalWaveSpeed.lean          # The dynamical angle is a scalar with
+                                 # c13 = 0, so c_T^2 = 1/(1-c13) equals 1.
+                                 # A nonzero shear coupling moves it off 1.
 SameTwoPi.lean                   # The cone closes at the same 2π that
                                  # normalizes temperature. Dividing only one
                                  # horizon by that period is an extra rule.
