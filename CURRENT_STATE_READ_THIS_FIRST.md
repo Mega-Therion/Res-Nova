@@ -12,6 +12,10 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — counted hot gas does not explain the early-type slope [D], route closed:** On `POM1V2_HOTGAS_SLOPE_2026-12-03.json` the Q-only chi-squared is 21.0 and the halo brings it to 17.58, a drop of 3.42, under the pre-registered gate of 4. The predicted slope is −0.173. Verdict FAIL. `hotgas_slope_closed.py` exit 0. The slope itself stays unexplained. Canon unchanged apart from R12.
+
+**2026-12-11 — R12 recorded:** a constant host is free fall. `RULINGS.md`, `CANON.md` line 2.
+
 **2026-12-11 — operating split agreed, adjacent:** Inside a galaxy the field changes across the galaxy and the law stays `μ_std`. Where the host is constant across the system, that constant is free fall: the embedded scalar is `|g − g_e|²` and the separation is the tidal action. The solar system is scored by the tide, `Q2 = 7.51×10^{-31}` s⁻², inside the Park band. The 45 dwarfs are scored by the isolated column, chi-squared 306.1. The `s = 1` figures, chi-squared 625.2 and `Q2` at `+8.37σ`, remain what `μ_std` gives if the constant host is left inside it. That term is off. **NOT claimed:** one free function of `g` does both jobs. Canon unchanged.
 
 **2026-12-11 — tidal action built [P] for the cancellation, [D] for the trajectory, adjacent:** The action for a separation is `∫ ( |ξ̇|²/2 − ξᵢ Eᵢⱼ ξⱼ/2 ) dt` with `Eᵢⱼ = ∂ᵢ∂ⱼΦ`. `tide_cancels_constant` says the finite difference of `−g + t x` equals `t`. A numerical probe with host push 3 and tide 2 returns tide 2.000000 either way, and the two separations differ by `1.1×10^{-15}`. `lake build TidalAction` completed, 1949 jobs. Inventory PASS at 223 targets. `tidal_action.py` exit 0. **NOT claimed:** this action supplies `μ_std` for an isolated galaxy. Canon unchanged.

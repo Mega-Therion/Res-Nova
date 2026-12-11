@@ -98,3 +98,12 @@ At the same internal energy, a held trit carries up to k_B T ln2 τ(p) more free
 "I.T.T." is Information Tension Theory. The band from 1/√2 ≈ 0.7071 to √0.91 ≈ 0.9539 is a band within the theory and keeps its own name, the chiral band (R3).
 
 - **Status:** Ruled by R.W. Yett, 2026-12-02 (about 18:56 CST), on BLK-1777; recorded as BLK-1782. Numbers raised alongside it (χ_s = 0.956145, the CLM-Z-06 fence) are not part of this ruling.
+
+## R12. A constant host is free fall (2026-12-11)
+
+μ_std applies to the acceleration that varies across a system. A host acceleration that is constant across the system is free fall and is not an argument of μ_std. Separations in that system feel the tide. The solar-system quadrupole used as a score is the galactic tide. A dwarf that is small next to its host is scored with μ_std on the dwarf's own field.
+
+The constant-field external-field scores stay in the ledger as the extrapolation R1 already placed outside the galaxy law. They are not the operating prediction.
+
+- **Source:** his instruction of 2026-12-11 to adopt that split and to record it in the canon.
+- **Does not claim:** one free function of g does both the galaxy law and the removal of a constant host.
