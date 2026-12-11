@@ -69,7 +69,7 @@ The lean theorem pins the exact algebraic content of that postulate and rules
 out the e-fold-length alternative; it does not supply the missing dynamics.
 
 External prior-art note: Margetts & Margetts, *What horizon thermodynamics can
-and cannot give modified Newtonian dynamics* (Zenodo DOI `10.5281/zenodo.24740380`,
+and cannot give modified Newtonian dynamics* (Zenodo record `24740380`,
 2 Dec 2026), states the same one-radian cone transition as **Postulate 2** and
 reports that twelve attempted derivations fail. Their OSF status register says
 the interpolating-function shape is empirical, the `a0` prefactor rests on a
