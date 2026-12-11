@@ -119,9 +119,10 @@ OPERATOR_MATRIX = [
         "status": "BUILT_EFFECTIVE",
         "tier": "[D] effective operator; [O] dynamical direction",
         "receipt": "02_galaxy_dynamics/shear_selective.py",
-        "note": "Operating choice keeps the host: Y_s at s=1 is |g|^2. "
-        "Dwarf chi-squared 625.2. Cassini Q2 at s=1 is +8.37σ. "
-        "Constant mu is what subtracts the host exactly, and it is not in use.",
+        "note": "Operating split: mu_std on a galaxy's own field. A constant "
+        "host is free fall, so the embedded scalar is |g-g_e|^2 and the "
+        "separation is the tidal action. The s=1 column, chi-squared 625.2 "
+        "and Q2 at +8.37σ, is what mu_std gives if the constant is left in.",
     },
     {
         "operator": "F_cov_bivariate_general",

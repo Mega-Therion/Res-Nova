@@ -100,15 +100,16 @@ def frozen_direction_feeds_Y(theta_max: float, s: float = S_CASSINI) -> dict:
     }
 
 
-def chosen_scalar_follows_direction() -> float:
-    """With the host kept, turning g_e changes Y. Returns the relative spread."""
+def chosen_scalar_ignores_constant_host() -> float:
+    """A constant host is free fall, so turning it does not change Y."""
     g_int = np.array([0.3, 0.0, -0.5]) * 1.9e-10
-    values = []
+    target = float(np.dot(g_int, g_int))
+    worst = 0.0
     for ang in np.linspace(0.0, np.pi, 9):
         g_e = 1.9e-10 * np.array([np.sin(ang), 0.0, np.cos(ang)])
-        values.append(float(Y_s(g_int + g_e, g_e)))
-    scale = max(abs(v) for v in values)
-    return (max(values) - min(values)) / scale
+        got = float(Y_s(g_int + g_e, g_e))
+        worst = max(worst, abs(got - target) / target)
+    return worst
 
 
 def main() -> None:
@@ -126,10 +127,10 @@ def main() -> None:
     # The dynamical field is usable when the freeze is tighter than 10^-2 rad.
     if rows[0][1] > 1e-2:
         raise SystemExit("weak coupling did not freeze the galactic direction")
-    spread = chosen_scalar_follows_direction()
-    print(f"chosen Y relative spread over direction: {spread:.3e}")
-    if spread < 0.1:
-        raise SystemExit("keeping the host left Y independent of direction")
+    spread = chosen_scalar_ignores_constant_host()
+    print(f"chosen Y relative spread over a constant host: {spread:.3e}")
+    if spread > 1e-12:
+        raise SystemExit("a constant host entered the operating scalar")
     print("dynamical_external CHECK_OK")
 
 
