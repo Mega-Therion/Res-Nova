@@ -105,6 +105,8 @@ lean_lib «ResNovaFormal» where
     `PoincareStress,
     -- That booked value is the asymptote of mu_std. It is not the circle latitude 1/(2π), and neither input factor is either.
     `LatitudeNotTheStress,
+    -- A corner boost charge linear in the angle vanishes only at zero boost. Unit charge forces one radian, and the Euclidean 2π cancels between the two horizon temperatures.
+    `CornerCharge,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

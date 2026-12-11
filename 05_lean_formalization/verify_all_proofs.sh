@@ -109,6 +109,7 @@ TARGETS=(
   ExchangeStep.lean
   PoincareStress.lean
   LatitudeNotTheStress.lean
+  CornerCharge.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

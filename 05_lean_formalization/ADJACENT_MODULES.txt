@@ -834,6 +834,13 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+CornerCharge.lean                # The Einstein-Hilbert corner boost charge
+                                 # Q = ψ A / (8π) is linear in the boost.
+                                 # It vanishes only at zero boost. Unit
+                                 # charge forces one radian, whose tanh is
+                                 # not 1/(2π). The Euclidean 2π cancels in
+                                 # the ratio of the two horizon temperatures.
+                                 # The latitude stays an input.
 LatitudeNotTheStress.lean        # The booked factor 1 is the asymptote
                                  # of mu_std. No finite celerity reaches
                                  # it. 4/3, -1/3, and 1 all differ from
