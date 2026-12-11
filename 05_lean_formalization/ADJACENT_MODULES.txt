@@ -834,6 +834,11 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+SameTwoPi.lean                   # The cone closes at the same 2π that
+                                 # normalizes temperature. Dividing only one
+                                 # horizon by that period is an extra rule.
+                                 # It is not a derivation of cH/(2π) and it
+                                 # names no galactic scale.
 ConicalCasimir.lean              # The cone factor 2π/β - β/(2π) is zero
                                  # only at the smooth opening 2π. One
                                  # radian is not that opening. 2π is not

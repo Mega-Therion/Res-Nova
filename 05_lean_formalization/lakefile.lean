@@ -111,6 +111,8 @@ lean_lib «ResNovaFormal» where
     `TraceAnomaly,
     -- The conical Casimir factor vanishes only at opening 2π. That opening is not one radian and is not 1/(2π).
     `ConicalCasimir,
+    -- The cone's smooth opening and the thermal divisor are the same 2π. Dividing only one horizon by it is an extra rule.
+    `SameTwoPi,
     -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
     `JunctionBit,
     `ITActionClosure,

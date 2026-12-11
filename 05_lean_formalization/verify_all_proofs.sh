@@ -112,6 +112,7 @@ TARGETS=(
   CornerCharge.lean
   TraceAnomaly.lean
   ConicalCasimir.lean
+  SameTwoPi.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean
