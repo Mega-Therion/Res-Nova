@@ -834,6 +834,13 @@ PoincareAddition.lean            # Collinear rapidities add. The latitude of
                                  # on the unit circle. A nonzero hyperbolic
                                  # pair leaves it. The latitude stays an input.
                                  # No galactic scale is identified.
+HostParent.lean                  # Host deletion is |∂Φ − ∂χ|². One
+                                 # covector is not a scalar under a turn
+                                 # that leaves the external vector fixed.
+                                 # Both covectors turning together leave
+                                 # the square unchanged. c13 = 0, so the
+                                 # tensor speed is 1. ∇χ = g_host is not
+                                 # derived.
 AetherShear.lean                 # The aether shear coefficient is c13.
                                  # c_T^2 = 1/(1-c13) equals 1 exactly when
                                  # the coefficient vanishes.

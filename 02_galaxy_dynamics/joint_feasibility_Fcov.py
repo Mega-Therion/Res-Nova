@@ -120,9 +120,9 @@ OPERATOR_MATRIX = [
         "tier": "[D] effective operator; [O] dynamical direction",
         "receipt": "02_galaxy_dynamics/shear_selective.py",
         "note": "Operating choice is host deletion: Y_s with s omitted returns "
-        "|g-g_e|^2, and that value does not depend on the direction. "
-        "s=0.533 remains the Cassini 1σ ceiling, not the value in use. "
-        "The covariant parent of the subtraction is still open.",
+        "|g-g_e|^2. Its covariant parent is the two-scalar norm "
+        "|dPhi - dChi|^2 in HostParent.lean, with c_T = 1. "
+        "The field equation does not lock Chi to the host.",
     },
     {
         "operator": "F_cov_bivariate_general",

@@ -115,6 +115,7 @@ TARGETS=(
   SameTwoPi.lean
   DynamicalWaveSpeed.lean
   AetherShear.lean
+  HostParent.lean
   JunctionBit.lean
   ITActionClosure.lean
   MuProjection.lean

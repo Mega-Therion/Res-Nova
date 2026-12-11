@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-11 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-11 — covariant parent of host deletion [P] for the two-covector norm, [O] for locking the second field, adjacent:** One covector is not enough. A quarter turn of `g` with `g_e` held fixed takes `|g − g_e|²` from 0 to 2. A second scalar `χ` supplies the other covector: `|∂Φ − ∂χ|²` is unchanged when both turn together, and it is the chosen scalar when `∇χ` is the host field. The parent adds no aether shear, so `c_T² = 1`. `lake build HostParent` completed, 1948 jobs. Inventory PASS at 222 targets. `host_parent.py` exit 0. **NOT claimed:** the field equation sets `∇χ` equal to the host. Canon unchanged.
+
 **2026-12-11 — the solved angle drops out of the chosen scalar [P] for the identity, [O] for a dynamical split, adjacent:** `Y_s(g, g_e)` with `s` omitted equals `|g_int|²` for every direction of `g_e`. `dynamical_external.py` checks nine directions and finds a relative spread below `10^{-12}`. The boundary-value angle therefore does not supply the internal/external split. The split remains the hand subtraction. Canon unchanged.
 
 **2026-12-11 — one dwarf wants the host back [D], adjacent:** On the 45-dwarf sample at M/L_V = 2 and V_MW = 200 km/s, the external-field formula beats the host-deleted dispersion for 1 galaxy. Crater II: observed 2.34 km/s, host-deleted 3.85, external-field 2.02, Δχ² = −2.97. The other 44 do not. Canon unchanged.
