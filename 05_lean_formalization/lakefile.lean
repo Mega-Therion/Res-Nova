@@ -241,6 +241,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 9.1). Hamilton(Legendre(L_pinned)) ⇒ action b;
     -- Fu 2b incompatible generically; BSZ (77) term-by-term still [O].
     `AeSTHamiltonActionConsistency,
+    -- ADDED 2026-12-12 (Tier 9.2). Live J_std inventory in H_red: direct + μ
+    -- channels; quadratic jet 0; ¬full explicit off-endpoint closed form.
+    `AeSTLiveJstdHredInventory,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
