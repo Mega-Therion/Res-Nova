@@ -250,6 +250,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 9.4). Embedding obligation ledger for [C]↛[D];
     -- all four obligations unmet; W,Z insufficient.
     `AeSTEmbeddingObligationLedger,
+    -- ADDED 2026-12-12 (Tier 9.5). Covariant→ADM remainder checklist; closes
+    -- Tier 9 spine (kinematics [D]; EH/F̂ cited; boundary [O]).
+    `AeSTCovariantADMRemainder,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
