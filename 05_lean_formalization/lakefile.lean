@@ -229,6 +229,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 8.4). Explicit smeared {D,D}/{D,H}/{H,H} Fourier /
     -- finite-dim structure functions beyond T7.7 cite; ¬full ADM expansion.
     `AeSTSmearedFunctionalBrackets,
+    -- ADDED 2026-12-12 (Tier 8.5). Primary/secondary classification ledger tied
+    -- to live reduced action (Bridge 001J #4); N_phys=6 as consequence.
+    `AeSTPrimarySecondaryLedger,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
