@@ -235,6 +235,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 8.6). Vector-equation b vs Fu 2b discrepancy ledger;
     -- action-derived b authoritative for pinned D7; erratum/BSZ check [O].
     `AeSTVectorDiscrepancyLedger,
+    -- ADDED 2026-12-12 (Tier 8.7). FLRW/dS quadratic mode pullback on T8.1
+    -- scaffold; ¬derived FLRW Hamiltonian; ¬stability (closes Tier 8 spine).
+    `AeSTFLRWQuadraticModes,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
