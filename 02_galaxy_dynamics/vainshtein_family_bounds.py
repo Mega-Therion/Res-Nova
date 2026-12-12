@@ -141,13 +141,13 @@ def compute() -> dict[str, Any]:
         "A_plus_C": AplusC,
         "Delta_at_n1": delta_at_one,
         "proof_condition": "sqrt(4*B*L) > A+C, with A,C>0, implies Delta'(n)>0 for all real n>=1",
-        "conclusion": "The complete continuous monomial family n>=1 fails under the stated assumptions; not only the sampled integer n values."
+        "conclusion": "The complete continuous monomial family n>=1 fails under the stated assumptions; not only sampled integer n values."
     }
 
     # Stronger unscreened-galaxy requirements at dwarf masses, retaining the
     # most permissive cubic G3 mass scaling alpha=1/3 for comparison.
     dwarf_rows = []
-    for mass in (1.0e6, 1.0e3):
+    for mass in (1_000_000, 1_000):
         dwarf_rows.append({
             "m_galaxy_solar": mass,
             **required_exponent(mass, 1.0 / 3.0, factor),
@@ -194,10 +194,10 @@ def compute() -> dict[str, Any]:
             "Mercury's orbital eccentricity is included in the Gauss secular-average precession: 2*pi*A*a^2*sqrt(1-e^2)/(G*M).",
             "The spherically symmetric D7 solution has grad(chi) aligned with grad(Phi_N), while matter acceleration is -grad(Phi); the scalar tail is inward/Sunward, so its perihelion shift is negative in the outward-positive Gauss convention.",
             "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; the sign-matched 2sigma edge for a negative prediction is -0.008 arcsec/cy. This is dataset-specific, not a universal bound.",
-            "The EPM2011 supplementary residual is a legacy ephemeris result whose extraction fixes PPN parameters to GR and omits some dynamical terms; this is not a full ephemeris refit.",
+            "The EPM2011 residual is a legacy ephemeris estimate, not a full modern ephemeris refit.",
             "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury; Mercury's residual is -0.002 +/- 0.003 arcsec/cy.",
             "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
-            "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
+            "For the G3=X^n Box(phi) family, the required exponent and Vainshtein-radius mass scaling are varied together. A closed derivative inequality proves the exponent gap is strictly increasing for all real n>=1, and it is already positive at n=1.",
             "This does not solve the nonlinear nested field equations, demonstrate a full Cassini pass, or select an AeST branch.",
             "The aether-projected non-Horndeski extension and its tensor-speed/degeneracy conditions remain open.",
         ],
