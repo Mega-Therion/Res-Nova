@@ -89,14 +89,8 @@ theorem Jparam_half_one (Y : ℝ) : Jparam (1 / 2) 1 Y = Jstd Y := by
 #print axioms Jparam_deriv_pos
 #print axioms Jparam_half_one
 
-end ResNova.AeSTParameterizedNormalization
-
 
 /-! ## 2. Exact second-derivative and gradient-kinetic positivity
-
-namespace ResNova.AeSTParameterizedNormalization
-
-open SZStdEmbedding
 
 
 The symbolic D6 check records both conditions for the live scaled branch. The
@@ -161,8 +155,7 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
       (Real.hasDerivAt_sqrt
         (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin using 1
     · rfl
-    · field_simp
-      ring
+    · ring
   have hquot :
       HasDerivAt (fun y : ℝ =>
         lam * Real.sqrt y / Real.sqrt (a ^ 2 + y))
@@ -178,9 +171,13 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
         (Real.sqrt (a ^ 2 + Y)) ^ 2 =
       JparamSecondDeriv lam a Y := by
     unfold JparamSecondDeriv
-    rw [hroot, Real.sq_sqrt hY.le]
-    field_simp
-    ring
+    have hsY : Real.sqrt Y ≠ 0 := (Real.sqrt_pos.mpr hY).ne'
+    have hsA : Real.sqrt (a ^ 2 + Y) ≠ 0 :=
+      (Real.sqrt_pos.mpr (by positivity)).ne'
+    have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
+    rw [hroot]
+    field_simp [hsY, hsA]
+    nlinarith [hYroot]
   have hformula := hquot.congr_deriv hcalc
   have heq :
       (fun y : ℝ => deriv (Jparam lam a) y) =ᶠ[nhds Y]
@@ -218,8 +215,7 @@ theorem Jparam_gradient_kinetic_pos {Y lam a : ℝ}
   have hroot : (Real.sqrt (a ^ 2 + Y)) ^ 2 = a ^ 2 + Y :=
     Real.sq_sqrt (by positivity)
   rw [hroot]
-  field_simp
-  <;> positivity
+  positivity
 
 #print axioms muStd_sqrt_div_eq
 #print axioms hasDerivAt_Jparam_deriv
