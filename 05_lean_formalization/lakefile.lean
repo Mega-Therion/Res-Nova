@@ -211,6 +211,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 7.6). H_live^(2) coefficient inventory + C_Ψ / shift
     -- markers + det M₃ < 0 (Bridge 001I §2).
     `AeSTLiveQuadraticHamiltonian,
+    -- ADDED 2026-12-12 (Tier 7.7). Hypersurface-deformation algebra structure +
+    -- N_phys=6 (Bridge 001H §5–6); functional expansion cited, not re-derived.
+    `AeSTHypersurfaceDeformationAlgebra,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
