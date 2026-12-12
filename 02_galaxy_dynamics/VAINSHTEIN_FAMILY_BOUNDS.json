@@ -6,9 +6,9 @@
     "a0_m_s2": 1.1607e-10,
     "mercury_orbital_eccentricity": 0.20563,
     "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
-    "mercury_precession_arcsec_per_century": 1.5444929311133944,
+    "mercury_precession_arcsec_per_century": 1.5444929311133948,
     "precession_bound_arcsec_per_century": 0.0016,
-    "mercury_violation_factor": 965.3080819458714,
+    "mercury_violation_factor": 965.3080819458717,
     "galaxy_saturation_mass_solar": 100000000000.0,
     "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
   },
@@ -26,7 +26,7 @@
     "formula_available_exponent": "2-1/(2n)",
     "rows": [
       {
-        "n": 1.0,
+        "n": 1,
         "mass_exponent_alpha": 0.3333333333333333,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 2.3609412457165018,
@@ -36,7 +36,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 2.0,
+        "n": 2,
         "mass_exponent_alpha": 0.42857142857142855,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.21157586824152858,
@@ -46,7 +46,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 3.0,
+        "n": 3,
         "mass_exponent_alpha": 0.45454545454545453,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.1095851852293356,
@@ -56,7 +56,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 4.0,
+        "n": 4,
         "mass_exponent_alpha": 0.4666666666666667,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.08061549271748579,
@@ -66,7 +66,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 5.0,
+        "n": 5,
         "mass_exponent_alpha": 0.47368421052631576,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.06748784028282548,
@@ -76,7 +76,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 6.0,
+        "n": 6,
         "mass_exponent_alpha": 0.4782608695652174,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.06010108063690598,
@@ -86,7 +86,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 8.0,
+        "n": 8,
         "mass_exponent_alpha": 0.4838709677419355,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.0521400208961585,
@@ -96,7 +96,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 10.0,
+        "n": 10,
         "mass_exponent_alpha": 0.48717948717948717,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.0479487717784642,
@@ -106,7 +106,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 20.0,
+        "n": 20,
         "mass_exponent_alpha": 0.4936708860759494,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.04067917150092813,
@@ -116,7 +116,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 50.0,
+        "n": 50,
         "mass_exponent_alpha": 0.49748743718592964,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.03693091237580409,
@@ -126,7 +126,7 @@
         "meets_precession_exponent": false
       },
       {
-        "n": 100.0,
+        "n": 100,
         "mass_exponent_alpha": 0.49874686716791977,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.035771430439062044,
