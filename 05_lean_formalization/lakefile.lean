@@ -205,6 +205,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 7.4). Π=c·2K₂(σ−Q₀) ⇒ Π=0 selects background σ=Q₀, not
     -- an independent primary constraint (Bridge 001G §4).
     `AeSTPiPhiBackgroundNotConstraint,
+    -- ADDED 2026-12-12 (Tier 7.5). Regulated ν̄→0 live quadratic: λ₂=0, cs²/M²,
+    -- grad 2b/K_B, C₀(k)<0; J_std quadratic jet absent (Bridge 001I).
+    `AeSTLiveQuadraticLimit,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
