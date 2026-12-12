@@ -1,9 +1,11 @@
-# Vainshtein exponent, recomputed
+# Mercury precession requirement — sign-corrected
 
-**Tier:** the precession factor and `p_req` are `[D]` (`vainshtein_preq.py`, `VAINSHTEIN_PREQ.json`). The scaled quadrupole is not a field solution and is not a Cassini pass.
+The live scalar tail has magnitude **1.5444929 arcsec/century** at \(\lambda_s\to0\), including Mercury's eccentricity \(e=0.205630\). In the D7 spherical branch, \(\nabla\chi\) aligns with the outward Newtonian potential gradient; matter acceleration is \(-\nabla\Phi\), so the extra acceleration is Sunward and the signed perihelion shift is **negative**.
 
-The  retracted  factor 5.7e5  is  not used.  Mercury's  constant-tail  precession at  the live a0 is 1.578 arcsec per century against the 1.6 mas per century bound, a factor 986. The Vainshtein exponent that brings that tail under the bound, with the Sun's radius capped by an unscreened 10^11 solar-mass galaxy, is p = 1.890. A cubic Galileon supplies p = 1.5 and does not clear it.
+The EPM2011 supplementary Mercury residual is **−0.002 ± 0.003 arcsec/cy**, giving the 2σ interval \([-0.008,+0.004]\). The sign-matched edge for the D7 Sunward perturbation is −0.008 arcsec/cy. Thus the magnitude allowance is 0.008 and the sign-corrected violation factor is **193.061616**.
 
-The  live  failure of  mu_std  is the  external-field  quadrupole,  Q2 =  1.902e-26. Scaling that quadrupole by (r_MOND / r_V)^1.5 gives 3.38e-29, under the 2026 one-sigma ceiling 3.4e-27, and the exponent that scaling needs is only 0.408. That multiplication is not a solution of the nested field equation. Cassini is not passed. The catalogue stays closed.
+For a \(10^{11}M_\odot\) galaxy saturating \(r_V(M_{\rm gal})=r_{\rm MOND}(M_{\rm gal})\), the cubic mass-scaling requirement becomes **\(p_{\rm req}=1.773597\)**. The operator-family calculation is recomputed with each model's own \(r_V(M)\) scaling in VAINSHTEIN_FAMILY_BOUNDS.md and .json.
 
-`TARGET_D7` §11.3's boxed claim `p ≥ 2.34` stays flagged. These numbers replace it for citation. They do not open a new Zenodo version and they do not select a D7 branch.
+The external-field quadrupole result is separate: bare \(Q_2=1.902\times10^{-26}\), 2026 one-sigma ceiling \(3.4\times10^{-27}\), cubic scaling estimate \(Q_{2,\rm scaled}=3.38\times10^{-29}\), and \(p_{\rm req,Q2}=0.4078\). That remains a scaling estimate, **not** a solution of the nested Sun–Milky-Way field equation or a Cassini pass.
+
+The EPM2011 residual is a legacy dataset-specific comparison, not a universal bound or a full modern ephemeris refit. The 0.0016 arcsec/cy uncertainty often copied with Mercury actually belongs to Venus. The old 5.7×10⁵ dimensional/Q₂ ratio remains retracted.
