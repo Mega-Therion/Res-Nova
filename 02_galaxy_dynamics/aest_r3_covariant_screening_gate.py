@@ -7,7 +7,7 @@ Evaluates all four scope items of Issue #186 with zero post-hoc parameter tuning
    EFE quadrupole forms near `r_M = sqrt(G M_sun / a0) ~= 7086 AU ~= 0.03435 pc` (and
    `r_sat ~= 9.5 AU ~= 4.6e-5 pc`), giving relative mass-term weight `(m r_sat)^2 ~= 2.1e-21`
    and at `r_t ~= 0.03 pc` `(m r_t)^2 ~= 9.0e-16` (`[D]` / `[P]` in `Nu6AndR3ScreeningBounds.lean`).
-2. Vainshtein R1 exponent cross-check against committed `VAINSHTEIN_PREQ.json` (`p_req = 1.8897` `[D]`).
+2. Vainshtein R1 exponent cross-check against committed `VAINSHTEIN_PREQ.json` (`p_req = 1.82295` `[D]`).
 3. Route R3 — Aether-projected spatial K-mouflage / higher-gradient operator construction:
    `L_R3 = R - (K_B/2) F_{mu nu} F^{mu nu} + 2(2 - K_B) J^mu nabla_mu phi - (2 - K_B) Y - F_R3(Y, Q) - lambda (A^mu A_mu + 1)`
    where `Y = q^{mu nu} nabla_mu phi nabla_nu phi` (`q^{mu nu} = g^{mu nu} + A^mu A^nu`) and
@@ -305,7 +305,7 @@ def run_suite(fast: bool = False) -> dict:
     t0 = time.time()
     root = Path(__file__).resolve().parent.parent
     vainshtein = json.loads((root / "02_galaxy_dynamics" / "VAINSHTEIN_PREQ.json").read_text(encoding="utf-8"))
-    assert abs(float(vainshtein["p_req_precession"]) - 1.88972656) < 1e-4
+    assert abs(float(vainshtein["p_req_precession"]) - 1.82294914) < 1e-4
 
     c3_res = verify_c3_mass_term_nogo()
     sym_res = verify_r3_sympy_tensor_speed_and_stability()
@@ -397,7 +397,7 @@ status: "completed"
 
 ## 2. Recomputed R1 Vainshtein Exponent (`[D]`)
 
-- Verified against [`VAINSHTEIN_PREQ.json`](VAINSHTEIN_PREQ.json): Mercury precession requires `p_req = 1.8897` `[D]` (recomputed without the retired `5.7×10⁵` factor). Cubic Galileon `p = 1.5 < 1.8897` fails `[X]`.
+- Verified against [`VAINSHTEIN_PREQ.json`](VAINSHTEIN_PREQ.json): Mercury precession requires `p_req = 1.82295` `[D]` (recomputed without the retired `5.7×10⁵` factor). Cubic Galileon `p = 1.5 < 1.82295` fails `[X]`.
 
 ## 3. Route R3 — Aether-Projected Spatial Operators (`c_T = c` `[D]` / `[P]`, First-Order `𝒴` K-mouflage `[X]`, Higher-Derivative `[O]`)
 
