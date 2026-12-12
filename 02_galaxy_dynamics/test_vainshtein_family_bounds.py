@@ -5,8 +5,10 @@ from vainshtein_family_bounds import compute
 
 def main() -> None:
     result = compute()
-    assert abs(result["inputs"]["mercury_violation_factor"] - 986.3873683898939) < 1e-9
-    assert abs(result["G3_Xn_box_phi"]["rows"][0]["p_required"] - 1.8897265639931204) < 1e-10
+    assert result["inputs"]["mercury_orbital_eccentricity"] == 0.205630
+    assert abs(result["inputs"]["mercury_violation_factor"] - 965.3080819458714) < 1e-9
+    assert abs(result["inputs"]["mercury_precession_arcsec_per_century"] - 1.544492931113394) < 1e-12
+    assert abs(result["G3_Xn_box_phi"]["rows"][0]["p_required"] - 1.888188525124090) < 1e-10
     assert result["G3_Xn_box_phi"]["rows"][0]["p_available_supremum"] == 1.5
 
     g2 = result["G2_pure_k_mouflage"]
