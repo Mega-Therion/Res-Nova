@@ -6,24 +6,30 @@
     "a0_m_s2": 1.1607e-10,
     "mercury_orbital_eccentricity": 0.20563,
     "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
-    "mercury_precession_arcsec_per_century": 1.5444929311133948,
     "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
     "ephemeris_residual_arcsec_per_century": -0.002,
     "ephemeris_uncertainty_arcsec_per_century": 0.003,
-    "positive_model_signal_2sigma_upper_allowance_arcsec_per_century": 0.004,
     "precession_bound_arcsec_per_century": 0.004,
-    "mercury_violation_factor": 386.12323277834867,
-    "galaxy_saturation_mass_solar": 100000000000.0,
-    "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
+    "mercury_violation_factor": 193.06161638917433,
+    "galaxy_saturation_mass_solar": 100000000000,
+    "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)",
+    "mercury_precession_signed_arcsec_per_century": -1.5444929311133948,
+    "mercury_precession_magnitude_arcsec_per_century": 1.5444929311133948,
+    "ephemeris_2sigma_interval_arcsec_per_century": [
+      -0.008,
+      0.004
+    ],
+    "sign_matched_sunward_2sigma_allowance_arcsec_per_century": 0.008,
+    "sign_convention": "Outward-positive A_r; D7 scalar contribution is Sunward, yielding negative perihelion shift."
   },
   "G2_pure_k_mouflage": {
     "mass_exponent_alpha": 0.5,
     "r_mond_galaxy_pc": 10958.518522933555,
     "r_v_sun_pc": 0.03465387831361416,
-    "p_required": 2.606304575470319,
-    "p_available_supremum": 2.0,
+    "p_required": 2.5357455380445586,
+    "p_available_supremum": 2,
     "p_available_for_m": "2m/(m+1), m>0",
-    "exponent_gap_to_supremum": 0.6063045754703191
+    "exponent_gap_to_supremum": 0.5357455380445586
   },
   "G3_Xn_box_phi": {
     "formula_mass_exponent": "(2n-1)/(4n-1)",
@@ -34,9 +40,9 @@
         "mass_exponent_alpha": 0.3333333333333333,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 2.3609412457165018,
-        "p_required": 1.8229491390389345,
+        "p_required": 1.773597448627427,
         "p_available_supremum": 1.5,
-        "exponent_gap": 0.3229491390389345,
+        "exponent_gap": 0.2735974486274271,
         "meets_precession_exponent": false
       },
       {
@@ -44,9 +50,9 @@
         "mass_exponent_alpha": 0.42857142857142855,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.21157586824152858,
-        "p_required": 2.2009636973755,
+        "p_required": 2.141378228602022,
         "p_available_supremum": 1.75,
-        "exponent_gap": 0.4509636973754998,
+        "exponent_gap": 0.3913782286020222,
         "meets_precession_exponent": false
       },
       {
@@ -54,9 +60,9 @@
         "mass_exponent_alpha": 0.45454545454545453,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.1095851852293356,
-        "p_required": 2.3328981831113604,
+        "p_required": 2.2697409252214458,
         "p_available_supremum": 1.8333333333333333,
-        "exponent_gap": 0.4995648497780272,
+        "exponent_gap": 0.4364075918881125,
         "meets_precession_exponent": false
       },
       {
@@ -64,9 +70,9 @@
         "mass_exponent_alpha": 0.4666666666666667,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.08061549271748579,
-        "p_required": 2.4000364406997807,
+        "p_required": 2.3350615860199637,
         "p_available_supremum": 1.875,
-        "exponent_gap": 0.5250364406997807,
+        "exponent_gap": 0.4600615860199637,
         "meets_precession_exponent": false
       },
       {
@@ -74,9 +80,9 @@
         "mass_exponent_alpha": 0.47368421052631576,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.06748784028282548,
-        "p_required": 2.440702130695636,
+        "p_required": 2.3746263563576306,
         "p_available_supremum": 1.9,
-        "exponent_gap": 0.5407021306956361,
+        "exponent_gap": 0.47462635635763073,
         "meets_precession_exponent": false
       },
       {
@@ -84,9 +90,9 @@
         "mass_exponent_alpha": 0.4782608695652174,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.06010108063690598,
-        "p_required": 2.4679739622810173,
+        "p_required": 2.4011598727807657,
         "p_available_supremum": 1.9166666666666667,
-        "exponent_gap": 0.5513072956143505,
+        "exponent_gap": 0.48449320611409896,
         "meets_precession_exponent": false
       },
       {
@@ -94,9 +100,9 @@
         "mass_exponent_alpha": 0.4838709677419355,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.0521400208961585,
-        "p_required": 2.502246920555946,
+        "p_required": 2.434504978275796,
         "p_available_supremum": 1.9375,
-        "exponent_gap": 0.5647469205559461,
+        "exponent_gap": 0.49700497827579593,
         "meets_precession_exponent": false
       },
       {
@@ -104,9 +110,9 @@
         "mass_exponent_alpha": 0.48717948717948717,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.0479487717784642,
-        "p_required": 2.52290908666765,
+        "p_required": 2.454607769030646,
         "p_available_supremum": 1.95,
-        "exponent_gap": 0.5729090866676498,
+        "exponent_gap": 0.5046077690306461,
         "meets_precession_exponent": false
       },
       {
@@ -114,9 +120,9 @@
         "mass_exponent_alpha": 0.4936708860759494,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.04067917150092813,
-        "p_required": 2.564456659305748,
+        "p_required": 2.495030547291176,
         "p_available_supremum": 1.975,
-        "exponent_gap": 0.589456659305748,
+        "exponent_gap": 0.5200305472911757,
         "meets_precession_exponent": false
       },
       {
@@ -124,9 +130,9 @@
         "mass_exponent_alpha": 0.49748743718592964,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.03693091237580409,
-        "p_required": 2.589529159651313,
+        "p_required": 2.5194242737486494,
         "p_available_supremum": 1.99,
-        "exponent_gap": 0.5995291596513128,
+        "exponent_gap": 0.5294242737486494,
         "meets_precession_exponent": false
       },
       {
@@ -134,9 +140,9 @@
         "mass_exponent_alpha": 0.49874686716791977,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.035771430439062044,
-        "p_required": 2.597910808545026,
+        "p_required": 2.527579010913186,
         "p_available_supremum": 1.995,
-        "exponent_gap": 0.6029108085450261,
+        "exponent_gap": 0.532579010913186,
         "meets_precession_exponent": false
       }
     ],
@@ -144,36 +150,45 @@
       "mass_exponent_alpha": 0.5,
       "r_mond_galaxy_pc": 10958.518522933555,
       "r_v_sun_pc": 0.03465387831361416,
-      "p_required": 2.606304575470319,
-      "p_available_supremum": 2.0,
-      "exponent_gap": 0.6063045754703191
+      "p_required": 2.5357455380445586,
+      "p_available_supremum": 2,
+      "exponent_gap": 0.5357455380445586
+    },
+    "continuous_n_ge_1_gap_monotonicity": {
+      "A": 39.29459390878138,
+      "C": 2.840569534271907,
+      "sqrt_4BL": 50.23696848977354,
+      "A_plus_C": 42.13516344305329,
+      "Delta_at_n1": 0.2735974486274271,
+      "proof_condition": "sqrt(4*B*L) > A+C, with A,C>0, implies Delta'(n)>0 for all real n>=1",
+      "conclusion": "The complete continuous monomial family n>=1 fails under the stated assumptions; not only sampled integer n values."
     },
     "all_sampled_integer_n_fail": true
   },
   "dwarf_mass_checks_at_alpha_one_third": [
     {
-      "m_galaxy_solar": 1000000.0,
+      "m_galaxy_solar": 1000000,
       "r_mond_galaxy_pc": 34.653878313614165,
       "r_v_sun_pc": 0.3465387831361417,
-      "p_required": 2.111407456052026,
+      "p_required": 2.0542464937014455,
       "cubic_galileon_p": 1.5
     },
     {
-      "m_galaxy_solar": 1000.0,
+      "m_galaxy_solar": 1000,
       "r_mond_galaxy_pc": 1.0958518522933556,
       "r_v_sun_pc": 0.10958518522933557,
-      "p_required": 2.3328981831113604,
+      "p_required": 2.2697409252214458,
       "cubic_galileon_p": 1.5
     }
   ],
   "interpretation": [
     "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
-    "Mercury's orbital eccentricity is included in the Gauss secular-average precession: 2*pi*A*a^2*sqrt(1-e^2)/(G*M).",
-    "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; because this model's extra precession is positive, its 2sigma upper allowance is +0.004 arcsec/cy. This is dataset-specific, not a universal bound.",
-    "The EPM2011 supplementary residual is a legacy ephemeris result whose extraction fixes PPN parameters to GR and omits some dynamical terms; this is not a full ephemeris refit.",
-    "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury; Mercury's residual is -0.002 +/- 0.003 arcsec/cy.",
+    "Mercury's eccentricity is included in the exact Gauss secular-average precession magnitude; the D7 sign is Sunward (negative radial acceleration) and therefore gives a negative signed perihelion shift.",
+    "The EPM2011 residual -0.002 +/- 0.003 arcsec/cy gives a 2sigma interval [-0.008,+0.004]; the sign-matched edge for this negative model prediction is -0.008, not +0.004. The resulting factor 193.0616 is dataset-specific, not universal.",
+    "The EPM2011 residual is a legacy ephemeris estimate, not a full modern ephemeris refit.",
+    "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury.",
     "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
-    "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
+    "For the G3=X^n Box(phi) family, the required exponent and Vainshtein-radius mass scaling are varied together. A closed derivative inequality proves the exponent gap is strictly increasing for all real n>=1, and it is already positive at n=1.",
     "This does not solve the nonlinear nested field equations, demonstrate a full Cassini pass, or select an AeST branch.",
     "The aether-projected non-Horndeski extension and its tensor-speed/degeneracy conditions remain open."
   ]
