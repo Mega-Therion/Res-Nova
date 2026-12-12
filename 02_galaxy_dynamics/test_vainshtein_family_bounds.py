@@ -6,9 +6,11 @@ from vainshtein_family_bounds import compute
 def main() -> None:
     result = compute()
     assert result["inputs"]["mercury_orbital_eccentricity"] == 0.205630
-    assert abs(result["inputs"]["mercury_violation_factor"] - 965.3080819458714) < 1e-9
+    assert result["inputs"]["ephemeris_source"] == "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century"
+    assert result["inputs"]["positive_model_signal_2sigma_upper_allowance_arcsec_per_century"] == 0.004
+    assert abs(result["inputs"]["mercury_violation_factor"] - 386.12323277834867) < 1e-9
     assert abs(result["inputs"]["mercury_precession_arcsec_per_century"] - 1.544492931113394) < 1e-12
-    assert abs(result["G3_Xn_box_phi"]["rows"][0]["p_required"] - 1.888188525124090) < 1e-10
+    assert abs(result["G3_Xn_box_phi"]["rows"][0]["p_required"] - 1.8229491390389345) < 1e-10
     assert result["G3_Xn_box_phi"]["rows"][0]["p_available_supremum"] == 1.5
 
     g2 = result["G2_pure_k_mouflage"]
