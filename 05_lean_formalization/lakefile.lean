@@ -193,6 +193,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-11-17. AeST off-shell metric variation chain rule, static spherical
     -- reduction, weak-field condensate/Helmholtz equation, and BLK-1420 benchmark.
     `AeSTWeakFieldCondensate,
+    -- ADDED 2026-12-12 (Tier 7.1). Cite-only pin of Mega-Therion/physlib tip 65b90a2
+    -- (T0–T6 classical substrate). No lake dependency on physlib (toolchain 4.33 vs 4.36).
+    `PhyslibClassicalSubstrateCite,
     -- ADDED 2026-11-17. Closed-form BSZ auxiliary potential U(nu, mu), secondary
     -- constraints S^(mu)/S^(nu), and C^{AB} invertibility for live mu_std AeST (BLK-1430).
     `AeSTHamiltonianLegendre,
