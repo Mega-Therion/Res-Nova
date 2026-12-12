@@ -397,7 +397,7 @@ status: "completed"
 
 ## 2. Recomputed R1 Vainshtein Exponent (`[D]`)
 
-- Verified against [`VAINSHTEIN_PREQ.json`](VAINSHTEIN_PREQ.json): Mercury precession requires `p_req = 1.77360` `[D]` (recomputed without the retired `5.7×10⁵` factor). Cubic Galileon `p = 1.5 < 1.82295` fails `[X]`.
+- Verified against [`VAINSHTEIN_PREQ.json`](VAINSHTEIN_PREQ.json): Mercury precession requires `p_req = 1.77360` `[D]` (recomputed without the retired `5.7×10⁵` factor). Cubic Galileon `p = 1.5 < 1.77360` fails `[X]`.
 
 ## 3. Route R3 — Aether-Projected Spatial Operators (`c_T = c` `[D]` / `[P]`, First-Order `𝒴` K-mouflage `[X]`, Higher-Derivative `[O]`)
 
