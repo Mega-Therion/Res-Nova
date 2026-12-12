@@ -238,6 +238,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 8.7). FLRW/dS quadratic mode pullback on T8.1
     -- scaffold; ¬derived FLRW Hamiltonian; ¬stability (closes Tier 8 spine).
     `AeSTFLRWQuadraticModes,
+    -- ADDED 2026-12-12 (Tier 9.1). Hamilton(Legendre(L_pinned)) ⇒ action b;
+    -- Fu 2b incompatible generically; BSZ (77) term-by-term still [O].
+    `AeSTHamiltonActionConsistency,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
