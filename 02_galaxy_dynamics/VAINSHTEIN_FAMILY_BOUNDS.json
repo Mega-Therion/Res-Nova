@@ -150,7 +150,7 @@
       "r_mond_galaxy_pc": 10958.518522933555,
       "r_v_sun_pc": 0.03465387831361416,
       "p_required": 2.5357455380445586,
-      "p_available_supremum": 2,
+      "p_available_supremum": 2.0,
       "exponent_gap": 0.5357455380445586
     },
     "continuous_n_ge_1_gap_monotonicity": {
