@@ -247,7 +247,7 @@ GEA vs any other completion.**
 
 | test | predicted | bound | verdict |
 |---|:-:|:-:|:-:|
-| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.544 arcsec/century** (at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 965.308 — this is the load-bearing test** |
+| Mercury anomalous perihelion precession from constant radial acceleration, $\Delta\varpi=2\pi\tilde a_0a_{\rm orb}^{2}\sqrt{1-e^2}/(GM)$ per orbit | **1.544 arcsec/century** ($e=0.205630$, at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | repository-adopted $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 965.308 — this is the load-bearing test** |
 | $\tilde a_0/r$ at Mercury, dimensional magnitude only | $1.9\times10^{-21}$ s⁻² | — | **not a quadrupole/tidal ($Q_2$) coefficient — retracted claim below** |
 
 ```
@@ -552,7 +552,7 @@ $r_{\rm MOND}=10.959$ kpc and, for the cubic mass scaling $r_V\propto M^{1/3}$,
 $r_V(M_\odot)=2.361$ pc. The required exponent is
 
 $$
-p_{\rm req}=\frac{\ln[(a_0/965.3080819458714)/\hat g_{\rm Mercury}]}
+p_{\rm req}=\frac{\ln[(a_0/965.3080819458717)/\hat g_{\rm Mercury}]}
 {\ln[r_{\rm Mercury}/r_V(M_\odot)]}=1.88819.
 $$
 
