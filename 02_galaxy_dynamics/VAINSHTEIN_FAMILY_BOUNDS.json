@@ -13,7 +13,7 @@
     "positive_model_signal_2sigma_upper_allowance_arcsec_per_century": 0.004,
     "precession_bound_arcsec_per_century": 0.004,
     "mercury_violation_factor": 386.12323277834867,
-    "galaxy_saturation_mass_solar": 100000000000.0,
+    "galaxy_saturation_mass_solar": 100000000000,
     "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
   },
   "G2_pure_k_mouflage": {
@@ -21,7 +21,7 @@
     "r_mond_galaxy_pc": 10958.518522933555,
     "r_v_sun_pc": 0.03465387831361416,
     "p_required": 2.606304575470319,
-    "p_available_supremum": 2.0,
+    "p_available_supremum": 2,
     "p_available_for_m": "2m/(m+1), m>0",
     "exponent_gap_to_supremum": 0.6063045754703191
   },
@@ -152,14 +152,14 @@
   },
   "dwarf_mass_checks_at_alpha_one_third": [
     {
-      "m_galaxy_solar": 1000000.0,
+      "m_galaxy_solar": 1000000,
       "r_mond_galaxy_pc": 34.653878313614165,
       "r_v_sun_pc": 0.3465387831361417,
       "p_required": 2.111407456052026,
       "cubic_galileon_p": 1.5
     },
     {
-      "m_galaxy_solar": 1000.0,
+      "m_galaxy_solar": 1000,
       "r_mond_galaxy_pc": 1.0958518522933556,
       "r_v_sun_pc": 0.10958518522933557,
       "p_required": 2.3328981831113604,
