@@ -283,6 +283,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 12.2). Endpoint kinetic matrix H_kin sector sum;
     -- det=2K₂K_B³; ¬BSZ transcription.
     `AeSTEndpointKineticMatrix,
+    -- ADDED 2026-12-12 (Tier 12.3). Vector vacuum linearization δΠ=K_B·δE;
+    -- ¬Appendix-B; ¬[C]→[D].
+    `AeSTVectorVacuumLinearization,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
