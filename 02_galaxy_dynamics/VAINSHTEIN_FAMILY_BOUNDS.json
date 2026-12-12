@@ -6,21 +6,20 @@
     "a0_m_s2": 1.1607e-10,
     "mercury_orbital_eccentricity": 0.20563,
     "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
+    "mercury_precession_magnitude_arcsec_per_century": 1.5444929311133948,
+    "mercury_precession_signed_arcsec_per_century": -1.5444929311133948,
     "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
     "ephemeris_residual_arcsec_per_century": -0.002,
     "ephemeris_uncertainty_arcsec_per_century": 0.003,
-    "precession_bound_arcsec_per_century": 0.008,
-    "mercury_violation_factor": 193.06161638917433,
-    "galaxy_saturation_mass_solar": 100000000000,
-    "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)",
-    "mercury_precession_signed_arcsec_per_century": -1.5444929311133948,
-    "mercury_precession_magnitude_arcsec_per_century": 1.5444929311133948,
     "ephemeris_2sigma_interval_arcsec_per_century": [
       -0.008,
       0.004
     ],
     "sign_matched_sunward_2sigma_allowance_arcsec_per_century": 0.008,
-    "sign_convention": "Outward-positive A_r; D7 scalar contribution is Sunward, yielding negative perihelion shift."
+    "precession_bound_arcsec_per_century": 0.008,
+    "mercury_violation_factor": 193.06161638917433,
+    "galaxy_saturation_mass_solar": 100000000000,
+    "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
   },
   "G2_pure_k_mouflage": {
     "mass_exponent_alpha": 0.5,
@@ -183,7 +182,7 @@
   ],
   "interpretation": [
     "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
-    "Mercury's eccentricity is included in the exact Gauss secular-average precession magnitude; the D7 sign is Sunward (negative radial acceleration) and therefore gives a negative signed perihelion shift.",
+    "Mercury's orbital eccentricity is included in the exact Gauss secular-average precession magnitude; the D7 sign is Sunward (negative radial acceleration) and therefore gives a negative signed perihelion shift.",
     "The EPM2011 residual -0.002 +/- 0.003 arcsec/cy gives a 2sigma interval [-0.008,+0.004]; the sign-matched edge for this negative model prediction is -0.008, not +0.004. The resulting factor 193.0616 is dataset-specific, not universal.",
     "The EPM2011 residual is a legacy ephemeris estimate, not a full modern ephemeris refit.",
     "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury.",
