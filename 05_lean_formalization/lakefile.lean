@@ -217,6 +217,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 7.8). Nonlinear IR status seal: V(s) asymptotes,
     -- Bridge 001D [C]/ explicit NON-CLAIM of global stability / FLRW.
     `AeSTNonlinearIRStatus,
+    -- ADDED 2026-12-12 (Tier 8.1). FLRW kinematic IR scaffold: k_phys=k/a, H=ȧ/a;
+    -- Minkowski C₀ non-transfer; no FLRW stability verdict.
+    `AeSTFLRWIRScaffold,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
