@@ -583,6 +583,33 @@ VAINSHTEIN_FAMILY_BOUNDS.json:
 | 10 | 0.4872 | 0.0479 | 2.615 | 1.950 |
 | $n\to\infty$ | 0.5000 | 0.0347 | 2.702 | 2.000 |
 
+**First-integral and mass-scaling derivation for the monomial $G_3$ family.** In the
+quasistatic spherical problem, set $s=\varphi'^2$ and write the radial cubic-sector action as
+$S=\int dr\,[r^2G_3(s)\varphi''+2rG_3(s)\varphi']$. Shift symmetry gives the first integral
+\[
+\mathcal I=-\frac{\partial\mathcal L}{\partial\varphi'}
++\frac{d}{dr}\frac{\partial\mathcal L}{\partial\varphi''}
+=-4r\,s\,G_3'(s),
+\]
+where the $\varphi''$ terms cancel. Combining it with the ordinary $\mathcal J'$ flux gives
+\[
+\mathcal J'(g^2)g+\frac{4G_3'(g^2)g^2}{r}=\hat g,\qquad g=|\varphi'|.
+\]
+For $G_3(s)\propto s^n$, the nonlinear term is proportional to $g^{2n}/r$; when it
+dominates, $g\propto(M/r)^{1/(2n)}$. Since $\hat g\propto M/r^2$,
+\[
+\frac{g}{\hat g}\propto M^{1/(2n)-1}r^{2-1/(2n)},
+\qquad p_{\rm available}=2-\frac{1}{2n}.
+\]
+At the transition radius, $g\sim\hat g\sim M/r_V^2$ and
+$g^{2n}/r_V\sim\hat g$, so $M^{2n}r_V^{-(4n+1)}\sim Mr_V^{-2}$, hence
+\[
+r_V^{4n-1}\propto M^{2n-1},
+\qquad \alpha_n=\frac{2n-1}{4n-1}.
+\]
+This derives why the mass-radius exponent must be varied with $n$ in the Mercury comparison.
+It remains a spherical exponent calculation, not a nonlinear nested-field solution.
+
 Across the sampled integer range $n=1,\ldots,100$, the required exponent remains above the
 available exponent, and the gap grows toward 0.702 in the large-$n$ limit. If the
 unscreened-galaxy requirement is extended to $10^6$ or $10^3M_\odot$ systems, the cubic
