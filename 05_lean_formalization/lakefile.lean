@@ -199,6 +199,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-11-17. Closed-form BSZ auxiliary potential U(nu, mu), secondary
     -- constraints S^(mu)/S^(nu), and C^{AB} invertibility for live mu_std AeST (BLK-1430).
     `AeSTHamiltonianLegendre,
+    -- ADDED 2026-12-12 (Tier 7.3). Fixed-aux vs reduced Hessian (Bridge 001G): frozen-ν
+    -- σσ=0 ≠ reduced 2K₂; Schur complement 4K₂; det M_red,end = 2 K₂ K_B³.
+    `AeSTFixedAuxVsReducedHessian,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
