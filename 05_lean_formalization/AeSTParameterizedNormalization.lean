@@ -118,6 +118,12 @@ theorem muStd_sqrt_div_eq {Y a : ℝ} (hY : 0 < Y) (ha : 0 < a) :
       (Real.sqrt (1 + (Real.sqrt Y / a) ^ 2)) ^ 2 =
         1 + (Real.sqrt Y / a) ^ 2 :=
     Real.sq_sqrt (by positivity)
+  have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
+  have hratio :
+      1 + (Real.sqrt Y / a) ^ 2 = (a ^ 2 + Y) / a ^ 2 := by
+    field_simp [ne_of_gt ha]
+    rw [hYroot]
+    <;> ring
   have hsqRight :
       (Real.sqrt (a ^ 2 + Y) / a) ^ 2 =
         (a ^ 2 + Y) / a ^ 2 := by
@@ -125,7 +131,7 @@ theorem muStd_sqrt_div_eq {Y a : ℝ} (hY : 0 < Y) (ha : 0 < a) :
   have hden :
       Real.sqrt (1 + (Real.sqrt Y / a) ^ 2) =
         Real.sqrt (a ^ 2 + Y) / a := by
-    nlinarith [hsqLeft, hsqRight]
+    nlinarith [hsqLeft, hsqRight, hratio]
   rw [hden]
   field_simp [ne_of_gt ha]
 
