@@ -29,14 +29,18 @@ GM_SUN = 1.32712e20
 R_MERCURY = 5.7909e10
 PC = 3.085677581e16
 MERCURY_PERIOD_YR = 0.240846
+MERCURY_ECCENTRICITY = 0.205630
 BOUND_ARCSEC_PER_CY = 0.0016
 M_GALAXY_SUN = 1.0e11
 G3_N_VALUES = (1, 2, 3, 4, 5, 6, 8, 10, 20, 50, 100)
 
 
 def mercury_precession_arcsec_per_century() -> float:
-    """Constant-tail precession at the live a0, in arcsec per century."""
-    angle_rad_per_orbit = 2.0 * math.pi * A0 * R_MERCURY**2 / GM_SUN
+    """Exact orbit-averaged constant-tail precession, including Mercury's eccentricity."""
+    angle_rad_per_orbit = (
+        2.0 * math.pi * A0 * R_MERCURY**2 / GM_SUN
+        * math.sqrt(1.0 - MERCURY_ECCENTRICITY**2)
+    )
     orbits_per_century = 100.0 / MERCURY_PERIOD_YR
     return (
         angle_rad_per_orbit
@@ -120,6 +124,8 @@ def compute() -> dict[str, Any]:
         "purpose": "operator-family exponent comparison; not a field solution",
         "inputs": {
             "a0_m_s2": A0,
+            "mercury_orbital_eccentricity": MERCURY_ECCENTRICITY,
+            "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
             "mercury_precession_arcsec_per_century": precession,
             "precession_bound_arcsec_per_century": BOUND_ARCSEC_PER_CY,
             "mercury_violation_factor": factor,
