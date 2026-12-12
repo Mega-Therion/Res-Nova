@@ -7,8 +7,11 @@
     "mercury_orbital_eccentricity": 0.20563,
     "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
     "mercury_precession_arcsec_per_century": 1.5444929311133948,
-    "precession_bound_arcsec_per_century": 0.0016,
-    "mercury_violation_factor": 965.3080819458717,
+    "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
+    "ephemeris_residual_arcsec_per_century": -0.002,
+    "ephemeris_uncertainty_arcsec_per_century": 0.003,
+    "positive_model_signal_2sigma_upper_allowance_arcsec_per_century": 0.004,
+    "mercury_violation_factor": 386.12323277834867,
     "galaxy_saturation_mass_solar": 100000000000.0,
     "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
   },
@@ -16,10 +19,10 @@
     "mass_exponent_alpha": 0.5,
     "r_mond_galaxy_pc": 10958.518522933555,
     "r_v_sun_pc": 0.03465387831361416,
-    "p_required": 2.6995785493916413,
+    "p_required": 2.606304575470319,
     "p_available_supremum": 2.0,
     "p_available_for_m": "2m/(m+1), m>0",
-    "exponent_gap_to_supremum": 0.6995785493916413
+    "exponent_gap_to_supremum": 0.6063045754703191
   },
   "G3_Xn_box_phi": {
     "formula_mass_exponent": "(2n-1)/(4n-1)",
@@ -30,9 +33,9 @@
         "mass_exponent_alpha": 0.3333333333333333,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 2.3609412457165018,
-        "p_required": 1.8881885251240897,
+        "p_required": 1.8229491390389345,
         "p_available_supremum": 1.5,
-        "exponent_gap": 0.38818852512408974,
+        "exponent_gap": 0.3229491390389345,
         "meets_precession_exponent": false
       },
       {
@@ -40,9 +43,9 @@
         "mass_exponent_alpha": 0.42857142857142855,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.21157586824152858,
-        "p_required": 2.279731402594194,
+        "p_required": 2.2009636973755,
         "p_available_supremum": 1.75,
-        "exponent_gap": 0.5297314025941939,
+        "exponent_gap": 0.4509636973754998,
         "meets_precession_exponent": false
       },
       {
@@ -50,9 +53,9 @@
         "mass_exponent_alpha": 0.45454545454545453,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.1095851852293356,
-        "p_required": 2.4163875367120857,
+        "p_required": 2.3328981831113604,
         "p_available_supremum": 1.8333333333333333,
-        "exponent_gap": 0.5830542033787525,
+        "exponent_gap": 0.4995648497780272,
         "meets_precession_exponent": false
       },
       {
@@ -60,9 +63,9 @@
         "mass_exponent_alpha": 0.4666666666666667,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.08061549271748579,
-        "p_required": 2.485928526562254,
+        "p_required": 2.4000364406997807,
         "p_available_supremum": 1.875,
-        "exponent_gap": 0.6109285265622542,
+        "exponent_gap": 0.5250364406997807,
         "meets_precession_exponent": false
       },
       {
@@ -70,9 +73,9 @@
         "mass_exponent_alpha": 0.47368421052631576,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.06748784028282548,
-        "p_required": 2.528049553184483,
+        "p_required": 2.440702130695636,
         "p_available_supremum": 1.9,
-        "exponent_gap": 0.628049553184483,
+        "exponent_gap": 0.5407021306956361,
         "meets_precession_exponent": false
       },
       {
@@ -80,9 +83,9 @@
         "mass_exponent_alpha": 0.4782608695652174,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.06010108063690598,
-        "p_required": 2.556297384325719,
+        "p_required": 2.4679739622810173,
         "p_available_supremum": 1.9166666666666667,
-        "exponent_gap": 0.6396307176590523,
+        "exponent_gap": 0.5513072956143505,
         "meets_precession_exponent": false
       },
       {
@@ -90,9 +93,9 @@
         "mass_exponent_alpha": 0.4838709677419355,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.0521400208961585,
-        "p_required": 2.5917968972583147,
+        "p_required": 2.502246920555946,
         "p_available_supremum": 1.9375,
-        "exponent_gap": 0.6542968972583147,
+        "exponent_gap": 0.5647469205559461,
         "meets_precession_exponent": false
       },
       {
@@ -100,9 +103,9 @@
         "mass_exponent_alpha": 0.48717948717948717,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.0479487717784642,
-        "p_required": 2.613198517369831,
+        "p_required": 2.52290908666765,
         "p_available_supremum": 1.95,
-        "exponent_gap": 0.6631985173698312,
+        "exponent_gap": 0.5729090866676498,
         "meets_precession_exponent": false
       },
       {
@@ -110,9 +113,9 @@
         "mass_exponent_alpha": 0.4936708860759494,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.04067917150092813,
-        "p_required": 2.656232987296609,
+        "p_required": 2.564456659305748,
         "p_available_supremum": 1.975,
-        "exponent_gap": 0.681232987296609,
+        "exponent_gap": 0.589456659305748,
         "meets_precession_exponent": false
       },
       {
@@ -120,9 +123,9 @@
         "mass_exponent_alpha": 0.49748743718592964,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.03693091237580409,
-        "p_required": 2.6822027779149162,
+        "p_required": 2.589529159651313,
         "p_available_supremum": 1.99,
-        "exponent_gap": 0.6922027779149162,
+        "exponent_gap": 0.5995291596513128,
         "meets_precession_exponent": false
       },
       {
@@ -130,9 +133,9 @@
         "mass_exponent_alpha": 0.49874686716791977,
         "r_mond_galaxy_pc": 10958.518522933555,
         "r_v_sun_pc": 0.035771430439062044,
-        "p_required": 2.690884387798488,
+        "p_required": 2.597910808545026,
         "p_available_supremum": 1.995,
-        "exponent_gap": 0.6958843877984879,
+        "exponent_gap": 0.6029108085450261,
         "meets_precession_exponent": false
       }
     ],
@@ -140,9 +143,9 @@
       "mass_exponent_alpha": 0.5,
       "r_mond_galaxy_pc": 10958.518522933555,
       "r_v_sun_pc": 0.03465387831361416,
-      "p_required": 2.6995785493916413,
+      "p_required": 2.606304575470319,
       "p_available_supremum": 2.0,
-      "exponent_gap": 0.6995785493916413
+      "exponent_gap": 0.6063045754703191
     },
     "all_sampled_integer_n_fail": true
   },
@@ -151,23 +154,24 @@
       "m_galaxy_solar": 1000000.0,
       "r_mond_galaxy_pc": 34.653878313614165,
       "r_v_sun_pc": 0.3465387831361417,
-      "p_required": 2.186970138114058,
+      "p_required": 2.111407456052026,
       "cubic_galileon_p": 1.5
     },
     {
       "m_galaxy_solar": 1000.0,
       "r_mond_galaxy_pc": 1.0958518522933556,
       "r_v_sun_pc": 0.10958518522933557,
-      "p_required": 2.4163875367120857,
+      "p_required": 2.3328981831113604,
       "cubic_galileon_p": 1.5
     }
   ],
   "interpretation": [
     "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
     "Mercury's orbital eccentricity is included in the Gauss secular-average precession: 2*pi*A*a^2*sqrt(1-e^2)/(G*M).",
+    "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; because this model's extra precession is positive, its 2sigma upper allowance is +0.004 arcsec/cy. This is dataset-specific, not a universal bound.",
     "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
     "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
-    "This does not solve the nonlinear nested field equations, demonstrate a Cassini pass, or select an AeST branch.",
+    "This does not solve the nonlinear nested field equations, demonstrate a full Cassini pass, or select an AeST branch.",
     "The aether-projected non-Horndeski extension and its tensor-speed/degeneracy conditions remain open."
   ]
 }
