@@ -120,6 +120,8 @@ does not have to derive it from a Lean theorem name.
 
 **Status:** `[O]` on the identification. The bound below is `[P]` conditional on the premise; the premise is open.
 
+**Formal record (2026-12-12):** the conditional interval is now given a named Lean theorem, `ResNova.GateHolonomy.kappa_ge_invsqrt2_iff_theta_band`, in `05_lean_formalization/GateHolonomySusceptibility.lean` (PR #351; full Lean gate pending). This proves only the stated real-algebra implication. It does not prove the identification or the chiral lower bound; O8 remains open on that premise.
+
 **The constraint.** From `\kappa(\theta) = \sqrt{\theta(2-\theta)}` on `0 \le \theta \le 2` and the cap identity
 `capArea/hemisphereArea = gate \phi = \theta`, the premise `\kappa(\theta) \ge 1/\sqrt2` is equivalent to
 `\theta(2-\theta) \ge 1/2`, i.e. `(\theta-1)^2 \le 1/2`. It is therefore a two-sided band, not a floor:
