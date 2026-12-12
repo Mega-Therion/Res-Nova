@@ -274,6 +274,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 11.3). Linearized vacuum constraint kernel;
     -- δΠ=c·2K₂·δσ; ¬Appendix-B; ¬[C]→[D].
     `AeSTLinearizedVacuumKernel,
+    -- ADDED 2026-12-12 (Tier 11.4). FLRW scalar kinetic pullback Π²/(4K₂a³);
+    -- ¬full derived H; ¬stability; closes Tier 11.
+    `AeSTFLRWScalarKineticPullback,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
