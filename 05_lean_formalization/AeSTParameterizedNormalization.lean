@@ -123,7 +123,7 @@ theorem muStd_sqrt_div_eq {Y a : ℝ} (hY : 0 < Y) (ha : 0 < a) :
       1 + (Real.sqrt Y / a) ^ 2 = (a ^ 2 + Y) / a ^ 2 := by
     field_simp [ne_of_gt ha]
     rw [hYroot]
-    <;> ring
+    ring
   have hsqRight :
       (Real.sqrt (a ^ 2 + Y) / a) ^ 2 =
         (a ^ 2 + Y) / a ^ 2 := by
@@ -160,8 +160,9 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
     convert
       (Real.hasDerivAt_sqrt
         (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin using 1
-    · rfl
-    · ring
+    · funext y
+      rfl
+    · simp
   have hquot :
       HasDerivAt (fun y : ℝ =>
         lam * Real.sqrt y / Real.sqrt (a ^ 2 + y))
@@ -181,16 +182,17 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
     have hsA : Real.sqrt (a ^ 2 + Y) ≠ 0 :=
       (Real.sqrt_pos.mpr (by positivity)).ne'
     have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
-    rw [hroot]
+    rw [hroot, hYroot]
     field_simp [hsY, hsA]
-    nlinarith [hYroot]
+    ring
   have hformula := hquot.congr_deriv hcalc
   have heq :
       (fun y : ℝ => deriv (Jparam lam a) y) =ᶠ[nhds Y]
         (fun y : ℝ => lam * Real.sqrt y / Real.sqrt (a ^ 2 + y)) := by
     filter_upwards [eventually_gt_nhds hY] with y hy
     rw [deriv_Jparam hy ha, muStd_sqrt_div_eq hy ha]
-  exact hformula.congr_of_eventuallyEq heq.symm
+    ring
+  exact hformula.congr_of_eventuallyEq heq
 
 /-- Exact second derivative of the parameterized scalar-channel potential. -/
 theorem deriv2_Jparam_eq {Y lam a : ℝ}
@@ -218,9 +220,20 @@ theorem Jparam_gradient_kinetic_pos {Y lam a : ℝ}
   unfold JparamSecondDeriv
   have hsY : 0 < Real.sqrt Y := Real.sqrt_pos.mpr hY
   have hsA : 0 < Real.sqrt (a ^ 2 + Y) := Real.sqrt_pos.mpr (by positivity)
+  have hsYne : Real.sqrt Y ≠ 0 := hsY.ne'
+  have hsAne : Real.sqrt (a ^ 2 + Y) ≠ 0 := hsA.ne'
   have hroot : (Real.sqrt (a ^ 2 + Y)) ^ 2 = a ^ 2 + Y :=
     Real.sq_sqrt (by positivity)
-  rw [hroot]
+  have hcombine :
+      lam * (Real.sqrt Y / Real.sqrt (a ^ 2 + Y)) +
+        2 * Y * (lam * a ^ 2 /
+          (2 * Real.sqrt Y * (Real.sqrt (a ^ 2 + Y)) ^ 3)) =
+      lam * Real.sqrt Y * (Y + 2 * a ^ 2) /
+        (Real.sqrt (a ^ 2 + Y)) ^ 3 := by
+    field_simp [hsYne, hsAne]
+    rw [hroot]
+    ring
+  rw [hcombine]
   positivity
 
 #print axioms muStd_sqrt_div_eq
