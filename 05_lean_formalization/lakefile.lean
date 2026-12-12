@@ -220,6 +220,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 8.1). FLRW kinematic IR scaffold: k_phys=k/a, H=ȧ/a;
     -- Minkowski C₀ non-transfer; no FLRW stability verdict.
     `AeSTFLRWIRScaffold,
+    -- ADDED 2026-12-12 (Tier 8.2). Off-endpoint Δ_red continuity with live J_std;
+    -- endpoint 2K₂; J''·(χ²A²Y)→0 at A²=0 (Bridge 001G/H).
+    `AeSTDeltaRedContinuity,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
