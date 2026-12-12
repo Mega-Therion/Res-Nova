@@ -268,6 +268,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 11.1). Weighted 1D poly-decay falloff prototype;
     -- witnesses R=9,99; ¬AeST ℝ³ theorem.
     `AeSTWeightedFalloffPrototype,
+    -- ADDED 2026-12-12 (Tier 11.2). Reduced Hamilton slot skeleton (6 pairs);
+    -- ¬BSZ transcription; ¬full explicit H_red.
+    `AeSTReducedHamiltonSkeleton,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
