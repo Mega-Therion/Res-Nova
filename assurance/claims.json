@@ -140,7 +140,7 @@
       ],
       "data_artifacts": [],
       "assumptions": [
-        "Parameter totals are interpreted according to the repository\u2019s tier definitions."
+        "Parameter totals are interpreted according to the repository’s tier definitions."
       ],
       "verification_commands": [
         "python3 scripts/check_claim_consistency.py"
@@ -712,14 +712,14 @@
         "TARGET_D7_SUPPLEMENT_COUPLING_OPTIMIZATION.md Sec.3"
       ],
       "independent_witness": "TARGET_D7_SUPPLEMENT_COUPLING_OPTIMIZATION.md",
-      "limitations": "RETRACTED 2026-09-30. The 119x figure was computed with F''/F' of the retired F_dual action, and TARGET_D7 sec.11.3 shows the c_T = c-safe Vainshtein sector caps at exponent p < 2 against a required p >= 2.34, so no GW170817-safe Vainshtein screening is available. Live scope (2026-11-21, 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md and OUTSIDE_GALAXIES.md): ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior), mu_std is the galaxy law scored on galaxies, and the joint Cassini x SPARC screening gate is withdrawn. Previous limitation: Depends on the corrected F''/F' value; the earlier 70x figure is superseded, not merely re-derived.",
+      "limitations": "RETRACTED 2026-09-30. The 119x figure was computed with F''/F' of the retired F_dual action; it is not a live nested-field solution or Cassini pass. The old p_req=2.34 exponent threshold used the retracted 5.7e5 factor. The corrected operator-family recalculation is in TARGET_D7 §11.3 and 02_galaxy_dynamics/VAINSHTEIN_FAMILY_BOUNDS.json: under the stated unscreened-galaxy saturation, the analyzed G2 k-mouflage and G3=X^n Box(phi) power-law families remain below their operator-specific required exponent. This is a family-level exponent comparison, not a full field solution; arbitrary functions and aether-projected non-Horndeski extensions remain open. Live scope (2026-11-21, 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md and OUTSIDE_GALAXIES.md): ordinary Newtonian gravity and GR govern the high-acceleration regime (local, solar-system, and intra-galactic interior), mu_std is the galaxy law scored on galaxies, and the joint Cassini x SPARC screening gate is withdrawn.",
       "status_owner": "Res-Nova formalization maintainers",
       "quotation_type": "paraphrase",
       "source_locator": "CLAIM_EVIDENCE_LEDGER_v1.6.0_SUPPLEMENT.md#CLM-D3-03 (TARGET_D7_SUPPLEMENT_COUPLING_OPTIMIZATION.md Sec.3)",
       "falsifiability": {
-        "test": "Is a GW170817-safe (c_T = c) Vainshtein operator strong enough to screen the solar system? TARGET_D7_COVARIANT_COMPLETION.md sec.11.3.",
-        "scope": "Horndeski G2 + G3 Box(phi), the c_T = c-safe sector; the p = 3 construction (Babichev-Deffayet-Esposito-Farese, arXiv:1106.2538) needs the GW170817-excluded G4(X)/G5 sector.",
-        "result": "contradicted"
+        "test": "Does either analyzed c_T=c Horndeski power-law family supply the corrected Mercury exponent requirement? TARGET_D7_COVARIANT_COMPLETION.md §11.3 and VAINSHTEIN_FAMILY_BOUNDS.json.",
+        "scope": "Pure G2 k-mouflage with J'(Y) proportional to Y^(m/2), and G3=X^n Box(phi) monomial operators, under the stated unscreened-galaxy saturation and Mercury precession bound. Arbitrary non-power-law functions, full nested field solutions, and non-Horndeski aether-projected operators are not covered.",
+        "result": "contradicted (within the analyzed power-law families)"
       },
       "last_verified_commit": "934b7eee88ac4f4cb028cc096c63ecf37fbed897"
     },
