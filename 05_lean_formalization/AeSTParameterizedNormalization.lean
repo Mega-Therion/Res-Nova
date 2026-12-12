@@ -157,8 +157,11 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
   have hden :
       HasDerivAt (fun y : ℝ => Real.sqrt (a ^ 2 + y))
         (1 / (2 * Real.sqrt (a ^ 2 + Y))) Y := by
-    simpa using
-      (Real.hasDerivAt_sqrt (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin
+    convert
+      (Real.hasDerivAt_sqrt
+        (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin using 1
+    · rfl
+    · ring
   have hquot :
       HasDerivAt (fun y : ℝ =>
         lam * Real.sqrt y / Real.sqrt (a ^ 2 + y))
@@ -174,9 +177,9 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
         (Real.sqrt (a ^ 2 + Y)) ^ 2 =
       JparamSecondDeriv lam a Y := by
     unfold JparamSecondDeriv
-    rw [hroot]
+    rw [hroot, Real.sq_sqrt hY.le]
     field_simp
-    <;> ring
+    ring
   have hformula := hquot.congr_deriv hcalc
   have heq :
       (fun y : ℝ => deriv (Jparam lam a) y) =ᶠ[nhds Y]
