@@ -1,4 +1,4 @@
-"""Checks for the corrected c_T=c Horndesstein exponent comparison."""
+"""Checks for the corrected c_T=c Horndeski exponent comparison."""
 
 from vainshtein_family_bounds import compute
 
