@@ -247,14 +247,14 @@ GEA vs any other completion.**
 
 | test | predicted | bound | verdict |
 |---|:-:|:-:|:-:|
-| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.578 arcsec/century** (at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 986.387 — this is the load-bearing test** |
+| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.578 arcsec/century** (at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 965.308 — this is the load-bearing test** |
 | $\tilde a_0/r$ at Mercury, dimensional magnitude only | $1.9\times10^{-21}$ s⁻² | — | **not a quadrupole/tidal ($Q_2$) coefficient — retracted claim below** |
 
 ```
 python3 - <<'EOF'
-a0=1.1607e-10; GM=1.32712e20; r=5.7909e10; period_yr=0.240846
-d=2*math.pi*a0*r*r/GM
-print(d, d*(100/period_yr)*206264.806, "arcsec/century")  # 1.5782
+a0=1.1607e-10; GM=1.32712e20; a=5.7909e10; e=0.205630; period_yr=0.240846
+d=2*math.pi*a0*a*a*math.sqrt(1-e*e)/GM
+print(d, d*(100/period_yr)*206264.806, "arcsec/century")  # 1.5444929
 print(a0/r)                                               # dimensional scale only; not Q2
 EOF
 ```
@@ -435,7 +435,7 @@ it moves from asserted to structural, and it is the reason D9 had to be ground t
 | ~~Higher-derivative screening could rescue $\mu=x/(1+x)$~~ — **run down in §11, closed** | **[X]** | §11.5 |
 | BDEF prove $f'>0,\,2sf''+f'>0\Rightarrow\varphi''(r)<0$ ⇒ constant $\approx a_0$ residual is forced by ghost-freedom itself, for *any* $\mathcal{J}$ | [C] | §11.1; arXiv:1106.2538 |
 | No AeST paper builds SZ's screening hatch (this search, 2026-09-12) | [C] | §11.1 |
-| Screening $\mathcal{F}_{\rm dual}$'s residual requires Vainshtein exponent $p\ge2.34$ (2.71 / 3.00 for dwarfs) — **stale: derived against the retracted factor; recomputed $p_{\rm req}=1.890$ (`02_galaxy_dynamics/VAINSHTEIN_PREQ.md`)** | [D] for the arithmetic, input retracted | §11.3 |
+| Screening $\mathcal{F}_{\rm dual}$'s residual requires Vainshtein exponent $p\ge2.34$ (2.71 / 3.00 for dwarfs) — **stale: derived against the retracted factor; recomputed $p_{\rm req}=1.888$ (`02_galaxy_dynamics/VAINSHTEIN_PREQ.md`)** | [D] for the arithmetic, input retracted | §11.3 |
 | $c_T=c$-safe Horndeski ($G_2,G_3\Box\phi,G_4$ const) gives $\sup p=2^-$ ⇒ window empty | [D] | §11.3 |
 | Cubic Galileon at max allowed $r_V$: $g_\varphi=2.7\times10^{-11}$ m s⁻², only $4\times$ better than $\tilde a_0$, still $1.4\times10^5$ over bound | [D] | §11.3 |
 | BDEF's working $p=3$ term is Riemann-coupled ($G_4(X)/G_5$) ⇒ excluded by GW170817 | [D]+[C] | §11.2; arXiv:1710.05877/05901/06394 |
@@ -545,15 +545,15 @@ radius, and impose the same unscreened-galaxy saturation convention used in the 
 calculation: $r_V(M_{\rm gal})=r_{\rm MOND}(M_{\rm gal})$.
 
 **Correct solar-system requirement.** Use the live $a_0=1.1607\times10^{-10}\,$m s$^{-2}$.
-The constant-tail Mercury precession is **1.5782198 arcsec/century**, against the
-**0.0016 arcsec/century** bound, a factor **986.387**. The retracted $5.7\times10^5$ comparison
+The constant-tail Mercury precession uses the Gauss secular average for a constant radial perturbation, including eccentricity: $\\Delta\\varpi=2\\pi A a_{\\rm orb}^{2}\\sqrt{1-e^2}/(GM_\\odot)$ per orbit. With $e=0.205630$ it is **1.5444929 arcsec/century**, against the repository-adopted
+**0.0016 arcsec/century** threshold (1.6 mas/cy, $2\\sigma$), a factor **965.308**. The earlier circular-orbit approximation is superseded. The retracted $5.7\times10^5$ comparison
 is not used. For a $10^{11}M_\odot$ spiral, the saturation prescription gives
 $r_{\rm MOND}=10.959$ kpc and, for the cubic mass scaling $r_V\propto M^{1/3}$,
 $r_V(M_\odot)=2.361$ pc. The required exponent is
 
 $$
 p_{\rm req}=\frac{\ln[(a_0/986.387)/\hat g_{\rm Mercury}]}
-{\ln[r_{\rm Mercury}/r_V(M_\odot)]}=1.88973.
+{\ln[r_{\rm Mercury}/r_V(M_\odot)]}=1.88819.
 $$
 
 This replaces the stale $p_{\rm req}=2.34$ figure. The cubic Galileon supplies $p=1.5$ and
@@ -564,7 +564,7 @@ flux law is $r^2\mathcal J'(g^2)g\propto M$, so
 $g^{m+1}\propto M/r^2$. The screened-to-Newtonian ratio scales as
 $g/\hat g\propto r^{2m/(m+1)}$, giving $p=2m/(m+1)\to2^-$. Matching the screened and
 Newtonian branches gives $r_V\propto M^{1/2}$. With that mass scaling, the same Mercury
-calculation requires **$p_{\rm req}=2.70178$**, above the available supremum $2$.
+calculation requires **$p_{\rm req}=2.69958$**, above the available supremum $2$.
 
 **$G_3=X^n\Box\phi$ family.** The existing first-integral derivation gives
 $p_{\rm available}=2-1/(2n)$ and
@@ -577,11 +577,11 @@ VAINSHTEIN_FAMILY_BOUNDS.json:
 | $n$ | $\alpha_n$ | $r_V(M_\odot)$ (pc) | $p_{\rm req}$ | $p_{\rm available}$ |
 |---:|---:|---:|---:|---:|
 | 1 | 0.3333 | 2.361 | 1.890 | 1.500 |
-| 2 | 0.4286 | 0.212 | 2.282 | 1.750 |
-| 3 | 0.4545 | 0.110 | 2.418 | 1.833 |
-| 5 | 0.4737 | 0.0675 | 2.530 | 1.900 |
-| 10 | 0.4872 | 0.0479 | 2.615 | 1.950 |
-| $n\to\infty$ | 0.5000 | 0.0347 | 2.702 | 2.000 |
+| 2 | 0.4286 | 0.212 | 2.280 | 1.750 |
+| 3 | 0.4545 | 0.110 | 2.416 | 1.833 |
+| 5 | 0.4737 | 0.0675 | 2.528 | 1.900 |
+| 10 | 0.4872 | 0.0479 | 2.613 | 1.950 |
+| $n\to\infty$ | 0.5000 | 0.0347 | 2.700 | 2.000 |
 
 **First-integral and mass-scaling derivation for the monomial $G_3$ family.** In the
 quasistatic spherical problem, set $s=\varphi'^2$ and write the radial cubic-sector action as
@@ -611,9 +611,9 @@ This derives why the mass-radius exponent must be varied with $n$ in the Mercury
 It remains a spherical exponent calculation, not a nonlinear nested-field solution.
 
 Across the sampled integer range $n=1,\ldots,100$, the required exponent remains above the
-available exponent, and the gap grows toward 0.702 in the large-$n$ limit. If the
+available exponent, and the gap grows toward 0.700 in the large-$n$ limit. If the
 unscreened-galaxy requirement is extended to $10^6$ or $10^3M_\odot$ systems, the cubic
-mass-scaling estimate rises further to $p_{\rm req}=2.189$ or $2.418$, respectively.
+mass-scaling estimate rises further to $p_{\rm req}=2.187$ or $2.418$, respectively.
 
 **Scope of this result.** The old $2.34$, $2.71$, and $3.00$ numbers that used the retracted
 $5.7\times10^5$ factor are superseded. Under the stated saturation and power-law assumptions,
