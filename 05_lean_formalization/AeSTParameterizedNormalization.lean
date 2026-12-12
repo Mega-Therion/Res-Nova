@@ -161,7 +161,8 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
       (Real.hasDerivAt_sqrt
         (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin using 1
     · rfl
-    · ring
+    · field_simp
+      ring
   have hquot :
       HasDerivAt (fun y : ℝ =>
         lam * Real.sqrt y / Real.sqrt (a ^ 2 + y))
