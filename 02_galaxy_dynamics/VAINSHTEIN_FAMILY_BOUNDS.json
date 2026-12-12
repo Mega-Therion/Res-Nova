@@ -12,7 +12,7 @@
     "ephemeris_uncertainty_arcsec_per_century": 0.003,
     "positive_model_signal_2sigma_upper_allowance_arcsec_per_century": 0.004,
     "mercury_violation_factor": 386.12323277834867,
-    "galaxy_saturation_mass_solar": 100000000000.0,
+    "galaxy_saturation_mass_solar": 100000000000,
     "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
   },
   "G2_pure_k_mouflage": {
@@ -20,7 +20,7 @@
     "r_mond_galaxy_pc": 10958.518522933555,
     "r_v_sun_pc": 0.03465387831361416,
     "p_required": 2.606304575470319,
-    "p_available_supremum": 2.0,
+    "p_available_supremum": 2,
     "p_available_for_m": "2m/(m+1), m>0",
     "exponent_gap_to_supremum": 0.6063045754703191
   },
@@ -144,21 +144,21 @@
       "r_mond_galaxy_pc": 10958.518522933555,
       "r_v_sun_pc": 0.03465387831361416,
       "p_required": 2.606304575470319,
-      "p_available_supremum": 2.0,
+      "p_available_supremum": 2,
       "exponent_gap": 0.6063045754703191
     },
     "all_sampled_integer_n_fail": true
   },
   "dwarf_mass_checks_at_alpha_one_third": [
     {
-      "m_galaxy_solar": 1000000.0,
+      "m_galaxy_solar": 1000000,
       "r_mond_galaxy_pc": 34.653878313614165,
       "r_v_sun_pc": 0.3465387831361417,
       "p_required": 2.111407456052026,
       "cubic_galileon_p": 1.5
     },
     {
-      "m_galaxy_solar": 1000.0,
+      "m_galaxy_solar": 1000,
       "r_mond_galaxy_pc": 1.0958518522933556,
       "r_v_sun_pc": 0.10958518522933557,
       "p_required": 2.3328981831113604,
@@ -169,6 +169,8 @@
     "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
     "Mercury's orbital eccentricity is included in the Gauss secular-average precession: 2*pi*A*a^2*sqrt(1-e^2)/(G*M).",
     "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; because this model's extra precession is positive, its 2sigma upper allowance is +0.004 arcsec/cy. This is dataset-specific, not a universal bound.",
+    "The EPM2011 supplementary residual is a legacy ephemeris result whose extraction fixes PPN parameters to GR and omits some dynamical terms; this is not a full ephemeris refit.",
+    "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury; Mercury's residual is -0.002 +/- 0.003 arcsec/cy.",
     "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
     "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
     "This does not solve the nonlinear nested field equations, demonstrate a full Cassini pass, or select an AeST branch.",
