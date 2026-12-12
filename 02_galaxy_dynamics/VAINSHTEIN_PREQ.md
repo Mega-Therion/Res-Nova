@@ -6,4 +6,4 @@ The  retracted  factor 5.7e5  is  not used.  Mercury's  constant-tail  precessio
 
 The  live  failure of  mu_std  is the  external-field  quadrupole,  Q2 =  1.902e-26. Scaling that quadrupole by (r_MOND / r_V)^1.5 gives 3.38e-29, under the 2026 one-sigma ceiling 3.4e-27, and the exponent that scaling needs is only 0.408. That multiplication is not a solution of the nested field equation. Cassini is not passed. The catalogue stays closed.
 
-`TARGET_D7` §11.3's boxed claim `p ≥ 2.34` stays flagged. These numbers replace it for citation. They do not open a new Zenodo version and they do not select a D7 branch.
+The operator-family extension is recorded in VAINSHTEIN_FAMILY_BOUNDS.md and VAINSHTEIN_FAMILY_BOUNDS.json. The 1.890 value is the cubic mass-scaling baseline; the required exponent must be recomputed together with each operator's mass-radius scaling. These remain exponent estimates, not nested solutions, a Cassini pass, or a D7 branch selection.
