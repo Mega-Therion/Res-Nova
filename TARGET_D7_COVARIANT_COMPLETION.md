@@ -473,8 +473,11 @@ about nine orders under that force scale. The boundary is the unscreened $S=1$ f
 suppression (Babichev–Deffayet–Esposito-Farèse, arXiv:1106.2538) needs a Vainshtein exponent
 $p=3$, which requires an explicit Riemann–$(\nabla\varphi)^2\nabla\nabla\varphi$ coupling —
 exactly the Horndeski $G_4(X)/G_5$ sector excluded by GW170817. The $c_T=c$-safe sector
-$G_2+G_3\Box\varphi$ caps at $p<2$, against a requirement of $p\ge2.34$. Branch B costs
-$c_T=c$. Branch A remains the galaxy axiom. It is not a solar-system pass.
+$G_2$ k-mouflage has $p_{\rm req}=2.5357>2$ after its $r_V\propto M^{1/2}$ scaling is included; the
+$G_3=X^n\Box\varphi$ monomial family has $p_{\rm req}>p_{\rm available}$ for every real $n\ge1$
+under the stated saturation condition. The cubic mass-scaling baseline requires $p_{\rm req}=1.7736$
+and the cubic Galileon supplies only 1.5. Branch B costs $c_T=c$. Branch A remains the galaxy axiom.
+It is not a solar-system pass.
 
 ---
 
@@ -538,85 +541,73 @@ $\tilde g_{\mu\nu}=e^{-2\varphi}g_{\mu\nu}-2\sinh(2\varphi)U_\mu U_\nu$, is the 
 coupling — the standard $c_T\neq c_\gamma$ kill. AeST does not need that piece, so only the
 Galileon term was ever a candidate for transplant. The Galileon term is the one that fails.)
 
-### 11.3 Corrected Mercury requirement and operator-family exponents [D]
+### 11.3 Sign-corrected Mercury requirement and operator-family exponents [D]
 
-Define the screening exponent by $g_\varphi/\hat g\simeq(r/r_V)^p$ inside the Vainshtein
-radius, and impose the same unscreened-galaxy saturation convention used in the earlier
-calculation: $r_V(M_{\rm gal})=r_{\rm MOND}(M_{\rm gal})$.
+Define the screening exponent by \(g_\varphi/\hat g\simeq(r/r_V)^p\) inside the Vainshtein radius, and impose the same unscreened-galaxy saturation convention used in the earlier calculation:
+\[
+r_V(M_{\rm gal})=r_{\rm MOND}(M_{\rm gal}).
+\]
 
-**Correct solar-system requirement.** Use the live $a_0=1.1607\times10^{-10}\,$m s$^{-2}$.
-The constant-tail Mercury precession uses the Gauss secular average for a constant radial perturbation, including eccentricity:
-$\Delta\varpi=2\pi A a_{\rm orb}^{2}\sqrt{1-e^2}/(GM_\odot)$ per orbit. With $e=0.205630$ it is **1.5444929 arcsec/century**.
-The EPM2011 supplementary Mercury residual is $-0.002\pm0.003$ arcsec/cy; the often-copied $0.0016$ uncertainty belongs to Venus, not Mercury.
-Because the D7 branch predicts a positive extra advance, the +2σ endpoint is **+0.004 arcsec/cy**, a dataset-specific allowance rather than a universal bound.
-The predicted signal exceeds that endpoint by a factor **386.123**. The earlier circular-orbit approximation and the misattributed 1.6 mas Mercury threshold are superseded.
-See Casana et al., arXiv:1711.02273, Table I (citing Pitjeva & Pitjev 2013), and Iorio, MNRAS 451 (2015), Table 1.
+**First fix the force sign.** In the spherically symmetric positive-source branch of the AeST weak-field equations, the potential entering particle accelerations is \(\Phi=\tilde\Phi+\chi\). Equation (32) of Verwayen–Skordis–Złośnik gives an outward radial \(\nabla\tilde\Phi\) outside a positive source. Their equation (33) has \(\nabla\tilde\Phi=j(|\nabla\chi|/a_0)\nabla\chi\), with \(j>0\), so \(\nabla\chi\) points in the same outward direction. Hence the physical extra matter acceleration, \(-\nabla\chi\), is Sunward. This is also the sign of the D7 radial scalar tail, which is defined there by its positive magnitude \(g_\phi=|\nabla\phi|\) and added to the Newtonian acceleration magnitude.
 
-This replaces the stale $p_{\rm req}=2.34$ figure. The cubic Galileon supplies $p=1.5$ and
-still fails this exponent test.
+In the Gauss convention used by Iorio, outward radial perturbing acceleration is \(A_r>0\), and
+\[
+\left\langle\dot\varpi\right\rangle
+=A_r\frac{\sqrt{1-e^2}}{na}.
+\]
+A Sunward perturbation has \(A_r<0\), so the D7 extra perihelion shift is **negative**, not positive.
 
-**Pure $G_2$ k-mouflage.** For $\mathcal J'(\mathcal Y)\propto\mathcal Y^{m/2}$, the static
-flux law is $r^2\mathcal J'(g^2)g\propto M$, so
-$g^{m+1}\propto M/r^2$. The screened-to-Newtonian ratio scales as
-$g/\hat g\propto r^{2m/(m+1)}$, giving $p=2m/(m+1)\to2^-$. Matching the screened and
-Newtonian branches gives $r_V\propto M^{1/2}$. With that mass scaling, the same Mercury
-calculation requires **$p_{\rm req}=2.60630$**, above the available supremum $2$.
+**Sign-matched Mercury comparison.** Use the live \(a_0=1.1607\times10^{-10}\,\mathrm{m\,s^{-2}}\). The constant-tail Mercury precession magnitude, from the Gauss secular average including \(e=0.205630\), is **1.5444929 arcsec/century** at the \(\lambda_s\to0\) limit; the signed D7 contribution is therefore **−1.5444929 arcsec/century** (and grows in magnitude with the tail).
 
-**$G_3=X^n\Box\phi$ family.** The existing first-integral derivation gives
-$p_{\rm available}=2-1/(2n)$ and
-$r_V\propto M^{\alpha_n}$ with $\alpha_n=(2n-1)/(4n-1)$. The mass scaling and available
-exponent must be changed together; holding $r_V\propto M^{1/3}$ for every $n$ would be
-inconsistent. The reproducible calculation is in
-02_galaxy_dynamics/vainshtein_family_bounds.py and
-VAINSHTEIN_FAMILY_BOUNDS.json:
+The EPM2011 supplementary Mercury residual is \(-0.002\pm0.003\) arcsec/cy, so its 2σ interval is \([-0.008,+0.004]\). For the negative D7 prediction, the correct comparison edge is **−0.008 arcsec/cy**, not +0.004. The sign-corrected magnitude violation factor is
+\[
+1.5444929/0.008=\mathbf{193.0616}.
+\]
+This is a dataset-specific residual comparison, not a universal bound or a full ephemeris refit. The often-copied \(0.0016\) arcsec/cy uncertainty belongs to Venus, not Mercury. The old circular-orbit calculation and retracted \(5.7\times10^5\) dimensional/Q2 ratio remain superseded.
 
-| $n$ | $\alpha_n$ | $r_V(M_\odot)$ (pc) | $p_{\rm req}$ | $p_{\rm available}$ |
+**Cubic mass-scaling baseline.** With \(r_V\propto M^{1/3}\), the corrected requirement is **\(p_{\rm req}=1.773597\)** for a \(10^{11}M_\odot\) spiral. The cubic Galileon supplies \(p=1.5\), leaving a gap of 0.2736.
+
+**Pure \(G_2\) k-mouflage.** For \(\mathcal J'(\mathcal Y)\propto\mathcal Y^{m/2}\), the static flux law is \(r^2\mathcal J'(g^2)g\propto M\), so \(g^{m+1}\propto M/r^2\). The screened-to-Newtonian ratio scales as \(g/\hat g\propto r^{2m/(m+1)}\), giving \(p=2m/(m+1)\to2^-\). Matching screened and Newtonian branches gives \(r_V\propto M^{1/2}\). With that mass scaling, the corrected Mercury requirement is **\(p_{\rm req}=2.535746\)**, above the available supremum 2.
+
+**\(G_3=X^n\Box\phi\) family.** The spherical first-integral derivation gives \(p_{\rm available}=2-1/(2n)\) and \(r_V\propto M^{\alpha_n}\), with \(\alpha_n=(2n-1)/(4n-1)\). The mass scaling and available exponent must vary together:
+
+| \(n\) | \(\alpha_n\) | \(p_{\rm req}\) | \(p_{\rm available}\) | gap |
 |---:|---:|---:|---:|---:|
-| 1 | 0.3333 | 2.361 | 1.823 | 1.500 |
-| 2 | 0.4286 | 0.212 | 2.201 | 1.750 |
-| 3 | 0.4545 | 0.110 | 2.333 | 1.833 |
-| 5 | 0.4737 | 0.0675 | 2.441 | 1.900 |
-| 10 | 0.4872 | 0.0479 | 2.523 | 1.950 |
-| $n\to\infty$ | 0.5000 | 0.0347 | 2.606 | 2.000 |
+| 1 | 0.3333 | 1.7736 | 1.5000 | 0.2736 |
+| 2 | 0.4286 | 2.1414 | 1.7500 | 0.3914 |
+| 3 | 0.4545 | 2.2697 | 1.8333 | 0.4364 |
+| 4 | 0.4667 | 2.3351 | 1.8750 | 0.4601 |
+| 5 | 0.4737 | 2.3746 | 1.9000 | 0.4746 |
+| 6 | 0.4783 | 2.4012 | 1.9167 | 0.4845 |
+| 8 | 0.4839 | 2.4345 | 1.9375 | 0.4970 |
+| 10 | 0.4872 | 2.4546 | 1.9500 | 0.5046 |
+| 20 | 0.4937 | 2.4950 | 1.9750 | 0.5200 |
+| 50 | 0.4975 | 2.5194 | 1.9900 | 0.5294 |
+| 100 | 0.4987 | 2.5276 | 1.9950 | 0.5326 |
+| \(\infty\) | 0.5000 | 2.5357 | 2.0000 | 0.5357 |
 
-**First-integral and mass-scaling derivation for the monomial $G_3$ family.** In the
-quasistatic spherical problem, set $s=\varphi'^2$ and write the radial cubic-sector action as
-$S=\int dr\,[r^2G_3(s)\varphi''+2rG_3(s)\varphi']$. Shift symmetry gives the first integral
+This is now closed for the **continuous** \(n\ge1\) monomial family, not merely the sampled integers. Define
 \[
-\mathcal I=-\frac{\partial\mathcal L}{\partial\varphi'}
-+\frac{d}{dr}\frac{\partial\mathcal L}{\partial\varphi''}
-=-4r\,s\,G_3'(s),
+D=\ln\frac{r_{\rm MOND}(M_{\rm gal})}{a_{\rm Merc}},\quad
+L=\ln\frac{M_{\rm gal}}{M_\odot},\quad
+B=-\ln\frac{a_{\rm req}}{g_{N,\rm Merc}}.
 \]
-where the $\varphi''$ terms cancel. Combining it with the ordinary $\mathcal J'$ flux gives
+Then
 \[
-\mathcal J'(g^2)g+\frac{4G_3'(g^2)g^2}{r}=\hat g,\qquad g=|\varphi'|.
+p_{\rm req}(n)=\frac{B(4n-1)}{An+C},\quad
+A=4D-2L,\quad C=L-D,
 \]
-For $G_3(s)\propto s^n$, the nonlinear term is proportional to $g^{2n}/r$; when it
-dominates, $g\propto(M/r)^{1/(2n)}$. Since $\hat g\propto M/r^2$,
+and for \(\Delta(n)=p_{\rm req}(n)-[2-1/(2n)]\),
 \[
-\frac{g}{\hat g}\propto M^{1/(2n)-1}r^{2-1/(2n)},
-\qquad p_{\rm available}=2-\frac{1}{2n}.
+\Delta'(n)=\frac{2BL}{(An+C)^2}-\frac{1}{2n^2}.
 \]
-At the transition radius, $g\sim\hat g\sim M/r_V^2$ and
-$g^{2n}/r_V\sim\hat g$, so $M^{2n}r_V^{-(4n+1)}\sim Mr_V^{-2}$, hence
-\[
-r_V^{4n-1}\propto M^{2n-1},
-\qquad \alpha_n=\frac{2n-1}{4n-1}.
-\]
-This derives why the mass-radius exponent must be varied with $n$ in the Mercury comparison.
-It remains a spherical exponent calculation, not a nonlinear nested-field solution.
+At the stated inputs, \(A=39.2946\), \(C=2.84057\), \(\sqrt{4BL}=50.2370\), and \(A+C=42.1352\). Since \(An+C\le(A+C)n<\sqrt{4BL}\,n\) for every \(n\ge1\), \(\Delta'(n)>0\). The gap is already positive at \(n=1\) (0.2736); therefore it remains positive throughout the real continuous family \(n\ge1\), tending to 0.5357 as \(n\to\infty\).
 
-Across the sampled integer range $n=1,\ldots,100$, the required exponent remains above the
-available exponent, and the gap grows toward 0.700 in the large-$n$ limit. If the
-unscreened-galaxy requirement is extended to $10^6$ or $10^3M_\odot$ systems, the cubic
-mass-scaling estimate rises further to $p_{\rm req}=2.187$ or $2.418$, respectively.
+At dwarf masses, using the cubic mass-scaling choice \(\alpha=1/3\), the requirement is **2.05425** at \(10^6M_\odot\) and **2.26974** at \(10^3M_\odot\), both above the available cubic \(p=1.5\).
 
-**Scope of this result.** The old $2.34$, $2.71$, and $3.00$ numbers that used the retracted
-$5.7\times10^5$ factor are superseded. Under the stated saturation and power-law assumptions,
-the exponent-level obstruction remains for the analyzed $G_2$ k-mouflage and $G_3$ monomial
-families. This is not a no-go for arbitrary non-power-law functions, nor a solution of the
-nonlinear nested Sun–Milky-Way field equations. The BDEF construction with $p=3$ still uses
-the Riemann-coupled structure excluded by the $c_T=c$ condition.
+The first-integral and mass-scaling derivation remains the one below: it is a spherical exponent calculation, not a nonlinear nested-field solution. The reproducible calculations and tests live in 02_galaxy_dynamics/vainshtein_family_bounds.py, VAINSHTEIN_FAMILY_BOUNDS.json, and test_vainshtein_family_bounds.py.
+
+**Scope of this result.** The corrected sign changes the numerical allowance and required exponents, but the exponent-level obstruction remains for the analyzed \(G_2\) k-mouflage and \(G_3\) monomial families under the stated unscreened-galaxy saturation and power-law assumptions. This is not a no-go for arbitrary non-power-law functions, nor a solution of the nonlinear nested Sun–Milky-Way field equations. The BDEF \(p=3\) construction still uses the Riemann-coupled structure excluded by \(c_T=c\).
 
 ### 11.4 Items not reached, and one priced alternative [O]
 
@@ -638,17 +629,15 @@ the Riemann-coupled structure excluded by the $c_T=c$ condition.
 
 ### 11.5 Verdict on the analyzed power-law branch-B families [D]/[O]
 
-The exponent-level calculation does **not** support the old blanket comparison
-$p_{\rm req}=2.34>2$: that threshold used the retracted Mercury/Cassini dimensional ratio.
-For Mercury, the EPM2011 supplementary residual is $-0.002\pm0.003$ arcsec/cy; the D7
-branch predicts a positive advance, so its +2σ endpoint is $+0.004$ arcsec/cy. This is a
-dataset-specific residual comparison, not a universal bound or a full ephemeris refit.
-With that input, §11.3 recomputes the requirement together with each operator's mass scaling.
-The analyzed $G_2$ k-mouflage family requires $p_{\rm req}=2.606>2$, and the
-$G_3=X^n\Box\phi$ monomial family remains below its required exponent for the sampled
-integer $n$ and its $n\to\infty$ limit. The cubic Galileon fails separately at
-$p=1.5<p_{\rm req}=1.823$. BDEF's $p=3$ construction still uses a Riemann coupling that moves
-$c_T$ off $c$.
+The sign audit fixes the D7 scalar tail as Sunward, so its anomalous perihelion contribution is
+negative. The EPM2011 Mercury residual is $-0.002\pm0.003$ arcsec/cy; the sign-matched 2σ
+edge is $-0.008$ arcsec/cy, not $+0.004$. This is a dataset-specific residual comparison, not
+a universal bound or a full ephemeris refit. With that input, §11.3 recomputes each operator's
+required exponent with its own mass scaling. Pure $G_2$ k-mouflage requires $p_{\rm req}=2.5357>2$.
+For $G_3=X^n\Box\phi$, the entire continuous real family $n\ge1$ has
+$p_{\rm req}>p_{\rm available}$, proved by the positive derivative of the exponent gap.
+The cubic Galileon fails at $p=1.5<p_{\rm req}=1.7736$. BDEF's $p=3$ construction still
+uses a Riemann coupling that moves $c_T$ off $c$.
 
 Accordingly, the stated **power-law Horndeski screening families** are excluded by this
 exponent comparison under the unscreened-galaxy saturation assumption. Do not promote that to
