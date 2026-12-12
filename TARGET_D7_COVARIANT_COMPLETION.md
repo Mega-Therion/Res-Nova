@@ -247,15 +247,15 @@ GEA vs any other completion.**
 
 | test | predicted | bound | verdict |
 |---|:-:|:-:|:-:|
-| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.5 arcsec/century** (at $\lambda_s\to0$; larger otherwise) | $\sim10^{-3}$ arcsec/cy (INPOP10a/EPM2011, $\sim1.6$ mas/cy $2\sigma$) | **violated by $\sim10^{3}$ — this is the load-bearing test** |
+| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.578 arcsec/century** (at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 986.387 — this is the load-bearing test** |
 | $\tilde a_0/r$ at Mercury, dimensional magnitude only | $1.9\times10^{-21}$ s⁻² | — | **not a quadrupole/tidal ($Q_2$) coefficient — retracted claim below** |
 
 ```
 python3 - <<'EOF'
-a0=1.116e-10; GM=1.32712e20; r=5.7909e10           # SPARC a0, GM_sun, Mercury a
-d=2*3.141592653589793*a0*r*r/GM                     # rad per orbit
-print(d, d*415*206264.8, "arcsec/century")          # 1.77e-8, 1.52
-print(a0/r, (a0/r)/3.4e-27)                         # 1.93e-21 s^-2, 5.7e5
+a0=1.1607e-10; GM=1.32712e20; r=5.7909e10; period_yr=0.240846
+d=2*math.pi*a0*r*r/GM
+print(d, d*(100/period_yr)*206264.806, "arcsec/century")  # 1.5782
+print(a0/r)                                               # dimensional scale only; not Q2
 EOF
 ```
 
