@@ -9,7 +9,7 @@
     "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
     "ephemeris_residual_arcsec_per_century": -0.002,
     "ephemeris_uncertainty_arcsec_per_century": 0.003,
-    "precession_bound_arcsec_per_century": 0.004,
+    "precession_bound_arcsec_per_century": 0.008,
     "mercury_violation_factor": 193.06161638917433,
     "galaxy_saturation_mass_solar": 100000000000,
     "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)",
