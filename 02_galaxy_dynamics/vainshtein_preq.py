@@ -24,6 +24,7 @@ R_MERC = 5.7909e10
 PC = 3.085677581e16
 AU = 1.495978707e11
 P_MERC_YR = 0.240846
+E_MERC = 0.205630
 BOUND_ARCSEC_CY = 0.0016  # 1.6 mas/cy, the 2σ figure quoted in TARGET_D7 §4.3
 P_CUBIC = 1.5
 
@@ -31,7 +32,8 @@ P_CUBIC = 1.5
 def requirements(
     q2_bare: float, q2_center: float = 1.6e-27, q2_sigma: float = 1.8e-27
 ) -> dict:
-    d_rad = 2.0 * math.pi * A0 * R_MERC**2 / GM
+    # Gauss secular average for constant radial acceleration, including e.
+    d_rad = 2.0 * math.pi * A0 * R_MERC**2 * math.sqrt(1.0 - E_MERC**2) / GM
     orbits_per_cy = 100.0 / P_MERC_YR
     arcsec = d_rad * orbits_per_cy * (180.0 / math.pi) * 3600.0
     factor = arcsec / BOUND_ARCSEC_CY
@@ -50,6 +52,8 @@ def requirements(
     q2_scaled = q2_bare * (r_mond_sun / r_v_sun) ** P_CUBIC
     return {
         "a0": A0,
+        "mercury_eccentricity": E_MERC,
+        "precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
         "precession_arcsec_per_cy": arcsec,
         "precession_factor": factor,
         "g_N_mercury": g_n,
