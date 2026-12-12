@@ -247,7 +247,7 @@ GEA vs any other completion.**
 
 | test | predicted | bound | verdict |
 |---|:-:|:-:|:-:|
-| Mercury anomalous perihelion precession from constant radial acceleration, $\Delta\varpi=2\pi\tilde a_0a_{\rm orb}^{2}\sqrt{1-e^2}/(GM)$ per orbit | **1.544 arcsec/century** ($e=0.205630$, at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | EPM2011 supplementary residual $-0.002\pm0.003$ arcsec/cy; positive-model $+2\sigma$ endpoint $+0.004$ | **exceeds positive 2σ allowance by factor 386.123** |
+| Mercury anomalous perihelion precession from constant radial acceleration, $\Delta\varpi=2\pi A_ra_{\rm orb}^{2}\sqrt{1-e^2}/(GM)$ per orbit | **−1.544 arcsec/century signed** ($|A_r|=\tilde a_0$, $e=0.205630$; Sunward scalar force, larger magnitude for larger positive tail) | EPM2011 residual $-0.002\pm0.003$ arcsec/cy; interval $[-0.008,+0.004]$, sign-matched edge $-0.008$ | **exceeds sign-matched 2σ allowance by factor 193.0616** |
 | $\tilde a_0/r$ at Mercury, dimensional magnitude only | $1.9\times10^{-21}$ s⁻² | — | **not a quadrupole/tidal ($Q_2$) coefficient — retracted claim below** |
 
 ```
@@ -435,12 +435,12 @@ it moves from asserted to structural, and it is the reason D9 had to be ground t
 | ~~Higher-derivative screening could rescue $\mu=x/(1+x)$~~ — **run down in §11, closed** | **[X]** | §11.5 |
 | BDEF prove $f'>0,\,2sf''+f'>0\Rightarrow\varphi''(r)<0$ ⇒ constant $\approx a_0$ residual is forced by ghost-freedom itself, for *any* $\mathcal{J}$ | [C] | §11.1; arXiv:1106.2538 |
 | No AeST paper builds SZ's screening hatch (this search, 2026-09-12) | [C] | §11.1 |
-| Screening $\mathcal{F}_{\rm dual}$'s residual requires Vainshtein exponent $p\ge2.34$ (2.71 / 3.00 for dwarfs) — **stale: derived against the retracted factor; recomputed $p_{\rm req}=1.888$ (`02_galaxy_dynamics/VAINSHTEIN_PREQ.md`)** | [D] for the arithmetic, input retracted | §11.3 |
+| Screening the constant-tail D7 residual requires an operator-specific exponent; under the cubic $r_V\propto M^{1/3}$ baseline the sign-corrected requirement is $p_{\rm req}=1.7736$. The analyzed $G_2$ and $G_3$ families require and supply their own exponents (§11.3); no universal threshold is claimed. | [D] under the stated residual and saturation assumptions | §11.3 |
 | $c_T=c$-safe Horndeski ($G_2,G_3\Box\phi,G_4$ const) gives $\sup p=2^-$ ⇒ window empty | [D] | §11.3 |
 | Cubic Galileon at max allowed $r_V$: $g_\varphi=2.7\times10^{-11}$ m s⁻², only $4\times$ better than $\tilde a_0$, still $1.4\times10^5$ over bound | [D] | §11.3 |
 | BDEF's working $p=3$ term is Riemann-coupled ($G_4(X)/G_5$) ⇒ excluded by GW170817 | [D]+[C] | §11.2; arXiv:1710.05877/05901/06394 |
 | §6's $c_T=c$ argument does **not** cover second-derivative operators ($\nabla\nabla\phi$ carries $\partial h^{TT}$) | [D] | §11.2 |
-| Non-Horndeski ($q^{\mu\nu}\nabla_\mu\nabla_\nu\phi$, $A^\mu$) evasion at $p\ge2.34$ — the one surviving crack | [O] | §11.4 |
+| Aether-projected non-Horndeski screening operator: degeneracy, tensor speed, and its own mass-scaling/screening exponent remain to be derived | [O] | §11.4 |
 | Conformal (chameleon/symmetron) screening survives GW170817 but breaks shift symmetry + MOND lensing | [O]/[C] | §11.4 |
 | Branch A ($\mu=x/\sqrt{1+x^2}$) renormalises $G$ and does not screen. On galaxies it is the axiom `[A]`. The isolated-Sun monopole is not a solar-system pass | [D] for the transplant; boundary is unscreened $S=1$ | §11.5, §4.4, `OUTSIDE_GALAXIES.md` |
 | $\mathcal{J}$-sector ghost-free ($\mathcal{J}'>0$, $\mathcal{J}''>0$) | [D] | §5 |
@@ -461,9 +461,13 @@ a vacuous theorem). $\mathcal{F}_{\rm dual}$ itself survives the transplant unch
 as $\mathcal{J}(\mathcal{Y})=2\lambda_s\tilde a_0^2\mathcal{F}_{\rm dual}(\sqrt{\mathcal{Y}}/\tilde a_0)$.
 **The single tightest obstruction is no longer relativistic at all**: because $1-\mu=1/(1+x)$
 decays like $1/x$, the dual-channel law leaves an $r$-independent anomalous acceleration
-$\tilde a_0\ge a_0$ everywhere in the solar system — 1.5 arcsec/century at Mercury against a
-$10^{-3}$ bound, corroborated as a general AQUAL phenomenon by Milgrom (arXiv:1205.1317) and
-Desmond (arXiv:2401.04796). That kills $\mu(x)=x/(1+x)$ as a solar-system interpolation within
+$\tilde a_0\ge a_0$ everywhere in the solar system. The D7 scalar gradient is outward and matter's
+acceleration is $-\nabla\Phi$, so this extra acceleration is Sunward: Mercury's signed perihelion
+contribution is negative. With the eccentric Gauss average it has magnitude 1.54449 arcsec/cy;
+EPM2011's Mercury residual interval is $[-0.008,+0.004]$ arcsec/cy, giving a sign-matched
+2σ magnitude allowance 0.008 and a factor 193.0616. This is a dataset-specific residual comparison,
+not a universal bound or full ephemeris refit. The failure of the $1/x$ tail is corroborated as
+a general AQUAL phenomenon by Milgrom (arXiv:1205.1317) and Desmond (arXiv:2401.04796). That kills $\mu(x)=x/(1+x)$ as a solar-system interpolation within
 two-derivative AQUAL/AeST, regardless of the covariant completion, and it points at the
 $\mu(x)=x/\sqrt{1+x^2}$ already used across this corpus — and axiomatised beside it as an
 unresolved disjunction in `AXIOMS_V2.lean:64`. The $1/x^2$ tail is the isolated-Sun monopole,
