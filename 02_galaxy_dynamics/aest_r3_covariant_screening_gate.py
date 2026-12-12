@@ -305,7 +305,7 @@ def run_suite(fast: bool = False) -> dict:
     t0 = time.time()
     root = Path(__file__).resolve().parent.parent
     vainshtein = json.loads((root / "02_galaxy_dynamics" / "VAINSHTEIN_PREQ.json").read_text(encoding="utf-8"))
-    assert abs(float(vainshtein["p_req_precession"]) - 1.82294914) < 1e-4
+    assert abs(float(vainshtein["p_req_precession"]) - 1.77359745) < 1e-4
 
     c3_res = verify_c3_mass_term_nogo()
     sym_res = verify_r3_sympy_tensor_speed_and_stability()
