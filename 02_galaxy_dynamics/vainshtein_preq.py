@@ -29,7 +29,8 @@ EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY = -0.002
 EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY = 0.003
 # The D7 spherical scalar gradient is aligned with grad(Phi_N), so matter's
 # acceleration -grad(Phi) has an additional Sunward (negative-radial) term.
-# Use the negative 2sigma edge of the EPM2011 residual, by sign.\nBOUND_ARCSEC_CY = abs(EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY - 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY)
+# Use the negative 2sigma edge of the EPM2011 residual, by sign.
+BOUND_ARCSEC_CY = abs(EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY - 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY)
 P_CUBIC = 1.5
 
 
