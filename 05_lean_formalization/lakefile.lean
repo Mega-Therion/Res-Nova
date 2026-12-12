@@ -214,6 +214,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 7.7). Hypersurface-deformation algebra structure +
     -- N_phys=6 (Bridge 001H §5–6); functional expansion cited, not re-derived.
     `AeSTHypersurfaceDeformationAlgebra,
+    -- ADDED 2026-12-12 (Tier 7.8). Nonlinear IR status seal: V(s) asymptotes,
+    -- Bridge 001D [C]/ explicit NON-CLAIM of global stability / FLRW.
+    `AeSTNonlinearIRStatus,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
