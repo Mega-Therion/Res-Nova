@@ -32,8 +32,11 @@ MERCURY_PERIOD_YR = 0.240846
 MERCURY_ECCENTRICITY = 0.205630
 EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY = -0.002
 EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY = 0.003
-# Model predicts a positive extra precession; use the +2 sigma edge of the EPM2011 residual.
-BOUND_ARCSEC_PER_CY = EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY + 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY
+# In the spherical D7 branch, grad(chi) is aligned with grad(Phi_N), while
+# matter accelerates as -grad(Phi); the extra scalar force is Sunward and the
+# perihelion shift is negative in the outward-positive Gauss convention.
+# Use the negative 2-sigma EPM2011 edge, by sign.
+BOUND_ARCSEC_PER_CY = abs(EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY - 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY)
 M_GALAXY_SUN = 1.0e11
 G3_N_VALUES = (1, 2, 3, 4, 5, 6, 8, 10, 20, 50, 100)
 
@@ -111,6 +114,36 @@ def compute() -> dict[str, Any]:
         g2["p_required"] - g2["p_available_supremum"]
     )
 
+    # Continuous-n monotonicity: Delta(n)=p_required(n)-p_available(n).
+    # With alpha_n=(2n-1)/(4n-1), write
+    # p_required=B*(4n-1)/(A*n+C), A=4D-2L, C=L-D.
+    # Then Delta'=2*B*L/(A*n+C)^2 - 1/(2*n^2).
+    m_galaxy = M_GALAXY_SUN * MSUN
+    r_mond_galaxy = math.sqrt(G * m_galaxy / A0)
+    D = math.log(r_mond_galaxy / R_MERCURY)
+    L = math.log(M_GALAXY_SUN)
+    required_acceleration = A0 / factor
+    g_newton_mercury = GM_SUN / R_MERCURY**2
+    B = -math.log(required_acceleration / g_newton_mercury)
+    Alinear = 4.0 * D - 2.0 * L
+    Clinear = L - D
+    assert Alinear > 0.0 and Clinear > 0.0
+    sqrt_4BL = math.sqrt(4.0 * B * L)
+    AplusC = Alinear + Clinear
+    # For n>=1, A*n+C <= (A+C)*n; this strict inequality proves Delta'>0.
+    assert sqrt_4BL > AplusC
+    delta_at_one = g3_rows[0]["exponent_gap"]
+    assert delta_at_one > 0.0
+    continuous_monotonicity = {
+        "A": Alinear,
+        "C": Clinear,
+        "sqrt_4BL": sqrt_4BL,
+        "A_plus_C": AplusC,
+        "Delta_at_n1": delta_at_one,
+        "proof_condition": "sqrt(4*B*L) > A+C, with A,C>0, implies Delta'(n)>0 for all real n>=1",
+        "conclusion": "The complete continuous monomial family n>=1 fails under the stated assumptions; not only the sampled integer n values."
+    }
+
     # Stronger unscreened-galaxy requirements at dwarf masses, retaining the
     # most permissive cubic G3 mass scaling alpha=1/3 for comparison.
     dwarf_rows = []
@@ -129,11 +162,16 @@ def compute() -> dict[str, Any]:
             "a0_m_s2": A0,
             "mercury_orbital_eccentricity": MERCURY_ECCENTRICITY,
             "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
-            "mercury_precession_arcsec_per_century": precession,
+            "mercury_precession_magnitude_arcsec_per_century": precession,
+            "mercury_precession_signed_arcsec_per_century": -precession,
             "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
             "ephemeris_residual_arcsec_per_century": EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY,
             "ephemeris_uncertainty_arcsec_per_century": EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY,
-            "positive_model_signal_2sigma_upper_allowance_arcsec_per_century": BOUND_ARCSEC_PER_CY,
+            "ephemeris_2sigma_interval_arcsec_per_century": [
+                EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY - 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY,
+                EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY + 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY,
+            ],
+            "sign_matched_sunward_2sigma_allowance_arcsec_per_century": BOUND_ARCSEC_PER_CY,
             "precession_bound_arcsec_per_century": BOUND_ARCSEC_PER_CY,
             "mercury_violation_factor": factor,
             "galaxy_saturation_mass_solar": M_GALAXY_SUN,
@@ -145,6 +183,7 @@ def compute() -> dict[str, Any]:
             "formula_available_exponent": "2-1/(2n)",
             "rows": g3_rows,
             "n_to_infinity": g3_limit,
+            "continuous_n_ge_1_gap_monotonicity": continuous_monotonicity,
             "all_sampled_integer_n_fail": all(
                 not row["meets_precession_exponent"] for row in g3_rows
             ),
@@ -153,7 +192,8 @@ def compute() -> dict[str, Any]:
         "interpretation": [
             "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
             "Mercury's orbital eccentricity is included in the Gauss secular-average precession: 2*pi*A*a^2*sqrt(1-e^2)/(G*M).",
-            "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; because this model's extra precession is positive, its 2sigma upper allowance is +0.004 arcsec/cy. This is dataset-specific, not a universal bound.",
+            "The spherically symmetric D7 solution has grad(chi) aligned with grad(Phi_N), while matter acceleration is -grad(Phi); the scalar tail is inward/Sunward, so its perihelion shift is negative in the outward-positive Gauss convention.",
+            "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; the sign-matched 2sigma edge for a negative prediction is -0.008 arcsec/cy. This is dataset-specific, not a universal bound.",
             "The EPM2011 supplementary residual is a legacy ephemeris result whose extraction fixes PPN parameters to GR and omits some dynamical terms; this is not a full ephemeris refit.",
             "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury; Mercury's residual is -0.002 +/- 0.003 arcsec/cy.",
             "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
