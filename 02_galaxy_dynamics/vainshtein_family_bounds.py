@@ -30,7 +30,10 @@ R_MERCURY = 5.7909e10
 PC = 3.085677581e16
 MERCURY_PERIOD_YR = 0.240846
 MERCURY_ECCENTRICITY = 0.205630
-BOUND_ARCSEC_PER_CY = 0.0016
+EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY = -0.002
+EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY = 0.003
+# Model predicts a positive extra precession; use the +2 sigma edge of the EPM2011 residual.
+BOUND_ARCSEC_PER_CY = EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY + 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY
 M_GALAXY_SUN = 1.0e11
 G3_N_VALUES = (1, 2, 3, 4, 5, 6, 8, 10, 20, 50, 100)
 
@@ -127,6 +130,10 @@ def compute() -> dict[str, Any]:
             "mercury_orbital_eccentricity": MERCURY_ECCENTRICITY,
             "mercury_precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
             "mercury_precession_arcsec_per_century": precession,
+            "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
+            "ephemeris_residual_arcsec_per_century": EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY,
+            "ephemeris_uncertainty_arcsec_per_century": EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY,
+            "positive_model_signal_2sigma_upper_allowance_arcsec_per_century": BOUND_ARCSEC_PER_CY,
             "precession_bound_arcsec_per_century": BOUND_ARCSEC_PER_CY,
             "mercury_violation_factor": factor,
             "galaxy_saturation_mass_solar": M_GALAXY_SUN,
@@ -147,7 +154,7 @@ def compute() -> dict[str, Any]:
             "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
             "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
             "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
-            "This does not solve the nonlinear nested field equations, demonstrate a Cassini pass, or select an AeST branch.",
+            "This does not solve the nonlinear nested field equations, demonstrate a full Cassini pass, or select an AeST branch.",
             "The aether-projected non-Horndeski extension and its tensor-speed/degeneracy conditions remain open.",
         ],
     }
