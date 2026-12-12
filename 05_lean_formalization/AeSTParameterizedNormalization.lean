@@ -156,7 +156,7 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
   have hden :
       HasDerivAt (fun y : ℝ => Real.sqrt (a ^ 2 + y))
         (1 / (2 * Real.sqrt (a ^ 2 + Y))) Y := by
-    simpa only [Function.comp_def, one_mul] using
+    simpa only [Function.comp_def, mul_one] using
       (Real.hasDerivAt_sqrt
         (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin
   have hquot :
@@ -178,9 +178,14 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
     have hsA : Real.sqrt (a ^ 2 + Y) ≠ 0 :=
       (Real.sqrt_pos.mpr (by positivity)).ne'
     have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
-    rw [hroot]
     field_simp [hsY, hsA]
-    rw [hYroot]
+    have hroot4 :
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 = (a ^ 2 + Y) ^ 2 := by
+      calc
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 =
+            ((Real.sqrt (a ^ 2 + Y)) ^ 2) ^ 2 := by ring
+        _ = (a ^ 2 + Y) ^ 2 := by rw [hroot]
+    rw [hroot, hroot4, hYroot]
     ring
   have hformula := hquot.congr_deriv hcalc
   have heq :
@@ -229,7 +234,13 @@ theorem Jparam_gradient_kinetic_pos {Y lam a : ℝ}
         (Real.sqrt (a ^ 2 + Y)) ^ 3 := by
     have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
     field_simp [hsYne, hsAne]
-    rw [hroot, hYroot]
+    have hroot4 :
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 = (a ^ 2 + Y) ^ 2 := by
+      calc
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 =
+            ((Real.sqrt (a ^ 2 + Y)) ^ 2) ^ 2 := by ring
+        _ = (a ^ 2 + Y) ^ 2 := by rw [hroot]
+    rw [hroot, hroot4, hYroot]
     ring
   rw [hcombine]
   positivity
