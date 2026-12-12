@@ -152,6 +152,10 @@ def compute() -> dict[str, Any]:
         "dwarf_mass_checks_at_alpha_one_third": dwarf_rows,
         "interpretation": [
             "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
+            "Mercury's orbital eccentricity is included in the Gauss secular-average precession: 2*pi*A*a^2*sqrt(1-e^2)/(G*M).",
+            "The comparison uses the EPM2011 supplementary residual -0.002 +/- 0.003 arcsec/cy; because this model's extra precession is positive, its 2sigma upper allowance is +0.004 arcsec/cy. This is dataset-specific, not a universal bound.",
+            "The EPM2011 supplementary residual is a legacy ephemeris result whose extraction fixes PPN parameters to GR and omits some dynamical terms; this is not a full ephemeris refit.",
+            "The 0.0016 arcsec/cy uncertainty cited for Venus must not be assigned to Mercury; Mercury's residual is -0.002 +/- 0.003 arcsec/cy.",
             "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
             "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
             "This does not solve the nonlinear nested field equations, demonstrate a full Cassini pass, or select an AeST branch.",
