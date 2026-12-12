@@ -719,7 +719,7 @@
       "falsifiability": {
         "test": "Does either analyzed c_T=c Horndeski power-law family supply the corrected Mercury exponent requirement? TARGET_D7_COVARIANT_COMPLETION.md §11.3 and VAINSHTEIN_FAMILY_BOUNDS.json.",
         "scope": "Pure G2 k-mouflage with J'(Y) proportional to Y^(m/2), and G3=X^n Box(phi) monomial operators, under the stated unscreened-galaxy saturation and Mercury precession bound. Arbitrary non-power-law functions, full nested field solutions, and non-Horndeski aether-projected operators are not covered.",
-        "result": "contradicted (within the analyzed power-law families)"
+        "result": "contradicted"
       },
       "last_verified_commit": "934b7eee88ac4f4cb028cc096c63ecf37fbed897"
     },
