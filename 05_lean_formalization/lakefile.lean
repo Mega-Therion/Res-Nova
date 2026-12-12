@@ -262,6 +262,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 10.3). Vacuum/homogeneous constraint-surface
     -- prototype; ¬Appendix-B embed; ¬[C]→[D].
     `AeSTVacuumConstraintPrototype,
+    -- ADDED 2026-12-12 (Tier 10.4). FLRW quadratic H required-term ledger;
+    -- 5 blocks owed; ¬derived; ¬stability; closes Tier 10.
+    `AeSTFLRWQuadraticRequiredTerms,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
