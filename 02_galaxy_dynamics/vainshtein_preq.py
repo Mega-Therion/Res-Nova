@@ -27,8 +27,7 @@ P_MERC_YR = 0.240846
 E_MERC = 0.205630
 EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY = -0.002
 EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY = 0.003
-# D7 predicts positive extra precession; use the +2sigma edge of the EPM2011 residual.
-BOUND_ARCSEC_CY = EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY + 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY
+# The D7 spherical scalar gradient is aligned with grad(Phi_N), so matter's\n# acceleration -grad(Phi) has an additional Sunward (negative-radial) term.\n# Use the negative 2sigma edge of the EPM2011 residual, by sign.\nBOUND_ARCSEC_CY = abs(EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY - 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY)
 P_CUBIC = 1.5
 
 
@@ -57,11 +56,11 @@ def requirements(
         "a0": A0,
         "mercury_eccentricity": E_MERC,
         "precession_model": "Gauss secular average for constant radial acceleration: 2*pi*A*a^2*sqrt(1-e^2)/(G*M)",
-        "precession_arcsec_per_cy": arcsec,
+        "mercury_precession_magnitude_arcsec_per_cy": arcsec,\n        "mercury_precession_signed_arcsec_per_cy": -arcsec,
         "ephemeris_source": "EPM2011 supplementary perihelion residual: -0.002 +/- 0.003 arcsec/century",
         "ephemeris_residual_arcsec_per_cy": EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY,
         "ephemeris_uncertainty_arcsec_per_cy": EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY,
-        "positive_model_signal_2sigma_upper_allowance_arcsec_per_cy": BOUND_ARCSEC_CY,
+        "EPM2011_2sigma_interval_arcsec_per_cy": [EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY - 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY, EPM2011_MERCURY_RESIDUAL_ARCSEC_PER_CY + 2.0 * EPM2011_MERCURY_UNCERTAINTY_ARCSEC_PER_CY],\n        "sign_matched_sunward_2sigma_allowance_arcsec_per_cy": BOUND_ARCSEC_CY,
         "precession_factor": factor,
         "g_N_mercury": g_n,
         "r_V_sun_pc": r_v_sun / PC,
