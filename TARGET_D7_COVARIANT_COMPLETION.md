@@ -247,7 +247,7 @@ GEA vs any other completion.**
 
 | test | predicted | bound | verdict |
 |---|:-:|:-:|:-:|
-| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.578 arcsec/century** (at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 965.308 — this is the load-bearing test** |
+| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.544 arcsec/century** (at $\lambda_s\to0$; larger otherwise, live $a_0=1.1607\times10^{-10}$) | $0.0016$ arcsec/cy (1.6 mas/cy, $2\sigma$) | **violated by factor 965.308 — this is the load-bearing test** |
 | $\tilde a_0/r$ at Mercury, dimensional magnitude only | $1.9\times10^{-21}$ s⁻² | — | **not a quadrupole/tidal ($Q_2$) coefficient — retracted claim below** |
 
 ```
@@ -552,7 +552,7 @@ $r_{\rm MOND}=10.959$ kpc and, for the cubic mass scaling $r_V\propto M^{1/3}$,
 $r_V(M_\odot)=2.361$ pc. The required exponent is
 
 $$
-p_{\rm req}=\frac{\ln[(a_0/986.387)/\hat g_{\rm Mercury}]}
+p_{\rm req}=\frac{\ln[(a_0/965.3080819458714)/\hat g_{\rm Mercury}]}
 {\ln[r_{\rm Mercury}/r_V(M_\odot)]}=1.88819.
 $$
 
@@ -645,10 +645,10 @@ the Riemann-coupled structure excluded by the $c_T=c$ condition.
 The exponent-level calculation does **not** support the old blanket comparison
 $p_{\rm req}=2.34>2$: that threshold used the retracted Mercury/Cassini factor. With the
 corrected factor, §11.3 recomputes the requirement together with each operator's mass scaling.
-The analyzed $G_2$ k-mouflage family still requires $p_{\rm req}=2.702>2$, and the
+The analyzed $G_2$ k-mouflage family still requires $p_{\rm req}=2.700>2$, and the
 $G_3=X^n\Box\phi$ monomial family remains below its required exponent for the sampled
 integer $n$ and its $n\to\infty$ limit. The cubic Galileon fails separately at
-$p=1.5<p_{\rm req}=1.890$. BDEF's $p=3$ construction still uses a Riemann coupling that moves
+$p=1.5<p_{\rm req}=1.888$. BDEF's $p=3$ construction still uses a Riemann coupling that moves
 $c_T$ off $c$.
 
 Accordingly, the stated **power-law Horndeski screening families** are excluded by this
