@@ -94,6 +94,11 @@ end ResNova.AeSTParameterizedNormalization
 
 /-! ## 2. Exact second-derivative and gradient-kinetic positivity
 
+namespace ResNova.AeSTParameterizedNormalization
+
+open SZStdEmbedding
+
+
 The symbolic D6 check records both conditions for the live scaled branch. The
 following theorems formalize them for arbitrary positive tracking scale lam
 and acceleration scale a; they do not select either parameter or settle
@@ -217,3 +222,5 @@ theorem Jparam_gradient_kinetic_pos {Y lam a : ℝ}
 #print axioms deriv2_Jparam_eq
 #print axioms Jparam_second_deriv_pos
 #print axioms Jparam_gradient_kinetic_pos
+
+end ResNova.AeSTParameterizedNormalization
