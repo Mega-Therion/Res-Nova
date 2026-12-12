@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "tier": "D",
+  "purpose": "operator-family exponent comparison; not a field solution",
+  "inputs": {
+    "a0_m_s2": 1.1607e-10,
+    "mercury_precession_arcsec_per_century": 1.5782197894238303,
+    "precession_bound_arcsec_per_century": 0.0016,
+    "mercury_violation_factor": 986.3873683898939,
+    "galaxy_saturation_mass_solar": 100000000000,
+    "mass_radius_saturation": "r_V(M_galaxy) = r_MOND(M_galaxy)"
+  },
+  "G2_pure_k_mouflage": {
+    "mass_exponent_alpha": 0.5,
+    "r_mond_galaxy_pc": 10958.518522933555,
+    "r_v_sun_pc": 0.03465387831361416,
+    "p_required": 2.70177751241028,
+    "p_available_supremum": 2,
+    "p_available_for_m": "2m/(m+1), m>0",
+    "exponent_gap_to_supremum": 0.7017775124102799
+  },
+  "G3_Xn_box_phi": {
+    "formula_mass_exponent": "(2n-1)/(4n-1)",
+    "formula_available_exponent": "2-1/(2n)",
+    "rows": [
+      {
+        "n": 1,
+        "mass_exponent_alpha": 0.3333333333333333,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 2.3609412457165018,
+        "p_required": 1.8897265639931204,
+        "p_available_supremum": 1.5,
+        "exponent_gap": 0.38972656399312045,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 2,
+        "mass_exponent_alpha": 0.42857142857142855,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.21157586824152858,
+        "p_required": 2.281588375805017,
+        "p_available_supremum": 1.75,
+        "exponent_gap": 0.531588375805017,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 3,
+        "mass_exponent_alpha": 0.45454545454545453,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.1095851852293356,
+        "p_required": 2.4183558242557566,
+        "p_available_supremum": 1.8333333333333333,
+        "exponent_gap": 0.5850224909224233,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 4,
+        "mass_exponent_alpha": 0.4666666666666667,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.08061549271748579,
+        "p_required": 2.4879534592681836,
+        "p_available_supremum": 1.875,
+        "exponent_gap": 0.6129534592681836,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 5,
+        "mass_exponent_alpha": 0.47368421052631576,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.06748784028282548,
+        "p_required": 2.530108795905163,
+        "p_available_supremum": 1.9,
+        "exponent_gap": 0.630108795905163,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 6,
+        "mass_exponent_alpha": 0.4782608695652174,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.06010108063690598,
+        "p_required": 2.558379636540251,
+        "p_available_supremum": 1.9166666666666667,
+        "exponent_gap": 0.6417129698735844,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 8,
+        "mass_exponent_alpha": 0.4838709677419355,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.0521400208961585,
+        "p_required": 2.5939080658813496,
+        "p_available_supremum": 1.9375,
+        "exponent_gap": 0.6564080658813496,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 10,
+        "mass_exponent_alpha": 0.48717948717948717,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.0479487717784642,
+        "p_required": 2.615327118851478,
+        "p_available_supremum": 1.95,
+        "exponent_gap": 0.6653271188514782,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 20,
+        "mass_exponent_alpha": 0.4936708860759494,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.04067917150092813,
+        "p_required": 2.658396642845461,
+        "p_available_supremum": 1.975,
+        "exponent_gap": 0.683396642845461,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 50,
+        "mass_exponent_alpha": 0.49748743718592964,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.03693091237580409,
+        "p_required": 2.6843875873617296,
+        "p_available_supremum": 1.99,
+        "exponent_gap": 0.6943875873617296,
+        "meets_precession_exponent": false
+      },
+      {
+        "n": 100,
+        "mass_exponent_alpha": 0.49874686716791977,
+        "r_mond_galaxy_pc": 10958.518522933555,
+        "r_v_sun_pc": 0.035771430439062044,
+        "p_required": 2.6930762689191665,
+        "p_available_supremum": 1.995,
+        "exponent_gap": 0.6980762689191664,
+        "meets_precession_exponent": false
+      }
+    ],
+    "n_to_infinity": {
+      "mass_exponent_alpha": 0.5,
+      "r_mond_galaxy_pc": 10958.518522933555,
+      "r_v_sun_pc": 0.03465387831361416,
+      "p_required": 2.70177751241028,
+      "p_available_supremum": 2,
+      "exponent_gap": 0.7017775124102799
+    },
+    "all_sampled_integer_n_fail": true
+  },
+  "dwarf_mass_checks_at_alpha_one_third": [
+    {
+      "m_galaxy_solar": 1000000,
+      "r_mond_galaxy_pc": 34.653878313614165,
+      "r_v_sun_pc": 0.3465387831361417,
+      "p_required": 2.1887515519046157,
+      "cubic_galileon_p": 1.5
+    },
+    {
+      "m_galaxy_solar": 1000,
+      "r_mond_galaxy_pc": 1.0958518522933556,
+      "r_v_sun_pc": 0.10958518522933557,
+      "p_required": 2.4183558242557566,
+      "cubic_galileon_p": 1.5
+    }
+  ],
+  "interpretation": [
+    "The old p_req=2.34 value used the retracted 5.7e5 factor and is superseded.",
+    "For pure k-mouflage, p_req exceeds the p<2 supremum under the stated mass-saturation convention.",
+    "For the G3=X^n Box(phi) family, the available p and the Vainshtein-radius mass scaling must be changed together; the required exponent rises faster than the available exponent in the sampled family and its n->infinity limit.",
+    "This does not solve the nonlinear nested field equations, demonstrate a Cassini pass, or select an AeST branch.",
+    "The aether-projected non-Horndeski extension and its tensor-speed/degeneracy conditions remain open."
+  ]
+}
