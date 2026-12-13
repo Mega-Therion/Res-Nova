@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-13 — the static galaxy equation is Newtonian plus a heavy scalar [D], canon unchanged:** With the scalar kinetic term and potential repaired so that `L_T` matches `M_pl² R`, the static linearization about `χ₀ = 1/√2` is `∇²Ψ = 4π G ρ_b` and `(-∇² + 4 λ_χ M_pl²) δχ = ρ_b / M_pl²`, with `Ψ_eff = Ψ + δχ`. No `π` beyond Einstein's `4π G`, and no `H_0`. `μ_std` is not recovered. Written in `PRD_Relativistic_Extension.tex`. **NOT claimed:** a derived `a0`.
+
 **2026-12-13 — the galactic fraction rebuilt without the inserted π [D], canon unchanged:** Removing `π` from `χ₀² c H₀ / (π κ)` in `PRD_Relativistic_Extension.tex` leaves `c H₀ / 2 = 3.274×10^{-10} m s^{-2}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The thermal equilibrium remains `a = c H`. O1 stays open. **NOT claimed:** a derived galactic scale.
 
 **2026-12-13 — the turn phase is an isomorphism [P], adjacent:** `BalancedArithmetic.fourthToPhase_phaseToFourth` and `BalancedArithmetic.phaseToFourth_fourthToPhase` prove the two composites of `phaseToFourth` and `fourthToPhase` are identities. Residues `0, 1, 2, 3` match `1, i, -1, -i` in both directions. **NOT claimed:** an isomorphism between the digit `0` and a rest mass, a temperature, or a value of `a0`. Canon unchanged.

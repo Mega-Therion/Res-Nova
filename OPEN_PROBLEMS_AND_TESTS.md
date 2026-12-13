@@ -36,6 +36,8 @@ Authority: `EPISTEMIC_BOUNDARY_v1.5.0.md`. Nothing in this file is a result unle
 
 **Rebuild without the inserted π (2026-12-13) `[D]`.** In `PRD_Relativistic_Extension.tex` the fraction `χ₀² c H₀ / (π κ)` with `κ ≡ 2 χ₀² = 1` has its `π` removed. The Stiefel bound then leaves `c H₀ / 2`. Using `c H₀ / (2π) = 1.0421152108506952×10^{-10}` from the same ledger, `c H₀ / 2 = 3.274×10^{-10}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The proved thermal result remains `a = c H = 6.548×10^{-10}`, also outside the interval. Dropping the inserted `π` does not close O1.
 
+**Static equation (2026-12-13).** The modified Poisson equation asserted in that draft is now written. After repairing the dimensions of `L_T`, the static linear system about `χ₀ = 1/√2` is `∇²Ψ = 4π G ρ_b` and `(-∇² + m²) δχ = ρ_b / M_pl²` with `m² = 4 λ_χ M_pl²` and `Ψ_eff = Ψ + δχ`. No `H_0` enters. The only new scale is `m^{-1}`. `μ_std` is not a solution.
+
 ---
 
 ## O2 — Reading of `\xi`
