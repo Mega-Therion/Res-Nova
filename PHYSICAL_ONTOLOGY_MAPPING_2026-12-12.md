@@ -213,3 +213,8 @@ The proof declarations were inventoried from fetched source files and tied to bl
 - 04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md and O4_JWST_A0Z_RECORD_2026-11-26.md — cosmological data outcomes and limits.
 - PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-12.csv — theorem-level source-linked mapping.
 - PHYSICAL_ONTOLOGY_CLAIM_LEDGER_2026-12-12.csv — source-linked physical mapping of 16 major claims/data products.
+
+
+## Successor proof-ledger snapshot — 2026-12-13
+
+This 2026-12-12 report remains a historical 502-row / 57-module mapping snapshot with its original status table and audit scope preserved. Its successor theorem ledger is `PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-13.csv`, which contains 514 rows across the same 57 source modules: 274 `PARTIAL`, 151 `PURE-MATH`, 57 `DEFINITION-ONLY`, and 32 `QUARANTINED`. The successor refreshes one stale `BalancedArithmetic.lean` source hash, adds eleven new PURE-MATH declarations, and maps the twelve `HorizonScale` declarations individually. It does not extend coverage to the still-uninventoried remainder of the 302-module gated corpus. See `docs/audits/R14_PHYSICAL_PROOF_LEDGER_REFRESH_2026-12-13.md`.
