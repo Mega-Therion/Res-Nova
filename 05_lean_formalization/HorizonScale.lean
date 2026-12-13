@@ -33,7 +33,7 @@ For the actual de Sitter detector response, see the Deser-Levin formula below.
 
 3. `two_pi_divisor_not_derived`:
    Obtaining `a₀ = c * H / (2 * π)` requires dividing by `2 * π` as an unproved
-   auxiliary postulate (`[O]`). The first-principles thermal equilibrium produces `a = c * H`.
+   auxiliary postulate (`[O]`). The standalone-scale equality gives `a = c * H`.
 
 4. `freeman_surface_density_relation`:
    The geometric Poisson boundary projection connects the acceleration scale `a₀` to
@@ -131,25 +131,25 @@ theorem kms_cancellation_equilibrium (hbar a c H kB : ℝ)
     rw [h_eq]
     field_simp
 
-/-- The dimensionless horizon coefficient is ξ = a / (c * H) = 1 under thermal equilibrium. -/
+/-- The dimensionless horizon coefficient is ξ = a / (c * H) = 1 under standalone-scale equality. -/
 theorem horizon_acceleration_ratio_is_one (hbar a c H kB : ℝ)
     (h_hbar : hbar > 0) (h_kB : kB > 0) (h_c : c > 0) (h_H : H > 0) (h_pi : Real.pi > 0)
-    (h_therm : unruh_temp hbar a c kB = gibbons_hawking_temp hbar H kB) :
+    (h_scale_eq : unruh_temp hbar a c kB = gibbons_hawking_temp hbar H kB) :
     a / (c * H) = 1 := by
-  have h_a_eq : a = c * H := (kms_cancellation_equilibrium hbar a c H kB h_hbar h_kB h_c h_pi).mp h_therm
+  have h_a_eq : a = c * H := (kms_cancellation_equilibrium hbar a c H kB h_hbar h_kB h_c h_pi).mp h_scale_eq
   rw [h_a_eq]
   have h_cH_ne : c * H ≠ 0 := by positivity
   exact div_self h_cH_ne
 
-/-- The `1/(2π)` divisor is not produced by the thermal argument. Under `T_Unruh = T_GH`,
+/-- The `1/(2π)` divisor is not produced by the standalone-scale comparison. Under `T_Unruh^M = T_GH^dS`,
     `a = c * H`, which differs from `c * H / (2 * π)` whenever `c * H > 0`. Taking
     `a₀ = c * H / (2 * π)` therefore needs the divisor as a separate postulate `[O]`. -/
 theorem two_pi_divisor_not_derived (hbar a c H kB : ℝ)
     (h_hbar : hbar > 0) (h_kB : kB > 0) (h_c : c > 0) (h_H : H > 0) (h_pi : Real.pi > 0)
-    (h_therm : unruh_temp hbar a c kB = gibbons_hawking_temp hbar H kB) :
+    (h_scale_eq : unruh_temp hbar a c kB = gibbons_hawking_temp hbar H kB) :
     a ≠ c * H / (2 * Real.pi) := by
   have h_a_eq : a = c * H :=
-    (kms_cancellation_equilibrium hbar a c H kB h_hbar h_kB h_c h_pi).mp h_therm
+    (kms_cancellation_equilibrium hbar a c H kB h_hbar h_kB h_c h_pi).mp h_scale_eq
   have hcH : 0 < c * H := mul_pos h_c h_H
   have h2pi : 0 < 2 * Real.pi := by positivity
   intro h
