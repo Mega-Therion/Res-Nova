@@ -691,6 +691,7 @@ ThreeLabels.lean                 # SU(5)/heterotic lane
 
 # --- Master-equation spine (promoted from Chyren import 2026-12-01; candidates for Table 2 after review) ---
 AQUALWeakForm.lean               # weak-form AQUAL: kinetic density derivative, flux norm identity, zero solution
+AQUALFirstVariation.lean         # AQUAL kinetic first variation under an integrable bound
 GalaxyLawInverse.lean            # galaxy law g = mu_std(g/a0) g ... inverse: existence + uniqueness
 MasterEquationSpec.lean          # master-equation spec scaffold (was imported MasterEquationCore; canon core unchanged)
 
