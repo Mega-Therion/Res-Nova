@@ -104,6 +104,14 @@ The gas is not a source. On the same toy, \(\rho_\star+\rho_{\mathrm{ph}}[\rho_\
 
 This \(\Phi_L\) is not adopted. A source that omits gas also omits the Sun, and the solar limb would not deflect light. The optical map already requires one metric shared by light and gravitational waves, and it requires lensing mass to equal dynamical mass galaxy by galaxy. \(\Phi_L=\Psi_\star\) breaks both. It is the expression that moves the toy peak, and it is the expression the solar system rules out.
 
-## What this phase does not do
+## Scope
 
-It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). It does not adopt a lensing potential that ignores the gas.
+The claim stops at the flux. Galaxies and the solar system are scored with
+
+\[
+J_i=\frac{1}{4\pi G}\,\mu_{\mathrm{std}}\!\left(\frac{|\nabla\Psi|}{a_0}\right)\partial_i\Psi,
+\qquad
+\Phi=\Psi,
+\]
+
+and \(a_0\) the measured input. Cluster lensing offsets, including 1E 0657-56, are outside the claim. No collisionless density \(\rho_c\) is added. The potential \(\Phi_L=\Psi_\star\) is not adopted.
