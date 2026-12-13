@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-13 — the turn phase is an isomorphism [P], adjacent:** `BalancedArithmetic.fourthToPhase_phaseToFourth` and `BalancedArithmetic.phaseToFourth_fourthToPhase` prove the two composites of `phaseToFourth` and `fourthToPhase` are identities. Residues `0, 1, 2, 3` match `1, i, -1, -i` in both directions. **NOT claimed:** an isomorphism between the digit `0` and a rest mass, a temperature, or a value of `a0`. Canon unchanged.
+
 **2026-12-13 — the station does not halt itself [P], the freeze formula is [O]:** `BalancedArithmetic.no_uniform_station_halt` proves that for every `N` there is a `LoopCounter` station `n > N`. A uniform bound would contradict `BalancedArithmetic.counter_aleph0`. The adopted reading `M c^2 = n k T_* ln 3` takes `n` from outside the counter, at the closure, and then holds `M` fixed while `T` may fall. Nothing proved selects `n`. Written in `LIGHT_INFORMATION_GEOMETRY.md` §6. **NOT claimed:** a predicted particle mass, a value of `n`, or a derivation of `2E` from `balAdd`. Canon unchanged.
 
 **2026-12-13 — the turn phase is `k ↦ iᵏ` [P], adjacent:** `BalancedArithmetic.phaseToFourth_hom` proves `phaseToFourth (a + b) = phaseToFourth a * phaseToFourth b` for the map sending `0, 1, 2, 3` to `1, i, -1, -i`. `BalancedArithmetic.phaseToFourth_two` is `-1`. `BalancedArithmetic.phaseToFourth_four` is `1`. `lake env lean BalancedArithmetic.lean` exited 0. **NOT claimed:** a rapidity, a temperature, a spin connection, a value of `a0`, or an identification of the digit `0` with `M c^2`. Canon unchanged.
