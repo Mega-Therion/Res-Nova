@@ -316,6 +316,17 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-13 (Tier 14.5). ℝ³ shell asymptotics n=1 vs n≥2;
     -- ¬live AeST theorem; closes Tier 14.
     `AeSTR3ShellAsymptotics,
+    -- ADDED 2026-12-13 (Tier 15.1). Appendix-B finite-dim factorizations;
+    -- curved Acal still not live tensors.
+    `AeSTAppendixBFactorizations,
+    -- ADDED 2026-12-13 (Tier 15.2). (77) Minkowski depth; 5 sealed / 2 curved open.
+    `AeSTBSZ77MinkowskiDepth,
+    -- ADDED 2026-12-13 (Tier 15.3). Embed insufficient-witness ledger; ¬[C]→[D].
+    `AeSTEmbedInsufficientWitnesses,
+    -- ADDED 2026-12-13 (Tier 15.4). FLRW Hubble↔friction identity; blocks 1,2,4,5 owed.
+    `AeSTFLRWFrictionIdentity,
+    -- ADDED 2026-12-13 (Tier 15.5). ℝ³ shell ratio decay; ¬AeST theorem; closes Tier 15.
+    `AeSTR3ShellRatioDecay,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
