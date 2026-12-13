@@ -241,6 +241,24 @@ The 2026-07 draft asserted that this limit recovers a modified Poisson equation 
 \end{align}
 The matter metric gives $\tilde g_{00}=-(1+2\Psi)\,e^{2\chi}$, so the acceleration felt by a slow body is $-\nabla\Psi_{\mathrm{eff}}$ with $\Psi_{\mathrm{eff}}=\Psi+\delta\chi$. A strictly constant $\chi_0$ drops out of the force. No factor of $\pi$ is produced beyond the $4\pi G$ of the Einstein equation, and no factor of $H_0$ appears. The only new scale is the Compton length $m^{-1}$. Unless $\lambda_\chi$ is tuned far below unity, that length is microscopic and $\delta\chi$ is Yukawa-suppressed, so the galactic equation collapses to Newtonian Poisson. The adopted map $\mu_{\mathrm{std}}$ is not a solution of this system.
 
+The galactic law is a separate action. It is not a limit of $\mathcal{L}_T$. With $y=|\nabla\Psi|^2/a_0^2$ and $a_0$ the measured acceleration, the Bekenstein--Milgrom AQUAL action
+\begin{equation}
+    S_{\mathrm{gal}}[\Psi]
+    = -\int d^3x\left[
+        \frac{a_0^2}{8\pi G}\,F(y)+\rho_b\Psi
+    \right],
+    \qquad
+    F(y)=\sqrt{y+y^2}-\operatorname{arcsinh}\sqrt{y},
+\end{equation}
+has Euler--Lagrange equation
+\begin{equation}
+    \nabla\cdot\left(\mu_{\mathrm{std}}\!\left(\frac{|\nabla\Psi|}{a_0}\right)\nabla\Psi\right)
+    =4\pi G\rho_b,
+    \qquad
+    \mu_{\mathrm{std}}(x)=\frac{x}{\sqrt{1+x^2}}.
+\end{equation}
+The identification is $F'(y)=\mu_{\mathrm{std}}(\sqrt{y})$. No Stiefel bound and no factor of $H_0$ enter this variation. $a_0$ remains an input.
+
 The geometric bound fixes $\kappa \equiv 2\chi_0^2 = 1$. The factor $\pi$ that stood in the denominator of the 2026-07 draft is removed: no step of this section produces it. What the bound actually leaves is
 \begin{equation}
     \frac{\chi_0^2 \, c \, H_0}{\kappa} = \frac{c \, H_0}{2}.
