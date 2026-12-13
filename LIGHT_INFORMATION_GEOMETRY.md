@@ -88,3 +88,17 @@ phaseToFourth (a + b) = phaseToFourth a * phaseToFourth b.
 One step is `i`. Two steps are `i * i = -1`, the order-2 element. Four steps are `1`, since `4 = 0` in `ZMod 4`. This is algebra inside the proved phase. It is not a rapidity, not a temperature, and not a value of `a0`.
 
 This naming stays inside `balAdd`. It does not turn the digit `0` into the invariant mass `2E`. The vector sum `k_+ + k_-` and the balanced sum `(+1) + (-1) = 0` remain different additions. The counter is a reading of the second. The mass is a reading of the first.
+
+## 6. What halts the station `[P]` for the refusal, `[O]` for the freeze
+
+`BalancedArithmetic.no_uniform_station_halt` proves that for every proposed bound `N` there is a station `n > N`. The counter does not stop itself. Bounding every station would make `LoopCounter` finite and would contradict `counter_aleph0`.
+
+The halt is therefore external. The adopted reading is that the station is read once, at the closure, and then no longer advances the mass:
+
+```
+M c^2 = n k T_* ln 3.
+```
+
+`n` is the station at that reading. `T_*` is the temperature of the bath at that reading. `ln 3` is the negentropy of one held digit against the uniform mixture of three. After the reading, `M` stays and `T` may fall. Today's CMB temperature is that fallen bath, not `T_*`.
+
+This formula does not select `n`. `balAdd`, the twelve phase labels, and `phaseToFourth` do not select `n`. Read backwards, a known rest energy and today's `kT` only recover the ratio `M c^2 / (k T_CMB ln 3)`. That ratio is a clock reading. It is not a prediction of the mass.
