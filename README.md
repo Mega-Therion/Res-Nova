@@ -59,7 +59,7 @@ Res-Nova is a research program in modified gravity tested in the open:
 - It records what the data reject as well as what survives.
 - It machine-checks the mathematics in Lean 4.
 
-**What is proved.** `[P]` means a machine-checked theorem. It certifies mathematics, never physical ontology. Examples are `F_std' = x μ_std` (D1, `MuStdUniqueness.lean`) and the `μ_std` embedding in AeST (D9, `SZStdEmbedding.lean`); `c_T = c` (D8) is a structural derivation `[D]`.
+**What is proved.** `[P]` means that the encoded mathematical proposition is machine-checked from its stated definitions and assumptions. The tag alone does not complete a physical claim. Under R14 (`RULINGS.md`), every proof and claimed result must have a record in the physical-ontology proof ledger. A physics mapping identifies the actual system and referent, operational meaning, dimensions and units, regime and boundary/initial conditions, governing laws or constitutive relations, the derivation to the claimed consequence, and an observable test or falsifier. Until that bridge is complete, the associated physical conclusion remains `[O]` or `[C]` as appropriate; it is not promoted by a Lean proof. Results with no intended physical referent are recorded explicitly as `PURE-MATH` and cannot be used as physical evidence. See [`PHYSICAL_ONTOLOGY_MAPPING_2026-12-12.md`](PHYSICAL_ONTOLOGY_MAPPING_2026-12-12.md) and [`PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-12.csv`](PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-12.csv).
 
 **What was killed.** Each `[X]` is kept with its date:
 - μ = x/(1+x), which leaves a constant anomalous acceleration `≈ a₀` when extended into the solar system (2026-09-12, retired);
@@ -204,7 +204,7 @@ Claim tags follow [`docs/EPISTEMIC_TIER_LEGEND.md`](docs/EPISTEMIC_TIER_LEGEND.m
 
 | tag | meaning |
 | :-- | :-- |
-| `[P]` | **Proved**: a Lean theorem, no `sorry`, standard axioms. Mathematics only. |
+| `[P]` | **Proved**: the encoded theorem is checked by Lean, with no `sorry` and only approved axioms. A physical use must separately satisfy R14 and have a complete ontology/observable mapping. |
 | `[D]` | **Derived** here by an explicit, checkable argument (not machine-checked). |
 | `[E]` | **Empirical**: a measurement or comparison against a named dataset. |
 | `[C]` | **Cited** from the published literature (DOI given). |
