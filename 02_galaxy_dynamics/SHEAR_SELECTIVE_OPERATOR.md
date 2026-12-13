@@ -56,6 +56,32 @@ was evaluated on a periodic \(96^3\) grid, box \(3000\,\mathrm{kpc}\), cell \(31
 
 When the gas is the heavier baryon, the lensing peak does not sit on the galaxies. Leaving the gas out of the phantom source moves the peak by one cell at the lighter masses and does not move it at the heavier mass, because the gas still lenses as itself. This algebraic dust does not put the Bullet lensing peak on the collisionless galaxies.
 
+## The flux
+
+The flux that is AQUAL where rotation curves are scored, and Newtonian where \(|\nabla\Psi|\gg a_0\), is
+
+\[
+J_i=\frac{1}{4\pi G}\,\mu_{\mathrm{std}}\!\left(\frac{|\nabla\Psi|}{a_0}\right)\partial_i\Psi,
+\qquad
+\partial_i J_i=\rho_b,
+\qquad
+\Phi=\Psi.
+\]
+
+\(\Phi=\Psi\) is the vanishing of the anisotropic stress: light and slow bodies read one potential, so \(\gamma_{\mathrm{PPN}}=\Phi/\Psi=1\). No scalar is added, and no second tensor is required. In the solar vacuum \(\mu_{\mathrm{std}}\to 1\), so \(J_i\to\partial_i\Psi/(4\pi G)\) and the equation is Poisson. At the solar limb, \(g_N\approx 274\,\mathrm{m\,s^{-2}}\) and \(a_0=1.1607\times 10^{-10}\,\mathrm{m\,s^{-2}}\), so \(x\approx 2.36\times 10^{12}\) and
+
+\[
+1-\mu_{\mathrm{std}}(x)\approx\frac{1}{2x^2}\approx 9\times 10^{-26}.
+\]
+
+For a spherical galaxy the divergence integrates at once,
+
+\[
+\mu_{\mathrm{std}}\!\left(\frac{|\Psi'|}{a_0}\right)\Psi'=\frac{GM(<r)}{r^2}.
+\]
+
+The Bullet toy still stands. If lensing is read from this same \(\Psi\), the lensing density is baryons plus the phantom already computed, and that peak sits on the gas. This flux is the galaxy-plus-solar object. It is not a Bullet lens.
+
 ## What this phase does not do
 
-It does not choose the vacuum suppression. It does not pass Cassini. It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). The algebraic dust above is not the flux that satisfies both jobs.
+It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). It does not move the Bullet peak onto the galaxies.
