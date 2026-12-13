@@ -455,6 +455,12 @@ lean_lib «ResNovaFormal» where
     `AeSTCurvedVsPinnedWall,
     -- ADDED 2026-12-13 (Tier 28.5). Tier 28 scope wall; closes Tier 28.
     `AeSTTier28ScopeWall,
+    -- ADDED 2026-12-13 (H0). Substrate identification SIP packet.
+    `SubstrateIdentificationPacket,
+    -- ADDED 2026-12-13 (H1). Constitutive μ_std selection packet.
+    `ConstitutiveSelectionPacket,
+    -- ADDED 2026-12-13 (H3). Bridge 001D Dirac stratum slice.
+    `Bridge001DDiracSlice,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
