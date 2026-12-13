@@ -20,4 +20,4 @@ R12 says a host acceleration that is constant across a system is free fall and i
 
 ## What this does not do
 
-It does not derive the quasistatic galaxy equation from the AeST action in the free-fall frame. That bridge is still the one named in `PHYSICAL_ONTOLOGY_MAPPING_2026-12-12.md`. It does not refit SPARC, move a_0, or score the dwarfs again. The dwarf column already in the ledger, χ² = 306.1 on the dwarf's own field, is the R12 score. The constant-host column, χ² = 625.2, stays the extrapolation R1 placed outside the galaxy law.
+It does not derive the quasistatic galaxy equation from the AeST action in the free-fall frame. That bridge is still the one named in `PHYSICAL_ONTOLOGY_MAPPING_2026-12-12.md`. It does not refit SPARC, move a_0, or score the dwarfs again. The dwarf column already in the ledger, χ² = 306.1, is the sum of the 45 separate residuals. Each dwarf is scored on its own field. The constant-host column, χ² = 625.2, stays the extrapolation R1 placed outside the galaxy law.
