@@ -85,7 +85,7 @@ The `ZMod 4` factor is the turn. `BalancedArithmetic.lean` defines `phaseToFourt
 phaseToFourth (a + b) = phaseToFourth a * phaseToFourth b.
 ```
 
-One step is `i`. Two steps are `i * i = -1`, the order-2 element. Four steps are `1`, since `4 = 0` in `ZMod 4`. This is algebra inside the proved phase. It is not a rapidity, not a temperature, and not a value of `a0`.
+One step is `i`. Two steps are `i * i = -1`, the order-2 element. Four steps are `1`, since `4 = 0` in `ZMod 4`. The inverse `fourthToPhase` reads the roots back to residues, `1, i, -1, -i` to `0, 1, 2, 3`. `fourthToPhase_phaseToFourth` and `phaseToFourth_fourthToPhase` say the two composites are identities, so the turn and the fourth roots are isomorphic. This is algebra inside the proved phase. It is not a rapidity, not a temperature, and not a value of `a0`.
 
 This naming stays inside `balAdd`. It does not turn the digit `0` into the invariant mass `2E`. The vector sum `k_+ + k_-` and the balanced sum `(+1) + (-1) = 0` remain different additions. The counter is a reading of the second. The mass is a reading of the first.
 

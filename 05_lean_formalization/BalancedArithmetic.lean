@@ -194,6 +194,21 @@ theorem phaseToFourth_hom (a b : ZMod 4) :
     phaseToFourth (a + b) = phaseToFourth a * phaseToFourth b := by
   fin_cases a <;> fin_cases b <;> rfl
 
+/-- Inverse of `phaseToFourth`: read a fourth root back as a residue. -/
+def fourthToPhase : FourthRoot → ZMod 4
+  | .one => 0
+  | .i => 1
+  | .neg => 2
+  | .negI => 3
+
+theorem fourthToPhase_phaseToFourth (k : ZMod 4) :
+    fourthToPhase (phaseToFourth k) = k := by
+  fin_cases k <;> rfl
+
+theorem phaseToFourth_fourthToPhase (r : FourthRoot) :
+    phaseToFourth (fourthToPhase r) = r := by
+  cases r <;> rfl
+
 /-! ## The interior of held 0: phase × station -/
 
 /-- **The loop-counter inside held `0`.** Phase (turn mod 4 × loop mod 3)
