@@ -61,3 +61,22 @@ The later regimes are not calculated from `M`:
 - the cosmos is the null seam, where only light remains.
 
 Listing them after the rest mass is the cascade order. It is not a derivation of those laws from `k_+ + k_-`. The order is: null rays, the naming of those rays by `{-1, 0, +1}`, the rapidity to the cancellation frame, the invariant mass, and only then the existing regimes of the theory.
+
+## 5. What the loop counter counts `[O]`
+
+`BalancedArithmetic.lean` proves that `(+1) + (-1)` under `balAdd` is the digit `held` (`0`), and that the interior of that digit is the loop counter
+
+```
+LoopCounter = (ZMod 4 × ZMod 3) × ℕ.
+```
+
+Phase by station, station unbounded, cardinality `ℵ₀`. The file makes no physical claim. This section names what that counter counts. It does not change the proofs.
+
+The counter counts returns of one and the same closure. The base point does not advance.
+
+- Station `0` is the start, before any return.
+- The first return is the holonomy `-1`. A fermion transported once around the closed loop is the state it started as, multiplied by `-1`.
+- The second return is the holonomy `(+1)`, because `(-1)` composed with `(-1)` is `+1`. The state matches itself.
+- Further stations continue the same way. The `ℕ` factor is how many times the closure has been traversed. The `ZMod 4 × ZMod 3` factor is the phase already proved inside `0`. This note does not identify that phase with a rapidity, a spin connection, or a temperature.
+
+This naming stays inside `balAdd`. It does not turn the digit `0` into the invariant mass `2E`. The vector sum `k_+ + k_-` and the balanced sum `(+1) + (-1) = 0` remain different additions. The counter is a reading of the second. The mass is a reading of the first.
