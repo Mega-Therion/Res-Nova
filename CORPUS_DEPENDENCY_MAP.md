@@ -19,7 +19,7 @@ Every document, claim, and equation in the 138-manuscript corpus is categorized 
 
 1. **Root Nodes (`[O]` Research Targets):** Foundational hypotheses upon which downstream results depend, but which currently lack first-principles variational proofs (e.g., the constitutive uniqueness of $\mu(x)$, the $a_0$ scale normalization, the $\Omega_\Lambda = \ln 2$ cosmology conjecture).
 2. **Bridge Nodes (Intermediate Reductions & Fits):** Manifold reductions, AQUAL Euler–Lagrange expansions, and SPARC empirical calibrations that connect root hypotheses to physical observables.
-3. **Leaf Nodes (`[P]` Formally Certified Theorems):** Mechanically kernel-verified algebraic propositions in Lean 4 (e.g., Casimir eigenvalues, spectral gaps, polynomial identities, dual-channel variational derivatives) whose mathematical validity is independent of physical ontology.
+3. **Leaf Nodes (`[P]` Formally Certified Theorems):** Mechanically kernel-verified mathematical propositions in Lean 4. Each proof is separately recorded in the R14 physical-ontology ledger. A formal leaf supports a physical claim only when its physical referent, operational quantities, units, regime, governing-law bridge, observable consequence, and falsifier are mapped. A result with no intended physical target is labeled `PURE-MATH` and is not physical evidence.
 
 ---
 
@@ -77,4 +77,4 @@ graph TD
 ### Quarantine Directives
 1. **Quarantine of Unproved Cosmological Attractors:** Narrative claims asserting that $\Omega_\Lambda = \ln 2$ is a "derived prediction" are strictly quarantined to the *Motivational Narrative Annex* until a covariant curved-spacetime Lagrangian derivation is produced.
 2. **Quarantine of Silent Constitutive Inversion:** In all technical documentation, single-channel $\operatorname{arcsinh}$ is quarantined as correspondence-false (`PAPER_01_NOTICE.md`). Dual-channel $\mu(x)=x/(1+x)$ is proved `[P]` as an algebraic derivative identity, with its physical uniqueness in nature tagged `[O]`.
-3. **Hard Boundary on Kernel Verification:** `[P]` tags exclusively certify deductive inference within Lean's kernel from stated definitions; they certify zero physical ontology.
+3. **Hard Boundary on Kernel Verification (R14):** `[P]` certifies deductive inference within Lean's kernel from stated definitions and assumptions. It does not complete a physical claim by itself. Every proof and claimed result must have a physical-ontology ledger row; an incomplete physical bridge remains `[O]` or `[C]` as appropriate, while a theorem with no physical target is recorded `PURE-MATH` and cannot be used as physical support.
