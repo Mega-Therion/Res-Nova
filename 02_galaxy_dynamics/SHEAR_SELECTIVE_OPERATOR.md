@@ -82,6 +82,28 @@ For a spherical galaxy the divergence integrates at once,
 
 The Bullet toy still stands. If lensing is read from this same \(\Psi\), the lensing density is baryons plus the phantom already computed, and that peak sits on the gas. This flux is the galaxy-plus-solar object. It is not a Bullet lens.
 
+## Lensing potential
+
+Light deflection is
+
+\[
+\boldsymbol{\alpha}=\frac{2}{c^2}\int\nabla_\perp\Phi_L\,dl.
+\]
+
+The live optical map sets \(\Phi_L=\Psi\), the same potential as the flux above. The Bullet toy then puts the projected peak on the gas.
+
+The potential that sits on the galaxies instead is the AQUAL potential of the collisionless density alone,
+
+\[
+\partial_i\left(\mu_{\mathrm{std}}\!\left(\frac{|\nabla\Psi_\star|}{a_0}\right)\partial_i\Psi_\star\right)=4\pi G\rho_\star,
+\qquad
+\Phi_L=\Psi_\star.
+\]
+
+The gas is not a source. On the same toy, \(\rho_\star+\rho_{\mathrm{ph}}[\rho_\star]\) peaks on the galaxies, within one cell of \(x=0\).
+
+This \(\Phi_L\) is not adopted. A source that omits gas also omits the Sun, and the solar limb would not deflect light. The optical map already requires one metric shared by light and gravitational waves, and it requires lensing mass to equal dynamical mass galaxy by galaxy. \(\Phi_L=\Psi_\star\) breaks both. It is the expression that moves the toy peak, and it is the expression the solar system rules out.
+
 ## What this phase does not do
 
-It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). It does not move the Bullet peak onto the galaxies.
+It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). It does not adopt a lensing potential that ignores the gas.
