@@ -134,6 +134,66 @@ theorem charges_pair_to_zero :
 theorem phase_twelve : Fintype.card (ZMod 4 × ZMod 3) = 12 := by
   rw [Fintype.card_prod, ZMod.card 4, ZMod.card 3]
 
+/-! ## The turn phase as fourth roots of unity -/
+
+/-- The multiplicative form of the turn coordinate `ZMod 4`:
+    one step, two steps, three steps, and the identity. -/
+inductive FourthRoot
+  | one
+  | i
+  | neg
+  | negI
+  deriving DecidableEq, Repr
+
+namespace FourthRoot
+
+/-- Multiplication of fourth roots. `i * i = neg`, and `i` four times is `one`. -/
+def mul : FourthRoot → FourthRoot → FourthRoot
+  | one,  x    => x
+  | x,    one  => x
+  | i,    i    => neg
+  | i,    neg  => negI
+  | i,    negI => one
+  | neg,  i    => negI
+  | neg,  neg  => one
+  | neg,  negI => i
+  | negI, i    => one
+  | negI, neg  => i
+  | negI, negI => neg
+
+instance : Mul FourthRoot := ⟨mul⟩
+
+theorem i_sq : i * i = neg := rfl
+
+theorem i_pow_four : i * i * i * i = one := rfl
+
+theorem neg_sq : neg * neg = one := rfl
+
+end FourthRoot
+
+/-- `k ↦ iᵏ` on the turn phase. This is the group homomorphism from
+    `(ZMod 4, +)` to the fourth roots under multiplication.
+    Algebra only: no rapidity, no temperature, no mass. -/
+def phaseToFourth : ZMod 4 → FourthRoot
+  | 0 => .one
+  | 1 => .i
+  | 2 => .neg
+  | 3 => .negI
+
+theorem phaseToFourth_zero : phaseToFourth 0 = .one := rfl
+
+theorem phaseToFourth_one : phaseToFourth 1 = .i := rfl
+
+/-- Two steps of the generator are the order-2 element. -/
+theorem phaseToFourth_two : phaseToFourth 2 = .neg := rfl
+
+/-- Four steps are the identity, since `4 = 0` in `ZMod 4`. -/
+theorem phaseToFourth_four : phaseToFourth 4 = .one := rfl
+
+theorem phaseToFourth_hom (a b : ZMod 4) :
+    phaseToFourth (a + b) = phaseToFourth a * phaseToFourth b := by
+  fin_cases a <;> fin_cases b <;> rfl
+
 /-! ## The interior of held 0: phase × station -/
 
 /-- **The loop-counter inside held `0`.** Phase (turn mod 4 × loop mod 3)

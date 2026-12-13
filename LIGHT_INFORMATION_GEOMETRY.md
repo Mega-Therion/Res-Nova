@@ -77,6 +77,14 @@ The counter counts returns of one and the same closure. The base point does not 
 - Station `0` is the start, before any return.
 - The first return is the holonomy `-1`. A fermion transported once around the closed loop is the state it started as, multiplied by `-1`.
 - The second return is the holonomy `(+1)`, because `(-1)` composed with `(-1)` is `+1`. The state matches itself.
-- Further stations continue the same way. The `ℕ` factor is how many times the closure has been traversed. The `ZMod 4 × ZMod 3` factor is the phase already proved inside `0`. This note does not identify that phase with a rapidity, a spin connection, or a temperature.
+- Further stations continue the same way. The `ℕ` factor is how many times the closure has been traversed. The `ZMod 3` factor stays the digit alphabet.
+
+The `ZMod 4` factor is the turn. `BalancedArithmetic.lean` defines `phaseToFourth : ZMod 4 → FourthRoot` by `k ↦ iᵏ`, with `FourthRoot = {1, i, -1, -i}`, and proves it is a homomorphism:
+
+```
+phaseToFourth (a + b) = phaseToFourth a * phaseToFourth b.
+```
+
+One step is `i`. Two steps are `i * i = -1`, the order-2 element. Four steps are `1`, since `4 = 0` in `ZMod 4`. This is algebra inside the proved phase. It is not a rapidity, not a temperature, and not a value of `a0`.
 
 This naming stays inside `balAdd`. It does not turn the digit `0` into the invariant mass `2E`. The vector sum `k_+ + k_-` and the balanced sum `(+1) + (-1) = 0` remain different additions. The counter is a reading of the second. The mass is a reading of the first.
