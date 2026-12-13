@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-13 — lensing potential written and not adopted [O], canon unchanged:** Deflection is `(2/c²) ∫ ∇_⊥ Φ_L dl`. The live map keeps `Φ_L = Ψ`. The potential that peaks on the galaxies in the Bullet toy is `Φ_L = Ψ_★`, the AQUAL potential of the collisionless density alone. Omitting gas also omits the Sun, so the limb would not deflect. Not adopted. Written in `SHEAR_SELECTIVE_OPERATOR.md`. **NOT claimed:** a Bullet solution or a second metric.
+
 **2026-12-13 — the galaxy-solar flux is AQUAL with one potential [C] for the flux, [O] for lensing, canon unchanged:** `J_i = μ_std(|∇Ψ|/a₀) ∂_i Ψ / (4πG)` with `Φ = Ψ`. The solar limb has `x ≈ 2.36×10^12`, so `1 − μ_std ≈ 9×10^{-26}`. A spherical galaxy integrates to `μ Ψ' = GM(<r)/r²`. Lensing from this same `Ψ` still has the Bullet peak on the gas. Written in `SHEAR_SELECTIVE_OPERATOR.md`. **NOT claimed:** a derived `a₀`, or a Bullet solution.
 
 **2026-12-13 — algebraic phantom dust fails the Bullet toy [D], canon unchanged:** On a 96³ grid, QUMOND `ρ_ph` from `μ_std` with the gas heavier than the galaxies puts the projected lensing peak on the gas at separations 200 and 250 kpc. Leaving the gas out of the source shifts that peak by one 31 kpc cell at the lighter masses and leaves it on the gas at `2×10^14 M_sun`. Recorded in `02_galaxy_dynamics/SHEAR_SELECTIVE_OPERATOR.md`. **NOT claimed:** a fit to 1E 0657-56, or a flux that passes Cassini.
