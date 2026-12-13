@@ -66,7 +66,7 @@ Design tokens are defined verbatim in web/tokens.css. All badges pair color with
 Screen 1: Landing & Live Epistemic Telemetry (/)
 ```
 +---------------------------------------------------------------------------------------------------+
-| RES NOVA  [{{RELEASE_TAG}}]   Claims   Lean Declarations   Predictions   Kills (mu_dual +)  [⌘K] |
+| RES NOVA  [{{RELEASE_TAG}}]   Claims   Lean Declarations   Predictions   Kills (mu_dual falsified 2026-09-12)  [⌘K] |
 +---------------------------------------------------------------------------------------------------+
 | FORMAL FOUNDATIONAL PHYSICS IN LEAN 4                                    [CI GATE: {{GATE_STATUS}}]|
 | 302 gated modules on live main · 0 sorry in gated imports · Galaxy-scoped AeST (GR verbatim else) |
@@ -129,7 +129,7 @@ scripts/check_census_diff.py blocks any PR where [P] substantive theorem count d
 Only commits signed by the repository owner's authorized SSH/GPG signing key (allowed_signers) may modify census.lock.json or add census-ack/*.json records.
 
 ### 3. Physical-Ontology Pipeline (2026-12-12 Ruling) & OpenTimestamps Trust Model
-302-Module Triage Waves: scripts/seed_ontology_stubs.py auto-classifies DEFINITION-ONLY and PURE-MATH declarations and emits UNMAPPED YAML stubs for physics claims. Authoring proceeds in 4 waves: Wave 1 (quarantine dependents of mu_dual), Wave 2 (claims cited in the 5-paper Zenodo batch), Wave 3 (Euclid DR1 predictions + [E-RETRO] benchmarks), Wave 4 (remaining physics modules).
+302-Module Triage Waves: scripts/seed_ontology_stubs.py auto-classifies DEFINITION-ONLY and PURE-MATH declarations and emits UNMAPPED YAML stubs for physics claims. Authoring proceeds in 4 waves: Wave 1 (quarantine dependents of mu_dual, falsified 2026-09-12), Wave 2 (claims cited in the 5-paper Zenodo batch), Wave 3 (Euclid DR1 predictions + [E-RETRO] benchmarks), Wave 4 (remaining physics modules).
 OpenTimestamps (.ots) Trust Model & UI States:
 RFC 8785 JSON Canonicalization (JCS) produces deterministic bytes → SHA-256 → ots stamp.
 Two Distinct UI States: Upon initial submission to public OTS calendar servers, a proof is in PENDING CALENDAR ATTESTATION state (relies on calendar server inclusion promise; UI explicitly badges OTS: PENDING — NOT YET BITCOIN-ANCHORED). Once ots upgrade succeeds after Bitcoin block confirmation (~1–2 hours), the upgraded .ots file is committed and the UI upgrades the badge to OTS: BITCOIN-CONFIRMED (Block #{{BTC_HEIGHT}}) (trustless cryptographic proof-of-existence). Dual-anchored with a Zenodo pre-registration deposit.
