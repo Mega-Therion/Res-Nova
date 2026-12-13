@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-13 — shear-selective phase opened [O], canon unchanged:** AQUAL stays the galaxy action (`6e6c3351`). A single scalar cannot kill its traceless stress without killing the gradient. `02_galaxy_dynamics/SHEAR_SELECTIVE_OPERATOR.md` defines a tensor flux whose divergence is the AQUAL equation and whose traceless part is a separate requirement, zero in the solar vacuum. For a spherical potential the divergence and the shear invariant are independent combinations of `(Ψ'', Ψ'/r)`. **NOT claimed:** a flux that satisfies both, a Cassini pass, or a derived `a₀`.
+
 **2026-12-13 — the galaxy sector is the AQUAL action [C], canon unchanged:** `S_gal` in `PRD_Relativistic_Extension.tex` uses `F(y) = √(y+y²) − arcsinh √y` with `y = |∇Ψ|²/a₀²`. Its variation is `∇·(μ_std(|∇Ψ|/a₀) ∇Ψ) = 4π G ρ_b` because `F'(y) = √(y/(1+y)) = μ_std(√y)`. This action is not a limit of `L_T`. `a₀` stays a measured input. **NOT claimed:** a derivation of `a₀` or of `μ_std` from the Stiefel bound.
 
 **2026-12-13 — the static galaxy equation is Newtonian plus a heavy scalar [D], canon unchanged:** With the scalar kinetic term and potential repaired so that `L_T` matches `M_pl² R`, the static linearization about `χ₀ = 1/√2` is `∇²Ψ = 4π G ρ_b` and `(-∇² + 4 λ_χ M_pl²) δχ = ρ_b / M_pl²`, with `Ψ_eff = Ψ + δχ`. No `π` beyond Einstein's `4π G`, and no `H_0`. `μ_std` is not recovered. Written in `PRD_Relativistic_Extension.tex`. **NOT claimed:** a derived `a0`.
