@@ -57,6 +57,7 @@ TARGETS=(
   ChiralMirror.lean \
   TriScaleDynamicalFractal.lean \
   AQUALWeakForm.lean \
+  AQUALFirstVariation.lean \
   GalaxyLawInverse.lean \
   MasterEquationSpec.lean \
   DoubletTripletSplit.lean \
