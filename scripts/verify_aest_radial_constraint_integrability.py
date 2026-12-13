@@ -69,6 +69,16 @@ def main() -> None:
     )
     assert sp.simplify(divergence_from_vector - div_Pi_vec) == 0
 
+    # Explicit radial right inverse for the momentum constraint:
+    # v(r) = -1/(2 r^2) integral_0^r s^2 F(s) ds.
+    rr, ss = sp.symbols("rr ss", positive=True)
+    radial_F = sp.Function("radial_F")
+    radial_integral = sp.Integral(ss**2 * radial_F(ss), (ss, 0, rr))
+    radial_v = -radial_integral / (2 * rr**2)
+    assert sp.simplify(
+        sp.diff(radial_v, rr) + 2 * radial_v / rr + radial_F(rr) / 2
+    ) == 0
+
     # Negative quadratic coefficient for every nonzero k.
     C0 = -K2 * Q0**2 / (8 * k**2 * (k**2 + K2 * Q0**2))
     assert sp.simplify(
@@ -82,6 +92,7 @@ def main() -> None:
     print("[PASS] full linearized Hamiltonian constraint is satisfied")
     print("[PASS] longitudinal ADM vector momentum crosswalk is consistent")
     print("[PASS] full linearized momentum constraint is satisfied (Pi^ij=0)")
+    print("[PASS] explicit radial momentum-constraint right inverse identity")
     print("[PASS] live P_Y quadratic coefficient is negative for k > 0")
     print("[SCOPE] no Fredholm, Sobolev, nonlinear IFT, or boundary-energy proof claimed")
 
