@@ -233,7 +233,15 @@ As the Universe expands and Hubble friction ($3H\dot{\chi}$) dominates, the osci
 
 Once the field stops oscillating, it ceases to behave as a pressureless fluid. The macroscopic "dark matter" phase transitions back into the rigid geometric vacuum.
 
-In the static, spherically symmetric limit of a galaxy, the coupling of the remaining field energy to the local baryonic density gradient $\nabla \rho_b$ recovers the weak-field modified Poisson equation. The geometric bound fixes $\kappa \equiv 2\chi_0^2 = 1$. The factor $\pi$ that stood in the denominator of the 2026-07 draft is removed: no step of this section produces it. What the bound actually leaves is
+The 2026-07 draft asserted that this limit recovers a modified Poisson equation and then wrote down an acceleration scale. The equation itself is the following. Two repairs are required before it can be varied. The written $\mathcal{L}_T$ is dimensionally inhomogeneous: $M_{pl}^2 R$ has dimension mass$^4$, while $-\frac12(\nabla\chi)^2$ and $V=\lambda_\chi M_{pl}^2(\chi^2-\frac12)^2$ do not. The consistent order-parameter normalization is $M_{pl}^2\bigl(-\frac12(\nabla\chi)^2\bigr)$ and $V=\lambda_\chi M_{pl}^4(\chi^2-\frac12)^2$. About the minimum $\chi_0=1/\sqrt{2}$, where $V'(\chi_0)=0$ and $V''(\chi_0)=4\lambda_\chi M_{pl}^4$, a static weak-field perturbation $\chi=\chi_0+\delta\chi$ then satisfies
+\begin{align}
+    \nabla^2 \Psi &= 4\pi G \rho_b, \\
+    \bigl(-\nabla^2 + m^2\bigr)\delta\chi &= \frac{\rho_b}{M_{pl}^2}, \\
+    m^2 &= 4\lambda_\chi M_{pl}^2.
+\end{align}
+The matter metric gives $\tilde g_{00}=-(1+2\Psi)\,e^{2\chi}$, so the acceleration felt by a slow body is $-\nabla\Psi_{\mathrm{eff}}$ with $\Psi_{\mathrm{eff}}=\Psi+\delta\chi$. A strictly constant $\chi_0$ drops out of the force. No factor of $\pi$ is produced beyond the $4\pi G$ of the Einstein equation, and no factor of $H_0$ appears. The only new scale is the Compton length $m^{-1}$. Unless $\lambda_\chi$ is tuned far below unity, that length is microscopic and $\delta\chi$ is Yukawa-suppressed, so the galactic equation collapses to Newtonian Poisson. The adopted map $\mu_{\mathrm{std}}$ is not a solution of this system.
+
+The geometric bound fixes $\kappa \equiv 2\chi_0^2 = 1$. The factor $\pi$ that stood in the denominator of the 2026-07 draft is removed: no step of this section produces it. What the bound actually leaves is
 \begin{equation}
     \frac{\chi_0^2 \, c \, H_0}{\kappa} = \frac{c \, H_0}{2}.
 \end{equation}
