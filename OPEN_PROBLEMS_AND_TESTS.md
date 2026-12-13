@@ -78,6 +78,8 @@ The O2 section above is unchanged. The 2026-10-16 blocker said this row cannot c
 
 **Pressure scale (2026-12-13) `[D]`.** `scripts/a0_highz_pressure_scale_test.py` was executed on the full RC100 table. The output matches `02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json`. Median `σ₀/V_c = 0.202`. At the published Burkert correction (`s=1`, `N=95`) the shape slope is `n=-0.277` with 95% interval `[-0.719, 0.152]`: constant (`n=0`) is inside, Hubble (`n=1`) is outside. Removing the correction (`s=0`) gives `n=-0.279`, interval `[-0.792, 0.235]`. Doubling it (`s=2`) gives `n=0.313`, interval `[-0.062, 0.712]`, still excluding `n=1`. Tripling it (`s=3`) gives `n=0.648`, interval `[0.235, 1.097]`, which excludes a constant and includes Hubble. The published correction does not manufacture an `H(z)` shape. A correction about three times the published term would.
 
+**Beam smearing (2026-12-13) `[D]`.** `scripts/a0_highz_resolution_test.py` was executed on the same RC100 rows. The output matches `02_galaxy_dynamics/A0_HIGHZ_RESOLUTION_TEST.json`. One median beam, `0.53"` (per-galaxy PSFs are not in the table). `N=95`. Spearman of `ln a0` against `beam/R_e` is `-0.023` (`p=0.83`). The OLS slope of `ln a0` on `ln(beam/R_e)`, with `z` and mass controlled, is `0.195` with 95% interval `[-0.233, 0.604]`, which contains zero. Across `z=0.6` to `2.6` that interval moves `ln a0` by `[-0.085, 0.219]`. The Hubble shape moves it by `+1.026`. This proxy does not produce the Hubble trend. It does not use a per-galaxy PSF, so mixed AO and seeing-limited beams remain untested.
+
 ---
 
 ## O3 — `\Omega_\Lambda = \ln 2`
