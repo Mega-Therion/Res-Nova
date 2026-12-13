@@ -89,27 +89,38 @@ All proofs compile cleanly (`RESULT: PASS`) under standard foundational axioms `
 
 ---
 
-## 3. Comparison with Empirical SPARC Measurement
+## 3. Comparison with the Live Empirical SPARC Measurement
 
-The derived first-principles thermodynamic output is:
-$$a_{\text{pred}} = 1.0 \cdot c H_0.$$
+The Lean scale-comparison theorem gives the coefficient
+$$a_{\mathrm{scale}} = c H_0,$$
+where the numerical result is an algebraic comparison of two separately defined temperature scales, not an accelerated-detector equilibrium condition in de Sitter.
 
-Evaluating this prediction with cosmological parameters frozen at $H_0 = 67.4\text{ km s}^{-1}\text{ Mpc}^{-1} \approx 2.1843 \times 10^{-18}\text{ s}^{-1}$ and $c = 2.99792458 \times 10^8\text{ m s}^{-1}$:
-$$a_{\text{pred}} = (2.99792458 \times 10^8\text{ m s}^{-1}) \times (2.1843 \times 10^{-18}\text{ s}^{-1}) \approx \mathbf{6.548 \times 10^{-10}\text{ m s}^{-2}}.$$
+Using the frozen comparison value $H_0 = 67.4\text{ km s}^{-1}\text{ Mpc}^{-1} \approx 2.1843 \times 10^{-18}\text{ s}^{-1}$ and $c = 2.99792458 \times 10^8\text{ m s}^{-1}$:
+$$cH_0 \approx 6.5484 \times 10^{-10}\text{ m s}^{-2}.$$
 
-### Empirical Comparison:
-- **Measured SPARC acceleration (`A0_MEASUREMENT.json`):**
-  $$a_0^{\text{SPARC}} = (1.116 \pm 0.128_{\text{stat}} \pm 0.097_{\text{syst}}) \times 10^{-10}\text{ m s}^{-2} = (1.116 \pm 0.161) \times 10^{-10}\text{ m s}^{-2}\quad (\pm 14.4\%).$$
-- **Ratio / Discrepancy:**
-  $$\frac{a_{\text{pred}}}{a_0^{\text{SPARC}}} = \frac{6.548 \times 10^{-10}}{1.116 \times 10^{-10}} \approx \mathbf{5.867}.$$
-  $$\text{Relative Error} = \frac{6.548 - 1.116}{1.116} = \mathbf{+486.7\%} \quad (\approx 33.7\sigma\text{ miss}).$$
+### Empirical comparison — current live μ_std row
 
-### Epistemic Assessment:
-The derived first-principles thermodynamic horizon scale ($\xi = 1$) misses the empirical SPARC acceleration $a_0$ by a factor of $\approx 5.87$, failing the $14.4\%$ empirical bound. Inserting an extra divisor of $2\pi$ yields $a_0 = \frac{cH_0}{2\pi} \approx 1.042 \times 10^{-10}\text{ m s}^{-2}$ (which matches $a_0^{\text{SPARC}}$ within $0.46\sigma$ / $\xi_{\text{SPARC}} = 0.170 \pm 0.025$), but this divisor **does not arise from the action or the standalone Unruh/Gibbons–Hawking scale comparison**.
+The August 2026 `A0_MEASUREMENT.json` value $1.1163\times10^{-10}\text{ m s}^{-2}$ is explicitly marked **SUPERSEDED** in that file. The live distance-corrected T1 baseline is the 175-galaxy μ_std result in `A0_DISTANCE_CORRECTED_2026-09-16.json`:
 
-**Literature note:** the $\approx 2\pi$ (or $\approx 6$) normalization is not a divisor invented for this fit — it is the form independently reported across the MOND literature for over a decade: Milgrom (2015, *Phys. Rev. D* 91, 044009) states $a_0 \approx cH_0/2\pi$ explicitly when discussing $a_0$'s secular time-variation; Sanders (2019, *MNRAS* 485, 513) independently reports $a_0 \approx cH_0/6$; Milgrom's review (2020, arXiv:2001.09729, "The $a_0$–cosmology connection in MOND") surveys the full family of order-unity normalizations ($cH_0$, $c^2\Lambda^{1/2}$, $c^2/U$) without settling on one. So this repo's $\xi \approx 1/2\pi$ finding **reproduces the literature's standard framing of the coincidence**, not an ad hoc correction. What genuinely is new here — and remains `[O]` — is that Theorem A shows the $2\pi$ does not emerge from the standalone Unruh/Gibbons-Hawking scale comparison; the accelerated de Sitter detector response is a distinct quadrature relation, and the galaxy-scale normalizing factor remains undetermined.
+$$a_0^{\mathrm{SPARC}} = 1.1606685\times 10^{-10}\text{ m s}^{-2},$$
+with bootstrap 68% interval $[1.0594,1.2324]\times10^{-10}\text{ m s}^{-2}$ and 95% interval $[0.9725,1.2950]\times10^{-10}\text{ m s}^{-2}$.
 
-Therefore, Theorem A confirms mathematically that **the $2\pi$ divisor is NOT derived** from horizon thermodynamics (`[P]`), and the relation $a_0 = \xi c H_0$ remains an open phenomenological hypothesis (`[O]`) whose empirical validity must be decided by redshift evolution (Workstream B). Note that the *direction* of that evolution is itself a fork, not a foregone conclusion: $a_0 \propto H(z)$ (kinematic, $n \approx 1.5$ in the matter era) and $a_0 \propto \sqrt{\Lambda}$ (anthropic, $n = 0$ exactly) are opposite predictions. See §4.
+The standalone-scale coefficient is therefore
+$$\frac{cH_0}{a_0^{\mathrm{SPARC}}} \approx 5.642,$$
+or approximately 464.2% above the live T1 central estimate. It is not a detector-temperature prediction.
+
+Inserting a divisor of $2\pi$ gives
+$$\frac{cH_0}{2\pi} \approx 1.0422\times10^{-10}\text{ m s}^{-2},$$
+which is approximately 10.2% below the live T1 central estimate. It lies just below the reported 68% bootstrap interval, but inside the 95% interval. The measured ratio is $\xi=a_0/(cH_0)\approx0.17725$, with the T1 bootstrap 68% interval $[0.16178,0.18821]$ and 95% interval $[0.14850,0.19775]$.
+
+### Epistemic assessment
+
+The scale-comparison theorem yields $a=cH_0$ and does not derive the extra $1/(2\pi)$. The empirical proximity of $cH_0/(2\pi)$ to the SPARC range is a phenomenological comparison, not a derivation from the Res-Nova action and not a physical consequence of the detector-temperature formula. The live $a_0$ value above supersedes the 171-galaxy legacy extraction. The physical origin of the normalization remains open [O].
+
+**Literature note:** Milgrom (2015, *Phys. Rev. D* 91, 044009) discusses an $a_0\sim cH_0/(2\pi)$ relation in the context of secular time variation; Sanders (2019, *MNRAS* 485, 513) reports an approximately $cH_0/6$ comparison; Milgrom's 2020 review (arXiv:2001.09729) surveys multiple order-unity cosmological normalizations. These are contextual literature comparisons, not a derivation for this model. The physical accelerated-de Sitter detector response is separately given by Deser & Levin (1997, DOI: 10.1088/0264-9381/14/9/003), as described in §1.B.
+
+The empirical validity and possible redshift evolution of $a_0$ remain open. The competing scalings $a_0\propto H(z)$ and $a_0\propto\sqrt{\Lambda}$ are distinct hypotheses, not consequences of the algebraic scale comparison. See §4.
+
 
 ## 4. The Anthropic Branch: A Severable Module for the $a_0(z)$ Fork
 
