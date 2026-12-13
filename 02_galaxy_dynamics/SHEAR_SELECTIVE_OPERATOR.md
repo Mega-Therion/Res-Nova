@@ -38,6 +38,24 @@ E_{ij}E^{ij}=\frac23\left(\Psi''-\frac{1}{r}\Psi'\right)^2,
 
 where \(E_{ij}=\partial_i\partial_j\Psi-\frac13\delta_{ij}\nabla^2\Psi\). The divergence and the shear are two combinations of the same pair \((\Psi'',\Psi'/r)\). They are independent: a spherical mass distribution can change one without copying the other. So the split is meaningful inside a galaxy, not only for a non-spherical tide.
 
+## Bullet toy, 2026-12-13
+
+The algebraic dust built from the QUMOND residual of \(\mu_{\mathrm{std}}\),
+
+\[
+4\pi G\rho_{\mathrm{ph}}=\nabla\cdot\left((\nu-1)\nabla\Phi_N\right),
+\]
+
+was evaluated on a periodic \(96^3\) grid, box \(3000\,\mathrm{kpc}\), cell \(31\,\mathrm{kpc}\). Two Gaussians: galaxies at \(x=0\), gas downstream. \(a_0=1.1607\times 10^{-10}\,\mathrm{m\,s^{-2}}\). Lensing density is baryons plus phantom. The projected peak is the grid cell of the maximum.
+
+| \(M_\star\) | \(M_{\mathrm{gas}}\) | separation | lensing, source = all baryons | lensing, gas left out of the source |
+|---|---|---|---|---|
+| \(5\times 10^{12}\) | \(5\times 10^{13}\) | 200 kpc | on the gas | 31 kpc off the gas, toward the galaxies |
+| \(1\times 10^{13}\) | \(1\times 10^{14}\) | 200 kpc | on the gas | 31 kpc off the gas |
+| \(2\times 10^{13}\) | \(2\times 10^{14}\) | 250 kpc | on the gas | on the gas |
+
+When the gas is the heavier baryon, the lensing peak does not sit on the galaxies. Leaving the gas out of the phantom source moves the peak by one cell at the lighter masses and does not move it at the heavier mass, because the gas still lenses as itself. This algebraic dust does not put the Bullet lensing peak on the collisionless galaxies.
+
 ## What this phase does not do
 
-It does not choose the vacuum suppression. It does not pass Cassini. It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). The next calculation is a flux that equals the AQUAL flux in a static disk and whose traceless part is identically zero when \(\nabla^2\Psi=0\).
+It does not choose the vacuum suppression. It does not pass Cassini. It does not derive \(a_0\). It does not alter \(\mu_{\mathrm{std}}\). The algebraic dust above is not the flux that satisfies both jobs.
