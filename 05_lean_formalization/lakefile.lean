@@ -337,6 +337,16 @@ lean_lib «ResNovaFormal» where
     `AeSTFLRWDeSitterFriction,
     -- ADDED 2026-12-13 (Tier 16.5). ℝ³ general shell ratio; ¬theorem; closes Tier 16.
     `AeSTR3GeneralShellRatio,
+    -- ADDED 2026-12-13 (Tier 17.1). Joint Bcal Gt×μ / momenta×λ scaling.
+    `AeSTBcalJointScaling,
+    -- ADDED 2026-12-13 (Tier 17.2). Simultaneous Minkowski (77a)+(77e).
+    `AeSTBSZ77SimultaneousMinkowski,
+    -- ADDED 2026-12-13 (Tier 17.3). Embed unmet-obl count = 4; ¬[C]→[D].
+    `AeSTEmbedUnmetCount,
+    -- ADDED 2026-12-13 (Tier 17.4). FLRW kinetic + constant-H marker.
+    `AeSTFLRWKineticConstantH,
+    -- ADDED 2026-12-13 (Tier 17.5). ℝ³ consecutive ratio; ¬theorem; closes Tier 17.
+    `AeSTR3ConsecutiveRatio,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
