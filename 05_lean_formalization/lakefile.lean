@@ -455,6 +455,14 @@ lean_lib «ResNovaFormal» where
     `AeSTCurvedVsPinnedWall,
     -- ADDED 2026-12-13 (Tier 28.5). Tier 28 scope wall; closes Tier 28.
     `AeSTTier28ScopeWall,
+    -- ADDED 2026-12-13 (H0). Substrate identification SIP packet.
+    `SubstrateIdentificationPacket,
+    -- ADDED 2026-12-13 (H1). Constitutive μ_std selection packet.
+    `ConstitutiveSelectionPacket,
+    -- ADDED 2026-12-13 (H3). Bridge 001D Dirac stratum slice.
+    `Bridge001DDiracSlice,
+    -- ADDED 2026-12-13 (H5). Effective-fluid packet. File was committed without a root.
+    `EffectiveFluidPacket,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
@@ -689,4 +697,24 @@ lean_lib «ResNovaFormal» where
     `ax_GenerationIndex,
     `yang_mills_sovereign,
   ]
+
+/-!
+Production gate (BLK-3036). `ResNova.Gated` is the import lock.
+`resnova-audit` walks a compiled environment. Canary modules stay out of the gate.
+-/
+lean_lib «ResNovaGate» where
+  srcDir := "."
+  roots := #[`ResNova.Gated]
+
+lean_lib «ResNovaCanary» where
+  srcDir := "."
+  roots := #[
+    `ResNova.Canary.PlantedSorry,
+    `ResNova.Canary.PlantedAxiom,
+    `ResNova.Canary.PlantedVacuous
+  ]
+
+lean_exe «resnova-audit» where
+  root := `Audit.EnvWalker
+  supportInterpreter := true
 

@@ -1,0 +1,10 @@
+{"vacuousCount": 0,
+ "trivialCount": 0,
+ "theoremCount": 15,
+ "status": "OK",
+ "sorryCount": 0,
+ "modName": "EffectiveFluidPacket",
+ "forbiddenAxiomCount": 0,
+ "elapsedMs": 689508,
+ "definitionCount": 5,
+ "declarationCount": 20}
