@@ -405,6 +405,16 @@ lean_lib «ResNovaFormal» where
     `AeSTBSZLegendreRoundtrip,
     -- ADDED 2026-12-13 (Tier 23.5). Legendre scope wall; closes Tier 23.
     `AeSTBSZLegendreScopeWall,
+    -- ADDED 2026-12-13 (Tier 24.1). FLRW densitized curvature proxy.
+    `AeSTFLRWCurvatureDensitization,
+    -- ADDED 2026-12-13 (Tier 24.2). ADM GR-kernel isolation.
+    `AeSTADMGRKernel,
+    -- ADDED 2026-12-13 (Tier 24.3). AeST ornament remainder ledger.
+    `AeSTAcalOrnamentRemainder,
+    -- ADDED 2026-12-13 (Tier 24.4). Embed obl4 amplitude-ray probe.
+    `AeSTEmbedObl4Probe,
+    -- ADDED 2026-12-13 (Tier 24.5). FLRW/GR/obl4 scope wall; closes Tier 24.
+    `AeSTFLRWGRKernelScopeWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
