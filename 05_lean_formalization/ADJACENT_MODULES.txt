@@ -1015,3 +1015,126 @@ TorsionfulModularHamiltonian.lean
 WindingW.lean
 ax_GenerationIndex.lean
 yang_mills_sovereign.lean
+
+# --- Inventory-repair registration (2026-12-13): upstream modules added by the Tier 7-28 audit
+#     PRs (#352-#400) and the 2026-12-13 gate-census commit. All are diagnostic ledgers, scope
+#     walls, prototypes, seals, or citation/census packets -- adjacent support evidence, not
+#     results enumerated by this manuscript. Lake order preserved; no entry relabels a named
+#     manuscript result.
+# --- Tier 7.1 substrate citation pin (#352) ---
+PhyslibClassicalSubstrateCite.lean   # classical-substrate citation pin, T7.1 (#352)
+# --- T7.3-T12.4 diagnostic singles (#353-#384) ---
+AeSTFixedAuxVsReducedHessian.lean # feat(lean): T7.3 fixed-aux Hessian ≠ reduced Hessian (Bridge 001G) (#355)
+AeSTPiPhiBackgroundNotConstraint.lean # feat(lean): T7.4 Π=0 is background value, not primary constraint (#356)
+AeSTLiveQuadraticLimit.lean       # feat(lean): T7.5 regulated ν̄→0 live quadratic limit (Bridge 001I) (#357)
+AeSTLiveQuadraticHamiltonian.lean # feat(lean): T7.6 complete H_live^(2) inventory + constraint set (#358)
+AeSTHypersurfaceDeformationAlgebra.lean # feat(lean): T7.7 hypersurface-deformation algebra structure + N_phys=6 (#359)
+AeSTNonlinearIRStatus.lean        # feat(lean): T7.8 nonlinear IR status seal (no global stability) (#360)
+AeSTFLRWIRScaffold.lean           # feat(lean): T8.1 FLRW kinematic IR scaffold (no stability verdict) (#361)
+AeSTDeltaRedContinuity.lean       # feat(lean): T8.2 off-endpoint Δ_red continuity with live J_std (#362)
+AeSTNonlinearTransferGap.lean     # feat(lean): T8.3 Appendix-B nonlinear transfer gap (refuse [C]→[D]) (#363)
+AeSTSmearedFunctionalBrackets.lean # feat(lean): T8.4 smeared Fourier/finite {D,D}/{D,H}/{H,H} brackets (#364)
+AeSTPrimarySecondaryLedger.lean   # feat(lean): T8.5 primary/secondary classification ledger (live reduced) (#365)
+AeSTVectorDiscrepancyLedger.lean  # feat(lean): T8.6 vector b vs Fu 2b discrepancy ledger (#366)
+AeSTFLRWQuadraticModes.lean       # feat(lean): T8.7 FLRW/dS quadratic mode pullback (Tier 8 close) (#367)
+AeSTHamiltonActionConsistency.lean # feat(lean): T9.1 Hamilton(Legendre(L)) ⇒ action-derived b (#368)
+AeSTLiveJstdHredInventory.lean    # feat(lean): T9.2 live J_std inventory inside H_red (#369)
+AeSTFLRWModeODE.lean              # feat(lean): T9.3 time-dependent FLRW mode ODE template (#370)
+AeSTEmbeddingObligationLedger.lean # feat(lean): T9.4 constraint-embedding obligation ledger ([C]↛[D]) (#371)
+AeSTCovariantADMRemainder.lean    # feat(lean): T9.5 covariant→ADM remainder checklist (Tier 9 close) (#372)
+AeSTBoundaryFalloffLedger.lean    # feat(lean): T10.1 boundary/falloff class ledger (001H §1) (#373)
+AeSTBSZ77Inventory.lean           # feat(lean): T10.2 BSZ (77a)–(77h) field-content inventory (#374)
+AeSTVacuumConstraintPrototype.lean # feat(lean): T10.3 vacuum/homogeneous constraint-surface prototype (#375)
+AeSTFLRWQuadraticRequiredTerms.lean # feat(lean): T10.4 FLRW quadratic H required-term ledger (Tier 10 close) (#376)
+AeSTWeightedFalloffPrototype.lean # feat(lean): T11.1 weighted 1D poly-decay falloff prototype (#377)
+AeSTReducedHamiltonSkeleton.lean  # feat(lean): T11.2 reduced Hamilton slot skeleton (6 pairs) (#378)
+AeSTLinearizedVacuumKernel.lean   # feat(lean): T11.3 linearized vacuum constraint kernel (#379)
+AeSTFLRWScalarKineticPullback.lean # feat(lean): T11.4 FLRW scalar kinetic pullback (Tier 11 close) (#380)
+AeSTShellSurfaceDecay.lean        # feat(lean): T12.1 3D shell surface integrand decay prototype (#381)
+AeSTEndpointKineticMatrix.lean    # feat(lean): T12.2 endpoint kinetic matrix H_kin sector sum (#382)
+AeSTVectorVacuumLinearization.lean # feat(lean): T12.3 vector-channel vacuum linearization (#383)
+AeSTFLRWCombinedKineticPullback.lean # feat(lean): T12.4 combined FLRW kinetic pullback (Tier 12 close) (#384)
+# --- Tier 13-28 close batches (#385-#400) ---
+AeSTFLRW77fSpecialization.lean    # feat(lean): Tier 28 FLRW (77f) + joint Minkowski 8-freeze [D]s (close) (#400)
+AeSTBSZ77JointEightFreeze.lean    # feat(lean): Tier 28 FLRW (77f) + joint Minkowski 8-freeze [D]s (close) (#400)
+AeSTFLRWHBlockInventoryT28.lean   # feat(lean): Tier 28 FLRW (77f) + joint Minkowski 8-freeze [D]s (close) (#400)
+AeSTCurvedVsPinnedWall.lean       # feat(lean): Tier 28 FLRW (77f) + joint Minkowski 8-freeze [D]s (close) (#400)
+AeSTTier28ScopeWall.lean          # feat(lean): Tier 28 FLRW (77f) + joint Minkowski 8-freeze [D]s (close) (#400)
+AeSTBSZ77CoefficientTranscription.lean # feat(lean): Tier 13 BSZ(77) / Appendix-B / FLRW gap / ℝ³ sufficiency (#385)
+AeSTAppendixBEmbedConstruction.lean # feat(lean): Tier 13 BSZ(77) / Appendix-B / FLRW gap / ℝ³ sufficiency (#385)
+AeSTFLRWQuadraticExpansionGap.lean # feat(lean): Tier 13 BSZ(77) / Appendix-B / FLRW gap / ℝ³ sufficiency (#385)
+AeSTR3FalloffSufficiency.lean     # feat(lean): Tier 13 BSZ(77) / Appendix-B / FLRW gap / ℝ³ sufficiency (#385)
+AeSTFLRW77bSpecialization.lean    # feat(lean): Tier 25 FLRW (77b) specialization / Minkowski seal / obl4 ratio [D]s
+AeSTBSZ77bMinkowskiSeal.lean      # feat(lean): Tier 25 FLRW (77b) specialization / Minkowski seal / obl4 ratio [D]s
+AeSTEmbedObl4RatioDivergence.lean # feat(lean): Tier 25 FLRW (77b) specialization / Minkowski seal / obl4 ratio [D]s
+AeSTFLRWHBlockMarker.lean         # feat(lean): Tier 25 FLRW (77b) specialization / Minkowski seal / obl4 ratio [D]s
+AeSTTier25ScopeWall.lean          # feat(lean): Tier 25 FLRW (77b) specialization / Minkowski seal / obl4 ratio [D]s
+AeSTBcalHomogeneity.lean          # feat(lean): Tier 16 Bcal scaling / (77f) flux / embed ∧ / deSitter friction / ge
+AeSTBSZ77fFluxConservation.lean   # feat(lean): Tier 16 Bcal scaling / (77f) flux / embed ∧ / deSitter friction / ge
+AeSTEmbedConjunctionInsufficiency.lean # feat(lean): Tier 16 Bcal scaling / (77f) flux / embed ∧ / deSitter friction / ge
+AeSTFLRWDeSitterFriction.lean     # feat(lean): Tier 16 Bcal scaling / (77f) flux / embed ∧ / deSitter friction / ge
+AeSTR3GeneralShellRatio.lean      # feat(lean): Tier 16 Bcal scaling / (77f) flux / embed ∧ / deSitter friction / ge
+AeSTBcalJointScaling.lean         # feat(lean): Tier 17 joint Bcal / simultaneous Minkowski / unmet=4 / const-H kin
+AeSTBSZ77SimultaneousMinkowski.lean # feat(lean): Tier 17 joint Bcal / simultaneous Minkowski / unmet=4 / const-H kin
+AeSTEmbedUnmetCount.lean          # feat(lean): Tier 17 joint Bcal / simultaneous Minkowski / unmet=4 / const-H kin
+AeSTFLRWKineticConstantH.lean     # feat(lean): Tier 17 joint Bcal / simultaneous Minkowski / unmet=4 / const-H kin
+AeSTR3ConsecutiveRatio.lean       # feat(lean): Tier 17 joint Bcal / simultaneous Minkowski / unmet=4 / const-H kin
+AeSTAppendixBAcalTranscription.lean # feat(lean): Tier 14 Acal / term-by-term (77) / embed depth / FLRW kinematics / ℝ
+AeSTBSZ77TermByTermLedger.lean    # feat(lean): Tier 14 Acal / term-by-term (77) / embed depth / FLRW kinematics / ℝ
+AeSTEmbedPathObstruction.lean     # feat(lean): Tier 14 Acal / term-by-term (77) / embed depth / FLRW kinematics / ℝ
+AeSTFLRWKinematicProgress.lean    # feat(lean): Tier 14 Acal / term-by-term (77) / embed depth / FLRW kinematics / ℝ
+AeSTR3ShellAsymptotics.lean       # feat(lean): Tier 14 Acal / term-by-term (77) / embed depth / FLRW kinematics / ℝ
+AeSTAppendixBFactorizations.lean  # feat(lean): Tier 15 harden retained opens toward [D] (close) (#387)
+AeSTBSZ77MinkowskiDepth.lean      # feat(lean): Tier 15 harden retained opens toward [D] (close) (#387)
+AeSTEmbedInsufficientWitnesses.lean # feat(lean): Tier 15 harden retained opens toward [D] (close) (#387)
+AeSTFLRWFrictionIdentity.lean     # feat(lean): Tier 15 harden retained opens toward [D] (close) (#387)
+AeSTR3ShellRatioDecay.lean        # feat(lean): Tier 15 harden retained opens toward [D] (close) (#387)
+AeSTPrincipalSymbolNorm.lean      # feat(lean): Tier 18 radial constraint / principal symbol / canonical pullback /
+AeSTNoRadialKilling.lean          # feat(lean): Tier 18 radial constraint / principal symbol / canonical pullback /
+AeSTCanonicalPullbackPhi.lean     # feat(lean): Tier 18 radial constraint / principal symbol / canonical pullback /
+AeSTLinearizedHamiltonianConstraint.lean # feat(lean): Tier 18 radial constraint / principal symbol / canonical pullback /
+AeSTRadialMomentumRightInverse.lean # feat(lean): Tier 18 radial constraint / principal symbol / canonical pullback /
+AeSTAppendixBBcalPi.lean          # feat(lean): Tier 20 Appendix-B Bcal_(Π) / Acal^i_(A_j) / Acal^i_(φ) / Bcal_(Π^i)
+AeSTAppendixBAcalIAj.lean         # feat(lean): Tier 20 Appendix-B Bcal_(Π) / Acal^i_(A_j) / Acal^i_(φ) / Bcal_(Π^i)
+AeSTAppendixBAcalIPhi.lean        # feat(lean): Tier 20 Appendix-B Bcal_(Π) / Acal^i_(A_j) / Acal^i_(φ) / Bcal_(Π^i)
+AeSTAppendixBBcalPiI.lean         # feat(lean): Tier 20 Appendix-B Bcal_(Π) / Acal^i_(A_j) / Acal^i_(φ) / Bcal_(Π^i)
+AeSTAppendixBCurvedInventoryWall.lean # feat(lean): Tier 20 Appendix-B Bcal_(Π) / Acal^i_(A_j) / Acal^i_(φ) / Bcal_(Π^i)
+AeSTBSZ77fMinkowskiSeal.lean      # feat(lean): Tier 27 Minkowski (77f) seal + full (77) 8/8 count [D]s (close) (#39
+AeSTBSZ77MinkowskiFullCount.lean  # feat(lean): Tier 27 Minkowski (77f) seal + full (77) 8/8 count [D]s (close) (#39
+AeSTR3ShellMarker.lean            # feat(lean): Tier 27 Minkowski (77f) seal + full (77) 8/8 count [D]s (close) (#39
+AeSTEmbedGateMarker.lean          # feat(lean): Tier 27 Minkowski (77f) seal + full (77) 8/8 count [D]s (close) (#39
+AeSTTier27ScopeWall.lean          # feat(lean): Tier 27 Minkowski (77f) seal + full (77) 8/8 count [D]s (close) (#39
+AeSTLongitudinalPiCrosswalk.lean  # feat(lean): Tier 19 longitudinal Pi / C0<0 / PX=0 witness / scope wall (close) (
+AeSTPYQuadraticCoeff.lean         # feat(lean): Tier 19 longitudinal Pi / C0<0 / PX=0 witness / scope wall (close) (
+AeSTPXZeroWitness.lean            # feat(lean): Tier 19 longitudinal Pi / C0<0 / PX=0 witness / scope wall (close) (
+AeSTIntegrabilityScopeWall.lean   # feat(lean): Tier 19 longitudinal Pi / C0<0 / PX=0 witness / scope wall (close) (
+AeSTBSZKinv.lean                  # feat(lean): Tier 23 BSZ Legendre K/σ/E inverses + roundtrip [D]s (close) (#395)
+AeSTBSZSigmaInv.lean              # feat(lean): Tier 23 BSZ Legendre K/σ/E inverses + roundtrip [D]s (close) (#395)
+AeSTBSZEInv.lean                  # feat(lean): Tier 23 BSZ Legendre K/σ/E inverses + roundtrip [D]s (close) (#395)
+AeSTBSZLegendreRoundtrip.lean     # feat(lean): Tier 23 BSZ Legendre K/σ/E inverses + roundtrip [D]s (close) (#395)
+AeSTBSZLegendreScopeWall.lean     # feat(lean): Tier 23 BSZ Legendre K/σ/E inverses + roundtrip [D]s (close) (#395)
+AeSTAppendixBAcalQChiSector.lean  # feat(lean): Tier 22 Acal χ-sectors / Minkowski joint / (77b) depth [D]s (close)
+AeSTAppendixBAcalAChiSector.lean  # feat(lean): Tier 22 Acal χ-sectors / Minkowski joint / (77b) depth [D]s (close)
+AeSTAppendixBMinkowskiAcalJoint.lean # feat(lean): Tier 22 Acal χ-sectors / Minkowski joint / (77b) depth [D]s (close)
+AeSTBSZ77bSchematicDepth.lean     # feat(lean): Tier 22 Acal χ-sectors / Minkowski joint / (77b) depth [D]s (close)
+AeSTAppendixBChiSectorWall.lean   # feat(lean): Tier 22 Acal χ-sectors / Minkowski joint / (77b) depth [D]s (close)
+AeSTFLRWCurvatureDensitization.lean # feat(lean): Tier 24 FLRW curvature densitization / GR-kernel / obl4 probe [D]s (
+AeSTADMGRKernel.lean              # feat(lean): Tier 24 FLRW curvature densitization / GR-kernel / obl4 probe [D]s (
+AeSTAcalOrnamentRemainder.lean    # feat(lean): Tier 24 FLRW curvature densitization / GR-kernel / obl4 probe [D]s (
+AeSTEmbedObl4Probe.lean           # feat(lean): Tier 24 FLRW curvature densitization / GR-kernel / obl4 probe [D]s (
+AeSTFLRWGRKernelScopeWall.lean    # feat(lean): Tier 24 FLRW curvature densitization / GR-kernel / obl4 probe [D]s (
+AeSTAppendixBAcalQMomentum.lean   # feat(lean): Tier 21 Acal_(q_ij) mom / Acal_(A_i) kin / Ξ–C defs [D]s (close) (#3
+AeSTAppendixBAcalAKinetic.lean    # feat(lean): Tier 21 Acal_(q_ij) mom / Acal_(A_i) kin / Ξ–C defs [D]s (close) (#3
+AeSTAppendixBXiCDefs.lean         # feat(lean): Tier 21 Acal_(q_ij) mom / Acal_(A_i) kin / Ξ–C defs [D]s (close) (#3
+AeSTEmbedGateStillOpen.lean       # feat(lean): Tier 21 Acal_(q_ij) mom / Acal_(A_i) kin / Ξ–C defs [D]s (close) (#3
+AeSTAppendixBMomKinInventory.lean # feat(lean): Tier 21 Acal_(q_ij) mom / Acal_(A_i) kin / Ξ–C defs [D]s (close) (#3
+AeSTBSZ77dMinkowskiSeal.lean      # feat(lean): Tier 26 Minkowski/FLRW (77d) + joint 77b+77d freeze [D]s (close) (#3
+AeSTFLRW77dSpecialization.lean    # feat(lean): Tier 26 Minkowski/FLRW (77d) + joint 77b+77d freeze [D]s (close) (#3
+AeSTBSZ77bdJointMinkowski.lean    # feat(lean): Tier 26 Minkowski/FLRW (77d) + joint 77b+77d freeze [D]s (close) (#3
+AeSTFLRWHBlockInventory.lean      # feat(lean): Tier 26 Minkowski/FLRW (77d) + joint 77b+77d freeze [D]s (close) (#3
+AeSTTier26ScopeWall.lean          # feat(lean): Tier 26 Minkowski/FLRW (77d) + joint 77b+77d freeze [D]s (close) (#3
+# --- Gate census packets (9b8467e4, 2026-12-13) ---
+SubstrateIdentificationPacket.lean # gate-census packet (2f2184be)
+ConstitutiveSelectionPacket.lean  # gate-census packet (2f2184be)
+Bridge001DDiracSlice.lean         # gate-census packet (2f2184be)
+EffectiveFluidPacket.lean         # gate-census packet (2f2184be)
