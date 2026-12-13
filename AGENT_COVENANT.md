@@ -8,10 +8,11 @@ This file is binding on every coding or research agent that edits this repositor
 2. Physics-seal authority for formal theorems is release `v1.4.0` (Lean modules under `05_lean_formalization/`).
 3. Empirical-seal authority for `a0` and matched-parameter scores is commit `3c90ef3e` and the JSON files it added.
 4. If README, a manuscript, a Zenodo title, and a ledger disagree, the ledger plus the JSON win. Narrative loses.
+5. `RULINGS.md` R14 (2026-12-12) is the governing physical-completion rule and supersedes older wording that excluded physical ontology or treated formal verification as sufficient for a physical result.
 
 ## Tags
 
-- `[P]` — proved inside Lean or by an explicit algebraic identity in-repo. No physical ontology is certified.
+- `[P]` — the encoded proposition is proved inside Lean or by an explicit algebraic identity in-repo. This certifies the mathematical inference only. Any associated physical claim must have a complete R14 mapping in `PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-12.csv`; missing referents, units, regime, governing-law bridge, observable, or falsifier keep the physical conclusion open/cited and block promotion. A result with no physical target is explicitly `PURE-MATH` and is not physical evidence.
 - `[D]` — computed from named scripts and frozen JSON/manifests.
 - `[C]` — peer-reviewed literature, cited, not re-derived here.
 - `[O]` — open, conjectural, or motivational. May be planned and tested. May not be announced as shown.
