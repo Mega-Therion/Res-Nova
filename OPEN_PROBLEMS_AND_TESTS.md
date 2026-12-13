@@ -76,6 +76,8 @@ The O2 section above is unchanged. The 2026-10-16 blocker said this row cannot c
 
 **Redshift run (2026-12-13) `[O]`.** `audits/2026-11-18/a0z_zgt15_manifest.py` was executed on the provenance-checked RC100 subset (Nestor Shachar+2023) with RC41 inclinations (Genzel+2020). The output matches the stored manifest. Full `z>1.5` sample: `N=51`, median `z=2.18`, `χ²` constant / Hubble `71.279 / 77.361`, `Δχ²=6.083` (2.47σ), slope `n=-0.745` with 95% interval `[-2.253, 0.923]`. Inclination-verified subset: `N=18`, `Δχ²=-0.467` (0.68σ), `n=0.889` with interval `[-1.352, 7.541]`. Both intervals contain `n=0` and `n=1`. The test does not separate a constant `a0` from `a0 ∝ H(z)`. The median offset, 2.4–3.4 times the local SPARC value, is not a detection. The withdrawn 20-point table was not used.
 
+**Pressure scale (2026-12-13) `[D]`.** `scripts/a0_highz_pressure_scale_test.py` was executed on the full RC100 table. The output matches `02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json`. Median `σ₀/V_c = 0.202`. At the published Burkert correction (`s=1`, `N=95`) the shape slope is `n=-0.277` with 95% interval `[-0.719, 0.152]`: constant (`n=0`) is inside, Hubble (`n=1`) is outside. Removing the correction (`s=0`) gives `n=-0.279`, interval `[-0.792, 0.235]`. Doubling it (`s=2`) gives `n=0.313`, interval `[-0.062, 0.712]`, still excluding `n=1`. Tripling it (`s=3`) gives `n=0.648`, interval `[0.235, 1.097]`, which excludes a constant and includes Hubble. The published correction does not manufacture an `H(z)` shape. A correction about three times the published term would.
+
 ---
 
 ## O3 — `\Omega_\Lambda = \ln 2`

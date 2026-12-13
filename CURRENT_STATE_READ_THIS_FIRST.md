@@ -16,6 +16,8 @@ any pre-2026-09-16 substrate claim not updated by it.
 
 **2026-12-13 — a0(z) shape fit re-run [O], canon unchanged:** `a0z_zgt15_manifest.py` exited 0 and reproduced the stored manifest. Full sample `Δχ² = 6.083` (2.47σ) toward a constant; inclination-verified `Δχ² = -0.467`. Both 95% intervals contain `n=0` and `n=1`. Inconclusive. The withdrawn 20-point table was not used. **NOT claimed:** a detection that `a0` tracks `H(z)`.
 
+**2026-12-13 — pressure-scale re-run [D], canon unchanged:** `a0_highz_pressure_scale_test.py` exited 0 and reproduced `A0_HIGHZ_PRESSURE_SCALE_TEST.json`. Published correction `s=1`: `n=-0.277`, 95% `[-0.719, 0.152]`, Hubble `n=1` outside. `s=3`: `n=0.648`, 95% `[0.235, 1.097]`, constant outside. The published pressure term does not create an `H(z)` slope. **NOT claimed:** beam smearing is thereby ruled out.
+
 **2026-12-13 — O1 derivation closed [D], canon unchanged:** The quarantined O1 text is unchanged. `HorizonScale.kms_cancellation_equilibrium` leaves `a = c H`, and `HorizonScale.two_pi_divisor_not_derived` says that is not `c H / (2π)`. Removing the typed `π` leaves `c H_0 / 2 = 3.274×10^{-10}`, above the SPARC ceiling `1.295×10^{-10}`. The search for a derivation of `1/(2π)` stops. `a0` stays the empirical scale. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O1 closure”. **NOT claimed:** `a0` is derived from the Hubble scale.
 
 **2026-12-13 — scope line [A], canon unchanged:** The galaxy and solar claim stops at the AQUAL flux with `Φ = Ψ` and measured `a₀`. Cluster lensing offsets, including the Bullet, are outside the claim. `ρ_c` is not introduced. `Φ_L = Ψ_★` is not adopted. Written in `SHEAR_SELECTIVE_OPERATOR.md`. **NOT claimed:** a cluster lens, a carrier mass, or a derived `a₀`.
