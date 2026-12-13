@@ -445,6 +445,16 @@ lean_lib «ResNovaFormal» where
     `AeSTEmbedGateMarker,
     -- ADDED 2026-12-13 (Tier 27.5). Tier 27 scope wall; closes Tier 27.
     `AeSTTier27ScopeWall,
+    -- ADDED 2026-12-13 (Tier 28.1). FLRW (77f) specialization.
+    `AeSTFLRW77fSpecialization,
+    -- ADDED 2026-12-13 (Tier 28.2). Joint Minkowski 8-sector freeze.
+    `AeSTBSZ77JointEightFreeze,
+    -- ADDED 2026-12-13 (Tier 28.3). FLRW H inventory after (77f).
+    `AeSTFLRWHBlockInventoryT28,
+    -- ADDED 2026-12-13 (Tier 28.4). Curved-vs-pinned honesty wall.
+    `AeSTCurvedVsPinnedWall,
+    -- ADDED 2026-12-13 (Tier 28.5). Tier 28 scope wall; closes Tier 28.
+    `AeSTTier28ScopeWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
