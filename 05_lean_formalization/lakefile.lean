@@ -385,6 +385,16 @@ lean_lib «ResNovaFormal» where
     `AeSTEmbedGateStillOpen,
     -- ADDED 2026-12-13 (Tier 21.5). Mom/kin inventory wall; closes Tier 21.
     `AeSTAppendixBMomKinInventory,
+    -- ADDED 2026-12-13 (Tier 22.1). Acal_(q_ij) χ/A·Dφ sector.
+    `AeSTAppendixBAcalQChiSector,
+    -- ADDED 2026-12-13 (Tier 22.2). Acal_(A_i) χ-sector.
+    `AeSTAppendixBAcalAChiSector,
+    -- ADDED 2026-12-13 (Tier 22.3). Joint Minkowski Acal vanish.
+    `AeSTAppendixBMinkowskiAcalJoint,
+    -- ADDED 2026-12-13 (Tier 22.4). (77b)/(77d) schematic depth ledger.
+    `AeSTBSZ77bSchematicDepth,
+    -- ADDED 2026-12-13 (Tier 22.5). χ-sector inventory wall; closes Tier 22.
+    `AeSTAppendixBChiSectorWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
