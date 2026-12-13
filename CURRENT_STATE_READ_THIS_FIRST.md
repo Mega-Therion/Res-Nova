@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-13 — the galactic fraction rebuilt without the inserted π [D], canon unchanged:** Removing `π` from `χ₀² c H₀ / (π κ)` in `PRD_Relativistic_Extension.tex` leaves `c H₀ / 2 = 3.274×10^{-10} m s^{-2}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The thermal equilibrium remains `a = c H`. O1 stays open. **NOT claimed:** a derived galactic scale.
+
 **2026-12-13 — the turn phase is an isomorphism [P], adjacent:** `BalancedArithmetic.fourthToPhase_phaseToFourth` and `BalancedArithmetic.phaseToFourth_fourthToPhase` prove the two composites of `phaseToFourth` and `fourthToPhase` are identities. Residues `0, 1, 2, 3` match `1, i, -1, -i` in both directions. **NOT claimed:** an isomorphism between the digit `0` and a rest mass, a temperature, or a value of `a0`. Canon unchanged.
 
 **2026-12-13 — the station does not halt itself [P], the freeze formula is [O]:** `BalancedArithmetic.no_uniform_station_halt` proves that for every `N` there is a `LoopCounter` station `n > N`. A uniform bound would contradict `BalancedArithmetic.counter_aleph0`. The adopted reading `M c^2 = n k T_* ln 3` takes `n` from outside the counter, at the closure, and then holds `M` fixed while `T` may fall. Nothing proved selects `n`. Written in `LIGHT_INFORMATION_GEOMETRY.md` §6. **NOT claimed:** a predicted particle mass, a value of `n`, or a derivation of `2E` from `balAdd`. Canon unchanged.

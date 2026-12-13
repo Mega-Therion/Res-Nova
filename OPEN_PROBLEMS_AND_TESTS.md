@@ -34,6 +34,8 @@ Authority: `EPISTEMIC_BOUNDARY_v1.5.0.md`. Nothing in this file is a result unle
 
 **What remains `[O]`.** The holonomy is a `Z_2` sign on the fermion. `μ_std` is a real function of `|∇Φ|/a0`. Neither is the missing continuous factor `1/(2π)`. No identification of the holonomy with O1 is granted.
 
+**Rebuild without the inserted π (2026-12-13) `[D]`.** In `PRD_Relativistic_Extension.tex` the fraction `χ₀² c H₀ / (π κ)` with `κ ≡ 2 χ₀² = 1` has its `π` removed. The Stiefel bound then leaves `c H₀ / 2`. Using `c H₀ / (2π) = 1.0421152108506952×10^{-10}` from the same ledger, `c H₀ / 2 = 3.274×10^{-10}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The proved thermal result remains `a = c H = 6.548×10^{-10}`, also outside the interval. Dropping the inserted `π` does not close O1.
+
 ---
 
 ## O2 — Reading of `\xi`
