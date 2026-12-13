@@ -2,7 +2,7 @@
 
 Chyren is the workshop and the book. A note stays there until it can pass exactly one public check.
 
-**This repository, Res-Nova,** is the only place a sentence may claim to be about the physical world. It enters when it names a catalog, a measurement, or a physical model, and when the mathematics is tagged as mathematics. A Lean proof certifies the mathematics only. Killed claims stay here so the record of what failed remains part of the physics.
+**This repository, Res-Nova,** is the only place a sentence may claim to be about the physical world. Under R14 (`RULINGS.md`), a physical claim enters only with an auditable mapping to a named physical system and referent, operational observables, dimensions and units, regime and boundary/initial conditions, governing laws or constitutive relations, a derivation to the claimed consequence, and a test or falsifier. A Lean proof certifies the encoded mathematics; it does not replace that physical bridge or the required empirical evidence. Each proof and claimed result is recorded in the physical-ontology proof ledger. A result with no intended physical referent is labeled `PURE-MATH` and is not used as physical support. Killed claims stay here so the record of what failed remains part of the physics.
 
 **Nova-Conscientia** is the only place a sentence may claim a runtime result: navigator, swarm, clip, charter, tests. A formula borrowed from physics is code. It is not a galaxy test and it is not a second Res-Nova.
 
