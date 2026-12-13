@@ -270,3 +270,12 @@ In order, and without romance:
 3. Run O1's redshift test or withdraw horizon language from the abstract.
 4. Leave O3 out of the letter; it is a different paper or it is nothing.
 5. ~~Walk O5 and O6 so a referee can reproduce without `/home/mega`.~~ — done: O6 closed 2026-09-08 (CI gate, cold fetch, RUN_008), O5 closed 2026-09-09 (RUN_009).
+
+
+## O1 detector-ontology correction — 2026-12-13
+
+The O1 closure notes above remain correct about one point: the standalone Unruh/Gibbons–Hawking scale comparison does not derive the extra divisor in a0 = cH0/(2π). However, the older shorthand calling this a thermal-equilibrium condition is not a correct description of an accelerated detector in de Sitter.
+
+The Lean theorem `HorizonScale.kms_cancellation_equilibrium` compares two separately defined expressions: the Minkowski Unruh scale T_U^M = ħa/(2π c k_B) and the comoving de Sitter Gibbons–Hawking scale T_GH = ħH/(2π k_B). Their algebraic equality gives a = cH; it is not a detector-equilibrium equation in one de Sitter spacetime. Deser & Levin (1997, DOI 10.1088/0264-9381/14/9/003) give the accelerated de Sitter detector response T_dS(a) = ħ/(2π c k_B) sqrt(a² + c²H²), equivalently T_dS² = (T_U^M)² + T_GH².
+
+The theorem `HorizonScale.desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq` now formalizes the squared decomposition, taking the cited detector-response formula as physical input. It does not derive that formula from the live Res-Nova action, does not derive a0, and does not close O1. The O1 scale divisor remains adopted/open [A]/[O]; the distinction between a formal scale equality and an actual detector response must be maintained in all future summaries.
