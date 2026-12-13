@@ -347,6 +347,16 @@ lean_lib «ResNovaFormal» where
     `AeSTFLRWKineticConstantH,
     -- ADDED 2026-12-13 (Tier 17.5). ℝ³ consecutive ratio; ¬theorem; closes Tier 17.
     `AeSTR3ConsecutiveRatio,
+    -- ADDED 2026-12-13 (Tier 18.1). Principal-symbol norm identity.
+    `AeSTPrincipalSymbolNorm,
+    -- ADDED 2026-12-13 (Tier 18.2). No radial Euclidean Killing field.
+    `AeSTNoRadialKilling,
+    -- ADDED 2026-12-13 (Tier 18.3). Canonical pullback phi reconstruction.
+    `AeSTCanonicalPullbackPhi,
+    -- ADDED 2026-12-13 (Tier 18.4). Linearized Hamiltonian constraint identity.
+    `AeSTLinearizedHamiltonianConstraint,
+    -- ADDED 2026-12-13 (Tier 18.5). Radial momentum right inverse; closes Tier 18.
+    `AeSTRadialMomentumRightInverse,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
