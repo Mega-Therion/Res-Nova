@@ -327,6 +327,16 @@ lean_lib «ResNovaFormal» where
     `AeSTFLRWFrictionIdentity,
     -- ADDED 2026-12-13 (Tier 15.5). ℝ³ shell ratio decay; ¬AeST theorem; closes Tier 15.
     `AeSTR3ShellRatioDecay,
+    -- ADDED 2026-12-13 (Tier 16.1). Bcal homogeneity / scaling.
+    `AeSTBcalHomogeneity,
+    -- ADDED 2026-12-13 (Tier 16.2). (77f) flux-conservation proxy.
+    `AeSTBSZ77fFluxConservation,
+    -- ADDED 2026-12-13 (Tier 16.3). Embed conjunction insufficiency; ¬[C]→[D].
+    `AeSTEmbedConjunctionInsufficiency,
+    -- ADDED 2026-12-13 (Tier 16.4). FLRW constant-H (de Sitter) friction.
+    `AeSTFLRWDeSitterFriction,
+    -- ADDED 2026-12-13 (Tier 16.5). ℝ³ general shell ratio; ¬theorem; closes Tier 16.
+    `AeSTR3GeneralShellRatio,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
