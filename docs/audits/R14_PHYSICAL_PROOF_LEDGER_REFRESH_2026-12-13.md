@@ -59,7 +59,7 @@ This update repairs coverage and source provenance only. It does not convert `PU
 
 ## HorizonScale detector-response correction — 2026-12-13
 
-The current `05_lean_formalization/HorizonScale.lean` source blob is `64166fe9f80c063fb21552513cfe779e54ed8550`. Its 11 previous theorem rows are now pinned to this hash, and the new theorem `desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq` has been added as a twelfth row with status `PARTIAL`.
+The current `05_lean_formalization/HorizonScale.lean` source blob is `7b4b00f592b13db57552bb480bbbe5994d3a24d1`. Its 11 previous theorem rows are now pinned to this hash, and the new theorem `desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq` has been added as a twelfth row with status `PARTIAL`.
 
 The theorem encodes the squared de Sitter accelerated-detector response relation cited from Deser & Levin (1997), DOI `10.1088/0264-9381/14/9/003`:
 
