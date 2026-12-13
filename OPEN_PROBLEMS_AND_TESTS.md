@@ -74,7 +74,7 @@ The O2 section above is unchanged. The 2026-10-16 blocker said this row cannot c
 
 **Closed.** There is no identity that makes `\xi` a coupling. The search for one stops. `\xi = a0 / (c H_0) = 0.177` (bootstrap 68% `[0.162, 0.188]`) stays the measured ratio of two accelerations, already `[D]`. Do not say “`\xi` proves horizon thermodynamics.”
 
-**Not closed.** Whether `a0` is constant or tracks `H(z)` was not measured here. A constant `a0` makes `a0/(c H(z))` fall as `1/H(z)`. A horizon tie keeps that ratio flat. That test remains open.
+**Redshift run (2026-12-13) `[U]`.** `audits/2026-11-18/a0z_zgt15_manifest.py` was executed on the provenance-checked RC100 subset (Nestor Shachar+2023) with RC41 inclinations (Genzel+2020). The output matches the stored manifest. Full `z>1.5` sample: `N=51`, median `z=2.18`, `χ²` constant / Hubble `71.279 / 77.361`, `Δχ²=6.083` (2.47σ), slope `n=-0.745` with 95% interval `[-2.253, 0.923]`. Inclination-verified subset: `N=18`, `Δχ²=-0.467` (0.68σ), `n=0.889` with interval `[-1.352, 7.541]`. Both intervals contain `n=0` and `n=1`. The test does not separate a constant `a0` from `a0 ∝ H(z)`. The median offset, 2.4–3.4 times the local SPARC value, is not a detection. The withdrawn 20-point table was not used.
 
 ---
 
