@@ -357,6 +357,14 @@ lean_lib «ResNovaFormal» where
     `AeSTLinearizedHamiltonianConstraint,
     -- ADDED 2026-12-13 (Tier 18.5). Radial momentum right inverse; closes Tier 18.
     `AeSTRadialMomentumRightInverse,
+    -- ADDED 2026-12-13 (Tier 19.1). Longitudinal ADM div Pi crosswalk.
+    `AeSTLongitudinalPiCrosswalk,
+    -- ADDED 2026-12-13 (Tier 19.2/19.3). PY quadratic coeff C0 < 0.
+    `AeSTPYQuadraticCoeff,
+    -- ADDED 2026-12-13 (Tier 19.4). PX=0 concrete live-branch witness.
+    `AeSTPXZeroWitness,
+    -- ADDED 2026-12-13 (Tier 19.5). Integrability scope wall; closes Tier 19.
+    `AeSTIntegrabilityScopeWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
