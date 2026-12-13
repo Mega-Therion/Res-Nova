@@ -33,10 +33,12 @@ always_on: true
    - ITT (Information Tension Theory) is the program's name. The code has no variational action L_IT, so never write δ(√−g L_IT)/δg as if it exists.
    - AeST, AQUAL, μ_std and ITT are not synonyms.
    - Do not invent fields (no Σ field), action subtractions, or third models attached to a bound.
-6. **Tiers.**
-   - [P] only with a named Lean module and theorem, no `sorry`, standard axioms.
-   - [D] reproducible computation or data test.
-   - [A] adopted input. [O] open. [X] closed, with date and reason.
+6. **Tiers and physical-proof rule (R14).**
+   - Every proof and claimed result must be mapped to physical ontology: identify what each material variable/object represents, its operational meaning, dimensions/units, regime, assumptions and boundary/initial conditions, governing physical laws, and the observable consequence or falsifier.
+   - A Lean theorem, algebraic identity, symbolic calculation, or abstract existence result is mathematical support only; it does not by itself prove a physical claim.
+   - [P] for a physical claim requires the physical bridge and derivation, not merely a named Lean module. Record the Lean module/theorem, with no `sorry` and only standard axioms, when formalization is relevant.
+   - If the physical bridge is incomplete, retain the physical conclusion as [O] or [C], as appropriate. Empirical claims additionally require reproducible evidence and retain their proper evidence status.
+   - [D] reproducible computation or data test. [A] adopted input. [O] open. [X] closed, with date and reason.
 7. **Replace, don't layer.**
    - When a statement changes, rewrite the live text cleanly and move the old text to an archive or the changelog.
    - Never stack "correction to the correction" in a live document.
