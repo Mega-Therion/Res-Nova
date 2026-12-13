@@ -535,6 +535,7 @@ lean_lib «ResNovaFormal» where
     -- Master-equation spine, promoted from imports/chyren_2026-12-01 (triage 2026-12-01).
     `AQUALWeakForm,
     `AQUALFirstVariation,
+    `AQUALFluxAdditivity,
     `GalaxyLawInverse,
     `MasterEquationSpec,
     -- Triage batch 2 from imports/chyren_2026-12-01 (2026-12-01): physics modules, build test.

@@ -58,6 +58,7 @@ TARGETS=(
   TriScaleDynamicalFractal.lean \
   AQUALWeakForm.lean \
   AQUALFirstVariation.lean \
+  AQUALFluxAdditivity.lean \
   GalaxyLawInverse.lean \
   MasterEquationSpec.lean \
   DoubletTripletSplit.lean \
