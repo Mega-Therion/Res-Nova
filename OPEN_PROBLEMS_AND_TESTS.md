@@ -22,6 +22,20 @@ Authority: `EPISTEMIC_BOUNDARY_v1.5.0.md`. Nothing in this file is a result unle
 
 ---
 
+## O1 check — spinor holonomy does not supply the `2π` (2026-12-13)
+
+**This check does not close O1.** Tier stays `[O]`. The O1 section above is unchanged.
+
+**What was asked.** Whether the open factor in `a0 = c H_0 / (2π)` is the holonomy of one closed loop: a `2π` trip returns a fermion multiplied by `-1`, and a second trip returns `+1`, so the scale might have been `4π`, or a leftover `i` from a Wick rotation.
+
+**What is standard `[C]`.** Wick rotation `t → -iτ` spends the `i`. The Euclidean weight is real. Unruh and Gibbons–Hawking each carry a `2π`, and those cancel, leaving `a = c H_0` (F3 in `RES_NOVA_VERIFICATION_LEDGER.md`). A fermion is antiperiodic on that circle: the holonomy of one loop is `-1`, and the holonomy of the loop traversed twice is `+1`. The base point does not move. The sign is the holonomy, not a new frame.
+
+**What fails `[D]` against the numbers already in O1.** `A0_DISTANCE_CORRECTED_2026-09-16.json` gives `a0 = 1.1606685226039266×10^{-10}` and `c H_0 / (2π) = 1.0421152108506952×10^{-10}`. Replacing the denominator by `4π` halves the horizon value to `5.211×10^{-11}`, which sits below the SPARC bootstrap floor `0.972×10^{-10}`. Read the other way, the same SPARC `a0` with a `4π` denominator forces `H_0` near `150 km s^{-1} Mpc^{-1}`, twice the `75.1` that the `2π` inversion gives. `√(2π)` and `2π r²` are the wrong dimension for a divisor of a rate.
+
+**What remains `[O]`.** The holonomy is a `Z_2` sign on the fermion. `μ_std` is a real function of `|∇Φ|/a0`. Neither is the missing continuous factor `1/(2π)`. No identification of the holonomy with O1 is granted.
+
+---
+
 ## O2 — Reading of `\xi`
 
 **Claim (not granted):** `\xi = a0/(c H_0)` is a fundamental order-unity coupling.
