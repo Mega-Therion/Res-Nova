@@ -12,6 +12,8 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-13 — algebraic phantom dust fails the Bullet toy [D], canon unchanged:** On a 96³ grid, QUMOND `ρ_ph` from `μ_std` with the gas heavier than the galaxies puts the projected lensing peak on the gas at separations 200 and 250 kpc. Leaving the gas out of the source shifts that peak by one 31 kpc cell at the lighter masses and leaves it on the gas at `2×10^14 M_sun`. Recorded in `02_galaxy_dynamics/SHEAR_SELECTIVE_OPERATOR.md`. **NOT claimed:** a fit to 1E 0657-56, or a flux that passes Cassini.
+
 **2026-12-13 — shear-selective phase opened [O], canon unchanged:** AQUAL stays the galaxy action (`6e6c3351`). A single scalar cannot kill its traceless stress without killing the gradient. `02_galaxy_dynamics/SHEAR_SELECTIVE_OPERATOR.md` defines a tensor flux whose divergence is the AQUAL equation and whose traceless part is a separate requirement, zero in the solar vacuum. For a spherical potential the divergence and the shear invariant are independent combinations of `(Ψ'', Ψ'/r)`. **NOT claimed:** a flux that satisfies both, a Cassini pass, or a derived `a₀`.
 
 **2026-12-13 — the galaxy sector is the AQUAL action [C], canon unchanged:** `S_gal` in `PRD_Relativistic_Extension.tex` uses `F(y) = √(y+y²) − arcsinh √y` with `y = |∇Ψ|²/a₀²`. Its variation is `∇·(μ_std(|∇Ψ|/a₀) ∇Ψ) = 4π G ρ_b` because `F'(y) = √(y/(1+y)) = μ_std(√y)`. This action is not a limit of `L_T`. `a₀` stays a measured input. **NOT claimed:** a derivation of `a₀` or of `μ_std` from the Stiefel bound.
