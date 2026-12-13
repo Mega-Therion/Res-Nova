@@ -280,6 +280,119 @@ TARGETS=(
   ChyrenLogic/ThetaStar.lean
   ChyrenLogic/Threshold.lean
   ChyrenLogic/TorsionfulModularHamiltonian.lean
+  AeSTADMGRKernel.lean
+  AeSTAcalOrnamentRemainder.lean
+  AeSTAppendixBAcalAChiSector.lean
+  AeSTAppendixBAcalAKinetic.lean
+  AeSTAppendixBAcalIAj.lean
+  AeSTAppendixBAcalIPhi.lean
+  AeSTAppendixBAcalQChiSector.lean
+  AeSTAppendixBAcalQMomentum.lean
+  AeSTAppendixBAcalTranscription.lean
+  AeSTAppendixBBcalPi.lean
+  AeSTAppendixBBcalPiI.lean
+  AeSTAppendixBChiSectorWall.lean
+  AeSTAppendixBCurvedInventoryWall.lean
+  AeSTAppendixBEmbedConstruction.lean
+  AeSTAppendixBFactorizations.lean
+  AeSTAppendixBMinkowskiAcalJoint.lean
+  AeSTAppendixBMomKinInventory.lean
+  AeSTAppendixBXiCDefs.lean
+  AeSTBSZ77CoefficientTranscription.lean
+  AeSTBSZ77Inventory.lean
+  AeSTBSZ77JointEightFreeze.lean
+  AeSTBSZ77MinkowskiDepth.lean
+  AeSTBSZ77MinkowskiFullCount.lean
+  AeSTBSZ77SimultaneousMinkowski.lean
+  AeSTBSZ77TermByTermLedger.lean
+  AeSTBSZ77bMinkowskiSeal.lean
+  AeSTBSZ77bSchematicDepth.lean
+  AeSTBSZ77bdJointMinkowski.lean
+  AeSTBSZ77dMinkowskiSeal.lean
+  AeSTBSZ77fFluxConservation.lean
+  AeSTBSZ77fMinkowskiSeal.lean
+  AeSTBSZEInv.lean
+  AeSTBSZKinv.lean
+  AeSTBSZLegendreRoundtrip.lean
+  AeSTBSZLegendreScopeWall.lean
+  AeSTBSZSigmaInv.lean
+  AeSTBcalHomogeneity.lean
+  AeSTBcalJointScaling.lean
+  AeSTBoundaryFalloffLedger.lean
+  AeSTCanonicalPullbackPhi.lean
+  AeSTCovariantADMRemainder.lean
+  AeSTCurvedVsPinnedWall.lean
+  AeSTDeltaRedContinuity.lean
+  AeSTEmbedConjunctionInsufficiency.lean
+  AeSTEmbedGateMarker.lean
+  AeSTEmbedGateStillOpen.lean
+  AeSTEmbedInsufficientWitnesses.lean
+  AeSTEmbedObl4Probe.lean
+  AeSTEmbedObl4RatioDivergence.lean
+  AeSTEmbedPathObstruction.lean
+  AeSTEmbedUnmetCount.lean
+  AeSTEmbeddingObligationLedger.lean
+  AeSTEndpointKineticMatrix.lean
+  AeSTFLRW77bSpecialization.lean
+  AeSTFLRW77dSpecialization.lean
+  AeSTFLRW77fSpecialization.lean
+  AeSTFLRWCombinedKineticPullback.lean
+  AeSTFLRWCurvatureDensitization.lean
+  AeSTFLRWDeSitterFriction.lean
+  AeSTFLRWFrictionIdentity.lean
+  AeSTFLRWGRKernelScopeWall.lean
+  AeSTFLRWHBlockInventory.lean
+  AeSTFLRWHBlockInventoryT28.lean
+  AeSTFLRWHBlockMarker.lean
+  AeSTFLRWIRScaffold.lean
+  AeSTFLRWKinematicProgress.lean
+  AeSTFLRWKineticConstantH.lean
+  AeSTFLRWModeODE.lean
+  AeSTFLRWQuadraticExpansionGap.lean
+  AeSTFLRWQuadraticModes.lean
+  AeSTFLRWQuadraticRequiredTerms.lean
+  AeSTFLRWScalarKineticPullback.lean
+  AeSTFixedAuxVsReducedHessian.lean
+  AeSTHamiltonActionConsistency.lean
+  AeSTHypersurfaceDeformationAlgebra.lean
+  AeSTIntegrabilityScopeWall.lean
+  AeSTLinearizedHamiltonianConstraint.lean
+  AeSTLinearizedVacuumKernel.lean
+  AeSTLiveJstdHredInventory.lean
+  AeSTLiveQuadraticHamiltonian.lean
+  AeSTLiveQuadraticLimit.lean
+  AeSTLongitudinalPiCrosswalk.lean
+  AeSTNoRadialKilling.lean
+  AeSTNonlinearIRStatus.lean
+  AeSTNonlinearTransferGap.lean
+  AeSTPXZeroWitness.lean
+  AeSTPYQuadraticCoeff.lean
+  AeSTPiPhiBackgroundNotConstraint.lean
+  AeSTPrimarySecondaryLedger.lean
+  AeSTPrincipalSymbolNorm.lean
+  AeSTR3ConsecutiveRatio.lean
+  AeSTR3FalloffSufficiency.lean
+  AeSTR3GeneralShellRatio.lean
+  AeSTR3ShellAsymptotics.lean
+  AeSTR3ShellMarker.lean
+  AeSTR3ShellRatioDecay.lean
+  AeSTRadialMomentumRightInverse.lean
+  AeSTReducedHamiltonSkeleton.lean
+  AeSTShellSurfaceDecay.lean
+  AeSTSmearedFunctionalBrackets.lean
+  AeSTTier25ScopeWall.lean
+  AeSTTier26ScopeWall.lean
+  AeSTTier27ScopeWall.lean
+  AeSTTier28ScopeWall.lean
+  AeSTVacuumConstraintPrototype.lean
+  AeSTVectorDiscrepancyLedger.lean
+  AeSTVectorVacuumLinearization.lean
+  AeSTWeightedFalloffPrototype.lean
+  Bridge001DDiracSlice.lean
+  ConstitutiveSelectionPacket.lean
+  EffectiveFluidPacket.lean
+  PhyslibClassicalSubstrateCite.lean
+  SubstrateIdentificationPacket.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
@@ -290,9 +403,18 @@ TARGETS=(
 # comment is not a constraint; this is.
 # Strip `--` comment lines first: a backtick inside a comment (e.g. citing
 # `3 = 3` in an audit note) would otherwise be parsed as a root name.
-_roots=$(sed -n '/roots := #\[/,/\]/p' lakefile.lean \
-         | grep -v '^[[:space:]]*--' \
-         | grep -oE '`[A-Za-z0-9_.]+' | tr -d '`' | tr '.' '/' | sort)
+# The first right-bracket used to end this range. A comment of the form
+# [C] therefore dropped every root below it. Skip comments, and end the
+# first roots block on a line that is only the closing bracket. Canary and
+# gate libraries sit in later roots blocks and stay out of this list.
+_roots=$(awk '
+  BEGIN {capture=0; done=0}
+  done { next }
+  /roots := #\[/ { capture=1; next }
+  capture && /^[[:space:]]*--/ { next }
+  capture && /^[[:space:]]*][[:space:]]*$/ { done=1; next }
+  capture { print }
+' lakefile.lean | grep -oE '`[A-Za-z0-9_.]+' | tr -d '`' | tr '.' '/' | sort)
 _targets=$(printf '%s\n' "${TARGETS[@]}" | sed 's/\.lean$//' | sort)
 if [ "$_roots" != "$_targets" ]; then
   echo "FATAL: verify_all_proofs.sh TARGETS != lakefile.lean roots." >&2
