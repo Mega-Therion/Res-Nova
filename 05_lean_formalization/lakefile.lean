@@ -425,6 +425,16 @@ lean_lib «ResNovaFormal» where
     `AeSTFLRWHBlockMarker,
     -- ADDED 2026-12-13 (Tier 25.5). Tier 25 scope wall; closes Tier 25.
     `AeSTTier25ScopeWall,
+    -- ADDED 2026-12-13 (Tier 26.1). Minkowski (77d) seal.
+    `AeSTBSZ77dMinkowskiSeal,
+    -- ADDED 2026-12-13 (Tier 26.2). FLRW (77d) specialization.
+    `AeSTFLRW77dSpecialization,
+    -- ADDED 2026-12-13 (Tier 26.3). Joint Minkowski (77b)+(77d).
+    `AeSTBSZ77bdJointMinkowski,
+    -- ADDED 2026-12-13 (Tier 26.4). FLRW H block inventory update.
+    `AeSTFLRWHBlockInventory,
+    -- ADDED 2026-12-13 (Tier 26.5). Tier 26 scope wall; closes Tier 26.
+    `AeSTTier26ScopeWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
