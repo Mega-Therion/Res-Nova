@@ -289,6 +289,18 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 12.4). Combined FLRW kinetic pullback;
     -- ¬full derived H; ¬stability; closes Tier 12.
     `AeSTFLRWCombinedKineticPullback,
+    -- ADDED 2026-12-12 (Tier 13.1). BSZ (77a)–(77h) skeletons + simple Bcal;
+    -- ¬full Acal; ¬term-by-term vs pinned action.
+    `AeSTBSZ77CoefficientTranscription,
+    -- ADDED 2026-12-12 (Tier 13.2). Appendix-B embed construction ledger;
+    -- obl1–4 unmet; ¬[C]→[D].
+    `AeSTAppendixBEmbedConstruction,
+    -- ADDED 2026-12-12 (Tier 13.3). FLRW quadratic H expansion gap;
+    -- 5 blocks owed; kinetic pullback ≠ full H.
+    `AeSTFLRWQuadraticExpansionGap,
+    -- ADDED 2026-12-12 (Tier 13.4). ℝ³ falloff sufficiency class n≥2;
+    -- ¬AeST theorem; closes Tier 13.
+    `AeSTR3FalloffSufficiency,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
