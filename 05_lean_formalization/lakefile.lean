@@ -375,6 +375,16 @@ lean_lib «ResNovaFormal» where
     `AeSTAppendixBBcalPiI,
     -- ADDED 2026-12-13 (Tier 20.5). Curved Acal inventory wall; closes Tier 20.
     `AeSTAppendixBCurvedInventoryWall,
+    -- ADDED 2026-12-13 (Tier 21.1). Acal_(q_ij) momentum-sector proxy.
+    `AeSTAppendixBAcalQMomentum,
+    -- ADDED 2026-12-13 (Tier 21.2). Acal_(A_i) kinetic finite-dim.
+    `AeSTAppendixBAcalAKinetic,
+    -- ADDED 2026-12-13 (Tier 21.3). Ξ / C₁ / C₂ algebraic identities.
+    `AeSTAppendixBXiCDefs,
+    -- ADDED 2026-12-13 (Tier 21.4). Embed gate still open.
+    `AeSTEmbedGateStillOpen,
+    -- ADDED 2026-12-13 (Tier 21.5). Mom/kin inventory wall; closes Tier 21.
+    `AeSTAppendixBMomKinInventory,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
