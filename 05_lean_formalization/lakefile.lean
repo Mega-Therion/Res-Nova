@@ -365,6 +365,16 @@ lean_lib «ResNovaFormal» where
     `AeSTPXZeroWitness,
     -- ADDED 2026-12-13 (Tier 19.5). Integrability scope wall; closes Tier 19.
     `AeSTIntegrabilityScopeWall,
+    -- ADDED 2026-12-13 (Tier 20.1). Appendix-B Bcal_(Π) closed form.
+    `AeSTAppendixBBcalPi,
+    -- ADDED 2026-12-13 (Tier 20.2). Appendix-B Acal^i_(A_j) antisym from formula.
+    `AeSTAppendixBAcalIAj,
+    -- ADDED 2026-12-13 (Tier 20.3). Appendix-B Acal^i_(φ) Minkowski vanish.
+    `AeSTAppendixBAcalIPhi,
+    -- ADDED 2026-12-13 (Tier 20.4). Appendix-B Bcal_(Π^i) Minkowski reduction.
+    `AeSTAppendixBBcalPiI,
+    -- ADDED 2026-12-13 (Tier 20.5). Curved Acal inventory wall; closes Tier 20.
+    `AeSTAppendixBCurvedInventoryWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
