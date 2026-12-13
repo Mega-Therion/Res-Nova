@@ -12,18 +12,21 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.NormNum
 
 /-!
-# Horizon Scale Thermal Equilibrium & KMS 2π Cancellation — Lean 4 Formalization
+# Horizon Temperature-Scale Comparison & KMS 2π Cancellation — Lean 4 Formalization
 
-This module formally analyzes the thermal horizon matching hypothesis between the
-Gibbons-Hawking de Sitter cosmological horizon temperature and the local Unruh temperature
-of an accelerated observer, as well as the holographic Freeman surface density relation.
+This module formalizes algebraic relations among the Minkowski Unruh temperature scale, the
+comoving de Sitter Gibbons-Hawking temperature, and the Freeman surface-density formulas.
+The equality of the two standalone temperature scales is only an algebraic comparison; it is
+not the detector-temperature equilibrium condition for an accelerated observer in de Sitter.
+For the actual de Sitter detector response, see the Deser-Levin formula below.
 
 ## Main Theoretical Results
 
 1. `kms_cancellation_equilibrium`:
-   Setting `T_Unruh = T_GibbonsHawking` algebraically reduces to `a = c * H`.
-   The KMS factor `2 * π` appears in both denominators and cancels identically.
-   The resulting dimensionless coefficient is `ξ = 1`, NOT `1/(2π)`.
+   Comparing the Minkowski Unruh scale with the comoving de Sitter Gibbons-Hawking scale,
+   `T_Unruh^Minkowski = T_GH^dS`, algebraically reduces to `a = c * H`.
+   The common `2 * π` cancels. This is not the temperature measured by an accelerated
+   detector in de Sitter and is not a thermal-equilibrium condition in one spacetime.
 
 2. `horizon_acceleration_ratio_is_one`:
    Under `T_Unruh = T_GibbonsHawking`, the ratio `a / (c * H) = 1`.
@@ -42,23 +45,54 @@ of an accelerated observer, as well as the holographic Freeman surface density r
 
 ## Epistemic Boundary
 - Mathematical status: `[P]` (Formal algebraic proof of 2π KMS cancellation and Freeman relation).
-- Physical identification of `a₀` with SPARC: `[O]` (Requires Workstream B empirical redshift test).
+- Physical identification of `a₀` with SPARC: `[O]` (requires empirical evidence).
+- The standalone-scale comparison does not derive `a₀ = cH/(2π)` or a detector equilibrium.
 -/
 
 namespace ResNova.HorizonScale
 
 noncomputable section
 
-/-- Gibbons-Hawking cosmological horizon temperature T_GH = (ħ * H) / (2 * π * k_B). -/
+/-- Gibbons-Hawking temperature of a comoving/geodesic de Sitter detector:
+    T_GH = (ħ * H) / (2 * π * k_B). -/
 def gibbons_hawking_temp (hbar H kB : ℝ) : ℝ :=
   (hbar * H) / (2 * Real.pi * kB)
 
-/-- Unruh temperature for a uniformly accelerated observer T_U = (ħ * a) / (2 * π * c * k_B). -/
+/-- Minkowski-space Unruh temperature scale for constant proper acceleration:
+    T_U = (ħ * a) / (2 * π * c * k_B). This is not the full de Sitter accelerated-detector temperature. -/
 def unruh_temp (hbar a c kB : ℝ) : ℝ :=
   (hbar * a) / (2 * Real.pi * c * kB)
 
-/-- Thermal equilibrium between the local Unruh horizon and the global Gibbons-Hawking horizon
-    forces `a = c * H`. The KMS period factor `2 * π` cancels identically from both sides. -/
+
+/-- Squared response temperature of a uniformly accelerated detector in de Sitter space.
+    Restoring SI units, Deser & Levin (1997) give the square-root relation
+    T_dS(a) = ħ/(2π c k_B) * sqrt(a^2 + c^2 H^2).
+    We encode the squared formula to avoid introducing a square-root proof dependency.
+    This is a literature input, not a derivation from the Res Nova action.
+    DOI: 10.1088/0264-9381/14/9/003. -/
+def desitter_detector_temp_sq (hbar a c H kB : ℝ) : ℝ :=
+  (hbar / (2 * Real.pi * c * kB)) ^ 2 * (a ^ 2 + (c * H) ^ 2)
+
+/-- The de Sitter accelerated-detector response decomposes into the sum of the squared
+    Minkowski Unruh and comoving Gibbons-Hawking temperature scales. This formalizes the
+    cited Deser-Levin relation; it does not derive it from the Res Nova action. -/
+theorem desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq
+    (hbar a c H kB : ℝ)
+    (h_hbar : hbar > 0) (h_kB : kB > 0) (h_c : c > 0) (h_pi : Real.pi > 0) :
+    desitter_detector_temp_sq hbar a c H kB =
+      (unruh_temp hbar a c kB) ^ 2 +
+      (gibbons_hawking_temp hbar H kB) ^ 2 := by
+  unfold desitter_detector_temp_sq unruh_temp gibbons_hawking_temp
+  have hdenU : 2 * Real.pi * c * kB ≠ 0 := by positivity
+  have hdenGH : 2 * Real.pi * kB ≠ 0 := by positivity
+  field_simp [hdenU, hdenGH]
+  <;> ring
+
+/-- Algebraic equality of two separately defined scales: the Minkowski Unruh temperature and
+    the comoving de Sitter Gibbons-Hawking temperature. It gives `a = c * H` because `2 * π`
+    cancels. This is not a physical equilibrium condition for an accelerated detector in de Sitter;
+    that detector's temperature includes both contributions in quadrature (Deser & Levin, 1997,
+    DOI: 10.1088/0264-9381/14/9/003; see desitter_detector_temp_sq). -/
 theorem kms_cancellation_equilibrium (hbar a c H kB : ℝ)
     (h_hbar : hbar > 0) (h_kB : kB > 0) (h_c : c > 0) (h_pi : Real.pi > 0) :
     unruh_temp hbar a c kB = gibbons_hawking_temp hbar H kB ↔ a = c * H := by
