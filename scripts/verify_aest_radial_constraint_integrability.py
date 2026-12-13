@@ -30,10 +30,9 @@ def main() -> None:
     assert sp.solve([f, f + r * fp], [f, fp], dict=True) == [{f: 0, fp: 0}]
 
     # Explicit live canonical pullback.
-    KB, K2, Q0, k, PY, G = sp.symbols(
-        "KB K2 Q0 k PY G", positive=True
+    KB, b, K2, Q0, k, PY, G = sp.symbols(
+        "KB b K2 Q0 k PY G", positive=True
     )
-    b = 2 - KB
     mu2 = 2 * K2 * Q0**2 / b
     mu = sp.sqrt(mu2)
     D = 2 * k**2 + b * mu2
