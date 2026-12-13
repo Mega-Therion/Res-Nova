@@ -435,6 +435,16 @@ lean_lib «ResNovaFormal» where
     `AeSTFLRWHBlockInventory,
     -- ADDED 2026-12-13 (Tier 26.5). Tier 26 scope wall; closes Tier 26.
     `AeSTTier26ScopeWall,
+    -- ADDED 2026-12-13 (Tier 27.1). Minkowski (77f) seal.
+    `AeSTBSZ77fMinkowskiSeal,
+    -- ADDED 2026-12-13 (Tier 27.2). Full Minkowski (77) count ledger.
+    `AeSTBSZ77MinkowskiFullCount,
+    -- ADDED 2026-12-13 (Tier 27.3). ℝ³ shell marker; ¬AeST ℝ³ theorem.
+    `AeSTR3ShellMarker,
+    -- ADDED 2026-12-13 (Tier 27.4). Embed / obl4 gate marker.
+    `AeSTEmbedGateMarker,
+    -- ADDED 2026-12-13 (Tier 27.5). Tier 27 scope wall; closes Tier 27.
+    `AeSTTier27ScopeWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
