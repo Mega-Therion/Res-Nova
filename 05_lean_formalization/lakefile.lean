@@ -395,6 +395,16 @@ lean_lib «ResNovaFormal» where
     `AeSTBSZ77bSchematicDepth,
     -- ADDED 2026-12-13 (Tier 22.5). χ-sector inventory wall; closes Tier 22.
     `AeSTAppendixBChiSectorWall,
+    -- ADDED 2026-12-13 (Tier 23.1). BSZ K^{ij} Legendre inverse.
+    `AeSTBSZKinv,
+    -- ADDED 2026-12-13 (Tier 23.2). BSZ Ξσ Legendre inverse.
+    `AeSTBSZSigmaInv,
+    -- ADDED 2026-12-13 (Tier 23.3). BSZ K_B E^i Legendre inverse.
+    `AeSTBSZEInv,
+    -- ADDED 2026-12-13 (Tier 23.4). Trace-free Legendre roundtrip.
+    `AeSTBSZLegendreRoundtrip,
+    -- ADDED 2026-12-13 (Tier 23.5). Legendre scope wall; closes Tier 23.
+    `AeSTBSZLegendreScopeWall,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
