@@ -12,7 +12,9 @@ are the only current physics.**
 **Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
-**2026-12-13 — O2 coupling claim closed [D], canon unchanged:** The O1-open blocker on O2 is retired. `\xi = 0.177` (68% `[0.162, 0.188]`) stays the measured ratio `a0/(c H_0)`. It is not a coupling and it does not prove horizon thermodynamics. The `a0(z)` test was not run. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O2 closure”. **NOT claimed:** `\xi` is derived, or `a0` tracks `H(z)`.
+**2026-12-13 — O2 coupling claim closed [D], canon unchanged:** The O1-open blocker on O2 is retired. `\xi = 0.177` (68% `[0.162, 0.188]`) stays the measured ratio `a0/(c H_0)`. It is not a coupling and it does not prove horizon thermodynamics. The `a0(z)` test was not run in that commit. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O2 closure”. **NOT claimed:** `\xi` is derived, or `a0` tracks `H(z)`.
+
+**2026-12-13 — a0(z) shape fit re-run [O], canon unchanged:** `a0z_zgt15_manifest.py` exited 0 and reproduced the stored manifest. Full sample `Δχ² = 6.083` (2.47σ) toward a constant; inclination-verified `Δχ² = -0.467`. Both 95% intervals contain `n=0` and `n=1`. Inconclusive. The withdrawn 20-point table was not used. **NOT claimed:** a detection that `a0` tracks `H(z)`.
 
 **2026-12-13 — O1 derivation closed [D], canon unchanged:** The quarantined O1 text is unchanged. `HorizonScale.kms_cancellation_equilibrium` leaves `a = c H`, and `HorizonScale.two_pi_divisor_not_derived` says that is not `c H / (2π)`. Removing the typed `π` leaves `c H_0 / 2 = 3.274×10^{-10}`, above the SPARC ceiling `1.295×10^{-10}`. The search for a derivation of `1/(2π)` stops. `a0` stays the empirical scale. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O1 closure”. **NOT claimed:** `a0` is derived from the Hubble scale.
 
