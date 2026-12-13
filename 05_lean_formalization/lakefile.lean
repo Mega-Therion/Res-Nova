@@ -301,6 +301,21 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-12 (Tier 13.4). ℝ³ falloff sufficiency class n≥2;
     -- ¬AeST theorem; closes Tier 13.
     `AeSTR3FalloffSufficiency,
+    -- ADDED 2026-12-13 (Tier 14.1). Appendix-B closed Acal/Bcal identities;
+    -- curved Acal_(q_ij) still schematic.
+    `AeSTAppendixBAcalTranscription,
+    -- ADDED 2026-12-13 (Tier 14.2). Term-by-term (77) checklist vs pinned D7;
+    -- 2 curved eqs still open.
+    `AeSTBSZ77TermByTermLedger,
+    -- ADDED 2026-12-13 (Tier 14.3). Embed-path obstruction depth;
+    -- promotion gate open; ¬[C]→[D].
+    `AeSTEmbedPathObstruction,
+    -- ADDED 2026-12-13 (Tier 14.4). FLRW kinematic Hubble/densitization;
+    -- blocks 1,2,4,5 still owed.
+    `AeSTFLRWKinematicProgress,
+    -- ADDED 2026-12-13 (Tier 14.5). ℝ³ shell asymptotics n=1 vs n≥2;
+    -- ¬live AeST theorem; closes Tier 14.
+    `AeSTR3ShellAsymptotics,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
