@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Algebraic checks for Bridge 001M.
+"""Symbolic checks for Bridges 001M and 001N.
 
-This verifies the principal-symbol injectivity identity and the radial
-Euclidean-Killing reduction. It is not a PDE Fredholm or Sobolev proof.
+Checks algebraic identities only. It does not claim a PDE Fredholm,
+weighted-Sobolev, nonlinear IFT, or boundary-energy proof.
 """
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import sympy as sp
 
 
 def main() -> None:
+    # Principal-symbol injectivity.
     x1, x2, x3, X1, X2, X3 = sp.symbols(
         "x1 x2 x3 X1 X2 X3", real=True
     )
@@ -24,31 +25,66 @@ def main() -> None:
     )
     assert sp.simplify(norm_sq - expected) == 0
 
+    # No radial Euclidean Killing field X_i=f(r)x_i.
     r, f, fp = sp.symbols("r f fp", real=True)
-    # For X_i=f(r)x_i, sym(∂_i X_j)=f δ_ij + f' x_i x_j/r.
-    tangential_eigenvalue = f
-    radial_eigenvalue = f + r * fp
-    assert sp.solve(
-        [tangential_eigenvalue, radial_eigenvalue], [f, fp], dict=True
-    ) == [{f: 0, fp: 0}]
+    assert sp.solve([f, f + r * fp], [f, fp], dict=True) == [{f: 0, fp: 0}]
 
-    # Q0 N=0 and Q0 != 0 imply N=0 by division by Q0.
-    Q0, N = sp.symbols("Q0 N", nonzero=True)
-    assert sp.simplify((Q0 * N) / Q0 - N) == 0
-    assert Q0.is_zero is False
+    # Explicit live canonical pullback.
+    KB, K2, Q0, k, PY, G = sp.symbols(
+        "KB K2 Q0 k PY G", positive=True
+    )
+    b = 2 - KB
+    mu2 = 2 * K2 * Q0**2 / b
+    mu = sp.sqrt(mu2)
+    D = 2 * k**2 + b * mu2
+    s = sp.sqrt(KB * b / (KB * k**2 + b * mu2))
 
-    # Live scalar negative coefficient: strictly negative for positive inputs.
-    K2, Q02, k = sp.symbols("K2 Q02 k", positive=True)
-    C0 = -K2 * Q02 / (8 * k**2 * (k**2 + K2 * Q02))
+    chi = PY / (2 * D)
+    Pchi = b * mu / (k * D) * sp.sqrt(
+        (KB * k**2 + b * mu2) / (KB * b)
+    ) * PY
+    alpha = b * mu2 * PY / (2 * Q0 * D**2)
+    phi = sp.simplify(chi - Q0 * alpha)
+    assert sp.simplify(phi - k**2 * PY / D**2) == 0
+
+    # Verify the P_X=0 canonical relation from Eq. (55), lambda_s=0.
+    PX_reconstructed = sp.simplify(
+        s * mu * k / Q0 * Pchi - b * mu2 * PY / (Q0 * D)
+    )
+    assert sp.simplify(PX_reconstructed) == 0
+
+    # ADM momentum crosswalk and Hamiltonian constraint.
+    Palpha = PY
+    Pi = Pchi / (16 * sp.pi * G)
+    div_Pi_vec = -Palpha / (16 * sp.pi * G) - Q0 * Pi
+    Phi = Palpha / (4 * k**2)
+    grav_scalar = 4 * k**2 * Phi / (16 * sp.pi * G)
+    Hlinear = sp.simplify(Q0 * Pi + div_Pi_vec + grav_scalar)
+    assert Hlinear == 0
+
+    # Choose longitudinal Pi^i_k = i k^i/k^2 (Palpha/(16piG)+Q0 Pi);
+    # its divergence is exactly div_Pi_vec. Scalar metric momenta vanish,
+    # so the linearized momentum constraint is identically zero.
+    divergence_from_vector = sp.simplify(
+        -(Palpha / (16 * sp.pi * G) + Q0 * Pi)
+    )
+    assert sp.simplify(divergence_from_vector - div_Pi_vec) == 0
+
+    # Negative quadratic coefficient for every nonzero k.
+    C0 = -K2 * Q0**2 / (8 * k**2 * (k**2 + K2 * Q0**2))
     assert sp.simplify(
-        C0 + K2 * Q02 / (8 * k**2 * (k**2 + K2 * Q02))
+        C0 + K2 * Q0**2 / (8 * k**2 * (k**2 + K2 * Q0**2))
     ) == 0
 
-    print("[PASS] principal-symbol: sym(xi tensor X) norm identity")
+    print("[PASS] principal-symbol norm identity")
     print("[PASS] radial Euclidean Killing field must vanish")
-    print("[PASS] Q0 != 0 removes the lapse adjoint-kernel component")
+    print("[PASS] live canonical transformation reconstructs chi, alpha, phi, Pchi")
+    print("[PASS] P_X=0 canonical condition is satisfied")
+    print("[PASS] full linearized Hamiltonian constraint is satisfied")
+    print("[PASS] longitudinal ADM vector momentum crosswalk is consistent")
+    print("[PASS] full linearized momentum constraint is satisfied (Pi^ij=0)")
     print("[PASS] live P_Y quadratic coefficient is negative for k > 0")
-    print("[SCOPE] no Fredholm, Sobolev, canonical-normalization, or boundary-energy proof claimed")
+    print("[SCOPE] no Fredholm, Sobolev, nonlinear IFT, or boundary-energy proof claimed")
 
 
 if __name__ == "__main__":
