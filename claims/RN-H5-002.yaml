@@ -1,0 +1,12 @@
+claim_id: RN-H5-002
+title: Radiation continuity exponent equals negative four
+domain: Cosmology
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.EffectiveFluidPacket.continuity_exponent_radiation
+    role: primary_theorem
+kill_criterion:
+  condition: Dies if (-3)*(1 + 1/3) is not -4. This is arithmetic. It does not by itself identify a cosmological fluid.
+  locked_prediction_id: null

@@ -76,7 +76,6 @@ theorem w_one_third (c Q : ℝ) (hc : c ≠ 0) (hQ : Q ≠ 0) :
   unfold w
   rw [pressure_closed, rho_closed]
   field_simp
-  ring
 
 theorem cs2_one_third (c Q : ℝ) (hc : c ≠ 0) (hQ : Q ≠ 0) :
     cs2 c Q = 1 / 3 := by
@@ -94,7 +93,6 @@ theorem rho_scales_as_a_inv4 (c C a : ℝ) :
     rho c (C / a) = 3 * c * C ^ 4 / a ^ 4 := by
   rw [rho_closed]
   field_simp
-  ring
 
 end
 end ResNova.EffectiveFluidPacket
