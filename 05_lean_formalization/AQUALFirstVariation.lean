@@ -23,10 +23,14 @@ What is proved:
 * `aqual_kinetic_first_variation_integrated` — differentiation under the integral sign via Mathlib's
   `hasDerivAt_integral_of_dominated_loc_of_deriv_le`, with integrability of the unperturbed density and of
   the dominating bound as explicit hypotheses.
+* `aqual_first_variation_weakResidual`, `aqualTestAction`, `aqual_stationary_iff_weakSolution` — the
+  variation of the full action difference (kinetic + linear source) equals `weakResidual`, so
+  stationarity of the action under every admissible test function is *equivalent* to
+  `IsWeakAQUALSolution`, under the same explicit continuity/integrability hypotheses.
 
-What is not here: the `4 π G ρ v` source half of the action difference (a separate, linear term, so its
-variation is immediate), compact support bookkeeping, existence/uniqueness of weak solutions, boundary
-terms, units.
+What is not here: that `gradPhi` is an actual gradient, compact support of the test data (the
+integrability bounds are hypotheses, not discharged), existence/uniqueness of weak solutions,
+boundary terms, units.
 -/
 
 namespace MasterEquation.AQUAL
@@ -286,6 +290,78 @@ theorem aqual_kinetic_first_variation_integrated {n : ℕ} (a0 : ℝ) (ha : 0 < 
     (Filter.Eventually.of_forall (fun a x _ => hdiff0 a x))
   exact ⟨by simpa using key.1, by simpa using key.2⟩
 
+/-- First variation of the AQUAL action difference `S(t) = ∫ W‖∇Φ + t·∇v‖ + t·4πG∫ρv`:
+at `t = 0` the derivative is the weak residual `∫ ⟪J(∇Φ), ∇v⟫ + 4πG∫ρv`. -/
+theorem aqual_first_variation_weakResidual {n : ℕ} (Ω : Set (Point n)) (a0 G : ℝ) (ha : 0 < a0)
+    (gPhi : Point n → Point n) (rhoMass : Point n → ℝ) (v : TestData n)
+    (hgPhi : Continuous gPhi) (hgv : Continuous v.gradient)
+    (hF_int : Integrable (fun x => aqualKineticDensity a0 ‖gPhi x‖) (volume.restrict Ω))
+    (hb_int : Integrable (fun x => (‖gPhi x‖ + ‖v.gradient x‖) * ‖v.gradient x‖)
+      (volume.restrict Ω))
+    (_hsrc_int : Integrable (fun x => rhoMass x * v.value x) (volume.restrict Ω)) :
+    HasDerivAt (fun t : ℝ =>
+        (∫ x, aqualKineticDensity a0 ‖gPhi x + t • v.gradient x‖ ∂(volume.restrict Ω))
+          + t * ((4 * Real.pi * G) * (∫ x, rhoMass x * v.value x ∂(volume.restrict Ω))))
+      (weakResidual Ω a0 G gPhi rhoMass v) 0 := by
+  have hkin := (aqual_kinetic_first_variation_integrated a0 ha gPhi v.gradient
+      hgPhi hgv hF_int hb_int).2
+  have hsrc : HasDerivAt (fun t : ℝ =>
+      t * ((4 * Real.pi * G) * (∫ x, rhoMass x * v.value x ∂(volume.restrict Ω))))
+      ((4 * Real.pi * G) * (∫ x, rhoMass x * v.value x ∂(volume.restrict Ω))) 0 :=
+    (show HasDerivAt (fun t : ℝ =>
+        t * ((4 * Real.pi * G) * (∫ x, rhoMass x * v.value x ∂(volume.restrict Ω))))
+        (1 * ((4 * Real.pi * G) * (∫ x, rhoMass x * v.value x ∂(volume.restrict Ω)))) 0
+      from (hasDerivAt_id (0 : ℝ)).mul_const _).congr_deriv (one_mul _)
+  refine (hkin.add hsrc).congr_deriv ?_
+  rw [weakResidual]
+  congr 1
+  apply MeasureTheory.integral_congr_ae
+  filter_upwards with x
+  rw [aqualFlux, real_inner_smul_left]
+
+/-- The one-parameter action difference through a test function `v`: the integrated kinetic
+density along `∇Φ + t • ∇v` plus the linear source term `t · 4πG ∫ρ v`. -/
+noncomputable def aqualTestAction {n : ℕ} (Ω : Set (Point n)) (a0 G : ℝ)
+    (gPhi : Point n → Point n) (rhoMass : Point n → ℝ) (v : TestData n) : ℝ → ℝ :=
+  fun t => (∫ x, aqualKineticDensity a0 ‖gPhi x + t • v.gradient x‖ ∂(volume.restrict Ω))
+    + t * ((4 * Real.pi * G) * (∫ x, rhoMass x * v.value x ∂(volume.restrict Ω)))
+
+/-- Stationarity of `aqualTestAction` at `t = 0` for every admissible test function is exactly
+the weak AQUAL solution: the derivative is `weakResidual`, and uniqueness forces it to vanish. -/
+theorem aqual_stationary_iff_weakSolution {n : ℕ} (Ω : Set (Point n)) (a0 G : ℝ)
+    (ha : 0 < a0) (hG : 0 < G)
+    (gPhi : Point n → Point n) (rhoMass : Point n → ℝ)
+    (hgPhi : Continuous gPhi)
+    (hF_int : Integrable (fun x => aqualKineticDensity a0 ‖gPhi x‖) (volume.restrict Ω))
+    (hadm : ∀ v : TestData n, v.admissibleOn Ω →
+      Continuous v.gradient ∧
+        Integrable (fun x => (‖gPhi x‖ + ‖v.gradient x‖) * ‖v.gradient x‖)
+          (volume.restrict Ω) ∧
+        Integrable (fun x => rhoMass x * v.value x) (volume.restrict Ω)) :
+    (∀ v : TestData n, v.admissibleOn Ω →
+        HasDerivAt (aqualTestAction Ω a0 G gPhi rhoMass v) 0 0)
+      ↔ IsWeakAQUALSolution Ω a0 G gPhi rhoMass := by
+  constructor
+  · intro hstat
+    refine ⟨ha, hG, fun v hadmv => ?_⟩
+    obtain ⟨hgv, hb_int, hsrc_int⟩ := hadm v hadmv
+    have h1 := aqual_first_variation_weakResidual Ω a0 G ha gPhi rhoMass v
+      hgPhi hgv hF_int hb_int hsrc_int
+    have hres : weakResidual Ω a0 G gPhi rhoMass v = 0 :=
+      HasDerivAt.unique h1 (hstat v hadmv)
+    have hFi := (aqual_kinetic_first_variation_integrated a0 ha gPhi v.gradient
+      hgPhi hgv hF_int hb_int).1
+    refine ⟨?_, hsrc_int, hres⟩
+    exact hFi.congr (ae_of_all _ fun x => by
+      unfold aqualFlux
+      dsimp only
+      rw [real_inner_smul_left])
+  · intro hsol v hadmv
+    obtain ⟨hgv, hb_int, hsrc_int⟩ := hadm v hadmv
+    have h1 := aqual_first_variation_weakResidual Ω a0 G ha gPhi rhoMass v
+      hgPhi hgv hF_int hb_int hsrc_int
+    exact h1.congr_deriv (hsol.2.2 v hadmv).2.2
+
 #print axioms MasterEquation.AQUAL.abs_mu_std_le_one
 #print axioms MasterEquation.AQUAL.mu_std_le_one
 #print axioms MasterEquation.AQUAL.continuous_F_std
@@ -298,5 +374,8 @@ theorem aqual_kinetic_first_variation_integrated {n : ℕ} (a0 : ℝ) (ha : 0 < 
 #print axioms MasterEquation.AQUAL.aqualKineticDensity_sub_bound
 #print axioms MasterEquation.AQUAL.aqualKineticDensity_norm_hasDerivAt
 #print axioms MasterEquation.AQUAL.aqual_kinetic_first_variation_integrated
+#print axioms MasterEquation.AQUAL.aqual_first_variation_weakResidual
+#print axioms MasterEquation.AQUAL.aqualTestAction
+#print axioms MasterEquation.AQUAL.aqual_stationary_iff_weakSolution
 
 end MasterEquation.AQUAL
