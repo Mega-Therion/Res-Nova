@@ -30,12 +30,12 @@ The module explicitly describes itself as finite combinatorics, countability, an
 
 ## Reconciled ledger counts
 
-The initial successor CSV parsed as 513 theorem/lemma rows across the same 57 source modules. A subsequent HorizonScale clarification adds one sourced detector-response theorem and a twelfth PARTIAL row. The current CSV parses as 514 theorem/lemma rows across the same 57 source modules, with 11 columns and no blank required cells:
+The initial successor CSV parsed as 513 theorem/lemma rows across the same 57 source modules. A subsequent HorizonScale clarification adds one sourced detector-response theorem and a twelfth PARTIAL row. The current CSV parses as 514 theorem/lemma rows across the same 57 source modules, with 11 columns and no blank required cells. Each of the 12 HorizonScale theorem rows now has a theorem-specific physical referent, operational units, regime, test, and explicit bridge gap; one purely rational invariant comparison is marked PURE-MATH because its source identifies no physical referent:
 
 | Status | Rows |
 | --- | ---: |
-| `PARTIAL` | 275 |
-| `PURE-MATH` | 150 |
+| `PARTIAL` | 274 |
+| `PURE-MATH` | 151 |
 | `DEFINITION-ONLY` | 57 |
 | `QUARANTINED` | 32 |
 | **Total** | **514** |
@@ -69,4 +69,11 @@ T_dS(a)^2 = T_Unruh,Minkowski^2 + T_Gibbons-Hawking^2
 
 The literature result is an input; the Lean theorem verifies the algebraic decomposition after adopting that formula. It does not derive the detector response from the live Res-Nova action or connect the result to galactic `a0`. The existing `kms_cancellation_equilibrium` remains an exact algebraic comparison between the separately defined Minkowski Unruh and comoving de Sitter Gibbons-Hawking temperature scales; it is no longer described as physical thermal equilibrium of an accelerated de Sitter detector. The map and O1 target document have been corrected accordingly.
 
-Current successor ledger Git blob: `a1fbf8868b9e8b55f5d0571cf76338844786bb71`. Current counts: 514 rows = 275 PARTIAL + 150 PURE-MATH + 57 DEFINITION-ONLY + 32 QUARANTINED.
+Current successor ledger Git blob before per-theorem HorizonScale mapping: `a1fbf8868b9e8b55f5d0571cf76338844786bb71`. The current per-theorem mapped ledger blob is `8e0d1f962483801151ce6adc2f85ba144c66ca66`. Current counts: 514 rows = 274 PARTIAL + 151 PURE-MATH + 57 DEFINITION-ONLY + 32 QUARANTINED.
+
+
+## Theorem-by-theorem HorizonScale ontology map — 2026-12-13
+
+All twelve declarations in `05_lean_formalization/HorizonScale.lean` now have distinct theorem-level ontology records. The standalone Unruh/Gibbons-Hawking identity, the accelerated de Sitter detector response, the conditional horizon-to-a0 non-derivation, the Verlinde equipartition cancellation, the Freeman surface-density identities, and the holonomy/parameter-window exclusions are no longer assigned one generic "horizon equilibrium" description. Eleven rows remain `PARTIAL` because their physical bridges or empirical checks are incomplete. The rational Euclid-fibre invariant comparison is `PURE-MATH`: the current source provides only exact dimensionless rational arithmetic and no operational physical referent. It is not evidence for a physical claim.
+
+Current ledger blob after this correction: `8e0d1f962483801151ce6adc2f85ba144c66ca66`. Current status counts: 274 `PARTIAL`, 151 `PURE-MATH`, 57 `DEFINITION-ONLY`, and 32 `QUARANTINED`.
