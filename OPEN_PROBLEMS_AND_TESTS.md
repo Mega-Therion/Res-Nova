@@ -38,6 +38,16 @@ Authority: `EPISTEMIC_BOUNDARY_v1.5.0.md`. Nothing in this file is a result unle
 
 **Static equation (2026-12-13).** The modified Poisson equation asserted in that draft is now written. After repairing the dimensions of `L_T`, the static linear system about `χ₀ = 1/√2` is `∇²Ψ = 4π G ρ_b` and `(-∇² + m²) δχ = ρ_b / M_pl²` with `m² = 4 λ_χ M_pl²` and `Ψ_eff = Ψ + δχ`. No `H_0` enters. The only new scale is `m^{-1}`. `μ_std` is not a solution.
 
+## O1 closure — the derivation is closed (2026-12-13)
+
+The quarantined O1 section above is unchanged. This is the named closure attempt that section asks for.
+
+**KMS `[P]`, already proved.** `HorizonScale.kms_cancellation_equilibrium` leaves `a = c H`. `HorizonScale.two_pi_divisor_not_derived` says that equilibrium is not `c H / (2π)`. The factor does not survive the cancellation.
+
+**Inserted π `[D]`.** The only written fraction that equalled `c H_0 / (2π)` had a `π` typed into the denominator (`PRD_Relativistic_Extension.tex`). Removing it leaves `c H_0 / 2 = 3.274×10^{-10}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The thermal value `a = c H = 6.548×10^{-10}` is farther above it. Holonomy, `4π`, `√(2π)`, and `2π r²` do not supply the factor either.
+
+**Closed.** No stated action plus equilibrium produces `1/(2π)`. The search for that derivation stops. `a0` remains the empirical acceleration in the quarantine sentence, numerically consistent with `c H_0 / (2π)` inside the SPARC interval. The identity is not a derivation. Do not say “derived.”
+
 ---
 
 ## O2 — Reading of `\xi`
