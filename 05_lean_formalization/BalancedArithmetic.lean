@@ -216,6 +216,12 @@ theorem counter_infinite : Infinite LoopCounter := by
 theorem counter_aleph0 : Cardinal.mk LoopCounter = Cardinal.aleph0 :=
   Cardinal.mk_eq_aleph0 LoopCounter
 
+/-- No bound carried by the counter stops the station. For every proposed
+    `N` there is a later station. A halt has to be supplied from outside
+    `LoopCounter`. Algebra only. -/
+theorem no_uniform_station_halt (N : ℕ) : ∃ c : LoopCounter, N < c.2 := by
+  exact ⟨((0, 0), N + 1), Nat.lt_succ_self N⟩
+
 /-! ## Interaction-law tests (BLK-1930 item c): witnesses of failure -/
 
 /-- The two resolution read-offs Trit → Bit: `resUp` reads held as pos,
