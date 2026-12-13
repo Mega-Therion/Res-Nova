@@ -68,6 +68,14 @@ The quarantined O1 section above is unchanged. This is the named closure attempt
 
 **Quarantine:** “`\xi` is the measured ratio of two dimensionally identical quantities.” Never: “`\xi` proves horizon thermodynamics.”
 
+## O2 closure — the coupling claim is closed (2026-12-13)
+
+The O2 section above is unchanged. The 2026-10-16 blocker said this row cannot close because O1 is still open. That blocker is retired. The O1 derivation was closed in `d80b1894`: no action plus equilibrium produces `1/(2π)`.
+
+**Closed.** There is no identity that makes `\xi` a coupling. The search for one stops. `\xi = a0 / (c H_0) = 0.177` (bootstrap 68% `[0.162, 0.188]`) stays the measured ratio of two accelerations, already `[D]`. Do not say “`\xi` proves horizon thermodynamics.”
+
+**Not closed.** Whether `a0` is constant or tracks `H(z)` was not measured here. A constant `a0` makes `a0/(c H(z))` fall as `1/H(z)`. A horizon tie keeps that ratio flat. That test remains open.
+
 ---
 
 ## O3 — `\Omega_\Lambda = \ln 2`
