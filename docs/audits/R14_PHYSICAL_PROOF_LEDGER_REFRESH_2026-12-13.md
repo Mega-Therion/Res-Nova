@@ -3,7 +3,7 @@
 **Repository:** `Mega-Therion/Res-Nova`  
 **Branch:** `safa/r14-physical-ontology-docs-blk3010-v2`  
 **Base main:** `59d20082a6a0eda6cea6cfd436f5100460a87edf`  
-**Current proof ledger:** `PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-13.csv`  
+**Current proof ledger:** `PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-13.csv` (successor revision includes the HorizonScale detector-response clarification below)  
 **Current ledger Git blob:** `73933973f8ba9e8f3e9977d469205bf903b3680d`
 
 ## Ledger validation
@@ -30,15 +30,15 @@ The module explicitly describes itself as finite combinatorics, countability, an
 
 ## Reconciled ledger counts
 
-The successor CSV parses as 513 theorem/lemma rows across the same 57 source modules, with 11 columns and no blank required cells:
+The initial successor CSV parsed as 513 theorem/lemma rows across the same 57 source modules. A subsequent HorizonScale clarification adds one sourced detector-response theorem and a twelfth PARTIAL row. The current CSV parses as 514 theorem/lemma rows across the same 57 source modules, with 11 columns and no blank required cells:
 
 | Status | Rows |
 | --- | ---: |
-| `PARTIAL` | 274 |
+| `PARTIAL` | 275 |
 | `PURE-MATH` | 150 |
 | `DEFINITION-ONLY` | 57 |
 | `QUARANTINED` | 32 |
-| **Total** | **513** |
+| **Total** | **514** |
 
 The former 502-row / 57-module ledger remains a dated snapshot; it was not overwritten. The separate claim ledger is unchanged (16 claim rows; Git blob `9a015f7675b296bdfbab761512a742e0b35cfab3`).
 
@@ -55,3 +55,18 @@ That 35-row result is a separate inventory/tranche snapshot. It is not the same 
 ## Physical-proof boundary
 
 This update repairs coverage and source provenance only. It does not convert `PURE-MATH`, `PARTIAL`, `DEFINITION-ONLY`, or `QUARANTINED` rows into completed physics proofs. Under R14 every physical claim still requires a named physical referent, operational definitions, dimensions/units, regime and boundary conditions, a governing-law bridge, a derivation to the claimed consequence, and an observable test/falsifier. The repository's claim/physics gates pass, but the Lean gate was skipped for this documentation/data-only change; no fresh full Lean build is claimed.
+
+
+## HorizonScale detector-response correction — 2026-12-13
+
+The current `05_lean_formalization/HorizonScale.lean` source blob is `64166fe9f80c063fb21552513cfe779e54ed8550`. Its 11 previous theorem rows are now pinned to this hash, and the new theorem `desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq` has been added as a twelfth row with status `PARTIAL`.
+
+The theorem encodes the squared de Sitter accelerated-detector response relation cited from Deser & Levin (1997), DOI `10.1088/0264-9381/14/9/003`:
+
+```
+T_dS(a)^2 = T_Unruh,Minkowski^2 + T_Gibbons-Hawking^2
+```
+
+The literature result is an input; the Lean theorem verifies the algebraic decomposition after adopting that formula. It does not derive the detector response from the live Res-Nova action or connect the result to galactic `a0`. The existing `kms_cancellation_equilibrium` remains an exact algebraic comparison between the separately defined Minkowski Unruh and comoving de Sitter Gibbons-Hawking temperature scales; it is no longer described as physical thermal equilibrium of an accelerated de Sitter detector. The map and O1 target document have been corrected accordingly.
+
+Current successor ledger Git blob: `a1fbf8868b9e8b55f5d0571cf76338844786bb71`. Current counts: 514 rows = 275 PARTIAL + 150 PURE-MATH + 57 DEFINITION-ONLY + 32 QUARANTINED.
