@@ -19,7 +19,7 @@ Every document, claim, and equation in the 138-manuscript corpus is categorized 
 
 1. **Root Nodes (`[O]` Research Targets):** Foundational hypotheses upon which downstream results depend, but which currently lack first-principles variational proofs (e.g., the constitutive uniqueness of $\mu(x)$, the $a_0$ scale normalization, the $\Omega_\Lambda = \ln 2$ cosmology conjecture).
 2. **Bridge Nodes (Intermediate Reductions & Fits):** Manifold reductions, AQUAL Euler–Lagrange expansions, and SPARC empirical calibrations that connect root hypotheses to physical observables.
-3. **Leaf Nodes (`[P]` Formally Certified Theorems):** Mechanically kernel-verified algebraic propositions in Lean 4 (e.g., Casimir eigenvalues, spectral gaps, polynomial identities, dual-channel variational derivatives) whose mathematical validity is independent of physical ontology.
+3. **Leaf Nodes (`[P]` Formally Certified Theorems):** Mechanically kernel-verified mathematical propositions in Lean 4. Each proof is separately recorded in the R14 physical-ontology ledger. A formal leaf supports a physical claim only when its physical referent, operational quantities, units, regime, governing-law bridge, observable consequence, and falsifier are mapped. A result with no intended physical target is labeled `PURE-MATH` and is not physical evidence.
 
 ---
 
@@ -28,7 +28,7 @@ Every document, claim, and equation in the 138-manuscript corpus is categorized 
 | Node ID / Manuscript | Primary Assertion | Epistemic Tier | Support Type | Upstream Dependencies | Downstream Consumers |
 |---|---|---|---|---|---|
 | **Root 1: $\mu(x)$ Closure** | Dual-channel $\mathcal{F}_{\text{dual}}'(x) = \frac{x}{1+x}$ is `[P]` algebraic; uniqueness of action in nature | `[P]` (algebra) / `[O]` (closure) | `DualChannelDerivation.lean`, `GODActionKinematics.lean` | None (Constitutive Action) | SPARC fits, Paper 09, Monograph §2 |
-| **Root 2: $a_0$ Scale** | $a_0 = c H_0 / (2\pi)$ from horizon thermodynamics | `[O]` Null/Negative Result | KMS temperature matching (cancels $2\pi$) | De Sitter horizon equilibrium | Tier 0 and strict benchmarks (a₀ fixed in advance) |
+| **Root 2: $a_0$ Scale** | $a_0 = c H_0 / (2\pi)$ remains an adopted/open normalization; the standalone Minkowski-Unruh / comoving de Sitter-GH scale comparison gives $a=cH_0$, not $a_0$ | `[O]` Null/Negative Result | Algebraic $2\pi$ cancellation between two separately defined temperature scales; accelerated de Sitter detector response is a distinct cited quadrature relation | De Sitter geometry, detector worldline/response, and an unresolved galaxy-scale constitutive bridge | Tier 0 and strict benchmarks (a₀ fixed in advance) |
 | **Root 3: $\Omega_\Lambda = \ln 2$** | Dark energy density matches 1-qubit Shannon limit | `[O]` Conjectural Limit | Entanglement entropy bound ($S_E \le \ln 2$) | Qubit state factorization | Cosmological expansion notes |
 | **Bridge 1: Weak-Field AQUAL** | $\nabla\cdot[\mu(|\nabla\Phi|/a_0)\nabla\Phi] = 4\pi G\rho$ | `[C]` Cited Literature | Bekenstein-Milgrom (1984) field theory | Action Principle | SPARC rotation curves |
 | **Bridge 2: 5-Fold Cross-Val** | Honest CV retrains $a_0$ per fold (D4.6); working measurement $a_0 = 1.1607\times 10^{-10}$ (μ_std; the 171-galaxy μ_dual $1.116$ is superseded) | `[D]` Empirical Benchmark | 175 SPARC galaxies / 3,391 kinematic points | Fixed population priors / bootstrap | Generalization bounds |
@@ -77,4 +77,4 @@ graph TD
 ### Quarantine Directives
 1. **Quarantine of Unproved Cosmological Attractors:** Narrative claims asserting that $\Omega_\Lambda = \ln 2$ is a "derived prediction" are strictly quarantined to the *Motivational Narrative Annex* until a covariant curved-spacetime Lagrangian derivation is produced.
 2. **Quarantine of Silent Constitutive Inversion:** In all technical documentation, single-channel $\operatorname{arcsinh}$ is quarantined as correspondence-false (`PAPER_01_NOTICE.md`). Dual-channel $\mu(x)=x/(1+x)$ is proved `[P]` as an algebraic derivative identity, with its physical uniqueness in nature tagged `[O]`.
-3. **Hard Boundary on Kernel Verification:** `[P]` tags exclusively certify deductive inference within Lean's kernel from stated definitions; they certify zero physical ontology.
+3. **Hard Boundary on Kernel Verification (R14):** `[P]` certifies deductive inference within Lean's kernel from stated definitions and assumptions. It does not complete a physical claim by itself. Every proof and claimed result must have a physical-ontology ledger row; an incomplete physical bridge remains `[O]` or `[C]` as appropriate, while a theorem with no physical target is recorded `PURE-MATH` and cannot be used as physical support.

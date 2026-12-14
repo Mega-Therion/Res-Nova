@@ -233,11 +233,39 @@ As the Universe expands and Hubble friction ($3H\dot{\chi}$) dominates, the osci
 
 Once the field stops oscillating, it ceases to behave as a pressureless fluid. The macroscopic "dark matter" phase transitions back into the rigid geometric vacuum.
 
-In the static, spherically symmetric limit of a galaxy, the coupling of the remaining field energy to the local baryonic density gradient $\nabla \rho_b$ recovers the weak-field modified Poisson equation. The geometric bound limits the action of the field, freezing out exactly as the observed acceleration scale:
+The 2026-07 draft asserted that this limit recovers a modified Poisson equation and then wrote down an acceleration scale. The equation itself is the following. Two repairs are required before it can be varied. The written $\mathcal{L}_T$ is dimensionally inhomogeneous: $M_{pl}^2 R$ has dimension mass$^4$, while $-\frac12(\nabla\chi)^2$ and $V=\lambda_\chi M_{pl}^2(\chi^2-\frac12)^2$ do not. The consistent order-parameter normalization is $M_{pl}^2\bigl(-\frac12(\nabla\chi)^2\bigr)$ and $V=\lambda_\chi M_{pl}^4(\chi^2-\frac12)^2$. About the minimum $\chi_0=1/\sqrt{2}$, where $V'(\chi_0)=0$ and $V''(\chi_0)=4\lambda_\chi M_{pl}^4$, a static weak-field perturbation $\chi=\chi_0+\delta\chi$ then satisfies
+\begin{align}
+    \nabla^2 \Psi &= 4\pi G \rho_b, \\
+    \bigl(-\nabla^2 + m^2\bigr)\delta\chi &= \frac{\rho_b}{M_{pl}^2}, \\
+    m^2 &= 4\lambda_\chi M_{pl}^2.
+\end{align}
+The matter metric gives $\tilde g_{00}=-(1+2\Psi)\,e^{2\chi}$, so the acceleration felt by a slow body is $-\nabla\Psi_{\mathrm{eff}}$ with $\Psi_{\mathrm{eff}}=\Psi+\delta\chi$. A strictly constant $\chi_0$ drops out of the force. No factor of $\pi$ is produced beyond the $4\pi G$ of the Einstein equation, and no factor of $H_0$ appears. The only new scale is the Compton length $m^{-1}$. Unless $\lambda_\chi$ is tuned far below unity, that length is microscopic and $\delta\chi$ is Yukawa-suppressed, so the galactic equation collapses to Newtonian Poisson. The adopted map $\mu_{\mathrm{std}}$ is not a solution of this system.
+
+The galactic law is a separate action. It is not a limit of $\mathcal{L}_T$. With $y=|\nabla\Psi|^2/a_0^2$ and $a_0$ the measured acceleration, the Bekenstein--Milgrom AQUAL action
 \begin{equation}
-    a_0 = \frac{\chi_0^2 \, c \, H_0}{\pi \kappa} \approx \frac{c \, H_0}{2\pi}
+    S_{\mathrm{gal}}[\Psi]
+    = -\int d^3x\left[
+        \frac{a_0^2}{8\pi G}\,F(y)+\rho_b\Psi
+    \right],
+    \qquad
+    F(y)=\sqrt{y+y^2}-\operatorname{arcsinh}\sqrt{y},
 \end{equation}
-where $\kappa \equiv 2\chi_0^2 = 1$ is fixed by the geometric bound.
+has Euler--Lagrange equation
+\begin{equation}
+    \nabla\cdot\left(\mu_{\mathrm{std}}\!\left(\frac{|\nabla\Psi|}{a_0}\right)\nabla\Psi\right)
+    =4\pi G\rho_b,
+    \qquad
+    \mu_{\mathrm{std}}(x)=\frac{x}{\sqrt{1+x^2}}.
+\end{equation}
+The identification is $F'(y)=\mu_{\mathrm{std}}(\sqrt{y})$. No Stiefel bound and no factor of $H_0$ enter this variation. $a_0$ remains an input.
+
+The geometric bound fixes $\kappa \equiv 2\chi_0^2 = 1$. The factor $\pi$ that stood in the denominator of the 2026-07 draft is removed: no step of this section produces it. What the bound actually leaves is
+\begin{equation}
+    \frac{\chi_0^2 \, c \, H_0}{\kappa} = \frac{c \, H_0}{2}.
+\end{equation}
+With the ledger value $c H_0/(2\pi) = 1.042\times 10^{-10}\,\mathrm{m\,s^{-2}}$, this is $3.274\times 10^{-10}\,\mathrm{m\,s^{-2}}$. The SPARC bootstrap interval is $[0.972, 1.295]\times 10^{-10}$. The rebuilt expression sits above that interval, so it is not the galactic scale. The thermal equilibrium proved in \texttt{HorizonScale.lean} is $a = c H$, which is larger still.
+
+The following numerical paragraph is the withdrawn 2026-07 draft. It used the inserted $\pi$ and a retired $\sqrt{5}$ projection. It is not the rebuilt expression above.
 
 Remarkably, the numerical offset between the unprojected cosmological acceleration $a_0 = c H_0 / 2\pi \approx 5.461 \times 10^{-11}\;\mathrm{m/s^2}$ and the empirical Milgrom threshold $a_{\text{MOND}} \approx 1.20 \times 10^{-10}\;\mathrm{m/s^2}$ is resolved by an exact icosahedral projection:
 \begin{equation}

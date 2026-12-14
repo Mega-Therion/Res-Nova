@@ -32,7 +32,7 @@
 |---|---|---|---|---|
 | **F1** | AQUAL Weak-Field Field Equation | `[C]` Literature Baseline | `res_nova_manuscript.tex` §2 | Bekenstein-Milgrom (1984) |
 | **F2** | $\mu(x)$ Dual-Channel Derivative Identity | `[P]` (algebra) / `[O]` (closure) | `05_lean_formalization/DualChannelDerivation.lean`, `01_foundational_action/PAPER_01_NOTICE.md` | Dual-channel $\mu(x)=x/(1+x)$ `[P]`; single-channel quarantined |
-| **F3** | $a_0 = cH_0/(2\pi)$ KMS Cancellation Null Result | `[O]` Horizon Normalization | `res_nova_manuscript.tex` §3.2, `04_cosmology/A0_AND_OMEGA_NORMALIZATION_LEDGER.md` | Thermal KMS cancellation derived; $1/(2\pi)$ is open normalization |
+| **F3** | $a_0 = cH_0/(2\pi)$ Horizon Scale-Comparison Null Result | `[O]` Horizon Normalization | `res_nova_manuscript.tex` §3.2, `04_cosmology/A0_AND_OMEGA_NORMALIZATION_LEDGER.md`, `HorizonScale.lean` | Standalone Minkowski-Unruh / comoving-de Sitter-GH scale equality gives $a=cH_0$; accelerated de Sitter detector response is a separate cited relation; $1/(2\pi)$ remains open normalization |
 | **F4** | Fixed Tier 0 SPARC Benchmark | `[D]` Empirical Evaluation | `02_galaxy_dynamics/PARAMETER_LEDGER.json` (Tier 0: GOD median 11.08 vs MOND 9.93 under μ_std; the 9.20 printed here until 2026-10-09 was μ_dual-era) | "Zero free parameters" language withdrawn as a working model class |
 | **F5** | SPARC Nuisance Fits & Working $a_0$ | `[D]` Regularized Fit / Measurement | `02_galaxy_dynamics/A0_MEASUREMENT.json`, `PARAMETER_LEDGER.json` | Tier 1 ($N_{\text{par}}=374$, median 2.95); $a_0 = 1.1607\times 10^{-10}\text{ m/s}^2$ (μ_std, 175 galaxies, `A0_DISTANCE_CORRECTED_2026-09-16.json`; the earlier $1.116 \pm 0.161$ was the superseded μ_dual fit) |
 | **F6** | $\Omega_\Lambda = \ln 2 \approx 0.693$ Holographic / Disformal Boundary | `[O]` Conjectural Limit | Motivational Narrative Annex | Conjectured horizon boundary condition, not a derived density |
@@ -84,7 +84,7 @@ g \cdot \mu\left(\frac{g}{a_0}\right) = g_{\text{bar}}.
 
 ---
 
-### F3. $a_0 = cH_0 / (2\pi)$ Horizon Thermodynamics KMS Cancellation Null Result
+### F3. $a_0 = cH_0 / (2\pi)$ Horizon Temperature-Scale Comparison and Detector-Response Correction
 * **Epistemic Classification:** `[O]` Open Problem / Negative Result Disclosed
 * **File Paths:**
   - [`res_nova_manuscript.tex`](res_nova_manuscript.tex) §3.2
@@ -99,12 +99,11 @@ and the Unruh temperature associated with an observer experiencing constant acce
 \begin{equation}
 T_U = \frac{\hbar a}{2\pi c k_B}.
 \end{equation}
-Equating horizon thermal states ($T_U = T_{\text{GH}}$) yields:
+The historical calculation equates two separately defined scales—the Minkowski Unruh scale and the comoving de Sitter Gibbons–Hawking scale ($T_U^M = T_{\text{GH}}$). This is an algebraic scale comparison, not thermal equilibrium of an accelerated detector in de Sitter. It yields:
 \begin{equation}
 \frac{\hbar a}{2\pi c k_B} = \frac{\hbar H_0}{2\pi k_B} \implies a = c H_0.
 \end{equation}
-The universal KMS factor $2\pi$ cancels identically. Therefore, thermal equilibrium derives $a = cH_0$, 
-not $a_0 = \frac{cH_0}{2\pi}$. The additional $1/(2\pi)$ divisor is an open boundary normalization [O].
+The common $2\pi$ cancels identically in this standalone-scale comparison, giving $a=cH_0$, not $a_0=cH_0/(2\pi)$. This is not an accelerated-de Sitter detector-equilibrium result. Deser & Levin (1997, DOI: 10.1088/0264-9381/14/9/003) instead give $T_{dS}(a)^2=(T_U^M)^2+T_{GH}^2$ for the accelerated de Sitter detector. The squared relation is represented in HorizonScale.desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq with the cited detector formula taken as input; it is not derived from the Res-Nova action. The additional $1/(2\pi)$ divisor in the empirical $a_0$ relation remains open [O].
 ```
 
 ---
