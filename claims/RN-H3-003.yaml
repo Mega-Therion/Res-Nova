@@ -1,0 +1,14 @@
+claim_id: RN-H3-003
+title: Dirac closure flag in this slice is defined false
+domain: GR_Recovery
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.no_full_dirac
+    role: primary_theorem
+  - lean_name: ResNova.Bridge001DDiracSlice.full_functional_dirac_closed
+    role: definition_anchor
+kill_criterion:
+  condition: full_functional_dirac_closed is defined as False and the theorem is its negation. This is not a no-go derived from the field equations.
+  locked_prediction_id: null

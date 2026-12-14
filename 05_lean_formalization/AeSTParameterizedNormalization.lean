@@ -89,4 +89,166 @@ theorem Jparam_half_one (Y : ℝ) : Jparam (1 / 2) 1 Y = Jstd Y := by
 #print axioms Jparam_deriv_pos
 #print axioms Jparam_half_one
 
+
+/-! ## 2. Exact second-derivative and gradient-kinetic positivity
+
+
+The symbolic D6 check records both conditions for the live scaled branch. The
+following theorems formalize them for arbitrary positive tracking scale lam
+and acceleration scale a; they do not select either parameter or settle
+nonlinear/covariant stability.
+
+For J(Y) = 2 lam a² Fstd(√Y/a):
+  J''(Y) = lam a² / (2 √Y (√(a²+Y))³),
+  J'(Y) + 2Y J''(Y) =
+    lam √Y (Y + 2a²) / (√(a²+Y))³.
+-/
+
+/-- Rewrite the normalized live interpolator in a form convenient for
+differentiating the parameterized AeST kinetic function. -/
+theorem muStd_sqrt_div_eq {Y a : ℝ} (hY : 0 < Y) (ha : 0 < a) :
+    muStd (Real.sqrt Y / a) =
+      Real.sqrt Y / Real.sqrt (a ^ 2 + Y) := by
+  unfold muStd
+  have hleft : 0 < Real.sqrt (1 + (Real.sqrt Y / a) ^ 2) :=
+    Real.sqrt_pos.mpr (by positivity)
+  have hright : 0 < Real.sqrt (a ^ 2 + Y) / a :=
+    div_pos (Real.sqrt_pos.mpr (by positivity)) ha
+  have hsqLeft :
+      (Real.sqrt (1 + (Real.sqrt Y / a) ^ 2)) ^ 2 =
+        1 + (Real.sqrt Y / a) ^ 2 :=
+    Real.sq_sqrt (by positivity)
+  have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
+  have hratio :
+      1 + (Real.sqrt Y / a) ^ 2 = (a ^ 2 + Y) / a ^ 2 := by
+    field_simp [ne_of_gt ha]
+    rw [hYroot]
+  have hsqRight :
+      (Real.sqrt (a ^ 2 + Y) / a) ^ 2 =
+        (a ^ 2 + Y) / a ^ 2 := by
+    rw [div_pow, Real.sq_sqrt (by positivity)]
+  have hden :
+      Real.sqrt (1 + (Real.sqrt Y / a) ^ 2) =
+        Real.sqrt (a ^ 2 + Y) / a := by
+    nlinarith [hsqLeft, hsqRight, hratio]
+  rw [hden]
+  field_simp [ne_of_gt ha]
+
+/-- Closed form for the second derivative of the live AeST scalar-channel
+potential. -/
+def JparamSecondDeriv (lam a Y : ℝ) : ℝ :=
+  lam * a ^ 2 /
+    (2 * Real.sqrt Y * (Real.sqrt (a ^ 2 + Y)) ^ 3)
+
+/-- The derivative of Jparam' is the exact analytic JparamSecondDeriv. -/
+theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
+    (hY : 0 < Y) (ha : 0 < a) :
+    HasDerivAt (fun y : ℝ => deriv (Jparam lam a) y)
+      (JparamSecondDeriv lam a Y) Y := by
+  have hsY : HasDerivAt Real.sqrt (1 / (2 * Real.sqrt Y)) Y := by
+    simpa using Real.hasDerivAt_sqrt hY.ne'
+  have hnum :
+      HasDerivAt (fun y : ℝ => lam * Real.sqrt y)
+        (lam * (1 / (2 * Real.sqrt Y))) Y :=
+    hsY.const_mul lam
+  have hlin : HasDerivAt (fun y : ℝ => a ^ 2 + y) 1 Y := by
+    simpa using (hasDerivAt_id Y).const_add (a ^ 2)
+  have hden :
+      HasDerivAt (fun y : ℝ => Real.sqrt (a ^ 2 + y))
+        (1 / (2 * Real.sqrt (a ^ 2 + Y))) Y := by
+    simpa only [Function.comp_def, mul_one] using
+      (Real.hasDerivAt_sqrt
+        (ne_of_gt (show 0 < a ^ 2 + Y by positivity))).comp Y hlin
+  have hquot :
+      HasDerivAt (fun y : ℝ =>
+        lam * Real.sqrt y / Real.sqrt (a ^ 2 + y))
+        ((lam * (1 / (2 * Real.sqrt Y)) * Real.sqrt (a ^ 2 + Y) -
+          lam * Real.sqrt Y * (1 / (2 * Real.sqrt (a ^ 2 + Y)))) /
+          (Real.sqrt (a ^ 2 + Y)) ^ 2) Y :=
+    hnum.div hden (Real.sqrt_pos.mpr (by positivity)).ne'
+  have hroot : (Real.sqrt (a ^ 2 + Y)) ^ 2 = a ^ 2 + Y :=
+    Real.sq_sqrt (by positivity)
+  have hcalc :
+      (lam * (1 / (2 * Real.sqrt Y)) * Real.sqrt (a ^ 2 + Y) -
+        lam * Real.sqrt Y * (1 / (2 * Real.sqrt (a ^ 2 + Y)))) /
+        (Real.sqrt (a ^ 2 + Y)) ^ 2 =
+      JparamSecondDeriv lam a Y := by
+    unfold JparamSecondDeriv
+    have hsY : Real.sqrt Y ≠ 0 := (Real.sqrt_pos.mpr hY).ne'
+    have hsA : Real.sqrt (a ^ 2 + Y) ≠ 0 :=
+      (Real.sqrt_pos.mpr (by positivity)).ne'
+    have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
+    field_simp [hsY, hsA]
+    have hroot4 :
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 = (a ^ 2 + Y) ^ 2 := by
+      calc
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 =
+            ((Real.sqrt (a ^ 2 + Y)) ^ 2) ^ 2 := by ring
+        _ = (a ^ 2 + Y) ^ 2 := by rw [hroot]
+    rw [hroot, hroot4, hYroot]
+    ring
+  have hformula := hquot.congr_deriv hcalc
+  have heq :
+      (fun y : ℝ => deriv (Jparam lam a) y) =ᶠ[nhds Y]
+        (fun y : ℝ => lam * Real.sqrt y / Real.sqrt (a ^ 2 + y)) := by
+    filter_upwards [eventually_gt_nhds hY] with y hy
+    rw [deriv_Jparam hy ha, muStd_sqrt_div_eq hy ha]
+    ring
+  exact hformula.congr_of_eventuallyEq heq
+
+/-- Exact second derivative of the parameterized scalar-channel potential. -/
+theorem deriv2_Jparam_eq {Y lam a : ℝ}
+    (hY : 0 < Y) (ha : 0 < a) :
+    deriv (fun y : ℝ => deriv (Jparam lam a) y) Y =
+      JparamSecondDeriv lam a Y :=
+  (hasDerivAt_Jparam_deriv hY ha).deriv
+
+/-- The scalar-channel second-derivative/convexity condition is strictly
+positive for every Y > 0, lam > 0, and a > 0. -/
+theorem Jparam_second_deriv_pos {Y lam a : ℝ}
+    (hY : 0 < Y) (hlam : 0 < lam) (ha : 0 < a) :
+    0 < deriv (fun y : ℝ => deriv (Jparam lam a) y) Y := by
+  rw [deriv2_Jparam_eq hY ha]
+  unfold JparamSecondDeriv
+  positivity
+
+/-- The full AeST scalar-gradient coefficient J' + 2Y J'' is strictly
+positive on the same parameter domain. -/
+theorem Jparam_gradient_kinetic_pos {Y lam a : ℝ}
+    (hY : 0 < Y) (hlam : 0 < lam) (ha : 0 < a) :
+    0 < deriv (Jparam lam a) Y +
+      2 * Y * deriv (fun y : ℝ => deriv (Jparam lam a) y) Y := by
+  rw [deriv_Jparam hY ha, muStd_sqrt_div_eq hY ha, deriv2_Jparam_eq hY ha]
+  unfold JparamSecondDeriv
+  have hsY : 0 < Real.sqrt Y := Real.sqrt_pos.mpr hY
+  have hsA : 0 < Real.sqrt (a ^ 2 + Y) := Real.sqrt_pos.mpr (by positivity)
+  have hsYne : Real.sqrt Y ≠ 0 := hsY.ne'
+  have hsAne : Real.sqrt (a ^ 2 + Y) ≠ 0 := hsA.ne'
+  have hroot : (Real.sqrt (a ^ 2 + Y)) ^ 2 = a ^ 2 + Y :=
+    Real.sq_sqrt (by positivity)
+  have hcombine :
+      lam * (Real.sqrt Y / Real.sqrt (a ^ 2 + Y)) +
+        2 * Y * (lam * a ^ 2 /
+          (2 * Real.sqrt Y * (Real.sqrt (a ^ 2 + Y)) ^ 3)) =
+      lam * Real.sqrt Y * (Y + 2 * a ^ 2) /
+        (Real.sqrt (a ^ 2 + Y)) ^ 3 := by
+    have hYroot : (Real.sqrt Y) ^ 2 = Y := Real.sq_sqrt hY.le
+    field_simp [hsYne, hsAne]
+    have hroot4 :
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 = (a ^ 2 + Y) ^ 2 := by
+      calc
+        (Real.sqrt (a ^ 2 + Y)) ^ 4 =
+            ((Real.sqrt (a ^ 2 + Y)) ^ 2) ^ 2 := by ring
+        _ = (a ^ 2 + Y) ^ 2 := by rw [hroot]
+    rw [hroot, hroot4, hYroot]
+    ring
+  rw [hcombine]
+  positivity
+
+#print axioms muStd_sqrt_div_eq
+#print axioms hasDerivAt_Jparam_deriv
+#print axioms deriv2_Jparam_eq
+#print axioms Jparam_second_deriv_pos
+#print axioms Jparam_gradient_kinetic_pos
+
 end ResNova.AeSTParameterizedNormalization

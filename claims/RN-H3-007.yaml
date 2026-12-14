@@ -1,0 +1,12 @@
+claim_id: RN-H3-007
+title: Full functional Dirac algebra is not proved here
+domain: GR_Recovery
+epistemic_tier_declared: O
+ontology_status: UNMAPPED
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.prediction_dirac_closes
+    role: definition_anchor
+kill_criterion:
+  condition: Obstruction, not a proof. Bridge001DDiracSlice sets full_functional_dirac_closed to False and leaves obl1 through obl4 unmet. AeSTNonlinearIRStatus marks the full ADM transfer open. Solved only by a later proof of the functional Dirac algebra.
+  locked_prediction_id: null

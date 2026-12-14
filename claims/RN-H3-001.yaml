@@ -1,0 +1,30 @@
+claim_id: RN-H3-001
+title: Regulated BSZ endpoint identities, not the full Dirac algebra
+domain: GR_Recovery
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.U_mumu_at_endpoint
+    role: primary_theorem
+  - lean_name: ResNova.Bridge001DDiracSlice.S_mu_vertex
+    role: supporting_lemma
+  - lean_name: ResNova.Bridge001DDiracSlice.tangent_cone_at_zero_velocity
+    role: supporting_lemma
+  - lean_name: ResNova.Bridge001DDiracSlice.C_nunu_hom_pos
+    role: supporting_lemma
+  - lean_name: ResNova.Bridge001DDiracSlice.h3_ledger
+    role: supporting_lemma
+  - lean_name: ResNova.Bridge001DDiracSlice.U_mumu
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.U_nunu
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.S_mu
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.C_nunu_hom
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.tangent_cone_second
+    role: definition_anchor
+kill_criterion:
+  condition: Dies if those endpoint theorems fail under the potentials written in Bridge001DDiracSlice.lean. Closing the Dirac algebra is RN-H3-007, not this claim.
+  locked_prediction_id: null

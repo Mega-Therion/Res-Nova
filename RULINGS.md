@@ -115,3 +115,21 @@ The constant-field external-field scores stay in the ledger as the extrapolation
 The SPARC number on the canon card remains the SPARC measurement. The MaNGA counts, ranks, and bootstrap lines stay in `CURRENT_STATE_READ_THIS_FIRST.md`.
 
 - **Source:** his instruction of 2026-12-11 to formalize this chain and record it in the canon.
+
+
+## R14. Physical ontology governs every proof (2026-12-12)
+
+Every proof and claimed result in Res-Nova must be mapped to physical ontology. A proof is not complete for Res-Nova merely because a mathematical derivation, symbolic calculation, or formal-verification artifact is internally valid. Each mathematical object and operation used in a physical claim must be tied to the physical quantity, field, state, process, or observable it represents.
+
+A physics proof must state, as applicable:
+- the physical system and ontology of every material variable (what it is, not only its symbol);
+- operational definitions, dimensions, units, and the physical meaning of parameters;
+- the regime, approximations, boundary/initial conditions, and domain of validity;
+- the physical laws or constitutive relations connecting the mathematics to the system;
+- the derivation from those laws to the claimed physical consequence;
+- the observable consequence and a way it can be tested, constrained, or falsified.
+
+A Lean theorem, algebraic identity, numerical check, or abstract existence result may support a physics proof, but does not by itself prove a physical claim. If the ontology map or physical bridge is missing, mark the physical conclusion [O] or [C] as appropriate; do not promote it to [P] on formal validity alone. Empirical claims additionally require reproducible evidence and must retain their appropriate evidence status.
+
+- **Status:** Ruled directly by R.W. Yett in a dated instruction on 2026-12-12.
+- **Interpretation:** This ruling applies across Res-Nova, including all theories, derivations, proofs, code, formalizations, and papers.
