@@ -9,8 +9,10 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-14 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
+
+**2026-12-14 — readiness score records the O1 and O2 closures, canon unchanged:** `PEER_REVIEW_READINESS.md` now cites the 2026-12-13 O1 derivation-search closure and the O2 coupling closure. The quotable line stays 2/12 [P] (D2, D9). O1 stays [A]; the `2π` identity is not promoted. `ξ = 0.177` stays the measured ratio. **NOT claimed:** a new [P] or a new [D].
 
 **2026-12-13 — O2 coupling claim closed [D], canon unchanged:** The O1-open blocker on O2 is retired. `\xi = 0.177` (68% `[0.162, 0.188]`) stays the measured ratio `a0/(c H_0)`. It is not a coupling and it does not prove horizon thermodynamics. The `a0(z)` test was not run in that commit. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O2 closure”. **NOT claimed:** `\xi` is derived, or `a0` tracks `H(z)`.
 
