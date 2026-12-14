@@ -9,13 +9,22 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-13 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-14 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
+**2026-12-14 — readiness score records the O1 and O2 closures, canon unchanged:** `PEER_REVIEW_READINESS.md` now cites the 2026-12-13 O1 derivation-search closure and the O2 coupling closure. The quotable line stays 2/12 [P] (D2, D9). O1 stays [A]; the `2π` identity is not promoted. `ξ = 0.177` stays the measured ratio. **NOT claimed:** a new [P] or a new [D].
 
 **2026-12-13 — O1 detector-temperature ontology correction [C]/[P], canon unchanged:** The existing HorizonScale.kms_cancellation_equilibrium compares the Minkowski Unruh scale with the comoving de Sitter Gibbons–Hawking scale; their algebraic equality gives a = cH, but is not thermal equilibrium of an accelerated detector in de Sitter. The actual cited detector response is T_dS(a) = ħ/(2π c k_B) √(a²+c²H²) (Deser & Levin 1997, DOI 10.1088/0264-9381/14/9/003), now represented by HorizonScale.desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq as a squared algebraic identity with the literature formula taken as input. This does not derive that response from the Res-Nova action and does not derive a₀. O1 remains open for the extra 1/(2π) in the empirical acceleration scale. See OPEN_PROBLEMS_AND_TESTS.md, PHYSICAL_ONTOLOGY_MAPPING_2026-12-12.md, TARGET_O1_A0_HORIZON_DERIVATION.md, and the claim ledger.
 
-**2026-12-13 — O2 coupling claim closed [D], canon unchanged:** The O1-open blocker on O2 is retired. `\xi = 0.177` (68% `[0.162, 0.188]`) stays the measured ratio `a0/(c H_0)`. It is not a coupling and it does not prove horizon thermodynamics. The `a0(z)` test was not run. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O2 closure”. **NOT claimed:** `\xi` is derived, or `a0` tracks `H(z)`.
+**2026-12-13 — O2 coupling claim closed [D], canon unchanged:** The O1-open blocker on O2 is retired. `\xi = 0.177` (68% `[0.162, 0.188]`) stays the measured ratio `a0/(c H_0)`. It is not a coupling and it does not prove horizon thermodynamics. The `a0(z)` test was not run in that commit. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O2 closure”. **NOT claimed:** `\xi` is derived, or `a0` tracks `H(z)`.
+
+**2026-12-13 — a0(z) shape fit re-run [O], canon unchanged:** `a0z_zgt15_manifest.py` exited 0 and reproduced the stored manifest. Full sample `Δχ² = 6.083` (2.47σ) toward a constant; inclination-verified `Δχ² = -0.467`. Both 95% intervals contain `n=0` and `n=1`. Inconclusive. The withdrawn 20-point table was not used. **NOT claimed:** a detection that `a0` tracks `H(z)`.
+
+**2026-12-13 — pressure-scale re-run [D], canon unchanged:** `a0_highz_pressure_scale_test.py` exited 0 and reproduced `A0_HIGHZ_PRESSURE_SCALE_TEST.json`. Published correction `s=1`: `n=-0.277`, 95% `[-0.719, 0.152]`, Hubble `n=1` outside. `s=3`: `n=0.648`, 95% `[0.235, 1.097]`, constant outside. The published pressure term does not create an `H(z)` slope. **NOT claimed:** beam smearing is thereby ruled out.
+
+**2026-12-13 — pressure-correction limit [D], canon unchanged:** Kretschmer et al. (arXiv:2010.04629) eq. (12) gives `α(R_e) = 3.36` (`s = 1`). VELA at `z = 1–5` gives `α ≃ 1–2.5` at `R_e` and `α = 4` at `5 R_e` (`s ≲ 1.2`). The Hubble shape needs `s ≥ 3` (`α(R_e) ≃ 10`). That factor is outside the simulated range. **NOT claimed:** the prior-width split is closed.
+
+**2026-12-13 — beam-smearing proxy re-run [D], canon unchanged:** `a0_highz_resolution_test.py` exited 0 and reproduced `A0_HIGHZ_RESOLUTION_TEST.json`. Median beam `0.53"`, `N=95`. Spearman `ln a0` vs `beam/R_e` is `-0.023` (`p=0.83`). The controlled slope's 95% interval contains zero. The implied `ln a0` shift from `z=0.6` to `2.6` is `[-0.085, 0.219]`, against `+1.026` for the Hubble shape. Per-galaxy PSFs are not in the table. **NOT claimed:** AO versus seeing-limited beams are thereby separated.
 
 **2026-12-13 — O1 derivation closed [D], canon unchanged:** The quarantined O1 text is unchanged. `HorizonScale.kms_cancellation_equilibrium` leaves `a = c H`, and `HorizonScale.two_pi_divisor_not_derived` says that is not `c H / (2π)`. Removing the typed `π` leaves `c H_0 / 2 = 3.274×10^{-10}`, above the SPARC ceiling `1.295×10^{-10}`. The search for a derivation of `1/(2π)` stops. `a0` stays the empirical scale. Written in `OPEN_PROBLEMS_AND_TESTS.md`, “O1 closure”. **NOT claimed:** `a0` is derived from the Hubble scale.
 
@@ -928,6 +937,5 @@ block). Key state changes an agent must know:
   selecting principle; a₀(z) decides — `HORIZON_SELECTION_AUDIT_2026-09-16.md`), the `[C]`
   KMS identification.
 - **a₀(z) measured 2026-09-16 (`02_galaxy_dynamics/A0_HIGHZ_MEASUREMENT_2026-09-16.md`):** high-z a₀ flat ~2.2–2.6× SPARC T3 `[C]`; cannot tell Hubble form from constancy; no reading excluded; do NOT cite `a0_z_analysis.png` (3/5 points fabricated).
-
 
 > **CORRECTION 2026-09-16 (post-merge, PR #61 step v sign reversed):** the standard dictionary (Witten, *Fermion Path Integrals and Topological Phases*, arXiv:1508.04715, §1 and App. A) is Kramers T² = (−1)^F ⇔ spatial/Euclidean reflection R² = +1 ⇔ **Pin⁺**; T² = +1 ⇔ R² = (−1)^F ⇔ Pin⁻ — same convention as this corpus (Pin⁺ reflection lifts square +1). The Wick rotation supplies the factor that flips the sign; the minimal instance (iσ_yK)² = −I is the Lorentzian T, whose Euclidean reflection image squares to +I. So chain (i)–(v) as stated selects **Pin⁺**, not Pin⁻. Pin⁻ requires T² = +1 (Majorana-chain / class BDI sector). Obligation 4 is **OPEN** again; the arithmetic in `scripts/n4_action_derivation.py` is correct, the physics identification in step (v) is not.
