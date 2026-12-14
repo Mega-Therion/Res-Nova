@@ -1,0 +1,10 @@
+claim_id: RN-H5-003
+title: Joint CMB and BAO fit still needs a free cold component
+domain: Cosmology
+epistemic_tier_declared: O
+ontology_status: UNMAPPED
+disputed: false
+linked_declarations: []
+kill_criterion:
+  condition: Not run. No CMB or BAO likelihood is in this repository. scripts/seam_remaining_five.py imports Omega_c h^2 = 0.120 from Planck 2018 VI and sets added_to_omega_c to false. The Q^4 algebra does not fix that number.
+  locked_prediction_id: null

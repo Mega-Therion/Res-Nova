@@ -1,0 +1,12 @@
+claim_id: RN-H3-005
+title: Prediction props in this slice are defined true
+domain: GR_Recovery
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.predictions_stated
+    role: primary_theorem
+kill_criterion:
+  condition: Both conjuncts are defined as True and the proof is trivial. Stating the obligation is not a proof that the Dirac algebra closes.
+  locked_prediction_id: null

@@ -1,0 +1,12 @@
+claim_id: RN-MUDUAL-003
+title: Manuscript claim that mu_dual is Vainshtein-safe
+domain: AeST_Galactic
+epistemic_tier_declared: X
+ontology_status: QUARANTINED
+disputed: false
+linked_declarations:
+  - lean_name: mu_dual
+    role: definition_anchor
+kill_criterion:
+  condition: Downstream of KILL-MU-DUAL-001. The manuscript conclusion that the inner solar system is safe does not survive the 2026-09-12 reconciliation.
+  locked_prediction_id: null

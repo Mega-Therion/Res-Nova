@@ -1,0 +1,12 @@
+claim_id: RN-MUDUAL-002
+title: Inversion identity of the function x/(1+x)
+domain: AeST_Galactic
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.MuStdDuality.mu_dual_inv
+    role: primary_theorem
+kill_criterion:
+  condition: This is the algebra of f(x)=x/(1+x). It does not assert that mu_dual survives as a galactic or solar-system law. KILL-MU-DUAL-001 lists it under not_inherited.
+  locked_prediction_id: null
