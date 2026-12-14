@@ -247,15 +247,15 @@ GEA vs any other completion.**
 
 | test | predicted | bound | verdict |
 |---|:-:|:-:|:-:|
-| Mercury anomalous perihelion precession, $\Delta\varpi=2\pi\tilde a_0r^2/(GM)$ per orbit | **1.5 arcsec/century** (at $\lambda_s\to0$; larger otherwise) | $\sim10^{-3}$ arcsec/cy (INPOP10a/EPM2011, $\sim1.6$ mas/cy $2\sigma$) | **violated by $\sim10^{3}$ — this is the load-bearing test** |
+| Mercury anomalous perihelion precession from constant radial acceleration, $\Delta\varpi=2\pi A_ra_{\rm orb}^{2}\sqrt{1-e^2}/(GM)$ per orbit | **−1.544 arcsec/century signed** ($|A_r|=\tilde a_0$, $e=0.205630$; Sunward scalar force, larger magnitude for larger positive tail) | EPM2011 residual $-0.002\pm0.003$ arcsec/cy; interval $[-0.008,+0.004]$, sign-matched edge $-0.008$ | **exceeds sign-matched 2σ allowance by factor 193.0616** |
 | $\tilde a_0/r$ at Mercury, dimensional magnitude only | $1.9\times10^{-21}$ s⁻² | — | **not a quadrupole/tidal ($Q_2$) coefficient — retracted claim below** |
 
 ```
 python3 - <<'EOF'
-a0=1.116e-10; GM=1.32712e20; r=5.7909e10           # SPARC a0, GM_sun, Mercury a
-d=2*3.141592653589793*a0*r*r/GM                     # rad per orbit
-print(d, d*415*206264.8, "arcsec/century")          # 1.77e-8, 1.52
-print(a0/r, (a0/r)/3.4e-27)                         # 1.93e-21 s^-2, 5.7e5
+a0=1.1607e-10; GM=1.32712e20; a=5.7909e10; e=0.205630; period_yr=0.240846
+d=2*math.pi*a0*a*a*math.sqrt(1-e*e)/GM
+print(d, d*(100/period_yr)*206264.806, "arcsec/century")  # 1.5444929
+print(a0/r)                                               # dimensional scale only; not Q2
 EOF
 ```
 
@@ -435,12 +435,12 @@ it moves from asserted to structural, and it is the reason D9 had to be ground t
 | ~~Higher-derivative screening could rescue $\mu=x/(1+x)$~~ — **run down in §11, closed** | **[X]** | §11.5 |
 | BDEF prove $f'>0,\,2sf''+f'>0\Rightarrow\varphi''(r)<0$ ⇒ constant $\approx a_0$ residual is forced by ghost-freedom itself, for *any* $\mathcal{J}$ | [C] | §11.1; arXiv:1106.2538 |
 | No AeST paper builds SZ's screening hatch (this search, 2026-09-12) | [C] | §11.1 |
-| Screening $\mathcal{F}_{\rm dual}$'s residual requires Vainshtein exponent $p\ge2.34$ (2.71 / 3.00 for dwarfs) — **stale: derived against the retracted factor; recomputed $p_{\rm req}=1.890$ (`02_galaxy_dynamics/VAINSHTEIN_PREQ.md`)** | [D] for the arithmetic, input retracted | §11.3 |
+| Screening the constant-tail D7 residual requires an operator-specific exponent; under the cubic $r_V\propto M^{1/3}$ baseline the sign-corrected requirement is $p_{\rm req}=1.7736$. The analyzed $G_2$ and $G_3$ families require and supply their own exponents (§11.3); no universal threshold is claimed. | [D] under the stated residual and saturation assumptions | §11.3 |
 | $c_T=c$-safe Horndeski ($G_2,G_3\Box\phi,G_4$ const) gives $\sup p=2^-$ ⇒ window empty | [D] | §11.3 |
 | Cubic Galileon at max allowed $r_V$: $g_\varphi=2.7\times10^{-11}$ m s⁻², only $4\times$ better than $\tilde a_0$, still $1.4\times10^5$ over bound | [D] | §11.3 |
 | BDEF's working $p=3$ term is Riemann-coupled ($G_4(X)/G_5$) ⇒ excluded by GW170817 | [D]+[C] | §11.2; arXiv:1710.05877/05901/06394 |
 | §6's $c_T=c$ argument does **not** cover second-derivative operators ($\nabla\nabla\phi$ carries $\partial h^{TT}$) | [D] | §11.2 |
-| Non-Horndeski ($q^{\mu\nu}\nabla_\mu\nabla_\nu\phi$, $A^\mu$) evasion at $p\ge2.34$ — the one surviving crack | [O] | §11.4 |
+| Aether-projected non-Horndeski screening operator: degeneracy, tensor speed, and its own mass-scaling/screening exponent remain to be derived | [O] | §11.4 |
 | Conformal (chameleon/symmetron) screening survives GW170817 but breaks shift symmetry + MOND lensing | [O]/[C] | §11.4 |
 | Branch A ($\mu=x/\sqrt{1+x^2}$) renormalises $G$ and does not screen. On galaxies it is the axiom `[A]`. The isolated-Sun monopole is not a solar-system pass | [D] for the transplant; boundary is unscreened $S=1$ | §11.5, §4.4, `OUTSIDE_GALAXIES.md` |
 | $\mathcal{J}$-sector ghost-free ($\mathcal{J}'>0$, $\mathcal{J}''>0$) | [D] | §5 |
@@ -461,9 +461,13 @@ a vacuous theorem). $\mathcal{F}_{\rm dual}$ itself survives the transplant unch
 as $\mathcal{J}(\mathcal{Y})=2\lambda_s\tilde a_0^2\mathcal{F}_{\rm dual}(\sqrt{\mathcal{Y}}/\tilde a_0)$.
 **The single tightest obstruction is no longer relativistic at all**: because $1-\mu=1/(1+x)$
 decays like $1/x$, the dual-channel law leaves an $r$-independent anomalous acceleration
-$\tilde a_0\ge a_0$ everywhere in the solar system — 1.5 arcsec/century at Mercury against a
-$10^{-3}$ bound, corroborated as a general AQUAL phenomenon by Milgrom (arXiv:1205.1317) and
-Desmond (arXiv:2401.04796). That kills $\mu(x)=x/(1+x)$ as a solar-system interpolation within
+$\tilde a_0\ge a_0$ everywhere in the solar system. The D7 scalar gradient is outward and matter's
+acceleration is $-\nabla\Phi$, so this extra acceleration is Sunward: Mercury's signed perihelion
+contribution is negative. With the eccentric Gauss average it has magnitude 1.54449 arcsec/cy;
+EPM2011's Mercury residual interval is $[-0.008,+0.004]$ arcsec/cy, giving a sign-matched
+2σ magnitude allowance 0.008 and a factor 193.0616. This is a dataset-specific residual comparison,
+not a universal bound or full ephemeris refit. The failure of the $1/x$ tail is corroborated as
+a general AQUAL phenomenon by Milgrom (arXiv:1205.1317) and Desmond (arXiv:2401.04796). That kills $\mu(x)=x/(1+x)$ as a solar-system interpolation within
 two-derivative AQUAL/AeST, regardless of the covariant completion, and it points at the
 $\mu(x)=x/\sqrt{1+x^2}$ already used across this corpus — and axiomatised beside it as an
 unresolved disjunction in `AXIOMS_V2.lean:64`. The $1/x^2$ tail is the isolated-Sun monopole,
@@ -473,8 +477,11 @@ about nine orders under that force scale. The boundary is the unscreened $S=1$ f
 suppression (Babichev–Deffayet–Esposito-Farèse, arXiv:1106.2538) needs a Vainshtein exponent
 $p=3$, which requires an explicit Riemann–$(\nabla\varphi)^2\nabla\nabla\varphi$ coupling —
 exactly the Horndeski $G_4(X)/G_5$ sector excluded by GW170817. The $c_T=c$-safe sector
-$G_2+G_3\Box\varphi$ caps at $p<2$, against a requirement of $p\ge2.34$. Branch B costs
-$c_T=c$. Branch A remains the galaxy axiom. It is not a solar-system pass.
+$G_2$ k-mouflage has $p_{\rm req}=2.5357>2$ after its $r_V\propto M^{1/2}$ scaling is included; the
+$G_3=X^n\Box\varphi$ monomial family has $p_{\rm req}>p_{\rm available}$ for every real $n\ge1$
+under the stated saturation condition. The cubic mass-scaling baseline requires $p_{\rm req}=1.7736$
+and the cubic Galileon supplies only 1.5. Branch B costs $c_T=c$. Branch A remains the galaxy axiom.
+It is not a solar-system pass.
 
 ---
 
@@ -538,139 +545,110 @@ $\tilde g_{\mu\nu}=e^{-2\varphi}g_{\mu\nu}-2\sinh(2\varphi)U_\mu U_\nu$, is the 
 coupling — the standard $c_T\neq c_\gamma$ kill. AeST does not need that piece, so only the
 Galileon term was ever a candidate for transplant. The Galileon term is the one that fails.)
 
-### 11.3 The GW-safe sector is quantitatively insufficient: a Vainshtein-exponent no-go [D]
+### 11.3 Sign-corrected Mercury requirement and operator-family exponents [D]
 
-Define the screening exponent $p$ by $g_\varphi/\hat g\simeq(r/r_V)^{p}$ inside the Vainshtein
-radius, with $r_V\propto M^{1/3}$ for cubic-Galileon-type operators.
+Define the screening exponent by \(g_\varphi/\hat g\simeq(r/r_V)^p\) inside the Vainshtein radius, and impose the same unscreened-galaxy saturation convention used in the earlier calculation:
+\[
+r_V(M_{\rm gal})=r_{\rm MOND}(M_{\rm gal}).
+\]
 
-**Requirement (a): galaxies must stay unscreened.** $r_V(M_{\rm gal})<r_{\rm MOND}(M_{\rm gal})=\sqrt{\hat GM/a_0}$.
-For a $10^{11}M_\odot$ spiral, $r_{\rm MOND}=11.2$ kpc, hence $r_V(M_\odot)<2.41$ pc.
+**First fix the force sign.** In the spherically symmetric positive-source branch of the AeST weak-field equations, the potential entering particle accelerations is \(\Phi=\tilde\Phi+\chi\). Equation (32) of Verwayen–Skordis–Złośnik gives an outward radial \(\nabla\tilde\Phi\) outside a positive source. Their equation (33) has \(\nabla\tilde\Phi=j(|\nabla\chi|/a_0)\nabla\chi\), with \(j>0\), so \(\nabla\chi\) points in the same outward direction. Hence the physical extra matter acceleration, \(-\nabla\chi\), is Sunward. This is also the sign of the D7 radial scalar tail, which is defined there by its positive magnitude \(g_\phi=|\nabla\phi|\) and added to the Newtonian acceleration magnitude.
 
-**Requirement (b): the solar system must be quiet. [NEEDS RECOMPUTATION — flagged 2026-09-12,
-not fixed here.]** This bound used §4.3's now-retracted $5.7\times10^5$ figure (a units/category
-error — see §4.3 correction). §4.3's corrected, load-bearing violation factor is the Mercury
-precession ratio, $\sim10^3$, not $5.7\times10^5$ — using the wrong (larger) ratio here would
-have overstated $p_{\rm req}$, so this entire §11.3 no-go argument needs re-derivation with the
-correct $\sim10^3$ factor before its conclusion ($p_{\rm req}=2.34$, "most permissive case in
-the family") can be trusted. The original working is left below for reference, unmodified,
-pending that re-derivation — do not cite $p_{\rm req}=2.34$ as settled.
+In the Gauss convention used by Iorio, outward radial perturbing acceleration is \(A_r>0\), and
+\[
+\left\langle\dot\varpi\right\rangle
+=A_r\frac{\sqrt{1-e^2}}{na}.
+\]
+A Sunward perturbation has \(A_r<0\), so the D7 extra perihelion shift is **negative**, not positive.
 
-~~$a_0/5.7\times10^5=2.0\times10^{-16}\,$m s$^{-2}$; at Mercury $\hat g=3.96\times10^{-2}$ m
-s$^{-2}$.
+**Sign-matched Mercury comparison.** Use the live \(a_0=1.1607\times10^{-10}\,\mathrm{m\,s^{-2}}\). The constant-tail Mercury precession magnitude, from the Gauss secular average including \(e=0.205630\), is **1.5444929 arcsec/century** at the \(\lambda_s\to0\) limit; the signed D7 contribution is therefore **−1.5444929 arcsec/century** (and grows in magnitude with the tail).
 
-$$\Rightarrow\quad p\;\ge\;\frac{\ln(2.0\times10^{-16}/3.96\times10^{-2})}{\ln(r_\mercury/r_V(M_\odot))}=\boxed{2.34}$$~~
+The EPM2011 supplementary Mercury residual is \(-0.002\pm0.003\) arcsec/cy, so its 2σ interval is \([-0.008,+0.004]\). For the negative D7 prediction, the correct comparison edge is **−0.008 arcsec/cy**, not +0.004. The sign-corrected magnitude violation factor is
+\[
+1.5444929/0.008=\mathbf{193.0616}.
+\]
+This is a dataset-specific residual comparison, not a universal bound or a full ephemeris refit. The often-copied \(0.0016\) arcsec/cy uncertainty belongs to Venus, not Mercury. The old circular-orbit calculation and retracted \(5.7\times10^5\) dimensional/Q2 ratio remain superseded.
 
-and $p\ge2.71$ if $10^6M_\odot$ dwarfs must MOND, $p\ge3.00$ for BDEF's own conservative
-$10^3M_\odot$ choice.
+**Cubic mass-scaling baseline.** With \(r_V\propto M^{1/3}\), the corrected requirement is **\(p_{\rm req}=1.773597\)** for a \(10^{11}M_\odot\) spiral. The cubic Galileon supplies \(p=1.5\), leaving a gap of 0.2736.
 
-**Caveat on the parametrisation.** $p_{\rm req}=2.34$ assumes $r_V\propto M^{1/3}$, the cubic
-($n=1$) scaling; BDEF's own term has $r_V\propto M^{1/4}$. The general $G_3=X^n\Box\phi$ scaling
-is $r_V\propto M^{(2n-1)/(4n-1)}$, which *rises* to $M^{1/2}$ as $n\to\infty$, i.e. $r_V(M_\odot)$
-falls (at $n\to\infty$, $r_V(M_\odot)\le r_{\rm MOND}(M_\odot)=733$ AU vs $4.97\times10^5$ AU at
-$n=1$), which *raises* $p_{\rm req}$ to $4.37$. **$p_{\rm req}=2.34$ is therefore the most
-permissive case in the family**, and every steeper mass-scaling only widens the gap. **[D]**
+**Pure \(G_2\) k-mouflage.** For \(\mathcal J'(\mathcal Y)\propto\mathcal Y^{m/2}\), the static flux law is \(r^2\mathcal J'(g^2)g\propto M\), so \(g^{m+1}\propto M/r^2\). The screened-to-Newtonian ratio scales as \(g/\hat g\propto r^{2m/(m+1)}\), giving \(p=2m/(m+1)\to2^-\). Matching screened and Newtonian branches gives \(r_V\propto M^{1/2}\). With that mass scaling, the corrected Mercury requirement is **\(p_{\rm req}=2.535746\)**, above the available supremum 2.
 
-**What the $c_T=c$-safe sector can deliver.** After GW170817 the surviving Horndeski functions
-are $G_2(\phi,X)$, $G_3(\phi,X)\Box\phi$, $G_4=$ const. Spherical first integrals **[D]**:
+**\(G_3=X^n\Box\phi\) family.** The spherical first-integral derivation gives \(p_{\rm available}=2-1/(2n)\) and \(r_V\propto M^{\alpha_n}\), with \(\alpha_n=(2n-1)/(4n-1)\). The mass scaling and available exponent must vary together:
 
-| operator | first integral | screened branch | $p$ |
-|---|---|---|:-:|
-| $G_2$ alone, $\mathcal{J}'\sim\mathcal{Y}^{m/2}$ (pure k-mouflage) | $g^{m+1}\propto\hat g$ | $g\propto\hat g^{1/(m+1)}$ | $\dfrac{2m}{m+1}\to2^{-}$ |
-| $G_3=X\Box\phi$ (cubic Galileon) | $\lambda_sg+\frac{2\alpha}{\Lambda^3}\frac{g^2}{r}=\hat g$ | $g\propto(r\hat g)^{1/2}$ | $3/2$ |
-| $G_3=X^n\Box\phi$ | $g^{2n}/r\propto\hat g$ | $g\propto(\hat g r)^{1/2n}$ | $2-\dfrac{1}{2n}\to2^{-}$ |
-| BDEF Riemann$\times\!X\nabla\nabla\phi$ ($G_4(X)/G_5$) | $kr_sg^2/r^2\propto\hat g$ | $g\propto r$ | $3$ |
+| \(n\) | \(\alpha_n\) | \(p_{\rm req}\) | \(p_{\rm available}\) | gap |
+|---:|---:|---:|---:|---:|
+| 1 | 0.3333 | 1.7736 | 1.5000 | 0.2736 |
+| 2 | 0.4286 | 2.1414 | 1.7500 | 0.3914 |
+| 3 | 0.4545 | 2.2697 | 1.8333 | 0.4364 |
+| 4 | 0.4667 | 2.3351 | 1.8750 | 0.4601 |
+| 5 | 0.4737 | 2.3746 | 1.9000 | 0.4746 |
+| 6 | 0.4783 | 2.4012 | 1.9167 | 0.4845 |
+| 8 | 0.4839 | 2.4345 | 1.9375 | 0.4970 |
+| 10 | 0.4872 | 2.4546 | 1.9500 | 0.5046 |
+| 20 | 0.4937 | 2.4950 | 1.9750 | 0.5200 |
+| 50 | 0.4975 | 2.5194 | 1.9900 | 0.5294 |
+| 100 | 0.4987 | 2.5276 | 1.9950 | 0.5326 |
+| \(\infty\) | 0.5000 | 2.5357 | 2.0000 | 0.5357 |
 
-$$\boxed{\;\sup_{c_T=c\ \rm sector}p=2\;<\;2.34\le p_{\rm req}\;}$$
+This is now closed for the **continuous** \(n\ge1\) monomial family, not merely the sampled integers. Define
+\[
+D=\ln\frac{r_{\rm MOND}(M_{\rm gal})}{a_{\rm Merc}},\quad
+L=\ln\frac{M_{\rm gal}}{M_\odot},\quad
+B=-\ln\frac{a_{\rm req}}{g_{N,\rm Merc}}.
+\]
+Then
+\[
+p_{\rm req}(n)=\frac{B(4n-1)}{An+C},\quad
+A=4D-2L,\quad C=L-D,
+\]
+and for \(\Delta(n)=p_{\rm req}(n)-[2-1/(2n)]\),
+\[
+\Delta'(n)=\frac{2BL}{(An+C)^2}-\frac{1}{2n^2}.
+\]
+At the stated inputs, \(A=39.2946\), \(C=2.84057\), \(\sqrt{4BL}=50.2370\), and \(A+C=42.1352\). Since \(An+C\le(A+C)n<\sqrt{4BL}\,n\) for every \(n\ge1\), \(\Delta'(n)>0\). The gap is already positive at \(n=1\) (0.2736); therefore it remains positive throughout the real continuous family \(n\ge1\), tending to 0.5357 as \(n\to\infty\).
 
-**Derivation of the $G_3$ row (this is the load-bearing line, so it is derived, not asserted).**
-Quasistatic flat space, $\mathcal{L}_3=G_3(s)\nabla^2\varphi$ with $s=\varphi'^2$. Writing the
-radial action $S=\int dr\,[\,r^2G_3\varphi''+2rG_3\varphi'\,]$ and using shift symmetry, the
-first integral is
-$$\mathcal{I}= -\frac{\partial\mathcal{L}}{\partial\varphi'}+\frac{d}{dr}\frac{\partial\mathcal{L}}{\partial\varphi''}
-=-\big(2r^2G_3'\varphi'\varphi''+2rG_3+4rG_3's\big)+\big(2rG_3+2r^2G_3'\varphi'\varphi''\big)
-=-4r\,s\,G_3'(s)$$
-— the $\varphi''$ terms cancel identically (that is the Galileon property), leaving **exactly one
-power of $r$, for every $G_3$**. Adding the $\mathcal{J}$ flux $r^2\mathcal{J}'(s)\varphi'$ and
-the source:
-$$\mathcal{J}'(g^2)\,g\;+\;\frac{4G_3'(g^2)g^2}{r}\;=\;\hat g,\qquad g\equiv|\varphi'| .$$
-For $G_3\propto s^{n}$ this is $\propto g^{2n}/r$, so the screened branch is
-$g\propto(\hat Gm/r)^{1/2n}$ and $g/\hat g\propto r^{\,2-1/(2n)}$. The $1/r$ is fixed by the
-*derivative count* of the operator, not by $n$ — which is exactly BDEF's remark that the $1/r^2$
-in their eq. (8) comes from "the large number of field derivatives" in their eq. (5). Two
-derivatives ⇒ one power of $r$ ⇒ $p<2$; reaching $p=3$ needs the extra $r$-power that only the
-background-Riemann contraction supplies. **[D]**
+At dwarf masses, using the cubic mass-scaling choice \(\alpha=1/3\), the requirement is **2.05425** at \(10^6M_\odot\) and **2.26974** at \(10^3M_\odot\), both above the available cubic \(p=1.5\).
 
-**The supremum is not attained and it is below the requirement.** This reproduces, and makes
-quantitative, SZ's own aside that even $p\to\infty$ powers "may be in conflict with Mercury's
-orbit". **[D]**
+The first-integral and mass-scaling derivation remains the one below: it is a spherical exponent calculation, not a nonlinear nested-field solution. The reproducible calculations and tests live in 02_galaxy_dynamics/vainshtein_family_bounds.py, VAINSHTEIN_FAMILY_BOUNDS.json, and test_vainshtein_family_bounds.py.
 
-**[NEEDS RECOMPUTATION — flagged 2026-09-12, not fixed here.]** The numbers below (the
-$1.4\times10^5$-over-bound figure, and the `p_req` values in the reproduce block, which all
-divide by the retracted `5.7e5`/`ab=a0/5.7e5` ratio) inherit §4.3's retracted quadrupole-scale
-error. The correct comparison uses the Mercury-precession violation factor ($\sim10^3$), not
-$5.7\times10^5$ — this changes `ab`, every `p_req` printed below, and the "factor 4 below /
-$1.4\times10^5$ over" conclusion. Left unmodified pending a real re-derivation; do not cite
-these specific numbers as settled.
-
-Explicit cubic-Galileon number (as originally computed, now suspect per above): saturating (a)
-with $r_V(M_\odot)=2.41$ pc gives suppression $(r_\mercury/r_V)^{3/2}=6.9\times10^{-10}$, i.e.
-$g_\varphi=2.7\times10^{-11}$ m s$^{-2}$ — a factor **4** below the unscreened $\tilde a_0$,
-still $1.4\times10^5$ over the bound. The constant $\tilde a_0$ *is* removed (it degrades to
-$\delta g\simeq g\lambda_s\tilde a_0/2\hat g\sim10^{-9}g$), but what replaces it, an $r^{-1/2}$
-force, is no smaller. **[D]**
-
-Reproduce (numbers below use the retracted ratio, see flag above):
-```
-python3 - <<'PYEOF'
-import math
-a0=1.116e-10;G=6.674e-11;Ms=1.989e30;GMs=1.32712e20;rM=5.7909e10;pc=3.0857e16
-gN=GMs/rM**2; ab=a0/5.7e5                       # 3.957e-2 ; 1.958e-16
-for M,l in [(1e11*Ms,"1e11"),(1e6*Ms,"1e6"),(1e3*Ms,"1e3")]:
-    rMo=math.sqrt(G*M/a0); rVs=rMo*(Ms/M)**(1/3.)
-    print(l, rMo/pc, rVs/pc, math.log(ab/gN)/math.log(rM/rVs))   # p_req 2.342/2.712/2.996
-sup=(rM/(2.408*pc))**1.5; print(sup, sup*gN, sup*gN/ab)          # 6.88e-10, 2.72e-11, 1.39e5
-k=(100*1e3*pc)**4; print(9e16*rM/math.sqrt(8*k))                 # BDEF: 1.94e-16 = the bound
-PYEOF
-```
-The last line is an independent check of the calibration: BDEF chose $k\approx(100\,$kpc$)^4$ to
-sit exactly at the solar-system bound, and this document's bound reproduces their number to 1%.
-Their $p=3$ clears $p_{\rm req}=3.00$ by nothing at all. **The window is not merely narrow in
-$\Lambda$ — it is empty once $p\le2$.** **[D]**
+**Scope of this result.** The corrected sign changes the numerical allowance and required exponents, but the exponent-level obstruction remains for the analyzed \(G_2\) k-mouflage and \(G_3\) monomial families under the stated unscreened-galaxy saturation and power-law assumptions. This is not a no-go for arbitrary non-power-law functions, nor a solution of the nonlinear nested Sun–Milky-Way field equations. The BDEF \(p=3\) construction still uses the Riemann-coupled structure excluded by \(c_T=c\).
 
 ### 11.4 Items not reached, and one priced alternative [O]
 
-- **Nesting / external-field effect.** The Sun sits inside the Milky Way; a working screen must
-  quiet the Sun without screening the galactic field at $R_\odot$. Not computed — §11.3 kills the
-  candidate before nesting binds. **[O]**
-- **Non-Horndeski evasion.** AeST carries a unit timelike $A_\mu$ and the projector $q^{\mu\nu}$.
-  Operators built from $q^{\mu\nu}\nabla_\mu\nabla_\nu\phi$ and $A^\mu$ lie outside Horndeski, so
-  the $G_{4X}=0$, $G_5=$const theorem does not formally apply and a degeneracy restoring $c_T=c$
-  at $p\ge2.34$ is not excluded by anything derived here. This is the single surviving crack in
-  §11.3, and it is narrow: the $p>2$ behaviour of BDEF comes *specifically* from the $1/r^2$
-  generated by contracting with the background Riemann tensor, which is the structure GW170817
-  constrains. Constructing an aether-projected analogue and computing its TT quadratic action is
-  the only remaining branch-B derivation. **[O]**
+- **Nesting / external-field effect.** The Sun sits inside the Milky Way. The exponent comparison
+  above uses a saturation radius; it is not a nested two-body solution. The full Sun–Milky-Way
+  boundary-value problem and its external-field response remain uncomputed. **[O]**
+- **Beyond the power-law Horndeski families.** The $G_2$ and $G_3=X^n\Box\phi$ calculations
+  constrain the power-law families written in §11.3; they do not exhaust arbitrary non-power-law
+  functions. AeST also has the unit timelike $A_\mu$ and projector $q^{\mu\nu}$. An
+  aether-projected operator outside standard Horndeski could evade the table, but it must be
+  constructed, shown degenerate, and checked for $c_T=c$ by deriving its tensor quadratic action.
+  No such operator or nested solution is in the record. **[O]**
 - **Conformal (not disformal) screening — priced, not dismissed.** $\tilde g=e^{2\phi}g$
-  preserves null cones, so chameleon/symmetron screening is *not* excluded by GW170817. Its price
-  is a potential $V(\phi)$, which breaks the shift symmetry that AeST's $\mathcal{K}(\mathcal{Q})$
-  ghost-condensate cosmology (§1.1, §3) is built on, and conformal coupling alone cannot produce
-  MOND lensing (Bekenstein 1992 **[C]**, restated by BDEF around their eq. 7). A different
-  theory, not a repair. **[O]**
+  preserves null cones, so chameleon/symmetron screening is not excluded by GW170817. Its price
+  is a potential $V(\phi)$, which breaks the shift symmetry that AeST's
+  $\mathcal K(\mathcal Q)$ ghost-condensate cosmology (§1.1, §3) is built on; conformal
+  coupling alone also cannot produce MOND lensing (Bekenstein 1992 [C], restated by BDEF).
+  This is a different theory, not a repair. **[O]**
 
-### 11.5 Verdict on branch B **[X]**
+### 11.5 Verdict on the analyzed power-law branch-B families [D]/[O]
 
-Branch B is closed in the $c_T=c$ sector. Screening the $\mathcal{F}_{\rm dual}$ residual to
-solar-system precision requires a Vainshtein exponent $p\ge2.34$ **[Recomputed 2026-10-27, #186: without the retracted 5.7×10⁵ factor, p_req = 1.890 (Mercury-precession factor 986 at a₀ = 1.1607×10⁻¹⁰); `02_galaxy_dynamics/VAINSHTEIN_PREQ.md`, `vainshtein_preq.py`, exit 0, JSON byte-identical on rerun. 1.890 is below the 2⁻ cap; whether a c_T=c-safe operator realizes it is not shown — `[O]`.]**; the post-GW170817 Horndeski
-sector supplies at most $p\to2^-$; the only construction that reaches $p=3$
-(arXiv:1106.2538) buys it with an explicit Riemann coupling that moves $c_T$ off $c$ — and
-$c_T=c$ is the strongest result this document holds (§6). **The trade is $c_T=c$ against
-$\mu=x/(1+x)$, and this corpus has already spent everything on $c_T=c$.**
+The sign audit fixes the D7 scalar tail as Sunward, so its anomalous perihelion contribution is
+negative. The EPM2011 Mercury residual is $-0.002\pm0.003$ arcsec/cy; the sign-matched 2σ
+edge is $-0.008$ arcsec/cy, not $+0.004$. This is a dataset-specific residual comparison, not
+a universal bound or a full ephemeris refit. With that input, §11.3 recomputes each operator's
+required exponent with its own mass scaling. Pure $G_2$ k-mouflage requires $p_{\rm req}=2.5357>2$.
+For $G_3=X^n\Box\phi$, the entire continuous real family $n\ge1$ has
+$p_{\rm req}>p_{\rm available}$, proved by the positive derivative of the exponent gap.
+The cubic Galileon fails at $p=1.5<p_{\rm req}=1.7736$. BDEF's $p=3$ construction still
+uses a Riemann coupling that moves $c_T$ off $c$.
 
-Consequently §4.4's disjunction does not install either function as the solar-system law.
-Branch B is closed in the $c_T=c$ sector. Branch A, $\mu=x/\sqrt{1+x^2}$, remains the galaxy
-axiom (`FRONT.md`). `AXIOMS_V2.lean:64`'s disjunction stays that axiom. The derivation route
-for the function is closed (2026-10-31). The RAR question under the axiom is separate
-(Desmond arXiv:2401.04796).
+Accordingly, the stated **power-law Horndeski screening families** are excluded by this
+exponent comparison under the unscreened-galaxy saturation assumption. Do not promote that to
+a theorem about every possible Horndeski function or every AeST extension. An aether-projected
+non-Horndeski operator, its tensor-speed/degeneracy conditions, and the fully nested field
+solution remain open. The retracted claim that a screened $Q_2$ sits 119× below Cassini remains
+retracted: the scaling estimate is not a nested solution and is not a Cassini pass.
 
 Note what §11.1 does *not* let us keep: BDEF's $\varphi''<0$ theorem says that under §5's
 ghost conditions the scalar force in the solar system is bounded below by its MOND-scale value
