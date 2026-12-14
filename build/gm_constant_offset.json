@@ -1,0 +1,38 @@
+{
+  "model": "constant acceleration versus one GM coefficient",
+  "inpop_refit": false,
+  "rms_residual_over_constant": 0.8112695436610763,
+  "mercury_only_absorption_leaves_earth": 0.850155138396,
+  "planets": [
+    {
+      "planet": "Mercury",
+      "a_au": 0.387098,
+      "residual_over_constant": -0.3601474439945085
+    },
+    {
+      "planet": "Venus",
+      "a_au": 0.723332,
+      "residual_over_constant": 0.6104596164768101
+    },
+    {
+      "planet": "Earth",
+      "a_au": 1.0,
+      "residual_over_constant": 0.7961888944936085
+    },
+    {
+      "planet": "Mars",
+      "a_au": 1.523679,
+      "residual_over_constant": 0.91221084258408
+    },
+    {
+      "planet": "Jupiter",
+      "a_au": 5.2026,
+      "residual_over_constant": 0.9924701387885587
+    },
+    {
+      "planet": "Saturn",
+      "a_au": 9.55491,
+      "residual_over_constant": 0.9977675864837567
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 > **STATUS NOTICE (2026-10-03):** historical snapshot, superseded in part. Kept for provenance; it is not the current physics. Current status of every claim: CURRENT_STATE_READ_THIS_FIRST.md and PEER_REVIEW_READINESS.md, tags per docs/EPISTEMIC_TIER_LEGEND.md. In this document:
 > - "Sorry-free certified" means only that the Lean gate (05_lean_formalization/verify_all_proofs.sh) certifies elaboration, no sorry, and a standard axiom footprint (66/66 targets on 2026-10-03). It certifies no physical claim.
 > - [O] "Complete unification of the dark sector": not established. See CURRENT_STATE_READ_THIS_FIRST.md for what is and is not closed.
+> - The later table row citing `GalacticAcceleration.lean` is stale: no such module exists in the current `05_lean_formalization` tree, so it cannot be used as a verification receipt. The current horizon-scale boundary is that `a₀ = cH₀/(2π)` is a declared input `[A]` with its `2π` open `[O]`.
 
 ## A Ground-Up First-Principles Monograph on Geometric Unification
 

@@ -1,5 +1,7 @@
 # Lead [O]: carried (per-radian) versus closed (per-turn) loops (2026-12-03)
 
+Status update 2026-12-11: `05_lean_formalization/SameTwoPi.lean` proves the conical zero and the thermal divisor are the same `2π`. Dividing only one horizon by that period is an extra rule, not a consequence of either closure. The three conditions below for a derivation remain unmet. No tier change.
+
 Source: R.W. Yett's direction (session 2026-12-03), written up by Claude. Builds on `README.md` in this
 folder, which shows that counting both horizon loops the same way gives a = cH0 (the 2pi cancels).
 

@@ -1,0 +1,123 @@
+:root {
+  /* === Surface & Canvas Hierarchy (Light Default) === */
+  --rn-bg-canvas: #FAFAF9;
+  --rn-bg-surface: #FFFFFF;
+  --rn-bg-subtle: #F3F4F6;
+  --rn-bg-code: #F8FAFC;
+  --rn-bg-overlay: rgba(17, 24, 39, 0.45);
+
+  /* === Ink & Typography Colors === */
+  --rn-text-primary: #111827;
+  --rn-text-secondary: #374151;
+  --rn-text-muted: #6B7280;
+  --rn-text-inverse: #FFFFFF;
+  --rn-link-primary: #1D4ED8;
+  --rn-link-hover: #1E40AF;
+
+  /* === Borders & Structural Dividers === */
+  --rn-border-subtle: #E5E7EB;
+  --rn-border-strong: #9CA3AF;
+  --rn-border-focus: #2563EB;
+
+  /* === Axis A: Epistemic Tier Tokens === */
+  --rn-tier-p-bg: #ECFDF5;          /* [P] Unconditional Proved */
+  --rn-tier-p-fg: #065F46;
+  --rn-tier-p-border: #6EE7B7;
+
+  --rn-tier-pcond-bg: #F0FDFA;      /* [P-COND] Conditional Proof */
+  --rn-tier-pcond-fg: #115E59;
+  --rn-tier-pcond-border: #5EEAD4;
+
+  --rn-tier-d-bg: #EFF6FF;          /* [D] Derived */
+  --rn-tier-d-fg: #1E40AF;
+  --rn-tier-d-border: #93C5FD;
+
+  --rn-tier-eprosp-bg: #DCFCE7;     /* [E-PROSP] Prospective Confirmed */
+  --rn-tier-eprosp-fg: #14532D;
+  --rn-tier-eprosp-border: #22C55E;
+
+  --rn-tier-eretro-bg: #FEF9C3;     /* [E-RETRO] Retrodictive / Known-Data Fit */
+  --rn-tier-eretro-fg: #713F12;
+  --rn-tier-eretro-border: #EAB308;
+
+  --rn-tier-c-bg: #FFFBEB;          /* [C] Conjectured */
+  --rn-tier-c-fg: #92400E;
+  --rn-tier-c-border: #FCD34D;
+
+  --rn-tier-o-bg: #F3F4F6;          /* [O] Open */
+  --rn-tier-o-fg: #374151;
+  --rn-tier-o-border: #D1D5DB;
+
+  --rn-tier-x-bg: #FEF2F2;          /* [X] Killed Tombstone */
+  --rn-tier-x-fg: #991B1B;
+  --rn-tier-x-border: #FCA5A5;
+
+  /* === Axis B: Physical-Ontology Status Tokens (6 Mutually Exclusive Values) === */
+  --rn-map-mapped-bg: #ECFDF5;
+  --rn-map-mapped-fg: #047857;
+  --rn-map-mapped-border: #34D399;
+
+  --rn-map-partial-bg: #FEFCE8;
+  --rn-map-partial-fg: #854D0E;
+  --rn-map-partial-border: #FACC15;
+
+  --rn-map-unmapped-bg: #FFF7ED;
+  --rn-map-unmapped-fg: #9A3412;
+  --rn-map-unmapped-border: #FDBA74;
+
+  --rn-map-puremath-bg: #EEF2FF;
+  --rn-map-puremath-fg: #3730A3;
+  --rn-map-puremath-border: #A5B4FC;
+
+  --rn-map-defonly-bg: #F8FAFC;
+  --rn-map-defonly-fg: #475569;
+  --rn-map-defonly-border: #CBD5E1;
+
+  --rn-map-quarantined-bg: #450A0A;
+  --rn-map-quarantined-fg: #FEE2E2;
+  --rn-map-quarantined-border: #DC2626;
+
+  /* === Independent Overlays: DISPUTED Mapping & OpenTimestamps State === */
+  --rn-overlay-disputed-bg: #FDF2F8;
+  --rn-overlay-disputed-fg: #9D174D;
+  --rn-overlay-disputed-border: #F472B6;
+
+  --rn-ots-pending-bg: #FFFBEB;
+  --rn-ots-pending-fg: #92400E;
+  --rn-ots-pending-border: #F59E0B;
+
+  --rn-ots-confirmed-bg: #ECFDF5;
+  --rn-ots-confirmed-fg: #065F46;
+  --rn-ots-confirmed-border: #10B981;
+
+  /* === Typography, Spacing & Radius === */
+  --rn-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --rn-font-serif: 'Newsreader', 'Source Serif 4', Georgia, serif;
+  --rn-font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+
+  --rn-text-xs: 0.75rem;
+  --rn-text-sm: 0.875rem;
+  --rn-text-base: 1rem;
+  --rn-text-lg: 1.125rem;
+  --rn-text-xl: 1.375rem;
+  --rn-text-2xl: 1.75rem;
+  --rn-text-3xl: 2.25rem;
+
+  --rn-radius-sm: 3px;
+  --rn-radius-md: 6px;
+  --rn-radius-lg: 8px;
+}
+
+[data-theme="dark"] {
+  --rn-bg-canvas: #0B0E14;
+  --rn-bg-surface: #111622;
+  --rn-bg-subtle: #1A2233;
+  --rn-bg-code: #0D1117;
+  --rn-text-primary: #F3F4F6;
+  --rn-text-secondary: #D1D5DB;
+  --rn-text-muted: #9CA3AF;
+  --rn-link-primary: #60A5FA;
+  --rn-link-hover: #93C5FD;
+  --rn-border-subtle: #1F2937;
+  --rn-border-strong: #4B5563;
+}

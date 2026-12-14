@@ -1,0 +1,27 @@
+{
+  "scope": "conditional regular-sector high-gradient quadratic kernel",
+  "symbolic": {
+    "determinant_identity": "-(K_B*M_sq*c_s_sq*k**2*lambda_s + K_B*c_s_sq*k**4*lambda_s + 2*M_sq**2*lambda_s + 2*M_sq**2 + 2*M_sq*c_s_sq*k**2 - 2*c_s_sq*k**4*lambda_s)/(2*M_sq*(M_sq + c_s_sq*k**2))",
+    "positive_root_k_squared": "-M_sq*(sqrt(c_s_sq)*sqrt(c_s_sq*(K_B*lambda_s + 2)**2 - 8*lambda_s*(K_B - 2)*(lambda_s + 1)) + c_s_sq*(K_B*lambda_s + 2))/(2*c_s_sq*lambda_s*(K_B - 2))",
+    "potential_upper_bound_derivative": "-x**2/sqrt(x**2 + 1) + 2*x - sqrt(x**2 + 1) + 1/sqrt(x**2 + 1)"
+  },
+  "benchmark": {
+    "K_B": 0.5,
+    "K_2": 37.878787878787875,
+    "Q_0_Mpc_inv": 0.1,
+    "lambda_s": 1.0,
+    "c_s_squared": 0.0792,
+    "M_squared_Mpc_inv_squared": 0.030000000000000006,
+    "kcrit_squared_Mpc_inv_squared": 0.2008636696507562,
+    "kcrit_Mpc_inv": 0.44817816730710586,
+    "eigenvalues_at_k_0p2": [
+      -0.9354490169293953,
+      1.9593274539771526
+    ],
+    "eigenvalues_at_k_0p8": [
+      0.8784467246141955,
+      9.701565173065752
+    ]
+  },
+  "full_live_ADM_and_Dirac_closed": false
+}

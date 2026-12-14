@@ -1,6 +1,6 @@
 name: fresh-clone-nightly
 
-# [P3-AEON] Fresh-clone reproduction of the Lean proof suite, nightly.
+# [P3-AEON] Fresh-clone reproduction of the Lean proof suite, nightly and on Lean-facing main pushes.
 #
 # Builds 05_lean_formalization from nothing: a digest-pinned Ubuntu container,
 # a fresh checkout, a pinned and checksum-verified elan, the toolchain named in
@@ -11,8 +11,8 @@ name: fresh-clone-nightly
 #
 #   MATCH      green.
 #   DIVERGED   red. A scheduled run opens, or comments on, the issue titled
-#              "Fresh-clone Lean reproduction diverged". Every other scheduled
-#              failure (gate red, refused log, cache stall) alerts the same way;
+#              "Fresh-clone Lean reproduction diverged". Every scheduled or
+#              Lean-facing push failure (gate red, refused log, cache stall) alerts the same way;
 #              the issue body names the stage that failed.
 #   BOOTSTRAP  green with a warning: no known-good is committed, nothing was
 #              compared, and the run does not count toward the track record.
@@ -28,6 +28,15 @@ name: fresh-clone-nightly
 # Scheduled runs fire only from the default branch.
 
 on:
+  # Run the expensive cold reproduction when Lean sources, the receipt tool,
+  # or this workflow changes on main. Ordinary documentation/app pushes do not
+  # consume a full Lean build.
+  push:
+    branches: [main]
+    paths:
+      - "05_lean_formalization/**"
+      - "scripts/lean_receipt.py"
+      - ".github/workflows/fresh-clone-nightly.yml"
   schedule:
     # 07:37 UTC nightly, after verify.yml's cached lean-gate (06:17 UTC).
     - cron: "37 7 * * *"
@@ -175,8 +184,8 @@ jobs:
             ${{ env.OUT }}/receipt/LEAN_RECEIPT.txt
             ${{ env.OUT }}/receipt/LEAN_RECEIPT.sha256
 
-      - name: Alert on a scheduled divergence or failure
-        if: failure() && github.event_name == 'schedule'
+      - name: Alert on a scheduled or Lean-push divergence or failure
+        if: failure() && (github.event_name == 'schedule' || github.event_name == 'push')
         uses: actions/github-script@v7
         env:
           STEPS_JSON: ${{ toJSON(steps) }}
@@ -195,7 +204,7 @@ jobs:
             const { owner, repo } = context.repo;
             const runUrl = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
             const body = [
-              `Scheduled fresh-clone Lean reproduction failed on \`${context.sha.slice(0, 12)}\`.`,
+              `${context.eventName === 'schedule' ? 'Scheduled' : 'Push-triggered'} fresh-clone Lean reproduction failed on \`${context.sha.slice(0, 12)}\`.`,
               '',
               `- Run: ${runUrl}`,
               `- First failing stage: \`${failed}\``,

@@ -1,0 +1,292 @@
+{
+  "base_commit": "1cadf243af423f52e3be9eba65085ebe4ee4e450",
+  "branch": "domino/run-2026-12-10",
+  "caveats": [
+    "PASS means the listed commands exited zero and the listed JSON assertions held.",
+    "This does not prove physical interpretation edges, does not close open hinges, and is not the full proof gate.",
+    "Lean build-mode verification certifies integration against the pinned cache and exposes printed axiom footprints; direct mode additionally re-elaborates every selected source file. Assumptions carried as structures or hypotheses still require semantic reading."
+  ],
+  "commands": [
+    {
+      "cmd": [
+        "python3",
+        "scripts/build_domino_atlas.py",
+        "--check"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.522,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "df790fbebbdd7f20fbb92079c06d7a193637a9754306ab7a92c112de6b91c9ec",
+      "stdout_tail": "PASS \u2014 67 nodes, 93 edges, 6 spines; generated atlas is current\n",
+      "timeout_s": 60
+    },
+    {
+      "cmd": [
+        "python3",
+        "check_target_inventory.py"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 0.39,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "2042a6e2ac788df76f9c53c188cdf85f72118ae22fa7e233c22c7c345a0211e4",
+      "stdout_tail": "PASS \u2014 203 Lean targets; lakefile, gate, and on-disk modules agree\n",
+      "timeout_s": 60
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "FirstRungOrder"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 24.843,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "50b960b436dd27de712918f9a7fc858dbcf660f0e46085a9c8a90bcd16dcae5d",
+      "stdout_tail": "\u2139 [2032/2063] Replayed FirstRungTension\ninfo: FirstRungTension.lean:48:0: 'FirstRung.capacity_split' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTension.lean:49:0: 'FirstRung.tension_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTension.lean:50:0: 'FirstRung.tension_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTension.lean:51:0: 'FirstRung.tension_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [2215/2216] Replayed FirstRungTensionMax\ninfo: FirstRungTensionMax.lean:42:0: 'FirstRung.tension_eq_binEntropy' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTensionMax.lean:43:0: 'FirstRung.tension_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTensionMax.lean:44:0: 'FirstRung.tension_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTensionMax.lean:45:0: 'FirstRung.tension_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [2216/2216] Replayed FirstRungOrder\ninfo: FirstRungOrder.lean:49:0: 'FirstRung.orderGap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungOrder.lean:50:0: 'FirstRung.orderGap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungOrder.lean:51:0: 'FirstRung.orderGap_le_bit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungOrder.lean:66:0: 'FirstRung.surprisal_split' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (2216 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "HeldResolutionOdds"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 9.498,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "a794b8f56bd66dab35bbc2facc9f58576267d731fd0b476a95dec6615d4eb672",
+      "stdout_tail": "ical.choice, Quot.sound]\ninfo: FirstRungTensionMax.lean:43:0: 'FirstRung.tension_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTensionMax.lean:44:0: 'FirstRung.tension_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungTensionMax.lean:45:0: 'FirstRung.tension_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [2216/2256] Replayed FirstRungOrder\ninfo: FirstRungOrder.lean:49:0: 'FirstRung.orderGap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungOrder.lean:50:0: 'FirstRung.orderGap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungOrder.lean:51:0: 'FirstRung.orderGap_le_bit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FirstRungOrder.lean:66:0: 'FirstRung.surprisal_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [2217/2256] Replayed BalancedArithmetic\ninfo: BalancedArithmetic.lean:222:0: 'BalancedArithmetic.balAdd_unique_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:223:0: 'BalancedArithmetic.balAdd_not_distrib_tand' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:224:0: 'BalancedArithmetic.resolution_not_hom' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:225:0: 'BalancedArithmetic.book_unique_identity' depends on axioms: [propext, Quot.sound]\ninfo: BalancedArithmetic.lean:226:0: 'BalancedArithmetic.charges_pair_to_zero' depends on axioms: [propext, Quot.sound]\ninfo: BalancedArithmetic.lean:227:0: 'BalancedArithmetic.counter_aleph0' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:228:0: 'BalancedArithmetic.balAdd_idem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:229:0: 'BalancedArithmetic.gates_idempotent_all' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:230:0: 'BalancedArithmetic.absorbing_eq_zero_subsingleton' does not depend on any axioms\n\u2139 [3127/3128] Replayed MuStdDuality\ninfo: MuStdDuality.lean:173:0: 'ResNova.MuStdDuality.sqrt_inv_arg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:174:0: 'ResNova.MuStdDuality.mu_std_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:175:0: 'ResNova.MuStdDuality.theorem_livedual' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:176:0: 'ResNova.MuStdDuality.mu_std_inv_eq_inv_cosh_arsinh' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:177:0: 'ResNova.MuStdDuality.livedual_is_lorentz' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:178:0: 'ResNova.MuStdDuality.mu_std_fixed_point' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:179:0: 'ResNova.MuStdDuality.odds_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:180:0: 'ResNova.MuStdDuality.mu_dual_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [3128/3128] Replayed HeldResolutionOdds\ninfo: HeldResolutionOdds.lean:72:0: 'HeldResolutionOdds.directions_agree_on_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:73:0: 'HeldResolutionOdds.directions_agree_on_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:74:0: 'HeldResolutionOdds.directions_complement_on_held' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:75:0: 'HeldResolutionOdds.directions_invert_odds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:76:0: 'HeldResolutionOdds.directions_odds_round_trip' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3128 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "HeldOddsMuStd"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 2.338,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "786f4093d6bac026eed4780f63d0edbb2224eb96119a7e55c6a3f7556a4e53c8",
+      "stdout_tail": "nfo: BalancedArithmetic.lean:224:0: 'BalancedArithmetic.resolution_not_hom' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:225:0: 'BalancedArithmetic.book_unique_identity' depends on axioms: [propext, Quot.sound]\ninfo: BalancedArithmetic.lean:226:0: 'BalancedArithmetic.charges_pair_to_zero' depends on axioms: [propext, Quot.sound]\ninfo: BalancedArithmetic.lean:227:0: 'BalancedArithmetic.counter_aleph0' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:228:0: 'BalancedArithmetic.balAdd_idem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:229:0: 'BalancedArithmetic.gates_idempotent_all' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BalancedArithmetic.lean:230:0: 'BalancedArithmetic.absorbing_eq_zero_subsingleton' does not depend on any axioms\n\u2139 [3127/3129] Replayed MuStdDuality\ninfo: MuStdDuality.lean:173:0: 'ResNova.MuStdDuality.sqrt_inv_arg_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:174:0: 'ResNova.MuStdDuality.mu_std_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:175:0: 'ResNova.MuStdDuality.theorem_livedual' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:176:0: 'ResNova.MuStdDuality.mu_std_inv_eq_inv_cosh_arsinh' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:177:0: 'ResNova.MuStdDuality.livedual_is_lorentz' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:178:0: 'ResNova.MuStdDuality.mu_std_fixed_point' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:179:0: 'ResNova.MuStdDuality.odds_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdDuality.lean:180:0: 'ResNova.MuStdDuality.mu_dual_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [3128/3129] Replayed HeldResolutionOdds\ninfo: HeldResolutionOdds.lean:72:0: 'HeldResolutionOdds.directions_agree_on_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:73:0: 'HeldResolutionOdds.directions_agree_on_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:74:0: 'HeldResolutionOdds.directions_complement_on_held' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:75:0: 'HeldResolutionOdds.directions_invert_odds' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldResolutionOdds.lean:76:0: 'HeldResolutionOdds.directions_odds_round_trip' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2139 [3129/3129] Replayed HeldOddsMuStd\ninfo: HeldOddsMuStd.lean:142:0: 'HeldOddsMuStd.mu_std_up_odds_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:143:0: 'HeldOddsMuStd.mu_std_down_odds_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:144:0: 'HeldOddsMuStd.direction_components_square_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:145:0: 'HeldOddsMuStd.mu_std_eq_tanh_arsinh' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:146:0: 'HeldOddsMuStd.up_odds_is_celerity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:147:0: 'HeldOddsMuStd.up_component_is_boost_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:148:0: 'HeldOddsMuStd.up_odds_rapidity_log' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:149:0: 'HeldOddsMuStd.normalized_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HeldOddsMuStd.lean:150:0: 'HeldOddsMuStd.perfectly_hold_components' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3129 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "PostulateReduction"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 1.949,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "c714408c3c8f56439d5f1ff42378ad9deceac8d5e277b07c14d8e706fdef35f2",
+      "stdout_tail": "Build completed successfully (2205 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "MuStdUniqueness"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 2.374,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "1029fad0f17470d79c90233fe3f19d1f25e5d911030bb1a52f0e97020f596f61",
+      "stdout_tail": "\u2139 [3116/3116] Replayed MuStdUniqueness\ninfo: MuStdUniqueness.lean:472:0: 'ResNova.MuStdUniqueness.theorem_A_constitutive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:473:0: 'ResNova.MuStdUniqueness.theorem_A_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:474:0: 'ResNova.MuStdUniqueness.theorem_A_postulate_R_ode' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:475:0: 'ResNova.MuStdUniqueness.theorem_A_celerity_forced' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:476:0: 'ResNova.MuStdUniqueness.theorem_A_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:477:0: 'ResNova.MuStdUniqueness.mu_fam_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:478:0: 'ResNova.MuStdUniqueness.mu_fam_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:479:0: 'ResNova.MuStdUniqueness.theorem_B_fisher_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:480:0: 'ResNova.MuStdUniqueness.theorem_B_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:481:0: 'ResNova.MuStdUniqueness.theorem_C_exponent_family' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:482:0: 'ResNova.MuStdUniqueness.theorem_C_selects_n_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:483:0: 'ResNova.MuStdUniqueness.theorem_C_rejects_n_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:484:0: 'ResNova.MuStdUniqueness.F_std_deriv2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MuStdUniqueness.lean:485:0: 'ResNova.MuStdUniqueness.F_std_strictConvexOn' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3116 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "SZStdEmbedding"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 2.26,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "1142808cb759a58a670ce10280d93b973f922987d6b52fc239b0541e358652ff",
+      "stdout_tail": "Build completed successfully (3114 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "lake",
+        "build",
+        "AeSTTotalScalarCorrespondence"
+      ],
+      "cwd": "05_lean_formalization",
+      "elapsed_s": 2.27,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "f627cd437dd827bfafb9ade8e9ad07b51835fc1246c5a8550dc0f2a2b624595c",
+      "stdout_tail": "Build completed successfully (3115 jobs).\n",
+      "timeout_s": 720
+    },
+    {
+      "cmd": [
+        "python3",
+        "scripts/verify_aest_auxiliary_elimination_endpoint.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 2.222,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "1f6c516be37d9dba1a41cd87e056158c3a81f1e5dbbda86f8bd24212226313d2",
+      "stdout_tail": "[PASS] exact nu auxiliary solution and reduced potential\n[PASS] coupled (sigma,nu) Hessian is nonsingular at the endpoint\n[PASS] full spatial-index reduced Legendre determinant\n[PASS] physical endpoint velocity Hessian has rank four\n[PASS] Pi_phi=0 is a background value, not a primary constraint\n[PASS] J_std'' X^2 has a continuous zero endpoint limit\n[PASS] quadratic matter kinetic Hessian is nondegenerate\n[PASS] mu auxiliary potential starts at cubic order\n[SCOPE] no complete gravity-coupled functional Poisson algebra claimed\n",
+      "timeout_s": 180
+    },
+    {
+      "cmd": [
+        "python3",
+        "scripts/verify_aest_reduced_adm_endpoint.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 1.002,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "936485cb48919beb52db03eff23ef751e173f70c6fcf0bbfa6e18014da939204",
+      "stdout_tail": "[PASS] reduced implicit scalar inverse has endpoint denominator 2 K2\n[PASS] endpoint reduced vector/scalar Hessian has rank four\n[PASS] Pi_phi=0 is a background value, not a primary constraint\n[PASS] fixed-metric quadratic Hamiltonian passes Legendre transform\n[SCOPE] full functional Poisson algebra relies on diffeomorphism invariance, not this checker\n",
+      "timeout_s": 180
+    },
+    {
+      "cmd": [
+        "python3",
+        "scripts/verify_aest_live_quadratic_limit.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 2.331,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "ead2f82a0e518cfd4b30e39cf9f56445146a9ee89e7ef1e8684255bc3eb32a3d",
+      "stdout_tail": "[PASS] lambda2->0 scalar Hamiltonian coefficient\n[PASS] live scalar sound speed and mass limits\n[PASS] full quadratic gradient coefficient limit\n[PASS] nonpropagating scalar momentum coefficient is negative\n[PASS] exact J_std derivatives and low-gradient cubic jet\n[SCOPE] nonlinear full-theory stability remains open\n",
+      "timeout_s": 180
+    },
+    {
+      "cmd": [
+        "python3",
+        "scripts/verify_aest_live_nonlinear_legendre.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 1.436,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "9ebc6de168e9c212c4d7b5c5479bbc58041f7456f4bf4ab2bd888e8834631d32",
+      "stdout_tail": "[PASS] exact live mu(Y) and Y(mu) inversion\n[PASS] exact U_mu derivative and on-shell Legendre identity\n[PASS] exact gradient-potential derivatives and low-Y series\n[PASS] auxiliary constraint loses regularity at Y=mu=0\n[NOTE] global nonlinear boundedness and full Dirac closure remain open\n[RECEIPT] /tmp/resnova-domino-run/benchmarks/aest_live_nonlinear_2026-12-09.json\n",
+      "timeout_s": 180
+    },
+    {
+      "cmd": [
+        "python3",
+        "scripts/verify_aest_live_high_gradient_coercivity.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 1.159,
+      "exit_code": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "84ff511b0e88255172340795ef40eace51c55ff401841b411167ab74190ad490",
+      "stdout_tail": "[PASS] exact determinant identity\n[PASS] unique positive kcrit root\n[PASS] potential bound derivative identity\n[PASS] benchmark kcrit = 0.4481781673 Mpc^-1\n[PASS] k=0.2 eigenvalues = [-0.9354490169293953, 1.9593274539771526]\n[PASS] k=0.8 eigenvalues = [0.8784467246141955, 9.701565173065752]\n[NOTE] conditional reduction only; full ADM/Dirac remains open\n[RECEIPT] /tmp/resnova-domino-run/benchmarks/aest_live_high_gradient_coercivity_2026-12-09.json\n",
+      "timeout_s": 180
+    }
+  ],
+  "counts": {
+    "commands": 14,
+    "commands_failed": 0,
+    "data_checks": 6,
+    "data_checks_failed": 0
+  },
+  "data_checks": [
+    {
+      "details": {
+        "H0_from_a0_best": 75.06161722147148,
+        "a0_best": 1.1606685226039266e-10
+      },
+      "elapsed_s": 0.001,
+      "exit_code": 0,
+      "name": "a0_distance_corrected_json"
+    },
+    {
+      "details": {
+        "nfw_extra_params_vs_god": 342,
+        "tier0_GOD": 11.077217800789212,
+        "tier0_MOND": 9.934842514972893,
+        "tier1_GOD": 3.360067142081648,
+        "tier1_MOND": 3.4115597992754125
+      },
+      "elapsed_s": 0.0,
+      "exit_code": 0,
+      "name": "parameter_ledger_json"
+    },
+    {
+      "details": {
+        "M0_chi2_total": 562.48,
+        "M2_chi2_total": 564.3,
+        "M2_dchi2_vs_LCDM": 1.818
+      },
+      "elapsed_s": 0.001,
+      "exit_code": 0,
+      "name": "q4_cmb_bao_pk_receipt"
+    },
+    {
+      "details": {
+        "A_delta_chi2": 1.7300828013633236,
+        "B_delta_chi2": 1.43554021495288
+      },
+      "elapsed_s": 0.0,
+      "exit_code": 0,
+      "name": "omega_ln2_receipt"
+    },
+    {
+      "details": {
+        "epistemic_classification": "[D] Verified Bounded Empirical Consistency (No Runaway Structure Overproduction)",
+        "tension_verdict": "ZERO TENSION (all bins < 5% across entire sensitivity band)"
+      },
+      "elapsed_s": 0.0,
+      "exit_code": 0,
+      "name": "d5_bounded_receipt"
+    },
+    {
+      "details": {
+        "completion_scores": {
+          "external_replacement_theory": 0.075,
+          "full_itt_program": 0.3714,
+          "narrow_formal_galaxy_chain": 0.703
+        },
+        "edge_count": 93,
+        "node_count": 67
+      },
+      "elapsed_s": 0.0,
+      "exit_code": 0,
+      "name": "domino_atlas_receipt"
+    }
+  ],
+  "generated_utc": "2026-12-11T00:27:15.366709+00:00",
+  "lean_mode": "build",
+  "lean_profile": "spine",
+  "repo": "res-nova",
+  "scope": "targeted domino spine; not the full repository proof gate",
+  "status": "PASS"
+}

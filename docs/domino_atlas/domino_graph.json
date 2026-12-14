@@ -1,0 +1,2425 @@
+{
+  "base_commit": "1cadf243af423f52e3be9eba65085ebe4ee4e450",
+  "completion": {
+    "external_replacement_theory": {
+      "categories": [
+        {
+          "name": "independent replication",
+          "score": 0.02,
+          "weight": 20,
+          "why": "No external replication."
+        },
+        {
+          "name": "lensing/cluster/local predictive success",
+          "score": 0.08,
+          "weight": 20,
+          "why": "Blind combined lensing failed; clusters, wide binaries, and local screening are unresolved."
+        },
+        {
+          "name": "cosmological replacement",
+          "score": 0.1,
+          "weight": 25,
+          "why": "The CMB fit still contains CDM and standard primordial inputs."
+        },
+        {
+          "name": "peer-reviewed acceptance",
+          "score": 0.0,
+          "weight": 15,
+          "why": "Not yet present."
+        },
+        {
+          "name": "theoretical closure",
+          "score": 0.15,
+          "weight": 20,
+          "why": "Scale, shape selection, stability, and substrate identification remain open."
+        }
+      ],
+      "description": "Externally accepted replacement for dark matter/dark energy/\u039bCDM-like cosmology."
+    },
+    "full_itt_program": {
+      "categories": [
+        {
+          "name": "substrate/foundational ontology",
+          "score": 0.24,
+          "weight": 15,
+          "why": "Entropy curvature, the chiral Fisher factor, and the unique auxiliary potential are machine-checked. The physical identification is still missing."
+        },
+        {
+          "name": "formal galaxy-law mathematics",
+          "score": 0.66,
+          "weight": 13,
+          "why": "Conditional uniqueness, reciprocity, Fisher-weighted auxPot, and the conditional 2\u03c0 latitude scale are machine-checked. Postulate R and shape selection remain inputs."
+        },
+        {
+          "name": "relativistic completion/stability",
+          "score": 0.45,
+          "weight": 15,
+          "why": "Embedding and endpoint algebra are strong; nonlinear stability and functional algebra remain open."
+        },
+        {
+          "name": "galaxy dynamics empirical core",
+          "score": 0.58,
+          "weight": 12,
+          "why": "SPARC is competitive and systematic, but strict fits are weak and replication is absent."
+        },
+        {
+          "name": "observation/lensing/cluster/local low-acceleration",
+          "score": 0.18,
+          "weight": 10,
+          "why": "Blind lensing combined endpoint failed; clusters, a\u2080(z), wide binaries, and Oort/local screening are open, mixed, or confounded."
+        },
+        {
+          "name": "cosmology",
+          "score": 0.28,
+          "weight": 15,
+          "why": "Q\u2074 is a real consistency pass, but still inside CDM with tuned/fixed inputs."
+        },
+        {
+          "name": "SM/unification",
+          "score": 0.34,
+          "weight": 15,
+          "why": "Gauge structure/families are strong; the bundle choice, vacuum, matter parity, and couplings are open."
+        },
+        {
+          "name": "independent replication/peer review",
+          "score": 0.03,
+          "weight": 5,
+          "why": "Internal reproducibility exists; external validation essentially does not."
+        }
+      ],
+      "description": "The original first-principles unified ambition across substrate, gravity, galaxies, observation, cosmology, and particle physics."
+    },
+    "narrow_formal_galaxy_chain": {
+      "categories": [
+        {
+          "name": "substrate algebraic contact",
+          "score": 0.32,
+          "weight": 20,
+          "why": "Normalized-lean contact plus Fisher curvature of binary entropy. Still not a physical derivation."
+        },
+        {
+          "name": "conditional law mathematics",
+          "score": 0.88,
+          "weight": 30,
+          "why": "Postulate R, uniqueness, reciprocity, the Fisher-weighted potential, and the conditional 2\u03c0 scale are machine-checked."
+        },
+        {
+          "name": "covariant embedding",
+          "score": 0.9,
+          "weight": 20,
+          "why": "2J\u2032=\u03bc_std is derived by calculus in Lean."
+        },
+        {
+          "name": "endpoint Hamiltonian/stability",
+          "score": 0.65,
+          "weight": 20,
+          "why": "Recent endpoint scripts are green but carry explicit nonlinear/functional-algebra caveats."
+        },
+        {
+          "name": "galaxy empirical scoring",
+          "score": 0.65,
+          "weight": 10,
+          "why": "Tier 1 is competitive; strict tier and replication remain weak."
+        }
+      ],
+      "description": "The narrower chain from substrate-contact mathematics through \u03bc_std, AeST embedding, endpoint algebra, and galaxy scoring."
+    }
+  },
+  "created": "2026-12-10",
+  "edges": [
+    {
+      "note": "Finite resolution loss supplies the state space for tension accounting.",
+      "source": "first_rung_finite",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "first_rung_tension",
+      "type": "foundation"
+    },
+    {
+      "note": "\u03c4(p) is exactly the entropy factor in the order gap.",
+      "source": "first_rung_tension",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "first_rung_order",
+      "type": "foundation"
+    },
+    {
+      "note": "Balanced composition uses the same trit carrier.",
+      "source": "first_rung_finite",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "balanced_arithmetic",
+      "type": "foundation"
+    },
+    {
+      "note": "The order/tension accounting is reused as the price layer.",
+      "source": "first_rung_order",
+      "status": "proved",
+      "strength": 0.9,
+      "target": "balanced_arithmetic",
+      "type": "foundation"
+    },
+    {
+      "note": "Balanced resolution directions define the complementary leans.",
+      "source": "balanced_arithmetic",
+      "status": "proved",
+      "strength": 0.9,
+      "target": "held_resolution_odds",
+      "type": "construction"
+    },
+    {
+      "note": "Odds inversion has fixed point x=1 at p=1/2.",
+      "source": "held_resolution_odds",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "held_odds_fixed_point",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "The new module rewrites the same odds through live \u03bc_std.",
+      "source": "held_resolution_odds",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "held_odds_mu_std",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "The fixed point is the p=1/2 special case of the normalized-lean identity.",
+      "source": "held_odds_fixed_point",
+      "status": "proved",
+      "strength": 0.8,
+      "target": "held_odds_mu_std",
+      "type": "foundation"
+    },
+    {
+      "note": "The formulas make exact contact, but the physical identification is missing.",
+      "source": "held_odds_mu_std",
+      "status": "proved",
+      "strength": 0.45,
+      "target": "mu_std_declared",
+      "type": "algebraic_contact"
+    },
+    {
+      "note": "Closing the hinge requires a physical variable identification, not more algebra alone.",
+      "source": "held_odds_mu_std",
+      "status": "open",
+      "strength": 0.1,
+      "target": "substrate_physical_identification",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Binary-entropy curvature is Bernoulli Fisher information, then the chiral coordinate.",
+      "source": "first_rung_tension",
+      "status": "proved",
+      "strength": 0.7,
+      "target": "chiral_fisher_potential",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "On the live branch the stationary slope is the Fisher-weighted lean. Selection stays open.",
+      "source": "chiral_fisher_potential",
+      "status": "proved",
+      "strength": 0.4,
+      "target": "mu_std_declared",
+      "type": "algebraic_contact"
+    },
+    {
+      "note": "Uniqueness is for a declared response principle, not a derived physical law.",
+      "source": "chiral_fisher_potential",
+      "status": "open",
+      "strength": 0.12,
+      "target": "substrate_physical_identification",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The 2\u03c0 latitude is assumed. The paired celerity and \u03bc_std value then follow.",
+      "source": "desitter_gudermannian_scale",
+      "status": "conditional",
+      "strength": 0.35,
+      "target": "mu_std_declared",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "A horizon reading of 1/(2\u03c0) is not derived here.",
+      "source": "desitter_gudermannian_scale",
+      "status": "open",
+      "strength": 0.1,
+      "target": "substrate_physical_identification",
+      "type": "open_bridge"
+    },
+    {
+      "note": "A substrate derivation of the celerity/rapidity postulate would constrain the shape.",
+      "source": "substrate_physical_identification",
+      "status": "open",
+      "strength": 0.1,
+      "target": "shape_selection_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Until selection closes, \u03bc_std remains an input.",
+      "source": "shape_selection_open",
+      "status": "open",
+      "strength": 0.2,
+      "target": "mu_std_declared",
+      "type": "blocker"
+    },
+    {
+      "note": "The same \u03ba map generates both ceiling values.",
+      "source": "gate_holonomy",
+      "status": "proved",
+      "strength": 0.9,
+      "target": "ceiling_separation",
+      "type": "foundation"
+    },
+    {
+      "note": "The separation supplies the exact canonical values used in the duality.",
+      "source": "ceiling_separation",
+      "status": "proved",
+      "strength": 0.85,
+      "target": "drift_cone_duality",
+      "type": "foundation"
+    },
+    {
+      "note": "The same angle has two readings, but the seed remains a hypothesis.",
+      "source": "drift_cone_duality",
+      "status": "interpretive",
+      "strength": 0.35,
+      "target": "chiral_band_declared",
+      "type": "interpretation"
+    },
+    {
+      "note": "The band may become part of the substrate ontology only after independent derivation.",
+      "source": "chiral_band_declared",
+      "status": "open",
+      "strength": 0.2,
+      "target": "substrate_physical_identification",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Postulate R plus normalization forces the celerity family and \u03bc_std.",
+      "source": "postulate_r_algebra",
+      "status": "proved",
+      "strength": 0.9,
+      "target": "mustd_conditional_uniqueness",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "The shape is conditionally explained but the postulate remains an input.",
+      "source": "mustd_conditional_uniqueness",
+      "status": "conditional",
+      "strength": 0.7,
+      "target": "mu_std_declared",
+      "type": "conditional_derivation"
+    },
+    {
+      "note": "The live formula has the exact reciprocal-square duality.",
+      "source": "mu_std_declared",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "mustd_reciprocity",
+      "type": "foundation"
+    },
+    {
+      "note": "The temperature ratio is algebraically identical to \u03bc_std.",
+      "source": "mu_std_declared",
+      "status": "proved",
+      "strength": 0.8,
+      "target": "temperature_ratio_algebra",
+      "type": "algebraic_contact"
+    },
+    {
+      "note": "The physical inertia/temperature identification is not established.",
+      "source": "temperature_ratio_algebra",
+      "status": "open",
+      "strength": 0.2,
+      "target": "unruh_reading_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "A physical thermal reading is part of any future scale derivation.",
+      "source": "unruh_reading_open",
+      "status": "open",
+      "strength": 0.15,
+      "target": "horizon_scale_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "SPARC measures the declared scale under \u03bc_std.",
+      "source": "a0_declared",
+      "status": "measured",
+      "strength": 0.9,
+      "target": "a0_measured",
+      "type": "measurement"
+    },
+    {
+      "note": "Distance-scale consistency reduces much of the apparent horizon gap.",
+      "source": "a0_measured",
+      "status": "measured",
+      "strength": 0.75,
+      "target": "scale_consistency_diagnostic",
+      "type": "empirical_test"
+    },
+    {
+      "note": "Numerical consistency does not derive the 2\u03c0.",
+      "source": "scale_consistency_diagnostic",
+      "status": "open",
+      "strength": 0.25,
+      "target": "horizon_scale_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The redshift test is currently confounded, so it cannot close O1.",
+      "source": "a0_redshift_confounded",
+      "status": "open",
+      "strength": 0.3,
+      "target": "horizon_scale_open",
+      "type": "blocker"
+    },
+    {
+      "note": "J_std differentiates to the live total law.",
+      "source": "mu_std_declared",
+      "status": "proved",
+      "strength": 1.0,
+      "target": "aest_sz_embedding",
+      "type": "embedding"
+    },
+    {
+      "note": "The finite scalar channel preserves the same total law within the bound.",
+      "source": "aest_sz_embedding",
+      "status": "proved",
+      "strength": 0.9,
+      "target": "aest_scalar_correspondence",
+      "type": "embedding"
+    },
+    {
+      "note": "Endpoint verifiers use the live AeST branch.",
+      "source": "aest_sz_embedding",
+      "status": "computed",
+      "strength": 0.85,
+      "target": "aest_endpoint_symbolic",
+      "type": "construction"
+    },
+    {
+      "note": "The scalar correspondence bounds/parameters enter the endpoint branch.",
+      "source": "aest_scalar_correspondence",
+      "status": "computed",
+      "strength": 0.75,
+      "target": "aest_endpoint_symbolic",
+      "type": "construction"
+    },
+    {
+      "note": "Endpoint algebra is not nonlinear stability.",
+      "source": "aest_endpoint_symbolic",
+      "status": "open",
+      "strength": 0.2,
+      "target": "nonlinear_stability_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Finite-dimensional checks do not prove the functional algebra.",
+      "source": "aest_endpoint_symbolic",
+      "status": "open",
+      "strength": 0.15,
+      "target": "full_dirac_algebra_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The minimal covariant seat is the structural home of c_T=c.",
+      "source": "aest_sz_embedding",
+      "status": "conditional",
+      "strength": 0.7,
+      "target": "tensor_speed",
+      "type": "construction"
+    },
+    {
+      "note": "The quasistatic reduction is the interface to galaxy dynamics.",
+      "source": "aest_sz_embedding",
+      "status": "conditional",
+      "strength": 0.6,
+      "target": "aqual_field_interface",
+      "type": "construction"
+    },
+    {
+      "note": "The declared law is scored at the strict tier.",
+      "source": "mu_std_declared",
+      "status": "measured",
+      "strength": 0.75,
+      "target": "sparc_tier0",
+      "type": "empirical_test"
+    },
+    {
+      "note": "The declared scale enters the strict scoring.",
+      "source": "a0_declared",
+      "status": "measured",
+      "strength": 0.75,
+      "target": "sparc_tier0",
+      "type": "empirical_test"
+    },
+    {
+      "note": "The declared law is scored with matched nuisance parameters.",
+      "source": "mu_std_declared",
+      "status": "measured",
+      "strength": 0.85,
+      "target": "sparc_tier1",
+      "type": "empirical_test"
+    },
+    {
+      "note": "The measured scale is the empirical anchor.",
+      "source": "a0_measured",
+      "status": "measured",
+      "strength": 0.85,
+      "target": "sparc_tier1",
+      "type": "measurement"
+    },
+    {
+      "note": "The same SPARC system tests whether finite \u03bb_s improves held-out fits.",
+      "source": "sparc_tier1",
+      "status": "measured",
+      "strength": 0.75,
+      "target": "lambda_s_profile",
+      "type": "empirical_test"
+    },
+    {
+      "note": "Galaxy scaling residuals supply the stickiness diagnostic.",
+      "source": "sparc_tier1",
+      "status": "measured",
+      "strength": 0.6,
+      "target": "stickiness_rc100",
+      "type": "empirical_test"
+    },
+    {
+      "note": "Independent replication is still absent.",
+      "source": "sparc_tier1",
+      "status": "open",
+      "strength": 0.1,
+      "target": "independent_replication_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Strict-tier weakness increases the need for external replication.",
+      "source": "sparc_tier0",
+      "status": "open",
+      "strength": 0.1,
+      "target": "independent_replication_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "External RAR literature contextualizes but does not replicate the Res-Nova fit.",
+      "source": "sparc_tier1",
+      "status": "mixed",
+      "strength": 0.45,
+      "target": "external_rar_literature",
+      "type": "consistency_test"
+    },
+    {
+      "note": "Independent RAR literature is not independent replication of this theory's exact pipeline and claims.",
+      "source": "external_rar_literature",
+      "status": "open",
+      "strength": 0.15,
+      "target": "independent_replication_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The weak-field law implies wide-binary behavior only after the external-field/screening branch is fixed.",
+      "source": "aqual_field_interface",
+      "status": "mixed",
+      "strength": 0.3,
+      "target": "wide_binary_disputed",
+      "type": "empirical_test"
+    },
+    {
+      "note": "Unscreened AQUAL fails the Oort constraint; branch-dependent screening remains open.",
+      "source": "aqual_field_interface",
+      "status": "mixed",
+      "strength": 0.25,
+      "target": "oort_cloud_constraint",
+      "type": "empirical_test"
+    },
+    {
+      "note": "The same potential/phantom geometry is proposed to govern lensing observation.",
+      "source": "aqual_field_interface",
+      "status": "interpretive",
+      "strength": 0.4,
+      "target": "optical_map_v0",
+      "type": "construction"
+    },
+    {
+      "note": "GW170817 forces a shared single metric rather than a light-only optical coupling.",
+      "source": "tensor_speed",
+      "status": "proved",
+      "strength": 0.9,
+      "target": "optical_map_v0",
+      "type": "constraint"
+    },
+    {
+      "note": "The map predicts phantom lensing; tests are mixed/failed on the blind combined endpoint.",
+      "source": "optical_map_v0",
+      "status": "mixed",
+      "strength": 0.4,
+      "target": "pom1v2_lensing",
+      "type": "empirical_test"
+    },
+    {
+      "note": "Cluster-scale phantom mass must reproduce hydrostatic/lensing masses.",
+      "source": "optical_map_v0",
+      "status": "mixed",
+      "strength": 0.3,
+      "target": "clusters_d10",
+      "type": "empirical_test"
+    },
+    {
+      "note": "JWST targets define the high-z test population but do not confirm a\u2080(z).",
+      "source": "a0_redshift_confounded",
+      "status": "measured",
+      "strength": 0.4,
+      "target": "jwst_target_inventory",
+      "type": "empirical_test"
+    },
+    {
+      "note": "The Q\u2074 branch is the surviving in-seat cosmological sector.",
+      "source": "aest_sz_embedding",
+      "status": "computed",
+      "strength": 0.7,
+      "target": "aest_q4_branch",
+      "type": "construction"
+    },
+    {
+      "note": "The branch is evaluated against Planck, DESI BAO, and P(k).",
+      "source": "aest_q4_branch",
+      "status": "measured",
+      "strength": 0.75,
+      "target": "q4_cmb_bao_pk",
+      "type": "consistency_test"
+    },
+    {
+      "note": "\u03b5_Q/\u0394N_eff is fixed in the fit rather than derived.",
+      "source": "epsilon_q_open",
+      "status": "declared",
+      "strength": 0.5,
+      "target": "q4_cmb_bao_pk",
+      "type": "measurement"
+    },
+    {
+      "note": "The fit includes CDM, so replacement remains open.",
+      "source": "q4_cmb_bao_pk",
+      "status": "open",
+      "strength": 0.15,
+      "target": "cdm_replacement_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Standard primordial and baryon inputs are not supplied by ITT.",
+      "source": "q4_cmb_bao_pk",
+      "status": "open",
+      "strength": 0.1,
+      "target": "primordial_inputs_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The homogeneous scalar decouples, cutting the naive dynamical-fluid replacement route.",
+      "source": "flrw_scalar_decoupling",
+      "status": "open",
+      "strength": 0.35,
+      "target": "dark_energy_replacement_open",
+      "type": "blocker"
+    },
+    {
+      "note": "Consistency does not derive \u03a9\u039b=ln2.",
+      "source": "omega_ln2_consistency",
+      "status": "open",
+      "strength": 0.25,
+      "target": "dark_energy_replacement_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The same cosmological sector is tested in parameterized nonlinear structure.",
+      "source": "aest_q4_branch",
+      "status": "measured",
+      "strength": 0.6,
+      "target": "d5_nonlinear_bounded",
+      "type": "consistency_test"
+    },
+    {
+      "note": "Bounded consistency within a parameterized framework is not exact-model replacement.",
+      "source": "d5_nonlinear_bounded",
+      "status": "open",
+      "strength": 0.25,
+      "target": "cdm_replacement_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The heterotic choice yields the SM gauge structure.",
+      "source": "heterotic_choice",
+      "status": "proved",
+      "strength": 0.95,
+      "target": "sm_gauge_structure",
+      "type": "construction"
+    },
+    {
+      "note": "The same construction yields the three-family index arithmetic.",
+      "source": "heterotic_choice",
+      "status": "proved",
+      "strength": 0.95,
+      "target": "three_families_index",
+      "type": "construction"
+    },
+    {
+      "note": "The construction works after the choice; it does not explain the choice.",
+      "source": "heterotic_choice",
+      "status": "open",
+      "strength": 0.15,
+      "target": "sm_selection_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Model selection operates within the SM survivor class.",
+      "source": "sm_gauge_structure",
+      "status": "computed",
+      "strength": 0.65,
+      "target": "bundle_selection",
+      "type": "construction"
+    },
+    {
+      "note": "Family index constrains the model class.",
+      "source": "three_families_index",
+      "status": "computed",
+      "strength": 0.65,
+      "target": "bundle_selection",
+      "type": "construction"
+    },
+    {
+      "note": "Bundle I carries the exact-MSSM vacuum branch.",
+      "source": "bundle_selection",
+      "status": "computed",
+      "strength": 0.65,
+      "target": "exact_mssm_branch",
+      "type": "construction"
+    },
+    {
+      "note": "The \u03bc mechanism is reduced to quartic rank computations.",
+      "source": "exact_mssm_branch",
+      "status": "open",
+      "strength": 0.25,
+      "target": "bundle_vacuum_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Dressed couplings and matter parity remain open.",
+      "source": "exact_mssm_branch",
+      "status": "open",
+      "strength": 0.2,
+      "target": "couplings_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "The trit geometry is part of the SM construction but must not be conflated with the First Rung trit.",
+      "source": "trit_geometry_sm",
+      "status": "interpretive",
+      "strength": 0.25,
+      "target": "exact_mssm_branch",
+      "type": "quarantined_analogy"
+    },
+    {
+      "note": "The flavon phase is a residue of the coupling/flavor program.",
+      "source": "koide_phase_partial",
+      "status": "open",
+      "strength": 0.3,
+      "target": "couplings_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Both use the Unruh/temperature algebraic chain, but their physical readings differ.",
+      "source": "temperature_ratio_algebra",
+      "status": "proved",
+      "strength": 0.45,
+      "target": "rest_energy_bits",
+      "type": "algebraic_contact"
+    },
+    {
+      "note": "The physical meaning of the Unruh chain remains interpretive.",
+      "source": "rest_energy_bits",
+      "status": "open",
+      "strength": 0.2,
+      "target": "unruh_reading_open",
+      "type": "open_bridge"
+    },
+    {
+      "note": "Required for a first-principles substrate theory.",
+      "source": "substrate_physical_identification",
+      "status": "open",
+      "strength": 0.1,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required to remove \u03bc_std as an input.",
+      "source": "shape_selection_open",
+      "status": "open",
+      "strength": 0.2,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required to remove a\u2080 as an input or explain its scale.",
+      "source": "horizon_scale_open",
+      "status": "open",
+      "strength": 0.15,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for a complete covariant theory.",
+      "source": "nonlinear_stability_open",
+      "status": "open",
+      "strength": 0.2,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for canonical completeness.",
+      "source": "full_dirac_algebra_open",
+      "status": "open",
+      "strength": 0.15,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for external acceptance.",
+      "source": "independent_replication_open",
+      "status": "open",
+      "strength": 0.1,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Observation tier must become predictive rather than mixed.",
+      "source": "pom1v2_lensing",
+      "status": "mixed",
+      "strength": 0.35,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Cluster scale must close.",
+      "source": "clusters_d10",
+      "status": "mixed",
+      "strength": 0.2,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "A branch-fixed wide-binary prediction must survive methodologically clean data.",
+      "source": "wide_binary_disputed",
+      "status": "mixed",
+      "strength": 0.2,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "The local-screening branch must not fail the Oort constraint.",
+      "source": "oort_cloud_constraint",
+      "status": "mixed",
+      "strength": 0.15,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for dark-matter replacement in cosmology.",
+      "source": "cdm_replacement_open",
+      "status": "open",
+      "strength": 0.1,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for dark-energy replacement.",
+      "source": "dark_energy_replacement_open",
+      "status": "open",
+      "strength": 0.1,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for a complete cosmology.",
+      "source": "primordial_inputs_open",
+      "status": "open",
+      "strength": 0.05,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for the SM vacuum/\u03bc sector.",
+      "source": "bundle_vacuum_open",
+      "status": "open",
+      "strength": 0.2,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for predictive particle physics.",
+      "source": "couplings_open",
+      "status": "open",
+      "strength": 0.2,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    },
+    {
+      "note": "Required for a first-principles rather than phenomenologically selected SM sector.",
+      "source": "sm_selection_open",
+      "status": "open",
+      "strength": 0.1,
+      "target": "complete_itt_theory",
+      "type": "target_requirement"
+    }
+  ],
+  "hinges": [
+    {
+      "id": "H0",
+      "name": "Substrate-to-physics identification",
+      "severity": "critical",
+      "status": "open",
+      "what_would_close": "Derive or independently establish both faces of the odds/response identification: x=|\u2207\u03a6|/a\u2080 is the odds of a physical held-direction lean, and inertial response is that direction's normalized component (the velocity paired to the celerity)."
+    },
+    {
+      "id": "H1",
+      "name": "Constitutive selection of \u03bc_std",
+      "severity": "critical",
+      "status": "open",
+      "what_would_close": "A covariant action or upstream principle that selects \u03bc_std instead of leaving an infinite admissible family."
+    },
+    {
+      "id": "H2",
+      "name": "Scale derivation for a\u2080",
+      "severity": "critical",
+      "status": "open",
+      "what_would_close": "A derivation of the 2\u03c0/horizon normalization from a stated action and equilibrium, or a decisive homogeneous a\u2080(z) measurement."
+    },
+    {
+      "id": "H3",
+      "name": "Covariant nonlinear stability and functional algebra",
+      "severity": "critical",
+      "status": "open",
+      "what_would_close": "Full gravity-coupled Dirac/Poisson algebra plus nonlinear stability beyond endpoint algebraic checks."
+    },
+    {
+      "id": "H4",
+      "name": "Observation-tier and local low-acceleration closure",
+      "severity": "high",
+      "status": "open",
+      "what_would_close": "Blind lensing/cluster predictions that pass without post-hoc mass-system allowances, plus branch-fixed wide-binary and Oort/local-screening predictions that survive clean data."
+    },
+    {
+      "id": "H5",
+      "name": "Cosmological replacement",
+      "severity": "critical",
+      "status": "open",
+      "what_would_close": "Derived effective dark matter/dark energy/primordial inputs rather than consistency inside CDM cosmology."
+    },
+    {
+      "id": "H6",
+      "name": "SM vacuum and couplings",
+      "severity": "high",
+      "status": "open",
+      "what_would_close": "Bundle-I quartic ranks, dressed top coupling, matter parity, and coupling values."
+    },
+    {
+      "id": "H6b",
+      "name": "Upstream SM/bundle selection",
+      "severity": "high",
+      "status": "open",
+      "what_would_close": "A substrate or symmetry principle that derives the heterotic bundle/Z\u2082 choice and clarifies whether the SM trit geometry is more than an analogy with the First Rung trit."
+    },
+    {
+      "id": "H7",
+      "name": "Independent replication and peer review",
+      "severity": "high",
+      "status": "open",
+      "what_would_close": "External reproduction, critique, and independent data analysis."
+    }
+  ],
+  "name": "res_nova_domino_atlas",
+  "nodes": [
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "no_injective_resolution, no_recovery, tand_eq_min, tor_eq_max",
+          "path": "05_lean_formalization/FirstRungFinite.lean"
+        }
+      ],
+      "id": "first_rung_finite",
+      "kind": "substrate_formal",
+      "label": "First Rung finite core",
+      "nonclaims": [
+        "No physical realization of the trit is claimed."
+      ],
+      "status": "closed_math",
+      "summary": "Trit/Bit finite core: every resolution map is many-to-one, no inverse recovers the held state, and balanced gates are min/max on {-1,0,+1}.",
+      "tier": "P",
+      "verification": [
+        "cd 05_lean_formalization && lake env lean FirstRungFinite.lean"
+      ]
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "capacity_split, tension_half",
+          "path": "05_lean_formalization/FirstRungTension.lean"
+        }
+      ],
+      "id": "first_rung_tension",
+      "kind": "substrate_formal",
+      "label": "Resolution tension \u03c4(p)",
+      "nonclaims": [
+        "Real-analysis accounting only."
+      ],
+      "status": "closed_math",
+      "summary": "Capacity split log\u20823 = 1 + log\u2082(3/2); \u03c4(p) is binary entropy of the resolution lean, with \u03c4(0)=\u03c4(1)=0 and \u03c4(1/2)=1.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "orderGap_eq, orderGap_nonneg, orderGap_le_bit",
+          "path": "05_lean_formalization/FirstRungOrder.lean"
+        },
+        {
+          "detail": "R10",
+          "path": "RULINGS.md"
+        }
+      ],
+      "id": "first_rung_order",
+      "kind": "substrate_formal",
+      "label": "Held trit stores order",
+      "nonclaims": [
+        "Thermodynamic accounting only; no physical system is identified."
+      ],
+      "status": "closed_math",
+      "summary": "At equal internal energy, the held/resolved free-energy gap is exactly kT ln2 \u03c4(p), nonnegative and bounded by one bit.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.85,
+      "evidence": [
+        {
+          "detail": "balAdd_unique_identity, counter_countable",
+          "path": "05_lean_formalization/BalancedArithmetic.lean"
+        }
+      ],
+      "id": "balanced_arithmetic",
+      "kind": "substrate_formal",
+      "label": "Balanced arithmetic object",
+      "nonclaims": [
+        "The adopted identification is not a derivation of physics."
+      ],
+      "status": "adjacent_math",
+      "summary": "Held is the unique identity of balanced composition; bookkeeping composition is addition; the loop counter is countable. The founding identification aleph\u2080 = 0 is adopted [A].",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "directions_invert_odds, directions_odds_round_trip",
+          "path": "05_lean_formalization/HeldResolutionOdds.lean"
+        }
+      ],
+      "id": "held_resolution_odds",
+      "kind": "substrate_formal",
+      "label": "Two directions through held",
+      "nonclaims": [
+        "No physical claim."
+      ],
+      "status": "closed_math",
+      "summary": "The two directions through held publish complementary bits; their leans are p and 1\u2212p, so swapping direction inverts the odds.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "half_odds_is_one, half_odds_mu_std",
+          "path": "05_lean_formalization/HeldOddsFixedPoint.lean"
+        }
+      ],
+      "id": "held_odds_fixed_point",
+      "kind": "substrate_formal",
+      "label": "Held odds fixed point",
+      "nonclaims": [
+        "A fixed-point contact only; not a derivation of \u03bc_std."
+      ],
+      "status": "closed_math",
+      "summary": "At p=1/2 the reciprocal odds meet at x=1, where \u03bc_std(1)=1/\u221a2.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "mu_std_up_odds_normalized, direction_components_square_to_one, up_odds_rapidity_log",
+          "path": "05_lean_formalization/HeldOddsMuStd.lean"
+        }
+      ],
+      "id": "held_odds_mu_std",
+      "kind": "substrate_formal",
+      "label": "Live \u03bc_std normalized-lean bridge",
+      "nonclaims": [
+        "Exact algebra only. It does not identify a lean probability with |\u2207\u03a6|/a\u2080 and does not derive Postulate R.",
+        "The rapidity/celerity theorem is a repackaging of the same algebra, not independent corroboration."
+      ],
+      "status": "closed_math",
+      "summary": "For x=odds(p), \u03bc_std(x)=p/\u221a(p\u00b2+(1\u2212p)\u00b2), while \u03bc_std(1/x)=(1\u2212p)/\u221a(p\u00b2+(1\u2212p)\u00b2); the two squared direction components sum to one. The same module states the hyperbolic repackaging: the odds are the celerity coordinate and \u03bc_std is its paired velocity.",
+      "tier": "P",
+      "verification": [
+        "cd 05_lean_formalization && lake env lean HeldOddsMuStd.lean"
+      ]
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "binEntropy_curvature_eq_neg_fisher, auxPot_unique",
+          "path": "05_lean_formalization/ChiralFisherPotential.lean"
+        }
+      ],
+      "id": "chiral_fisher_potential",
+      "kind": "substrate_formal",
+      "label": "Fisher curvature of the auxiliary potential",
+      "nonclaims": [
+        "Does not make Fisher-weighted response dynamically necessary and does not identify the lean with an acceleration."
+      ],
+      "status": "closed_math",
+      "summary": "Negative binary-entropy curvature is Bernoulli Fisher information. The chiral coordinate m=2p-1 multiplies it by four, and auxPot is the unique zero-normalized potential whose slope is the Fisher-weighted quadratic lean.",
+      "tier": "P",
+      "verification": [
+        "cd 05_lean_formalization && lake env lean ChiralFisherPotential.lean"
+      ]
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "sinh_artanh_two_pi_latitude, gudermannian_two_pi_latitude",
+          "path": "05_lean_formalization/DeSitterGudermannianBridge.lean"
+        }
+      ],
+      "id": "desitter_gudermannian_scale",
+      "kind": "geometry_formal",
+      "label": "Conditional 2\u03c0 latitude scale",
+      "nonclaims": [
+        "The factor 1/(2\u03c0) is an input. This does not derive a0 or identify acceleration with celerity."
+      ],
+      "status": "conditional",
+      "summary": "If tanh of the rapidity is the input 1/(2\u03c0), the celerity is 1/\u221a(4\u03c0\u00b2-1), \u03bc_std of that celerity is 1/(2\u03c0), and the Gudermannian equates the circular latitude with arctan of the celerity.",
+      "tier": "P",
+      "verification": [
+        "cd 05_lean_formalization && lake env lean DeSitterGudermannianBridge.lean"
+      ]
+    },
+    {
+      "completion": 0.08,
+      "evidence": [
+        {
+          "detail": "R10/R11 and the two-input accounting",
+          "path": "CANON.md"
+        },
+        {
+          "detail": "what comes next",
+          "path": "manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.tex"
+        }
+      ],
+      "id": "substrate_physical_identification",
+      "kind": "open_problem",
+      "label": "Substrate-to-physics identification",
+      "nonclaims": [
+        "The new normalized-lean theorem is only algebraic contact; it does not close this identification."
+      ],
+      "status": "open",
+      "summary": "The missing dynamical identification that would say which physical degree of freedom is the held-trit lean and why its odds are the acceleration ratio.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.9,
+      "evidence": [
+        {
+          "detail": "gate/kappa susceptibility chain",
+          "path": "05_lean_formalization/GateHolonomySusceptibility.lean"
+        }
+      ],
+      "id": "gate_holonomy",
+      "kind": "geometry_formal",
+      "label": "Gate-holonomy susceptibility",
+      "nonclaims": [
+        "Does not derive the physical value \u03b8=0.70."
+      ],
+      "status": "adjacent_math",
+      "summary": "The cap/gate geometry and \u03ba susceptibility are machine-checked.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.95,
+      "evidence": [
+        {
+          "detail": "separation_summary",
+          "path": "05_lean_formalization/CeilingSeparation.lean"
+        }
+      ],
+      "id": "ceiling_separation",
+      "kind": "geometry_formal",
+      "label": "Ceiling separation arithmetic",
+      "nonclaims": [
+        "No provenance for the canonical input 7/10."
+      ],
+      "status": "adjacent_math",
+      "summary": "\u03ba(7/10)=\u221a(91/100) and \u03ba(1/\u221a2)=\u221a(\u221a2\u22121/2) are exactly distinct; ln2 < 7/10 < 1/\u221a2.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.8,
+      "evidence": [
+        {
+          "detail": "canonical_chain",
+          "path": "05_lean_formalization/DriftConeDuality.lean"
+        }
+      ],
+      "id": "drift_cone_duality",
+      "kind": "geometry_formal",
+      "label": "Drift-cone complementary-angle duality",
+      "nonclaims": [
+        "The exactification cos\u03c6=3/10 is a hypothesis, not a derivation."
+      ],
+      "status": "adjacent_math",
+      "summary": "The cognitive drift reading and cap-geometric reading are the same angle measured from complementary axes; cos\u03c6=3/10 gives the canonical chain.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.6,
+      "evidence": [
+        {
+          "detail": "measure_center_independent",
+          "path": "05_lean_formalization/Holocentricity.lean"
+        }
+      ],
+      "id": "holocentricity_kernel",
+      "kind": "geometry_formal",
+      "label": "Holocentric center-independence toy",
+      "nonclaims": [
+        "Finite discrete kernel only; no continuous geometry or cosmology."
+      ],
+      "status": "adjacent_math",
+      "summary": "In a finite toy, transitive symmetry plus invariant measurement implies the same measurement law at every center.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "R3",
+          "path": "RULINGS.md"
+        },
+        {
+          "detail": "O8",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        }
+      ],
+      "id": "chiral_band_declared",
+      "kind": "law_input",
+      "label": "Chiral band \u03b8=0.70, \u03ba=\u221a0.91",
+      "nonclaims": [
+        "The band does not derive \u03b8=0.70; O8 is only a consistency band under an open identification."
+      ],
+      "status": "declared_input",
+      "summary": "The chiral band is a ruled input: \u03b8=0.70, \u03ba=\u221a(\u03b8(2\u2212\u03b8))=\u221a0.91.",
+      "tier": "A",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "theory in eleven lines, item 1",
+          "path": "CANON.md"
+        },
+        {
+          "detail": "R1/R2",
+          "path": "RULINGS.md"
+        }
+      ],
+      "id": "mu_std_declared",
+      "kind": "law_input",
+      "label": "Live galaxy law \u03bc_std",
+      "nonclaims": [
+        "Not zero-parameter; not yet selected by the covariant action."
+      ],
+      "status": "declared_input",
+      "summary": "\u03bc_std(x)=x/\u221a(1+x\u00b2), scored in the galaxy low-acceleration regime, is one of the theory's two irreducible inputs.",
+      "tier": "A",
+      "verification": []
+    },
+    {
+      "completion": 0.9,
+      "evidence": [
+        {
+          "detail": "fisherAngle_iff_celerity, celerity_gives_postulateR",
+          "path": "05_lean_formalization/PostulateReduction.lean"
+        }
+      ],
+      "id": "postulate_r_algebra",
+      "kind": "formal_theorem",
+      "label": "Postulate R / celerity algebra",
+      "nonclaims": [
+        "The physical truth of the postulate is [O]."
+      ],
+      "status": "conditional",
+      "summary": "Fisher angle = slope angle iff x=sinh\u03c8; with F\u2032=x\u03bc_std this gives dF/d\u03c8=x\u00b2. C and R are the same postulate algebraically.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.95,
+      "evidence": [
+        {
+          "detail": "theorem_A_constitutive, theorem_A_celerity_forced",
+          "path": "05_lean_formalization/MuStdUniqueness.lean"
+        }
+      ],
+      "id": "mustd_conditional_uniqueness",
+      "kind": "formal_theorem",
+      "label": "Conditional \u03bc_std uniqueness",
+      "nonclaims": [
+        "Postulate R, the chiral coordinate, and \u03bc\u2032(0)=1 are inputs; not a first-principles derivation."
+      ],
+      "status": "conditional",
+      "summary": "Postulate R plus normalization forces the celerity family and \u03bc_std; F_std obeys F\u2032=x\u03bc_std and has positive convexity.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "theorem_livedual",
+          "path": "05_lean_formalization/MuStdDuality.lean"
+        }
+      ],
+      "id": "mustd_reciprocity",
+      "kind": "formal_theorem",
+      "label": "\u03bc_std reciprocity",
+      "nonclaims": [
+        "Does not make x\u21a61/x a physical symmetry."
+      ],
+      "status": "closed_math",
+      "summary": "For x>0, \u03bc_std(1/x)=1/\u221a(1+x\u00b2) and \u03bc_std(x)\u00b2+\u03bc_std(1/x)\u00b2=1.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.8,
+      "evidence": [
+        {
+          "detail": "muStd_eq_temperature_ratio",
+          "path": "05_lean_formalization/PostulateReduction.lean"
+        }
+      ],
+      "id": "temperature_ratio_algebra",
+      "kind": "formal_theorem",
+      "label": "Unruh/de Sitter temperature ratio",
+      "nonclaims": [
+        "Algebra [P]; physical identification [O]."
+      ],
+      "status": "conditional",
+      "summary": "a/\u221a(a\u00b2+a_H\u00b2)=\u03bc_std(a/a_H) exactly; the physical inertia/temperature reading remains open.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.15,
+      "evidence": [
+        {
+          "detail": "live covariant action does not select \u03bc_std",
+          "path": "audits/2026-12-01/constitutive-selection-and-scope-audit.md"
+        },
+        {
+          "detail": "2026-12-02 constitutive-selection entry",
+          "path": "CURRENT_STATE_READ_THIS_FIRST.md"
+        }
+      ],
+      "id": "shape_selection_open",
+      "kind": "open_problem",
+      "label": "What selects \u03bc_std?",
+      "nonclaims": [
+        "Do not count Theorem A and the Fisher identity as independent corroborations."
+      ],
+      "status": "open",
+      "summary": "The covariant action does not select \u03bc_std; Q3 leaves an infinite admissible family. Postulate R is a selection postulate, not yet a derivation.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "item 5/item 10",
+          "path": "CANON.md"
+        },
+        {
+          "detail": "R2",
+          "path": "RULINGS.md"
+        }
+      ],
+      "id": "a0_declared",
+      "kind": "law_input",
+      "label": "Acceleration scale a\u2080 as input",
+      "nonclaims": [
+        "Not derived from horizon thermodynamics."
+      ],
+      "status": "declared_input",
+      "summary": "a\u2080 is the second irreducible input; canon declares the cH\u2080/2\u03c0 anchor while the 2\u03c0 derivation remains open.",
+      "tier": "A",
+      "verification": []
+    },
+    {
+      "completion": 0.85,
+      "evidence": [
+        {
+          "detail": "T1 baseline and bootstrap intervals",
+          "path": "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json"
+        }
+      ],
+      "id": "a0_measured",
+      "kind": "empirical",
+      "label": "SPARC a\u2080 measurement",
+      "nonclaims": [
+        "A measurement with systematic scale dependence, not a derivation."
+      ],
+      "status": "empirical_support",
+      "summary": "\u03bc_std extraction gives a\u2080=1.1607\u00d710\u207b\u00b9\u2070 m/s\u00b2 (175 galaxies), bootstrap 95% [0.972,1.295]\u00d710\u207b\u00b9\u2070, containing both cH\u2080/2\u03c0 and MOND's 1.2\u00d710\u207b\u00b9\u2070.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.7,
+      "evidence": [
+        {
+          "detail": "post-hoc scale-consistent comparison",
+          "path": "02_galaxy_dynamics/a0_h0_scale_2026-12-03/ADDENDUM_SCALE_CONSISTENT.json"
+        }
+      ],
+      "id": "scale_consistency_diagnostic",
+      "kind": "empirical",
+      "label": "a\u2080/H\u2080 scale-system diagnostic",
+      "nonclaims": [
+        "Diagnostic, not a proof of the horizon identity."
+      ],
+      "status": "empirical_support",
+      "summary": "On consistent distance scales the fitted a\u2080 and cH\u2080/2\u03c0 agree within about 5%; the published-distance value remains scale-system dependent.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.1,
+      "evidence": [
+        {
+          "detail": "O1 terminal/open status",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        },
+        {
+          "detail": "closure target",
+          "path": "04_cosmology/TARGET_O1_A0_HORIZON_DERIVATION.md"
+        }
+      ],
+      "id": "horizon_scale_open",
+      "kind": "open_problem",
+      "label": "Horizon identity for a\u2080",
+      "nonclaims": [
+        "Never cite the horizon formula as derived."
+      ],
+      "status": "open",
+      "summary": "The derivation of a\u2080=cH\u2080/2\u03c0 is open; KMS temperature matching cancels the needed 2\u03c0.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.25,
+      "evidence": [
+        {
+          "detail": "O4",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        },
+        {
+          "detail": "2026-12-03 O4 normalization entry",
+          "path": "CURRENT_STATE_READ_THIS_FIRST.md"
+        }
+      ],
+      "id": "a0_redshift_confounded",
+      "kind": "open_problem",
+      "label": "High-redshift a\u2080(z)",
+      "nonclaims": [
+        "Not evidence for or against horizon tracking yet."
+      ],
+      "status": "open",
+      "summary": "High-z values are elevated relative to z=0 but the within-survey shape does not follow a\u2080\u221dH(z); the f_DM route is itself offset at z\u22480.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "hasDerivAt_Jstd, Jstd_deriv_pos",
+          "path": "05_lean_formalization/SZStdEmbedding.lean"
+        }
+      ],
+      "id": "aest_sz_embedding",
+      "kind": "covariant_formal",
+      "label": "Skordis\u2013Z\u0142o\u015bnik \u03bc_std embedding",
+      "nonclaims": [
+        "Normalization \u03bb_s remains an input; no field equation or solar-system claim."
+      ],
+      "status": "closed_math",
+      "summary": "J_std(\ud835\udcb4)=F_std(\u221a\ud835\udcb4) differentiates to J\u2032=\u03bc_std(\u221a\ud835\udcb4)/2, hence 2J\u2032=\u03bc_std; J\u2032>0 for \ud835\udcb4>0.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.9,
+      "evidence": [
+        {
+          "detail": "scalar-channel correspondence",
+          "path": "05_lean_formalization/AeSTTotalScalarCorrespondence.lean"
+        },
+        {
+          "detail": "finite scalar coupling item",
+          "path": "CANON.md"
+        }
+      ],
+      "id": "aest_scalar_correspondence",
+      "kind": "covariant_formal",
+      "label": "Finite scalar-channel correspondence",
+      "nonclaims": [
+        "\u03bb_s is not derived."
+      ],
+      "status": "closed_math",
+      "summary": "A finite scalar coupling keeps the total law exact within the stated bound; galaxy data fix the total law rather than \u03bb_s.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.85,
+      "evidence": [
+        {
+          "detail": "auxiliary elimination endpoint",
+          "path": "scripts/verify_aest_auxiliary_elimination_endpoint.py"
+        },
+        {
+          "detail": "reduced ADM endpoint",
+          "path": "scripts/verify_aest_reduced_adm_endpoint.py"
+        },
+        {
+          "detail": "zero-linear-Y scalar limit",
+          "path": "scripts/verify_aest_live_quadratic_limit.py"
+        },
+        {
+          "detail": "nonlinear Legendre checks",
+          "path": "scripts/verify_aest_live_nonlinear_legendre.py"
+        }
+      ],
+      "id": "aest_endpoint_symbolic",
+      "kind": "covariant_computation",
+      "label": "AeST endpoint Legendre/Hamiltonian verifiers",
+      "nonclaims": [
+        "Symbolic finite-dimensional verification, not a full field-theory Dirac closure or nonlinear stability proof."
+      ],
+      "status": "consistency_pass",
+      "summary": "Recent SymPy scripts verify the auxiliary-eliminated endpoint rank, reduced ADM Legendre/Hamiltonian identities, nonlinear Legendre checks, and the zero-linear-Y quadratic scalar limit.",
+      "tier": "D",
+      "verification": [
+        "python3 scripts/verify_aest_auxiliary_elimination_endpoint.py",
+        "python3 scripts/verify_aest_reduced_adm_endpoint.py",
+        "python3 scripts/verify_aest_live_quadratic_limit.py"
+      ]
+    },
+    {
+      "completion": 0.7,
+      "evidence": [
+        {
+          "detail": "tensor speed target",
+          "path": "TARGET_D8_TENSOR_SPEED.md"
+        },
+        {
+          "detail": "GW170817/disformal split audit order",
+          "path": "FOR_REFEREES.md"
+        }
+      ],
+      "id": "tensor_speed",
+      "kind": "covariant_formal",
+      "label": "Tensor speed c_T=c",
+      "nonclaims": [
+        "Ledger relabelled: TensorSpeed.lean is not itself the AeST proof."
+      ],
+      "status": "conditional",
+      "summary": "c_T=c is a structural derivation in the live minimal coupling and is essential after GW170817.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.55,
+      "evidence": [
+        {
+          "detail": "weak-form contract",
+          "path": "05_lean_formalization/AQUALWeakForm.lean"
+        },
+        {
+          "detail": "draft contract",
+          "path": "05_lean_formalization/AQUALWeakFormDraft.lean"
+        }
+      ],
+      "id": "aqual_field_interface",
+      "kind": "covariant_formal",
+      "label": "AQUAL weak-field interface",
+      "nonclaims": [
+        "No integrability or complete action derivation claimed."
+      ],
+      "status": "conditional",
+      "summary": "The AQUAL weak-field form and field-equation interface exist as cited/contract structure, but are not a complete derived relativistic field theory.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.15,
+      "evidence": [
+        {
+          "detail": "scope caveat in file header",
+          "path": "scripts/verify_aest_live_nonlinear_legendre.py"
+        },
+        {
+          "detail": "scope caveat in file header",
+          "path": "scripts/verify_aest_live_high_gradient_coercivity.py"
+        }
+      ],
+      "id": "nonlinear_stability_open",
+      "kind": "open_problem",
+      "label": "Nonlinear covariant stability",
+      "nonclaims": [
+        "Do not upgrade endpoint algebraic checks into nonlinear stability."
+      ],
+      "status": "open",
+      "summary": "Nonlinear full-theory stability remains open despite endpoint and high-gradient checks.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.1,
+      "evidence": [
+        {
+          "detail": "scope caveat in file header",
+          "path": "scripts/verify_aest_reduced_adm_endpoint.py"
+        }
+      ],
+      "id": "full_dirac_algebra_open",
+      "kind": "open_problem",
+      "label": "Gravity-coupled functional Dirac algebra",
+      "nonclaims": [
+        "Required for a complete covariant theory."
+      ],
+      "status": "open",
+      "summary": "No complete gravity-coupled functional Poisson/Dirac algebra is claimed; hypersurface deformation is inherited, not proved by finite-dimensional checkers.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.55,
+      "evidence": [
+        {
+          "detail": "tier0_GOD/tier0_MOND",
+          "path": "02_galaxy_dynamics/PARAMETER_LEDGER.json"
+        }
+      ],
+      "id": "sparc_tier0",
+      "kind": "empirical",
+      "label": "SPARC Tier 0 comparison",
+      "nonclaims": [
+        "Never claim 'beats MOND' or 'all 175 fit'."
+      ],
+      "status": "mixed",
+      "summary": "At fixed prior means, GOD median reduced \u03c7\u00b2=11.08 versus MOND 9.93; MOND is lower at this strict tier.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.75,
+      "evidence": [
+        {
+          "detail": "tier1 rows",
+          "path": "02_galaxy_dynamics/PARAMETER_LEDGER.json"
+        },
+        {
+          "detail": "generated referee numbers",
+          "path": "FOR_REFEREES.md"
+        }
+      ],
+      "id": "sparc_tier1",
+      "kind": "empirical",
+      "label": "SPARC Tier 1 comparison",
+      "nonclaims": [
+        "MOND uses the same \u03bc form here; the comparison reduces largely to a\u2080 provenance."
+      ],
+      "status": "empirical_support",
+      "summary": "Tier 1: GOD median 3.36/374 parameters, MOND 3.41/374, NFW cosmological-c 5.62/716; NFW carries 342 extra knobs.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.75,
+      "evidence": [
+        {
+          "detail": "D9 scalar-channel response",
+          "path": "02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md"
+        }
+      ],
+      "id": "lambda_s_profile",
+      "kind": "empirical",
+      "label": "\u03bb_s profile on SPARC",
+      "nonclaims": [
+        "Negative/constraint evidence, not a selection of zero."
+      ],
+      "status": "empirical_support",
+      "summary": "One global finite \u03bb_s does not beat \u03bb_s=0 on held-out galaxies after M/L fitting; data fix the total law, not \u03bb_s.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.6,
+      "evidence": [
+        {
+          "detail": "stickiness item",
+          "path": "CANON.md"
+        },
+        {
+          "detail": "stickiness result",
+          "path": "manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.tex"
+        }
+      ],
+      "id": "stickiness_rc100",
+      "kind": "empirical",
+      "label": "Stickiness on RC100",
+      "nonclaims": [
+        "Sample-specific; resolved SPARC follow-up remains open."
+      ],
+      "status": "empirical_support",
+      "summary": "At fixed acceleration, denser galaxies get less boost at \u22123.2\u03c3 on RC100.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.05,
+      "evidence": [
+        {
+          "detail": "recommended citation posture",
+          "path": "FOR_REFEREES.md"
+        }
+      ],
+      "id": "independent_replication_open",
+      "kind": "open_problem",
+      "label": "Independent replication",
+      "nonclaims": [
+        "Internal reproducibility is not external replication."
+      ],
+      "status": "open",
+      "summary": "No independent external replication or peer-reviewed confirmation exists.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.25,
+      "evidence": [
+        {
+          "detail": "pre-registered verdict and systematic caveat",
+          "path": "02_galaxy_dynamics/WIDE_BINARY_FISH_2026-10-04.md"
+        },
+        {
+          "detail": "wide-binary literature split",
+          "path": "02_galaxy_dynamics/literature_sweep_2026-10-28/REPORT.md"
+        }
+      ],
+      "id": "wide_binary_disputed",
+      "kind": "observational_test",
+      "label": "Wide-binary tests disputed",
+      "nonclaims": [
+        "Not currently decision-grade evidence for or against the live theory."
+      ],
+      "status": "mixed",
+      "summary": "In the corpus's pre-registered Gaia wide-binary pipeline, the pure full-internal-boost model is excluded, while Newtonian/EFE/screening branches carry no stable verdict because a 2\u20135 kAU systematic dominates. External literature remains split between null and anomaly claims.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.2,
+      "evidence": [
+        {
+          "detail": "Oort/cloud and screening review",
+          "path": "02_galaxy_dynamics/literature_sweep_2026-10-28/REPORT.md"
+        },
+        {
+          "detail": "corpus Oort torque record",
+          "path": "02_galaxy_dynamics/OORT_TORQUE_2026-10-16.md"
+        }
+      ],
+      "id": "oort_cloud_constraint",
+      "kind": "observational_test",
+      "label": "Oort-cloud/local-screening constraint",
+      "nonclaims": [
+        "Does not rule out the canonical galaxy law by itself; it constrains screening/covariant completion branches."
+      ],
+      "status": "mixed",
+      "summary": "The Oort cloud is a robust failure for unscreened AQUAL, while more elaborate screened theories are not ruled out; the corpus's working screens require additional declared structure.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.45,
+      "evidence": [
+        {
+          "detail": "external literature sweep",
+          "path": "02_galaxy_dynamics/literature_sweep_2026-10-28/REPORT.md"
+        }
+      ],
+      "id": "external_rar_literature",
+      "kind": "empirical",
+      "label": "External RAR literature context",
+      "nonclaims": [
+        "This is literature support for the empirical regularity, not independent replication of Res-Nova."
+      ],
+      "status": "mixed",
+      "summary": "Independent literature supports a strong radial-acceleration regularity while warning that SPARC's dynamical range does not uniquely determine the interpolating function.",
+      "tier": "C",
+      "verification": []
+    },
+    {
+      "completion": 0.35,
+      "evidence": [
+        {
+          "detail": "C1/C2 constraints and map",
+          "path": "03_observer_jwst/OPTICAL_MAP_v0_2026-11-25.md"
+        },
+        {
+          "detail": "two-tier directive",
+          "path": "03_observer_jwst/OBSERVATION_TIER_DIRECTIVE_2026-11-25.md"
+        }
+      ],
+      "id": "optical_map_v0",
+      "kind": "interpretation",
+      "label": "Single-metric observation-tier optical map",
+      "nonclaims": [
+        "Construction [O]; not empirical support for dark-matter replacement."
+      ],
+      "status": "open",
+      "summary": "The optical map must use one shared metric because GW170817 rules out a light-only disformal effect by many orders of magnitude.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.35,
+      "evidence": [
+        {
+          "detail": "P-OM-1 test history and blind endpoints",
+          "path": "03_observer_jwst/OPTICAL_MAP_v0_2026-11-25.md"
+        }
+      ],
+      "id": "pom1v2_lensing",
+      "kind": "observational_test",
+      "label": "P-OM-1 v2 weak-lensing tests",
+      "nonclaims": [
+        "Cannot count the optical map as established."
+      ],
+      "status": "mixed",
+      "summary": "KiDS-1000 re-test passed, but the blind KiDS-Legacy/GAMA DR4 combined endpoint failed; late types consistently pass.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.2,
+      "evidence": [
+        {
+          "detail": "cluster target ledger",
+          "path": "TARGET_D10_CLUSTERS.md"
+        },
+        {
+          "detail": "D10/X-COP entries",
+          "path": "CURRENT_STATE_READ_THIS_FIRST.md"
+        }
+      ],
+      "id": "clusters_d10",
+      "kind": "observational_test",
+      "label": "Cluster-scale D10 tests",
+      "nonclaims": [
+        "No cluster-scale closure."
+      ],
+      "status": "mixed",
+      "summary": "R500 has passes in some configurations but R200 robustly fails or remains open; multiple screening/cosh routes are falsified.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.6,
+      "evidence": [
+        {
+          "detail": "target list",
+          "path": "03_observer_jwst/JWST_ZGT10_SPEC_TARGETS_2026-11-26.md"
+        }
+      ],
+      "id": "jwst_target_inventory",
+      "kind": "observational_test",
+      "label": "JWST z>10 spectroscopic target inventory",
+      "nonclaims": [
+        "A target inventory is not evidence for the theory."
+      ],
+      "status": "consistency_pass",
+      "summary": "50 secure spectra / 48 unique physical galaxies across 8 fields out to z=14.4441; old CEERS anchor retired.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.6,
+      "evidence": [
+        {
+          "detail": "scope and branch definition",
+          "path": "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md"
+        }
+      ],
+      "id": "aest_q4_branch",
+      "kind": "covariant_computation",
+      "label": "AeST Q\u2074 radiation-tracker branch",
+      "nonclaims": [
+        "\u03b5_Q/\u0394N_eff is fixed/tuned; this is not a derived dark-radiation abundance."
+      ],
+      "status": "conditional",
+      "summary": "The sole surviving in-seat cosmological branch is a pure quartic radiation tracker with covariant running \u03bb_s and Q\u0304\u221d1/a.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.65,
+      "evidence": [
+        {
+          "detail": "joint fit comparison table and verdict",
+          "path": "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md"
+        }
+      ],
+      "id": "q4_cmb_bao_pk",
+      "kind": "cosmological_test",
+      "label": "Q\u2074 Planck+DESI+P(k) consistency pass",
+      "nonclaims": [
+        "Not a replacement for \u039bCDM or dark matter in the CMB."
+      ],
+      "status": "consistency_pass",
+      "summary": "The joint fit gives \u0394\u03c7\u00b2=+1.82 over 626 bins versus \u039bCDM at \u0394N_eff=0.270; a pass/tie, not a win, and CDM remains in the fit.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.25,
+      "evidence": [
+        {
+          "detail": "fixed \u0394N_eff/\u03b5_Q settings",
+          "path": "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md"
+        }
+      ],
+      "id": "epsilon_q_open",
+      "kind": "open_problem",
+      "label": "\u03b5_Q / dark-radiation abundance input",
+      "nonclaims": [
+        "Count it in parameter-ledgers before model comparison."
+      ],
+      "status": "open",
+      "summary": "\u03b5_Q is fixed/tuned in the fit; deriving it is an open compression target.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.1,
+      "evidence": [
+        {
+          "detail": "fit variables include \u03c9_cdm",
+          "path": "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md"
+        }
+      ],
+      "id": "cdm_replacement_open",
+      "kind": "open_problem",
+      "label": "Dark-matter replacement in the CMB",
+      "nonclaims": [
+        "The pass is inside a CDM cosmology."
+      ],
+      "status": "open",
+      "summary": "The Q\u2074 fit still includes and fits \u03c9_cdm. ITT does not yet derive an effective \u03c1_cdm(a,k), pressure, sound speed, and anisotropic stress.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.05,
+      "evidence": [
+        {
+          "detail": "five standard varied parameters and fixed \u03c4",
+          "path": "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.md"
+        }
+      ],
+      "id": "primordial_inputs_open",
+      "kind": "open_problem",
+      "label": "Primordial/baryon/\u03c4 inputs",
+      "nonclaims": [
+        "These are cosmological inputs for every theory until derived."
+      ],
+      "status": "open",
+      "summary": "The theory does not yet supply the baryon budget, primordial amplitude A_s, tilt n_s, or reionization optical depth \u03c4.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.9,
+      "evidence": [
+        {
+          "detail": "homogeneous scalar decoupling reference",
+          "path": "CANON.md"
+        },
+        {
+          "detail": "O3",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        }
+      ],
+      "id": "flrw_scalar_decoupling",
+      "kind": "covariant_formal",
+      "label": "Homogeneous scalar decoupling",
+      "nonclaims": [
+        "Does not produce \u03a9\u039b=ln2."
+      ],
+      "status": "closed_math",
+      "summary": "Homogeneous FLRW scalar decoupling is machine-checked and cuts the dynamical-fluid version of the dark-energy story.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.4,
+      "evidence": [
+        {
+          "detail": "delta chi2 and verdicts",
+          "path": "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.json"
+        },
+        {
+          "detail": "O3",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        }
+      ],
+      "id": "omega_ln2_consistency",
+      "kind": "cosmological_test",
+      "label": "\u03a9\u039b=ln2 consistency tests",
+      "nonclaims": [
+        "Do not cite \u03a9\u039b=ln2 as a result."
+      ],
+      "status": "consistency_pass",
+      "summary": "\u03a9\u039b=ln2 is consistent at about 1.2\u20131.4\u03c3 in CMB+BAO+SN combinations, but consistency is not a derivation and geometric probes constrain optical explanations.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.6,
+      "evidence": [
+        {
+          "detail": "sensitivity sweep conclusions",
+          "path": "04_cosmology/D5_RUN/d5_k0_sensitivity_report.json"
+        }
+      ],
+      "id": "d5_nonlinear_bounded",
+      "kind": "cosmological_test",
+      "label": "D5 nonlinear structure bounded consistency",
+      "nonclaims": [
+        "Not exact-model validation; no model-specific N-body exists."
+      ],
+      "status": "consistency_pass",
+      "summary": "The k0 sensitivity sweep keeps nonlinear enhancement below the 5% tension ceiling within the parameterized Vainshtein-class framework.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.1,
+      "evidence": [
+        {
+          "detail": "O3 closure path",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        }
+      ],
+      "id": "dark_energy_replacement_open",
+      "kind": "open_problem",
+      "label": "Dark-energy replacement/derivation",
+      "nonclaims": [
+        "Homogeneous decoupling and consistency tests do not close this."
+      ],
+      "status": "open",
+      "summary": "No covariant action currently produces \u03a9\u039b=ln2 or otherwise replaces dark energy without inserting it.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 1.0,
+      "evidence": [
+        {
+          "detail": "item 1 and bottom line",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md"
+        }
+      ],
+      "id": "heterotic_choice",
+      "kind": "law_input",
+      "label": "Heterotic AGLP + Z\u2082 Wilson-line choice",
+      "nonclaims": [
+        "The choice itself is not yet derived by ITT."
+      ],
+      "status": "declared_input",
+      "summary": "One heterotic choice \u2014 an SU(5) line bundle plus a Z\u2082 Wilson line \u2014 is the input seed for the SM construction.",
+      "tier": "A",
+      "verification": []
+    },
+    {
+      "completion": 0.1,
+      "evidence": [
+        {
+          "detail": "bottom line: the choice itself is not derived",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md"
+        },
+        {
+          "detail": "postulate A attack",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_POSTULATES.md"
+        }
+      ],
+      "id": "sm_selection_open",
+      "kind": "open_problem",
+      "label": "Upstream SM/bundle selection",
+      "nonclaims": [
+        "Do not conflate the SM trit geometry with the First Rung's logical trit state."
+      ],
+      "status": "open",
+      "summary": "The heterotic AGLP bundle, Z\u2082 Wilson line, and any relation between the SM trit geometry and the First Rung substrate remain unselected inputs or analogies rather than derived consequences.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.95,
+      "evidence": [
+        {
+          "detail": "SMGaugeFromSU5",
+          "path": "05_lean_formalization/SMGaugeFromSU5.lean"
+        },
+        {
+          "detail": "item 1",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md"
+        }
+      ],
+      "id": "sm_gauge_structure",
+      "kind": "unification_formal",
+      "label": "SM gauge structure",
+      "nonclaims": [
+        "Arithmetic/structure proof, not yet a physical vacuum selection."
+      ],
+      "status": "closed_math",
+      "summary": "The SU(5)/Z\u2082 commutant gives the SM gauge blocks, hypercharges, Z\u2086 quotient, and anomaly cancellation per generation.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.95,
+      "evidence": [
+        {
+          "detail": "AGLPIndex",
+          "path": "05_lean_formalization/AGLPIndex.lean"
+        },
+        {
+          "detail": "index lemmas",
+          "path": "05_lean_formalization/ITTProgramLemmas.lean"
+        }
+      ],
+      "id": "three_families_index",
+      "kind": "unification_formal",
+      "label": "Three-family index arithmetic",
+      "nonclaims": [
+        "HRR itself is imported mathematical background; not derived in Lean here."
+      ],
+      "status": "closed_math",
+      "summary": "AGLP index arithmetic gives three families after the free Z\u2082 quotient; CP\u00b2 index arithmetic has \u03c7(O(1))=3.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.55,
+      "evidence": [
+        {
+          "detail": "P9 and updates",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_POSTULATES.md"
+        },
+        {
+          "detail": "SM selection item",
+          "path": "CANON.md"
+        }
+      ],
+      "id": "bundle_selection",
+      "kind": "unification_computation",
+      "label": "Geometric \u03bc-symmetry bundle selection",
+      "nonclaims": [
+        "Within screened classes only; R-symmetry routes fail."
+      ],
+      "status": "mixed",
+      "summary": "Geometric \u03bc-symmetry screens narrow the survivor class; canon records two bundles, with Bundle I carrying the exact-MSSM branch.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.6,
+      "evidence": [
+        {
+          "detail": "Bundle I exact-MSSM item",
+          "path": "CANON.md"
+        },
+        {
+          "detail": "model selection/couplings",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md"
+        }
+      ],
+      "id": "exact_mssm_branch",
+      "kind": "unification_computation",
+      "label": "Bundle I exact-MSSM branch",
+      "nonclaims": [
+        "Top mass needs singlet-dressed operators; dressed values and matter parity not fixed."
+      ],
+      "status": "conditional",
+      "summary": "Bundle I has an exact-MSSM vacuum branch with an allowed top mass term.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.2,
+      "evidence": [
+        {
+          "detail": "L1-L5 and quartic criterion",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_BUNDLE1_VACUUM.md"
+        }
+      ],
+      "id": "bundle_vacuum_open",
+      "kind": "open_problem",
+      "label": "Bundle I \u03bc vacuum / quartic rank",
+      "nonclaims": [
+        "Q ranks, spectrum, top Yukawa, and matter parity not computed."
+      ],
+      "status": "open",
+      "summary": "The \u03bc term is reduced to the rank of one quartic form Q; \u03bc\u221d\u27e8S45\u27e9 where it arises, and \u03bc=0 exactly is phenomenologically excluded.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.2,
+      "evidence": [
+        {
+          "detail": "what comes next",
+          "path": "manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.tex"
+        },
+        {
+          "detail": "items 6 and 9",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS.md"
+        }
+      ],
+      "id": "couplings_open",
+      "kind": "open_problem",
+      "label": "Dressed couplings and matter parity",
+      "nonclaims": [
+        "\u03b1_s is standard SUSY-GUT behavior with M_S dependence, not a unique prediction yet."
+      ],
+      "status": "open",
+      "summary": "The dressed top coupling, matter parity, K\u00e4hler metrics, and coupling values remain open.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.5,
+      "evidence": [
+        {
+          "detail": "three-trit manifold item",
+          "path": "CANON.md"
+        }
+      ],
+      "id": "trit_geometry_sm",
+      "kind": "unification_computation",
+      "label": "Three-trit manifold exact-MSSM geometry",
+      "nonclaims": [
+        "Do not conflate this trit label with the First Rung's held-trit logical state (R10 warning)."
+      ],
+      "status": "conditional",
+      "summary": "The three-trit manifold (P\u00b2)\u00b3 gives three families and a smooth exact-MSSM candidate in the computational analysis.",
+      "tier": "D",
+      "verification": []
+    },
+    {
+      "completion": 0.35,
+      "evidence": [
+        {
+          "detail": "P1/P1b",
+          "path": "06_unification_and_spin/sm_from_itt_2026-12-01/RESULTS_POSTULATES.md"
+        }
+      ],
+      "id": "koide_phase_partial",
+      "kind": "unification_computation",
+      "label": "Lepton Koide phase residue",
+      "nonclaims": [
+        "Lepton-only; not a universal ITT prediction."
+      ],
+      "status": "mixed",
+      "summary": "The lepton phase can be written as one CP-odd flavon phase 2/3\u2212\u03c0, but quark-sector universality fails strongly.",
+      "tier": "MIXED",
+      "verification": []
+    },
+    {
+      "completion": 0.85,
+      "evidence": [
+        {
+          "detail": "EquipartitionRestEnergy",
+          "path": "05_lean_formalization/EquipartitionRestEnergy.lean"
+        }
+      ],
+      "id": "rest_energy_bits",
+      "kind": "formal_theorem",
+      "label": "Rest energy from bits",
+      "nonclaims": [
+        "Algebraic chain; physical ontology remains interpretive."
+      ],
+      "status": "closed_math",
+      "summary": "\u00bdNk_BT_Unruh = Mc\u00b2 exactly in the formal equipartition chain; on the cosmic horizon the same algebra gives 2M_critc\u00b2.",
+      "tier": "P",
+      "verification": []
+    },
+    {
+      "completion": 0.2,
+      "evidence": [
+        {
+          "detail": "what comes next item 4",
+          "path": "manuscripts/2026-12-02-itt-evidence/itt_evidence_manuscript.tex"
+        }
+      ],
+      "id": "unruh_reading_open",
+      "kind": "open_problem",
+      "label": "Physical reading of temperature/inertia",
+      "nonclaims": [
+        "The temperature-ratio algebra does not close this."
+      ],
+      "status": "open",
+      "summary": "The physical reading inertia \u221d T_Minkowski/T_deSitter and what selects the chirality potential remain open.",
+      "tier": "O",
+      "verification": []
+    },
+    {
+      "completion": 0.0,
+      "evidence": [
+        {
+          "detail": "what would actually finish the physics",
+          "path": "OPEN_PROBLEMS_AND_TESTS.md"
+        }
+      ],
+      "id": "complete_itt_theory",
+      "kind": "target",
+      "label": "Complete ITT / Res-Nova theory",
+      "nonclaims": [
+        "Not current reality; this node is the finish line, not a claim."
+      ],
+      "status": "target",
+      "summary": "The target: a first-principles, covariant, empirically validated theory compressing substrate, gravity, galaxies, observation, cosmology, and particle physics.",
+      "tier": "O",
+      "verification": []
+    }
+  ],
+  "purpose": "Maximum load-bearing dependency synthesis, with explicit epistemic separation.",
+  "schema_version": "1.0",
+  "spines": [
+    {
+      "id": "substrate_contact_spine",
+      "label": "Substrate \u2192 live-law algebraic contact spine",
+      "nodes": [
+        "first_rung_finite",
+        "first_rung_tension",
+        "first_rung_order",
+        "balanced_arithmetic",
+        "held_resolution_odds",
+        "held_odds_mu_std",
+        "mu_std_declared"
+      ],
+      "reading": "A real proof-carrying algebraic chain now exists, but the last edge is contact rather than physical derivation."
+    },
+    {
+      "id": "covariant_gravity_spine",
+      "label": "Declared law \u2192 covariant gravity spine",
+      "nodes": [
+        "mu_std_declared",
+        "aest_sz_embedding",
+        "aest_scalar_correspondence",
+        "aest_endpoint_symbolic",
+        "nonlinear_stability_open"
+      ],
+      "reading": "Strongest continuous physics-mathematics run; it stops at nonlinear stability/full Dirac closure."
+    },
+    {
+      "id": "galaxy_empirical_spine",
+      "label": "Declared law/scale \u2192 galaxy evidence spine",
+      "nodes": [
+        "mu_std_declared",
+        "a0_declared",
+        "a0_measured",
+        "sparc_tier1",
+        "lambda_s_profile",
+        "independent_replication_open"
+      ],
+      "reading": "Competitive galaxy evidence with the replication door still open."
+    },
+    {
+      "id": "observation_spine",
+      "label": "Galaxy law \u2192 observation-tier spine",
+      "nodes": [
+        "aqual_field_interface",
+        "optical_map_v0",
+        "pom1v2_lensing",
+        "clusters_d10"
+      ],
+      "reading": "A constrained construction with mixed/failed blind tests; not yet a supporting run."
+    },
+    {
+      "id": "cosmology_spine",
+      "label": "AeST \u2192 cosmology spine",
+      "nodes": [
+        "aest_sz_embedding",
+        "aest_q4_branch",
+        "q4_cmb_bao_pk",
+        "cdm_replacement_open",
+        "dark_energy_replacement_open"
+      ],
+      "reading": "A genuine consistency pass inside CDM cosmology, not replacement cosmology."
+    },
+    {
+      "id": "sm_spine",
+      "label": "Heterotic choice \u2192 Standard Model spine",
+      "nodes": [
+        "heterotic_choice",
+        "sm_gauge_structure",
+        "three_families_index",
+        "bundle_selection",
+        "exact_mssm_branch",
+        "bundle_vacuum_open",
+        "couplings_open"
+      ],
+      "reading": "A surprisingly long structural run, ending at vacuum/coupling computations."
+    }
+  ]
+}

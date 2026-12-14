@@ -1,0 +1,12 @@
+claim_id: RN-MUDUAL-001
+title: mu_dual is not a solar-system-safe interpolator
+domain: AeST_Galactic
+epistemic_tier_declared: X
+ontology_status: QUARANTINED
+disputed: false
+linked_declarations:
+  - lean_name: mu_dual
+    role: definition_anchor
+kill_criterion:
+  condition: Killed 2026-09-12. The constant-offset perihelion, not the void Vainshtein derivation, is the stated mechanism. See KILL-MU-DUAL-001.
+  locked_prediction_id: null

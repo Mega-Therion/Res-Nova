@@ -20,7 +20,7 @@ The dark matter problem, the dual-channel variational identity F(x) = x²/2 - x 
 Machine-checked physics (Lean 4 formalization, the epistemic covenant), and the closing meta-narrative connecting the research program to the first question: what is everything made of?
 
 ## Status
-First draft. ~30,000 words. Written for an educated layperson — no equations in the main text.
+First draft. ~15,300 words across 15 chapters (93,490 bytes as of 2026-12-09). Written for an educated layperson — no equations in the main text.
 
 ## Also in Notion
 Full draft with formatting available at: https://app.notion.com/p/Res-Nova-The-Book-First-Draft-3be77b95a96581a298fbda8da47db972

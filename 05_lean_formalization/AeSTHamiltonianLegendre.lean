@@ -19,6 +19,15 @@ potential `U(ν, μ) = U_ν(ν) + U_μ(μ)` (BSZ eq. 15), secondary constraints 
 (BSZ eqs. 62–63), the Hessian `∂²U / ∂(A, B)` governing no-tertiary-constraint invertibility
 of `C^{AB}` (BSZ eq. 75), and the exact `A_i = 0` canonical phase-space diagonal factor.
 
+## Classical substrate (Tier 7 cite — do not re-prove)
+
+Finite-dimensional / strong-Hilbert Legendre–Hamilton–Poisson–Jacobi package lives in
+Mega-Therion/physlib `grok/jacobi-ladder-stage2` @ `65b90a207aa3f0543a2e17f42e219b51abdc29c0`
+(T0–T6 CLOSED; T6.2 EM Legendre template; T6.3 crosswalk). See
+`PhyslibClassicalSubstrateCite.lean` and `docs/T7_FIELD_SPACE_PAIRING.md`. This file’s
+AeST identities are **constitutive / auxiliary** algebra, not a re-proof of physlib Jacobi.
+Do not lake-import physlib (toolchain mismatch 4.33 vs 4.36).
+
 All theorems compile with `0 sorry` and standard axioms only.
 -/
 

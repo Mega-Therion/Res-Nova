@@ -34,6 +34,8 @@
 
 ---
 
+> **STATUS NOTICE (2026-12-11): historical snapshot, superseded in part.** This monograph is kept for provenance, not as current physics. In particular, the statement that a horizon Vis-Viva threshold fixes `a₀ = cH₀/(2π)` “without adjustable parameters” is superseded: in current canon that anchor is a declared input `[A]`, its `2π` is open `[O]`, and KMS temperature matching gives `a = cH₀` because the thermal `2π` factors cancel. The inversion `H₀ = 2πa₀/c` is circular when the same anchor is assumed and is not an independent determination of `H₀`. Current authority: `RULINGS.md`, `CANON.md`, `OPEN_PROBLEMS_AND_TESTS.md` O1, and `CURRENT_STATE_READ_THIS_FIRST.md`.
+
 **Designation:** `IO/OI v1.10 · ZENODO_UPLOAD_PACKAGE · FIG_TREE_UNIFICATION`  
 **Verification.** The Lean 4 development in `05_lean_formalization` builds against Mathlib and the repository gate `verify_all_proofs.sh` returns exit 0 across 30 targets and 3,367 jobs, with no `sorry`, no `: True` placeholders, and a standard axiom footprint throughout. The Pillar IV module contributes 16 theorems, each closing on `propext`, `Classical.choice` and `Quot.sound` alone. Perturbing its constants breaks the proofs, so the values are derived within the development rather than assumed. Pillar III is established analytically and is not part of the machine-checked development.
 **Vault Cycle:** Sovereign Refinement Engine — Cycle 11  

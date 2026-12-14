@@ -1,0 +1,12 @@
+claim_id: RN-H3-008
+title: Nonlinear stability of the Appendix B embedding is open
+domain: GR_Recovery
+epistemic_tier_declared: O
+ontology_status: UNMAPPED
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.prediction_stability_or_nogo
+    role: definition_anchor
+kill_criterion:
+  condition: Obstruction, not a proof. AeSTNonlinearIRStatus sets global_nonlinear_stability_claimed to False and marks the full ADM transfer open. The conditional unboundedness below k_crit is labeled C, not a verdict for the whole theory. Solved only by a later stability proof or a no-go.
+  locked_prediction_id: null

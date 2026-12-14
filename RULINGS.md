@@ -98,3 +98,38 @@ At the same internal energy, a held trit carries up to k_B T ln2 τ(p) more free
 "I.T.T." is Information Tension Theory. The band from 1/√2 ≈ 0.7071 to √0.91 ≈ 0.9539 is a band within the theory and keeps its own name, the chiral band (R3).
 
 - **Status:** Ruled by R.W. Yett, 2026-12-02 (about 18:56 CST), on BLK-1777; recorded as BLK-1782. Numbers raised alongside it (χ_s = 0.956145, the CLM-Z-06 fence) are not part of this ruling.
+
+## R12. A constant host is free fall (2026-12-11)
+
+μ_std applies to the acceleration that varies across a system. A host acceleration that is constant across the system is free fall and is not an argument of μ_std. Separations in that system feel the tide. The solar-system quadrupole used as a score is the galactic tide. A dwarf that is small next to its host is scored with μ_std on the dwarf's own field.
+
+The constant-field external-field scores stay in the ledger as the extrapolation R1 already placed outside the galaxy law. They are not the operating prediction.
+
+- **Source:** his instruction of 2026-12-11 to adopt that split and to record it in the canon.
+- **Does not claim:** one free function of g does both the galaxy law and the removal of a constant host.
+
+## R13. The registered MaNGA ratio is a ledger result (2026-12-11)
+
+μ_std stays the adopted shape. On the RC100-matched late types, the registered forward joint ratio to the declared scale is a [D] result of the ledger entries dated 2026-12-11. Those printed intervals place 1 outside the fit. The direction of a gap is the lemma in `GapSignSelection.lean`: a fraction above the prediction at a reference scale stays above the prediction at every smaller positive scale, and a fraction below the prediction stays below it at every larger scale. `RegisteredRatioReceipt.lean` checks the transcribed endpoints.
+
+The SPARC number on the canon card remains the SPARC measurement. The MaNGA counts, ranks, and bootstrap lines stay in `CURRENT_STATE_READ_THIS_FIRST.md`.
+
+- **Source:** his instruction of 2026-12-11 to formalize this chain and record it in the canon.
+
+
+## R14. Physical ontology governs every proof (2026-12-12)
+
+Every proof and claimed result in Res-Nova must be mapped to physical ontology. A proof is not complete for Res-Nova merely because a mathematical derivation, symbolic calculation, or formal-verification artifact is internally valid. Each mathematical object and operation used in a physical claim must be tied to the physical quantity, field, state, process, or observable it represents.
+
+A physics proof must state, as applicable:
+- the physical system and ontology of every material variable (what it is, not only its symbol);
+- operational definitions, dimensions, units, and the physical meaning of parameters;
+- the regime, approximations, boundary/initial conditions, and domain of validity;
+- the physical laws or constitutive relations connecting the mathematics to the system;
+- the derivation from those laws to the claimed physical consequence;
+- the observable consequence and a way it can be tested, constrained, or falsified.
+
+A Lean theorem, algebraic identity, numerical check, or abstract existence result may support a physics proof, but does not by itself prove a physical claim. If the ontology map or physical bridge is missing, mark the physical conclusion [O] or [C] as appropriate; do not promote it to [P] on formal validity alone. Empirical claims additionally require reproducible evidence and must retain their appropriate evidence status.
+
+- **Status:** Ruled directly by R.W. Yett in a dated instruction on 2026-12-12.
+- **Interpretation:** This ruling applies across Res-Nova, including all theories, derivations, proofs, code, formalizations, and papers.

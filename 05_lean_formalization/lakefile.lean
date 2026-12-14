@@ -43,6 +43,12 @@ lean_lib «ResNovaFormal» where
     `ChiralResidue,
     `ChiralPartner,
     `ChiralHolonomyOrientation,
+    `MobiusHolonomy,
+    `ScrewHolonomy,
+    `ScrewHandedness,
+    `Holocentricity,
+    `CeilingSeparation,
+    `DriftConeDuality,
     `GenerationCycleChirality,
     `CosmologicalSector,
     `CovariantCompletion,
@@ -79,6 +85,48 @@ lean_lib «ResNovaFormal» where
     `DiagonalConeIndex,
     `Hamilgrangian,
     `HorizonScale,
+    -- KMS horizon a_H = c H, distinguished acceleration a_* = c H / sqrt(4 π^2 - 1).
+    `HorizonCircle,
+    -- KMS, the entropy maximum, Fisher stationarity, and the SU(5) Wilson line do not force that rapidity.
+    `RapidityNotForced,
+    -- One radian of rapidity and one radian of gudermannian sit above the KMS horizon. The circle fraction sits below it.
+    `DescentPegs,
+    -- Log slope of mu_std is one half at unit celerity. Bend mass of the second derivative peaks at celerity one half.
+    `ResponseMarks,
+    -- One-radian Rindler cone angle, KMS wavelength matching, and the circle celerity are algebraically equivalent. The cone-angle postulate remains an input.
+    `CoherenceCone,
+    -- Graph curvature of mu_std peaks once on the positive ray, strictly between celerity one half and one.
+    `GraphCurvature,
+    -- Collinear rapidities add. The Galilean sum agrees only when one rapidity vanishes or the two cancel. The circle latitude is not a rotation.
+    `PoincareAddition,
+    -- One contact exchanges the energy drop. A drop is a source. A held energy with a foreign datum is a constraint. A repeated datum is redundant.
+    `ExchangeStep,
+    -- Abraham's 4/3 plus Poincaré's binding stress -1/3 books the momentum onto the energy. Both factors are inputs.
+    `PoincareStress,
+    -- That booked value is the asymptote of mu_std. It is not the circle latitude 1/(2π), and neither input factor is either.
+    `LatitudeNotTheStress,
+    -- A positive gap against a reference scale is matched only above that scale. Algebra of mu_std.
+    `GapSignSelection,
+    -- Arithmetic on the 2026-12-11 registered-fit endpoints. The endpoints are transcribed rationals.
+    `RegisteredRatioReceipt,
+    -- A corner boost charge linear in the angle vanishes only at zero boost. Unit charge forces one radian, and the Euclidean 2π cancels between the two horizon temperatures.
+    `CornerCharge,
+    -- A flat trace anomaly is zero. A shared quartic coefficient cancels, leaving (a/H)^4, which is not the circle latitude.
+    `TraceAnomaly,
+    -- The conical Casimir factor vanishes only at opening 2π. That opening is not one radian and is not 1/(2π).
+    `ConicalCasimir,
+    -- The cone's smooth opening and the thermal divisor are the same 2π. Dividing only one horizon by it is an extra rule.
+    `SameTwoPi,
+    -- The dynamical angle is a minimally coupled scalar, so c13 = 0 and the tensor speed is 1.
+    `DynamicalWaveSpeed,
+    -- Aether shear enters as c13. The tensor speed is 1 exactly when that coefficient vanishes.
+    `AetherShear,
+    -- Host deletion is the norm of two covectors. One covector is not enough, and the two-scalar parent is luminal.
+    `HostParent,
+    -- A constant host push cancels in the finite difference. The separation action sees only the tide.
+    `TidalAction,
+    -- Junction slots and the role of the boundary bit. The shared KMS factor is redundant. The one-sided divisor, the latitude, and an integer winding are constraints.
+    `JunctionBit,
     `ITActionClosure,
     `MuProjection,
     -- ADDED 2026-09-12. Formalizes TARGET_D2_SUPPLEMENT_MU_STD_UNIQUENESS.md
@@ -145,9 +193,276 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-11-17. AeST off-shell metric variation chain rule, static spherical
     -- reduction, weak-field condensate/Helmholtz equation, and BLK-1420 benchmark.
     `AeSTWeakFieldCondensate,
+    -- ADDED 2026-12-12 (Tier 7.1). Cite-only pin of Mega-Therion/physlib tip 65b90a2
+    -- (T0–T6 classical substrate). No lake dependency on physlib (toolchain 4.33 vs 4.36).
+    `PhyslibClassicalSubstrateCite,
     -- ADDED 2026-11-17. Closed-form BSZ auxiliary potential U(nu, mu), secondary
     -- constraints S^(mu)/S^(nu), and C^{AB} invertibility for live mu_std AeST (BLK-1430).
     `AeSTHamiltonianLegendre,
+    -- ADDED 2026-12-12 (Tier 7.3). Fixed-aux vs reduced Hessian (Bridge 001G): frozen-ν
+    -- σσ=0 ≠ reduced 2K₂; Schur complement 4K₂; det M_red,end = 2 K₂ K_B³.
+    `AeSTFixedAuxVsReducedHessian,
+    -- ADDED 2026-12-12 (Tier 7.4). Π=c·2K₂(σ−Q₀) ⇒ Π=0 selects background σ=Q₀, not
+    -- an independent primary constraint (Bridge 001G §4).
+    `AeSTPiPhiBackgroundNotConstraint,
+    -- ADDED 2026-12-12 (Tier 7.5). Regulated ν̄→0 live quadratic: λ₂=0, cs²/M²,
+    -- grad 2b/K_B, C₀(k)<0; J_std quadratic jet absent (Bridge 001I).
+    `AeSTLiveQuadraticLimit,
+    -- ADDED 2026-12-12 (Tier 7.6). H_live^(2) coefficient inventory + C_Ψ / shift
+    -- markers + det M₃ < 0 (Bridge 001I §2).
+    `AeSTLiveQuadraticHamiltonian,
+    -- ADDED 2026-12-12 (Tier 7.7). Hypersurface-deformation algebra structure +
+    -- N_phys=6 (Bridge 001H §5–6); functional expansion cited, not re-derived.
+    `AeSTHypersurfaceDeformationAlgebra,
+    -- ADDED 2026-12-12 (Tier 7.8). Nonlinear IR status seal: V(s) asymptotes,
+    -- Bridge 001D [C]/ explicit NON-CLAIM of global stability / FLRW.
+    `AeSTNonlinearIRStatus,
+    -- ADDED 2026-12-12 (Tier 8.1). FLRW kinematic IR scaffold: k_phys=k/a, H=ȧ/a;
+    -- Minkowski C₀ non-transfer; no FLRW stability verdict.
+    `AeSTFLRWIRScaffold,
+    -- ADDED 2026-12-12 (Tier 8.2). Off-endpoint Δ_red continuity with live J_std;
+    -- endpoint 2K₂; J''·(χ²A²Y)→0 at A²=0 (Bridge 001G/H).
+    `AeSTDeltaRedContinuity,
+    -- ADDED 2026-12-12 (Tier 8.3). Appendix-B nonlinear transfer gap: refuse
+    -- silent [C]→[D]; embedding / FLRW IR remain [O].
+    `AeSTNonlinearTransferGap,
+    -- ADDED 2026-12-12 (Tier 8.4). Explicit smeared {D,D}/{D,H}/{H,H} Fourier /
+    -- finite-dim structure functions beyond T7.7 cite; ¬full ADM expansion.
+    `AeSTSmearedFunctionalBrackets,
+    -- ADDED 2026-12-12 (Tier 8.5). Primary/secondary classification ledger tied
+    -- to live reduced action (Bridge 001J #4); N_phys=6 as consequence.
+    `AeSTPrimarySecondaryLedger,
+    -- ADDED 2026-12-12 (Tier 8.6). Vector-equation b vs Fu 2b discrepancy ledger;
+    -- action-derived b authoritative for pinned D7; erratum/BSZ check [O].
+    `AeSTVectorDiscrepancyLedger,
+    -- ADDED 2026-12-12 (Tier 8.7). FLRW/dS quadratic mode pullback on T8.1
+    -- scaffold; ¬derived FLRW Hamiltonian; ¬stability (closes Tier 8 spine).
+    `AeSTFLRWQuadraticModes,
+    -- ADDED 2026-12-12 (Tier 9.1). Hamilton(Legendre(L_pinned)) ⇒ action b;
+    -- Fu 2b incompatible generically; BSZ (77) term-by-term still [O].
+    `AeSTHamiltonActionConsistency,
+    -- ADDED 2026-12-12 (Tier 9.2). Live J_std inventory in H_red: direct + μ
+    -- channels; quadratic jet 0; ¬full explicit off-endpoint closed form.
+    `AeSTLiveJstdHredInventory,
+    -- ADDED 2026-12-12 (Tier 9.3). Time-dependent FLRW mode ODE template
+    -- δ̈+3Hδ̇+ω²(k_phys)δ; ¬derived FLRW action; ¬stability.
+    `AeSTFLRWModeODE,
+    -- ADDED 2026-12-12 (Tier 9.4). Embedding obligation ledger for [C]↛[D];
+    -- all four obligations unmet; W,Z insufficient.
+    `AeSTEmbeddingObligationLedger,
+    -- ADDED 2026-12-12 (Tier 9.5). Covariant→ADM remainder checklist; closes
+    -- Tier 9 spine (kinematics [D]; EH/F̂ cited; boundary [O]).
+    `AeSTCovariantADMRemainder,
+    -- ADDED 2026-12-12 (Tier 10.1). Boundary/falloff class ledger (001H §1);
+    -- compact/rapid markers; ¬AeST ℝ³ falloff theorem.
+    `AeSTBoundaryFalloffLedger,
+    -- ADDED 2026-12-12 (Tier 10.2). BSZ (77a)–(77h) field-content inventory;
+    -- 8 slots; ¬coefficient transcription; ¬term-by-term verify.
+    `AeSTBSZ77Inventory,
+    -- ADDED 2026-12-12 (Tier 10.3). Vacuum/homogeneous constraint-surface
+    -- prototype; ¬Appendix-B embed; ¬[C]→[D].
+    `AeSTVacuumConstraintPrototype,
+    -- ADDED 2026-12-12 (Tier 10.4). FLRW quadratic H required-term ledger;
+    -- 5 blocks owed; ¬derived; ¬stability; closes Tier 10.
+    `AeSTFLRWQuadraticRequiredTerms,
+    -- ADDED 2026-12-12 (Tier 11.1). Weighted 1D poly-decay falloff prototype;
+    -- witnesses R=9,99; ¬AeST ℝ³ theorem.
+    `AeSTWeightedFalloffPrototype,
+    -- ADDED 2026-12-12 (Tier 11.2). Reduced Hamilton slot skeleton (6 pairs);
+    -- ¬BSZ transcription; ¬full explicit H_red.
+    `AeSTReducedHamiltonSkeleton,
+    -- ADDED 2026-12-12 (Tier 11.3). Linearized vacuum constraint kernel;
+    -- δΠ=c·2K₂·δσ; ¬Appendix-B; ¬[C]→[D].
+    `AeSTLinearizedVacuumKernel,
+    -- ADDED 2026-12-12 (Tier 11.4). FLRW scalar kinetic pullback Π²/(4K₂a³);
+    -- ¬full derived H; ¬stability; closes Tier 11.
+    `AeSTFLRWScalarKineticPullback,
+    -- ADDED 2026-12-12 (Tier 12.1). 3D shell surface integrand decay;
+    -- n=2 prototype; n=1 insufficient; ¬AeST ℝ³ theorem.
+    `AeSTShellSurfaceDecay,
+    -- ADDED 2026-12-12 (Tier 12.2). Endpoint kinetic matrix H_kin sector sum;
+    -- det=2K₂K_B³; ¬BSZ transcription.
+    `AeSTEndpointKineticMatrix,
+    -- ADDED 2026-12-12 (Tier 12.3). Vector vacuum linearization δΠ=K_B·δE;
+    -- ¬Appendix-B; ¬[C]→[D].
+    `AeSTVectorVacuumLinearization,
+    -- ADDED 2026-12-12 (Tier 12.4). Combined FLRW kinetic pullback;
+    -- ¬full derived H; ¬stability; closes Tier 12.
+    `AeSTFLRWCombinedKineticPullback,
+    -- ADDED 2026-12-12 (Tier 13.1). BSZ (77a)–(77h) skeletons + simple Bcal;
+    -- ¬full Acal; ¬term-by-term vs pinned action.
+    `AeSTBSZ77CoefficientTranscription,
+    -- ADDED 2026-12-12 (Tier 13.2). Appendix-B embed construction ledger;
+    -- obl1–4 unmet; ¬[C]→[D].
+    `AeSTAppendixBEmbedConstruction,
+    -- ADDED 2026-12-12 (Tier 13.3). FLRW quadratic H expansion gap;
+    -- 5 blocks owed; kinetic pullback ≠ full H.
+    `AeSTFLRWQuadraticExpansionGap,
+    -- ADDED 2026-12-12 (Tier 13.4). ℝ³ falloff sufficiency class n≥2;
+    -- ¬AeST theorem; closes Tier 13.
+    `AeSTR3FalloffSufficiency,
+    -- ADDED 2026-12-13 (Tier 14.1). Appendix-B closed Acal/Bcal identities;
+    -- curved Acal_(q_ij) still schematic.
+    `AeSTAppendixBAcalTranscription,
+    -- ADDED 2026-12-13 (Tier 14.2). Term-by-term (77) checklist vs pinned D7;
+    -- 2 curved eqs still open.
+    `AeSTBSZ77TermByTermLedger,
+    -- ADDED 2026-12-13 (Tier 14.3). Embed-path obstruction depth;
+    -- promotion gate open; ¬[C]→[D].
+    `AeSTEmbedPathObstruction,
+    -- ADDED 2026-12-13 (Tier 14.4). FLRW kinematic Hubble/densitization;
+    -- blocks 1,2,4,5 still owed.
+    `AeSTFLRWKinematicProgress,
+    -- ADDED 2026-12-13 (Tier 14.5). ℝ³ shell asymptotics n=1 vs n≥2;
+    -- ¬live AeST theorem; closes Tier 14.
+    `AeSTR3ShellAsymptotics,
+    -- ADDED 2026-12-13 (Tier 15.1). Appendix-B finite-dim factorizations;
+    -- curved Acal still not live tensors.
+    `AeSTAppendixBFactorizations,
+    -- ADDED 2026-12-13 (Tier 15.2). (77) Minkowski depth; 5 sealed / 2 curved open.
+    `AeSTBSZ77MinkowskiDepth,
+    -- ADDED 2026-12-13 (Tier 15.3). Embed insufficient-witness ledger; ¬[C]→[D].
+    `AeSTEmbedInsufficientWitnesses,
+    -- ADDED 2026-12-13 (Tier 15.4). FLRW Hubble↔friction identity; blocks 1,2,4,5 owed.
+    `AeSTFLRWFrictionIdentity,
+    -- ADDED 2026-12-13 (Tier 15.5). ℝ³ shell ratio decay; ¬AeST theorem; closes Tier 15.
+    `AeSTR3ShellRatioDecay,
+    -- ADDED 2026-12-13 (Tier 16.1). Bcal homogeneity / scaling.
+    `AeSTBcalHomogeneity,
+    -- ADDED 2026-12-13 (Tier 16.2). (77f) flux-conservation proxy.
+    `AeSTBSZ77fFluxConservation,
+    -- ADDED 2026-12-13 (Tier 16.3). Embed conjunction insufficiency; ¬[C]→[D].
+    `AeSTEmbedConjunctionInsufficiency,
+    -- ADDED 2026-12-13 (Tier 16.4). FLRW constant-H (de Sitter) friction.
+    `AeSTFLRWDeSitterFriction,
+    -- ADDED 2026-12-13 (Tier 16.5). ℝ³ general shell ratio; ¬theorem; closes Tier 16.
+    `AeSTR3GeneralShellRatio,
+    -- ADDED 2026-12-13 (Tier 17.1). Joint Bcal Gt×μ / momenta×λ scaling.
+    `AeSTBcalJointScaling,
+    -- ADDED 2026-12-13 (Tier 17.2). Simultaneous Minkowski (77a)+(77e).
+    `AeSTBSZ77SimultaneousMinkowski,
+    -- ADDED 2026-12-13 (Tier 17.3). Embed unmet-obl count = 4; ¬[C]→[D].
+    `AeSTEmbedUnmetCount,
+    -- ADDED 2026-12-13 (Tier 17.4). FLRW kinetic + constant-H marker.
+    `AeSTFLRWKineticConstantH,
+    -- ADDED 2026-12-13 (Tier 17.5). ℝ³ consecutive ratio; ¬theorem; closes Tier 17.
+    `AeSTR3ConsecutiveRatio,
+    -- ADDED 2026-12-13 (Tier 18.1). Principal-symbol norm identity.
+    `AeSTPrincipalSymbolNorm,
+    -- ADDED 2026-12-13 (Tier 18.2). No radial Euclidean Killing field.
+    `AeSTNoRadialKilling,
+    -- ADDED 2026-12-13 (Tier 18.3). Canonical pullback phi reconstruction.
+    `AeSTCanonicalPullbackPhi,
+    -- ADDED 2026-12-13 (Tier 18.4). Linearized Hamiltonian constraint identity.
+    `AeSTLinearizedHamiltonianConstraint,
+    -- ADDED 2026-12-13 (Tier 18.5). Radial momentum right inverse; closes Tier 18.
+    `AeSTRadialMomentumRightInverse,
+    -- ADDED 2026-12-13 (Tier 19.1). Longitudinal ADM div Pi crosswalk.
+    `AeSTLongitudinalPiCrosswalk,
+    -- ADDED 2026-12-13 (Tier 19.2/19.3). PY quadratic coeff C0 < 0.
+    `AeSTPYQuadraticCoeff,
+    -- ADDED 2026-12-13 (Tier 19.4). PX=0 concrete live-branch witness.
+    `AeSTPXZeroWitness,
+    -- ADDED 2026-12-13 (Tier 19.5). Integrability scope wall; closes Tier 19.
+    `AeSTIntegrabilityScopeWall,
+    -- ADDED 2026-12-13 (Tier 20.1). Appendix-B Bcal_(Π) closed form.
+    `AeSTAppendixBBcalPi,
+    -- ADDED 2026-12-13 (Tier 20.2). Appendix-B Acal^i_(A_j) antisym from formula.
+    `AeSTAppendixBAcalIAj,
+    -- ADDED 2026-12-13 (Tier 20.3). Appendix-B Acal^i_(φ) Minkowski vanish.
+    `AeSTAppendixBAcalIPhi,
+    -- ADDED 2026-12-13 (Tier 20.4). Appendix-B Bcal_(Π^i) Minkowski reduction.
+    `AeSTAppendixBBcalPiI,
+    -- ADDED 2026-12-13 (Tier 20.5). Curved Acal inventory wall; closes Tier 20.
+    `AeSTAppendixBCurvedInventoryWall,
+    -- ADDED 2026-12-13 (Tier 21.1). Acal_(q_ij) momentum-sector proxy.
+    `AeSTAppendixBAcalQMomentum,
+    -- ADDED 2026-12-13 (Tier 21.2). Acal_(A_i) kinetic finite-dim.
+    `AeSTAppendixBAcalAKinetic,
+    -- ADDED 2026-12-13 (Tier 21.3). Ξ / C₁ / C₂ algebraic identities.
+    `AeSTAppendixBXiCDefs,
+    -- ADDED 2026-12-13 (Tier 21.4). Embed gate still open.
+    `AeSTEmbedGateStillOpen,
+    -- ADDED 2026-12-13 (Tier 21.5). Mom/kin inventory wall; closes Tier 21.
+    `AeSTAppendixBMomKinInventory,
+    -- ADDED 2026-12-13 (Tier 22.1). Acal_(q_ij) χ/A·Dφ sector.
+    `AeSTAppendixBAcalQChiSector,
+    -- ADDED 2026-12-13 (Tier 22.2). Acal_(A_i) χ-sector.
+    `AeSTAppendixBAcalAChiSector,
+    -- ADDED 2026-12-13 (Tier 22.3). Joint Minkowski Acal vanish.
+    `AeSTAppendixBMinkowskiAcalJoint,
+    -- ADDED 2026-12-13 (Tier 22.4). (77b)/(77d) schematic depth ledger.
+    `AeSTBSZ77bSchematicDepth,
+    -- ADDED 2026-12-13 (Tier 22.5). χ-sector inventory wall; closes Tier 22.
+    `AeSTAppendixBChiSectorWall,
+    -- ADDED 2026-12-13 (Tier 23.1). BSZ K^{ij} Legendre inverse.
+    `AeSTBSZKinv,
+    -- ADDED 2026-12-13 (Tier 23.2). BSZ Ξσ Legendre inverse.
+    `AeSTBSZSigmaInv,
+    -- ADDED 2026-12-13 (Tier 23.3). BSZ K_B E^i Legendre inverse.
+    `AeSTBSZEInv,
+    -- ADDED 2026-12-13 (Tier 23.4). Trace-free Legendre roundtrip.
+    `AeSTBSZLegendreRoundtrip,
+    -- ADDED 2026-12-13 (Tier 23.5). Legendre scope wall; closes Tier 23.
+    `AeSTBSZLegendreScopeWall,
+    -- ADDED 2026-12-13 (Tier 24.1). FLRW densitized curvature proxy.
+    `AeSTFLRWCurvatureDensitization,
+    -- ADDED 2026-12-13 (Tier 24.2). ADM GR-kernel isolation.
+    `AeSTADMGRKernel,
+    -- ADDED 2026-12-13 (Tier 24.3). AeST ornament remainder ledger.
+    `AeSTAcalOrnamentRemainder,
+    -- ADDED 2026-12-13 (Tier 24.4). Embed obl4 amplitude-ray probe.
+    `AeSTEmbedObl4Probe,
+    -- ADDED 2026-12-13 (Tier 24.5). FLRW/GR/obl4 scope wall; closes Tier 24.
+    `AeSTFLRWGRKernelScopeWall,
+    -- ADDED 2026-12-13 (Tier 25.1). FLRW (77b) specialization.
+    `AeSTFLRW77bSpecialization,
+    -- ADDED 2026-12-13 (Tier 25.2). Minkowski (77b) seal.
+    `AeSTBSZ77bMinkowskiSeal,
+    -- ADDED 2026-12-13 (Tier 25.3). Obl4 ratio divergence.
+    `AeSTEmbedObl4RatioDivergence,
+    -- ADDED 2026-12-13 (Tier 25.4). FLRW H block marker.
+    `AeSTFLRWHBlockMarker,
+    -- ADDED 2026-12-13 (Tier 25.5). Tier 25 scope wall; closes Tier 25.
+    `AeSTTier25ScopeWall,
+    -- ADDED 2026-12-13 (Tier 26.1). Minkowski (77d) seal.
+    `AeSTBSZ77dMinkowskiSeal,
+    -- ADDED 2026-12-13 (Tier 26.2). FLRW (77d) specialization.
+    `AeSTFLRW77dSpecialization,
+    -- ADDED 2026-12-13 (Tier 26.3). Joint Minkowski (77b)+(77d).
+    `AeSTBSZ77bdJointMinkowski,
+    -- ADDED 2026-12-13 (Tier 26.4). FLRW H block inventory update.
+    `AeSTFLRWHBlockInventory,
+    -- ADDED 2026-12-13 (Tier 26.5). Tier 26 scope wall; closes Tier 26.
+    `AeSTTier26ScopeWall,
+    -- ADDED 2026-12-13 (Tier 27.1). Minkowski (77f) seal.
+    `AeSTBSZ77fMinkowskiSeal,
+    -- ADDED 2026-12-13 (Tier 27.2). Full Minkowski (77) count ledger.
+    `AeSTBSZ77MinkowskiFullCount,
+    -- ADDED 2026-12-13 (Tier 27.3). ℝ³ shell marker; ¬AeST ℝ³ theorem.
+    `AeSTR3ShellMarker,
+    -- ADDED 2026-12-13 (Tier 27.4). Embed / obl4 gate marker.
+    `AeSTEmbedGateMarker,
+    -- ADDED 2026-12-13 (Tier 27.5). Tier 27 scope wall; closes Tier 27.
+    `AeSTTier27ScopeWall,
+    -- ADDED 2026-12-13 (Tier 28.1). FLRW (77f) specialization.
+    `AeSTFLRW77fSpecialization,
+    -- ADDED 2026-12-13 (Tier 28.2). Joint Minkowski 8-sector freeze.
+    `AeSTBSZ77JointEightFreeze,
+    -- ADDED 2026-12-13 (Tier 28.3). FLRW H inventory after (77f).
+    `AeSTFLRWHBlockInventoryT28,
+    -- ADDED 2026-12-13 (Tier 28.4). Curved-vs-pinned honesty wall.
+    `AeSTCurvedVsPinnedWall,
+    -- ADDED 2026-12-13 (Tier 28.5). Tier 28 scope wall; closes Tier 28.
+    `AeSTTier28ScopeWall,
+    -- ADDED 2026-12-13 (H0). Substrate identification SIP packet.
+    `SubstrateIdentificationPacket,
+    -- ADDED 2026-12-13 (H1). Constitutive μ_std selection packet.
+    `ConstitutiveSelectionPacket,
+    -- ADDED 2026-12-13 (H3). Bridge 001D Dirac stratum slice.
+    `Bridge001DDiracSlice,
+    -- ADDED 2026-12-13 (H5). Effective-fluid packet. File was committed without a root.
+    `EffectiveFluidPacket,
     -- ADDED 2026-11-17. Cassini-SPARC symmetron screening window (2026-11-15 work):
     -- galaxy lower bound, scale upper bound => Cassini 2-sigma, integer witnesses.
     `CassiniSymmetronWindow,
@@ -219,6 +534,8 @@ lean_lib «ResNovaFormal» where
     `Nu6AndR3ScreeningBounds,
     -- Master-equation spine, promoted from imports/chyren_2026-12-01 (triage 2026-12-01).
     `AQUALWeakForm,
+    `AQUALFirstVariation,
+    `AQUALFluxAdditivity,
     `GalaxyLawInverse,
     `MasterEquationSpec,
     -- Triage batch 2 from imports/chyren_2026-12-01 (2026-12-01): physics modules, build test.
@@ -263,6 +580,16 @@ lean_lib «ResNovaFormal» where
     `ExpanderQuantumChannel,
     `OrbifoldUCPBridge,
     `MestreNagaoConcentration,
+    -- ADDED 2026-12-09 (BLK-2582). Measure-concentration successor rungs to
+    -- MestreNagaoConcentration: Chebyshev T3, weighted exponential Markov
+    -- (Chernoff), one-sided Cantelli tail, Hasse-normalized weighted tail
+    -- concentration and its unweighted tail-count corollary.
+    `MeasureConcentrationRungs,
+    -- ADDED 2026-12-09 (Devin dispatch, RY-commissioned). Spherical cap measure
+    -- concentration: exact cap fractions (S1, S2, S3), consistency with the
+    -- cap/hemisphere normalisation, monotone shrinkage in dimension, geometric
+    -- decay in the polar exponent, and the S2 cosine second moment.
+    `SphericalCapConcentration,
     -- New Inward Bridge directions (2026-12-02; adjacent, not Table 2).
     `ExpanderTomographyBridge,
     `SymplecticSpinGlassBridge,
@@ -278,6 +605,15 @@ lean_lib «ResNovaFormal» where
     `HeldResolutionOdds,
     -- odds of the two directions read back through mu_derived (adjacent).
     `HeldOddsMu,
+    -- live mu_std reads direction odds as a normalized two-component lean vector; algebra only.
+    `HeldOddsMuStd,
+    -- binary-entropy curvature is Bernoulli Fisher information; the zero-normalized
+    -- potential for the Fisher-weighted quadratic lean is auxPot. Calculus only.
+    `ChiralFisherPotential,
+    -- conditional identity: latitude 1/(2*pi) pairs with celerity 1/sqrt(4*pi^2-1).
+    `DeSitterGudermannianBridge,
+    -- Poincaré's reservoir named as the vacuum: odds a/a_H, response = μ_std, thermal rapidity 1/(2π).
+    `PoincareStep,
     -- trit-valued IE wall: sign sieve is the unique exact inversion (adjacent).
     `TritInclusionExclusion,
     -- inclusion-exclusion inverse: invert of bundle returns f on S (adjacent).
@@ -363,4 +699,24 @@ lean_lib «ResNovaFormal» where
     `ax_GenerationIndex,
     `yang_mills_sovereign,
   ]
+
+/-!
+Production gate (BLK-3036). `ResNova.Gated` is the import lock.
+`resnova-audit` walks a compiled environment. Canary modules stay out of the gate.
+-/
+lean_lib «ResNovaGate» where
+  srcDir := "."
+  roots := #[`ResNova.Gated]
+
+lean_lib «ResNovaCanary» where
+  srcDir := "."
+  roots := #[
+    `ResNova.Canary.PlantedSorry,
+    `ResNova.Canary.PlantedAxiom,
+    `ResNova.Canary.PlantedVacuous
+  ]
+
+lean_exe «resnova-audit» where
+  root := `Audit.EnvWalker
+  supportInterpreter := true
 

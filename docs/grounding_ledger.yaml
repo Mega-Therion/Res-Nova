@@ -35,6 +35,15 @@ modules:
     observable: "none"
     falsifier: "none (valuation-theoretic facts over an arbitrary domain; no measurement discriminates until a physical carrier is named)"
 
+  - module: CellularAutomatonCarrier
+    tier: ARITH
+    theorems: 16
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. The cellular-automaton/lattice candidate construction for the BLK-1930 carrier slot: LatticeConf = MvPowerSeries (Fin 2) (ZMod 3) is literally the bivariate formal power series ring Z/3[[space, time]] over the three-state alphabet; trajSeries embeds any trajectory T : (generation -> space -> ZMod 3) injectively (coeff_trajSeries reads every cell back; trajSeries_injective), so countable CA syntax sits inside continuum lattice semantics; genProfile recovers generation-j profiles exactly; boundaryColumn and initialProfile are ring homomorphisms resolving to the inner time-series ring and to (ZMod 3)[[X]] — the BLK-1930 template ring itself — with initialProfile_trajSeries recovering the generation-0 row; MvPowerSeries.order is the total-degree station (lattice_order_mul: stations add under composition since ZMod 3 is a field; lattice_min_order_le_add and lattice_order_add_of_order_ne give the tropical min-law on sums); order_le_of_cell_ne_zero bounds station by causal depth i+j; truncTotal n is the finite space-time window with coeff_truncTotal faithfulness below degree n and truncTotal_eq_of_forall_degree_lt determinacy. The slot-map entries are all proved facts [P]; the identification of this construction with any named physical or computational system remains [O], as does any CA update rule or dynamics — time is a lattice coordinate here, not physical time."
+    observable: "none"
+    falsifier: "none (candidate-construction algebra; no measurement discriminates until a named system's dynamics is matched to the carrier)"
+
   - module: BinaryTetrahedral
     tier: ARITH
     theorems: 18
@@ -835,3 +844,21 @@ modules:
     denotes: "the decoherence rate of a pure-dephasing qubit as the spectral gap of its GKSL (Lindblad) generator: off-diagonal modes decay as exp(lambda t), and |Re lambda| of the slowest nonzero mode is the inverse coherence time"
     observable: "qubit coherence time T2 under pure dephasing"
     falsifier: "a pure-dephasing qubit whose measured coherence decay differs from the generator's spectral gap"
+
+  - module: GapSignSelection
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the sign of a dark-fraction residual under mu_std: at fixed acceleration g > 0 the predicted fraction 1 - mu_std(g/a) increases with the scale, so a residual above the prediction at a reference scale stays above it at every smaller positive scale, and a residual below the prediction stays below it at every larger scale"
+    observable: "Salpeter stellar-mass share on the RC100-matched MaNGA late types, read as f = 1 - share and compared with 1 - mu_std(g/a)"
+    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inequality for this function is proved"
+
+  - module: RegisteredRatioReceipt
+    tier: ARITH
+    theorems: 13
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none. Rational arithmetic on the three-decimal endpoints copied from the 2026-12-11 registered-fit scripts, including the quartile drop. It checks that 1 lies outside each printed interval and does not derive a scale."
+    observable: "none"
+    falsifier: "none"

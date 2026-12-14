@@ -30,7 +30,7 @@
 
 ---
 
-## 1. Thermodynamic & Holographic Setup (Stated Action and Equilibrium Condition)
+## 1. Temperature-Scale Comparison and de Sitter Detector Response
 
 ### A. Cosmological Apparent Horizon Setup
 Consider a spatially flat FLRW universe with time-dependent Hubble parameter $H(t) \equiv \dot{a}/a$. The cosmological apparent horizon radius is:
@@ -39,35 +39,39 @@ $$R_H = \frac{c}{H}.$$
 Under quantum field theory in curved spacetime (Gibbons & Hawking 1977), the cosmological horizon radiates at the characteristic Gibbons-Hawking thermal temperature:
 $$T_{\text{GH}} = \frac{\hbar H}{2\pi k_B}.$$
 
-### B. Accelerated Observer Horizon Setup
-Consider a test mass or physical observer subject to local proper acceleration $a$. In the frame of this observer, a local Rindler acceleration horizon forms with associated Davies-Unruh thermal radiation (Davies 1975; Unruh 1976):
-$$T_U = \frac{\hbar a}{2\pi c k_B}.$$
+### B. Minkowski Unruh scale versus an accelerated de Sitter detector
+The standalone Minkowski Unruh scale for proper acceleration $a$ is
+$T_U^{M}=\frac{\hbar a}{2\pi c k_B}.$
+It is not the full response temperature of an accelerated detector in de Sitter. For a uniformly accelerated detector in de Sitter, Deser and Levin derive
+$T_{dS}(a)=\frac{\hbar}{2\pi c k_B}\sqrt{a^2+c^2H^2},$
+which satisfies $T_{dS}(a)^2=(T_U^{M})^2+T_{GH}^2$ (Deser & Levin, 1997, DOI: 10.1088/0264-9381/14/9/003). At $a=0$ it reduces to $T_{GH}$; nonzero proper acceleration increases the response temperature.
 
-### C. Stated Thermal Equilibrium Condition
-The foundational thermodynamic hypothesis posited to link cosmological expansion to galactic kinematics is that the local acceleration scale $a$ reaches a non-Newtonian transition when the local Unruh horizon temperature balances the background cosmological Gibbons-Hawking horizon temperature:
-$$T_U = T_{\text{GH}}.$$
+### C. Algebraic scale-equality comparison (not physical equilibrium)
+The Lean theorem compares the standalone Minkowski Unruh scale $T_U^M$ with the comoving de Sitter Gibbons-Hawking scale $T_{GH}$:
+$T_U^{M} = T_{\text{GH}}.$
+These expressions refer to different observer/background settings. This equation is a stipulated scale comparison, not thermal equilibrium of an accelerated detector in de Sitter. The actual de Sitter detector formula above equals $T_{GH}$ only in the geodesic limit $a=0$.
 
 ---
 
 ## 2. Formal Derivation & Exact $2\pi$ Cancellation
 
-### A. The Algebraic Evaluation
-Substituting the exact expressions for $T_U$ and $T_{\text{GH}}$ into the equilibrium condition:
+### A. The Algebraic Scale Comparison
+Substituting the two standalone formulas into the scale-equality equation (not an equilibrium condition):
 $$\frac{\hbar a}{2\pi c k_B} = \frac{\hbar H}{2\pi k_B}.$$
 
 Multiplying both sides by the non-zero common factor $\frac{2\pi k_B}{\hbar}$:
 $$\frac{a}{c} = H \implies a = c H.$$
 
 ### B. The $2\pi$ Cancellation Theorem
-The universal KMS (Kubo-Martin-Schwinger) periodicity factor $2\pi$ appears in the denominator of **both** thermal Green's functions because both horizons share Euclidean time periodicity $\beta = 2\pi/\kappa$, where $\kappa_U = a/c$ and $\kappa_{\text{GH}} = H$. Consequently, the $2\pi$ factors cancel identically:
+The common $2\pi$ appears in both separately defined temperature scales and therefore cancels algebraically. This cancellation does not establish that the corresponding detector states are in thermal equilibrium, because the accelerated de Sitter detector response is the quadrature formula in §1.B:
 
 $$\xi_{\text{derived}} \equiv \frac{a}{c H} = 1.$$
 
 ```
 ========================================================================================================
-EQUILIBRIUM FORMULATION           STATED EQUATION                         DERIVED COEFFICIENT ξ = a / (cH)
+SCALE COMPARISON / INPUT          STATED EQUATION                         ALGEBRAIC COEFFICIENT ξ = a / (cH)
 ========================================================================================================
-Unruh-de Sitter Balance           ħ a / (2π c kB) = ħ H / (2π kB)         ξ = 1.0  [P] (2π cancels)
+Minkowski-Unruh / dS-GH scales    ħ a / (2π c kB) = ħ H / (2π kB)         ξ = 1.0  [P] (2π cancels)
 Verlinde Entropic Force           F Δx = 2π kB T (mc/ħ) Δx, T=T_GH        ξ = 1.0  [P] (2π cancels)
 Padmanabhan Surface Gravity       a = κ_horizon = c H                     ξ = 1.0  [P] (No 2π denominator)
 Postulated Horizon Normalization  a_0 = c H / (2π)                        ξ = 1/(2π) ≈ 0.159  [O] (Heuristic divisor)
@@ -76,7 +80,8 @@ Postulated Horizon Normalization  a_0 = c H / (2π)                        ξ = 
 
 ### C. Machine-Checked Proof in Lean 4
 This result is formalized without heuristics or shortcuts in [`05_lean_formalization/HorizonScale.lean`](file:///05_lean_formalization/HorizonScale.lean):
-- `kms_cancellation_equilibrium`: Proves `unruh_temp hbar a c kB = gibbons_hawking_temp hbar H kB ↔ a = c * H` $\mathbf{[P]}$.
+- `kms_cancellation_equilibrium`: Proves the algebraic equivalence of two standalone scales, `T_U^M = T_GH ↔ a = c * H` $\mathbf{[P]}$; this is not a de Sitter detector-equilibrium theorem.
+- `desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq`: Formalizes the squared Deser-Levin detector-temperature decomposition, taking the cited detector response formula as physical input; it does not derive that formula from the Res-Nova action.
 - `horizon_acceleration_ratio_is_one`: Proves `a / (c * H) = 1` $\mathbf{[P]}$.
 - `verlinde_entropic_cancellation`: Proves `(2 * π * kB * T_GH * c) / ħ = c * H` $\mathbf{[P]}$.
 
@@ -84,27 +89,38 @@ All proofs compile cleanly (`RESULT: PASS`) under standard foundational axioms `
 
 ---
 
-## 3. Comparison with Empirical SPARC Measurement
+## 3. Comparison with the Live Empirical SPARC Measurement
 
-The derived first-principles thermodynamic output is:
-$$a_{\text{pred}} = 1.0 \cdot c H_0.$$
+The Lean scale-comparison theorem gives the coefficient
+$$a_{\mathrm{scale}} = c H_0,$$
+where the numerical result is an algebraic comparison of two separately defined temperature scales, not an accelerated-detector equilibrium condition in de Sitter.
 
-Evaluating this prediction with cosmological parameters frozen at $H_0 = 67.4\text{ km s}^{-1}\text{ Mpc}^{-1} \approx 2.1843 \times 10^{-18}\text{ s}^{-1}$ and $c = 2.99792458 \times 10^8\text{ m s}^{-1}$:
-$$a_{\text{pred}} = (2.99792458 \times 10^8\text{ m s}^{-1}) \times (2.1843 \times 10^{-18}\text{ s}^{-1}) \approx \mathbf{6.548 \times 10^{-10}\text{ m s}^{-2}}.$$
+Using the frozen comparison value $H_0 = 67.4\text{ km s}^{-1}\text{ Mpc}^{-1} \approx 2.1843 \times 10^{-18}\text{ s}^{-1}$ and $c = 2.99792458 \times 10^8\text{ m s}^{-1}$:
+$$cH_0 \approx 6.5484 \times 10^{-10}\text{ m s}^{-2}.$$
 
-### Empirical Comparison:
-- **Measured SPARC acceleration (`A0_MEASUREMENT.json`):**
-  $$a_0^{\text{SPARC}} = (1.116 \pm 0.128_{\text{stat}} \pm 0.097_{\text{syst}}) \times 10^{-10}\text{ m s}^{-2} = (1.116 \pm 0.161) \times 10^{-10}\text{ m s}^{-2}\quad (\pm 14.4\%).$$
-- **Ratio / Discrepancy:**
-  $$\frac{a_{\text{pred}}}{a_0^{\text{SPARC}}} = \frac{6.548 \times 10^{-10}}{1.116 \times 10^{-10}} \approx \mathbf{5.867}.$$
-  $$\text{Relative Error} = \frac{6.548 - 1.116}{1.116} = \mathbf{+486.7\%} \quad (\approx 33.7\sigma\text{ miss}).$$
+### Empirical comparison — current live μ_std row
 
-### Epistemic Assessment:
-The derived first-principles thermodynamic horizon scale ($\xi = 1$) misses the empirical SPARC acceleration $a_0$ by a factor of $\approx 5.87$, failing the $14.4\%$ empirical bound. Inserting an extra divisor of $2\pi$ yields $a_0 = \frac{cH_0}{2\pi} \approx 1.042 \times 10^{-10}\text{ m s}^{-2}$ (which matches $a_0^{\text{SPARC}}$ within $0.46\sigma$ / $\xi_{\text{SPARC}} = 0.170 \pm 0.025$), but this divisor **does not arise from the action or thermal equilibrium**.
+The August 2026 `A0_MEASUREMENT.json` value $1.1163\times10^{-10}\text{ m s}^{-2}$ is explicitly marked **SUPERSEDED** in that file. The live distance-corrected T1 baseline is the 175-galaxy μ_std result in `A0_DISTANCE_CORRECTED_2026-09-16.json`:
 
-**Literature note:** the $\approx 2\pi$ (or $\approx 6$) normalization is not a divisor invented for this fit — it is the form independently reported across the MOND literature for over a decade: Milgrom (2015, *Phys. Rev. D* 91, 044009) states $a_0 \approx cH_0/2\pi$ explicitly when discussing $a_0$'s secular time-variation; Sanders (2019, *MNRAS* 485, 513) independently reports $a_0 \approx cH_0/6$; Milgrom's review (2020, arXiv:2001.09729, "The $a_0$–cosmology connection in MOND") surveys the full family of order-unity normalizations ($cH_0$, $c^2\Lambda^{1/2}$, $c^2/U$) without settling on one. So this repo's $\xi \approx 1/2\pi$ finding **reproduces the literature's standard framing of the coincidence**, not an ad hoc correction. What genuinely is new here — and remains `[O]` — is that Theorem A shows the $2\pi$ does not fall out of the Unruh/Gibbons-Hawking thermal-equilibrium action itself; the field has long noted the numerical coincidence without deriving the normalizing factor from first principles either.
+$$a_0^{\mathrm{SPARC}} = 1.1606685\times 10^{-10}\text{ m s}^{-2},$$
+with bootstrap 68% interval $[1.0594,1.2324]\times10^{-10}\text{ m s}^{-2}$ and 95% interval $[0.9725,1.2950]\times10^{-10}\text{ m s}^{-2}$.
 
-Therefore, Theorem A confirms mathematically that **the $2\pi$ divisor is NOT derived** from horizon thermodynamics (`[P]`), and the relation $a_0 = \xi c H_0$ remains an open phenomenological hypothesis (`[O]`) whose empirical validity must be decided by redshift evolution (Workstream B). Note that the *direction* of that evolution is itself a fork, not a foregone conclusion: $a_0 \propto H(z)$ (kinematic, $n \approx 1.5$ in the matter era) and $a_0 \propto \sqrt{\Lambda}$ (anthropic, $n = 0$ exactly) are opposite predictions. See §4.
+The standalone-scale coefficient is therefore
+$$\frac{cH_0}{a_0^{\mathrm{SPARC}}} \approx 5.642,$$
+or approximately 464.2% above the live T1 central estimate. It is not a detector-temperature prediction.
+
+Inserting a divisor of $2\pi$ gives
+$$\frac{cH_0}{2\pi} \approx 1.0422\times10^{-10}\text{ m s}^{-2},$$
+which is approximately 10.2% below the live T1 central estimate. It lies just below the reported 68% bootstrap interval, but inside the 95% interval. The measured ratio is $\xi=a_0/(cH_0)\approx0.17725$, with the T1 bootstrap 68% interval $[0.16178,0.18821]$ and 95% interval $[0.14850,0.19775]$.
+
+### Epistemic assessment
+
+The scale-comparison theorem yields $a=cH_0$ and does not derive the extra $1/(2\pi)$. The empirical proximity of $cH_0/(2\pi)$ to the SPARC range is a phenomenological comparison, not a derivation from the Res-Nova action and not a physical consequence of the detector-temperature formula. The live $a_0$ value above supersedes the 171-galaxy legacy extraction. The physical origin of the normalization remains open [O].
+
+**Literature note:** Milgrom (2015, *Phys. Rev. D* 91, 044009) discusses an $a_0\sim cH_0/(2\pi)$ relation in the context of secular time variation; Sanders (2019, *MNRAS* 485, 513) reports an approximately $cH_0/6$ comparison; Milgrom's 2020 review (arXiv:2001.09729) surveys multiple order-unity cosmological normalizations. These are contextual literature comparisons, not a derivation for this model. The physical accelerated-de Sitter detector response is separately given by Deser & Levin (1997, DOI: 10.1088/0264-9381/14/9/003), as described in §1.B.
+
+The empirical validity and possible redshift evolution of $a_0$ remain open. The competing scalings $a_0\propto H(z)$ and $a_0\propto\sqrt{\Lambda}$ are distinct hypotheses, not consequences of the algebraic scale comparison. See §4.
+
 
 ## 4. The Anthropic Branch: A Severable Module for the $a_0(z)$ Fork
 
@@ -135,7 +151,7 @@ Delete this section and ask what breaks. If **only** the $n = 0$ prediction fall
 
 ### D. What the anthropic branch must not be allowed to touch
 
-- **The $2\pi$.** Theorem A (`[P]`) shows the divisor cancels in the Unruh / Gibbons–Hawking equilibrium ($\xi = 1$). No selection argument produces a coefficient. Anthropic reasoning **bounds**; it does not **compute**.
+- **The $2\pi$.** Theorem A (`[P]`) shows the divisor cancels in the standalone Minkowski-Unruh / de Sitter-Gibbons–Hawking scale comparison; this is not an accelerated-detector equilibrium relation ($\xi = 1$). No selection argument produces a coefficient. Anthropic reasoning **bounds**; it does not **compute**.
 - **The $\approx 11\%$ offset.** A Weinberg-type structure-formation bound admits $\rho_\Lambda$ up to roughly $10$–$10^3\times$ the observed value, hence $a_0$ up to $3.2$–$31.6\times$ observed. That is a statement about the *scale*. The observed offset ($1.0422$ vs $1.1607 \times 10^{-10}$) is $11\%$ and needs $1.11$ accuracy — two orders of magnitude tighter than selection can deliver. **Any claim that the anthropic principle explains the offset is `[X]`.**
 - **$\mu_{\text{std}}$, $F_{\text{std}}$, and the $n=2$ root.** These are geometric (`audits/2026-11-19/postulate_r_membrane_derivation.py`: $\mu_{\text{std}} = \sin\theta$ is the membrane tilt sine, $F_{\text{std}}$ the Legendre transform of the antiderivative of the DBI area element). Not selection.
 - **Dark matter versus MOND.** Whether $a_0$ is selected says nothing about whether MOND replaces dark matter. That is decided by SPARC, clusters and lensing, empirically.

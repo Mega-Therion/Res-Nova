@@ -1,0 +1,53 @@
+{
+  "status": "conditional summary-statistic MCMC; not a full ephemeris/time-series fit",
+  "seed": 20261207,
+  "n_walkers": 64,
+  "n_steps": 30000,
+  "burn_in": 5000,
+  "thin": 10,
+  "acceptance_fraction": 0.784253125,
+  "sigma_llr": 3.9e-14,
+  "sigma_mic": 2.745906043549196e-15,
+  "model": "eta_LLR=eta_active; eta_MIC=xi_Ti_minus_xi_Pt with F=1",
+  "quantiles": {
+    "eta_active": {
+      "2.5%": -7.66431408459199e-14,
+      "16%": -3.917474852944247e-14,
+      "50%": -3.777689168747619e-16,
+      "84%": 3.854425127336043e-14,
+      "97.5%": 7.659155660377627e-14
+    },
+    "xi_Ti_minus_xi_Pt": {
+      "2.5%": -6.879258326674668e-15,
+      "16%": -4.240058217179518e-15,
+      "50%": -1.495286836979505e-15,
+      "84%": 1.238441826767509e-15,
+      "97.5%": 3.909547354803788e-15
+    }
+  },
+  "diagnostics": {
+    "eta_active": {
+      "split_rhat": 1.0007368569623134,
+      "integrated_autocorrelation_time_approx": 22.542692031519273,
+      "bulk_ess_approx": 70976.43873956465,
+      "posterior_mean": -3.0973093592875753e-16,
+      "posterior_sd": 3.906253744633191e-14,
+      "mcse_mean_approx": 1.4662342115420727e-16
+    },
+    "xi_Ti_minus_xi_Pt": {
+      "split_rhat": 1.001353774001689,
+      "integrated_autocorrelation_time_approx": 41.236700668786064,
+      "bulk_ess_approx": 38800.38834462605,
+      "posterior_mean": -1.4983856254863955e-15,
+      "posterior_sd": 2.7502331169182833e-15,
+      "mcse_mean_approx": 1.396212336998369e-17
+    }
+  },
+  "files": [
+    "joint_toy_mcmc_chain.npz",
+    "mcmc_corner.png",
+    "mcmc_corner.pdf",
+    "mcmc_traces.png",
+    "mcmc_traces.pdf"
+  ]
+}
