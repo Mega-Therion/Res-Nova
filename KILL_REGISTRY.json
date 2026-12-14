@@ -1,0 +1,18 @@
+{
+  "kills": [
+    {
+      "kill_id": "KILL-MU-DUAL-001",
+      "claim_id": "RN-MUDUAL-001",
+      "name": "mu_dual",
+      "killed_on": "2026-09-12",
+      "status": "KILLED",
+      "statement": "mu_dual(x) = x/(1+x) is solar-system safe under the manuscript's Vainshtein argument.",
+      "mechanism": "The reconciliation found a constant acceleration offset, not a screened quadrupole. At a0 and lambda_s=1 it gives Mercury perihelion precession of 1.485 arcsec/century against an INPOP10a/EPM2011 bound of about 1.6 mas/century, about 900 times over. The orbit integration matched the analytic figure to 0.9999984.",
+      "open": "A one-coefficient GM fit cannot absorb a constant acceleration. scripts/check_gm_constant_offset.py, six planetary semi-major axes: rms residual is 0.811 of the constant; absorbing it at Mercury leaves 0.850 of it at Earth. This is not an INPOP or EPM refit. That pipeline comparison is still undone.",
+      "source": "MU_DUAL_SOLAR_SYSTEM_RECONCILIATION_2026-09-12.md",
+      "errata_doi": null,
+      "quarantine": ["RN-MUDUAL-003"],
+      "not_inherited": ["RN-MUDUAL-002"]
+    }
+  ]
+}

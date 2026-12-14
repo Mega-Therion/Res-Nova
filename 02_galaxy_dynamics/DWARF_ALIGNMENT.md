@@ -15,3 +15,5 @@ sigma(s)^2 = (1-s) sigma_iso^2 + s * min(sigma_iso, sigma_efe)^2
 | eta < 0.15 (23) | 103.1 | 118.5 | 150.5 |
 
 Lower is better. The Cassini ceiling fits these dwarfs better than full external-field suppression. Ignoring the host fits better still. Both s = 0 and s = 0.533 are inside the Park band. The dwarfs do not ask for the alignment Cassini forbids.
+
+The 306.1 at `s = 0` is the sum of one residual per object. Those residuals are named in `DWARF_RESPECTIVE.md`.

@@ -1,0 +1,10 @@
+{"vacuousCount": 0,
+ "trivialCount": 4,
+ "theoremCount": 17,
+ "status": "OK",
+ "sorryCount": 0,
+ "modName": "Bridge001DDiracSlice",
+ "forbiddenAxiomCount": 0,
+ "elapsedMs": 136368,
+ "definitionCount": 33,
+ "declarationCount": 54}
