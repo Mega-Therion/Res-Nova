@@ -395,6 +395,122 @@ TARGETS=(
   EffectiveFluidPacket.lean
   PhyslibClassicalSubstrateCite.lean
   SubstrateIdentificationPacket.lean
+  ChyrenLogic/TorsionfulModularHamiltonian.lean \
+  # Appended 2026-12-13 (inventory repair): lakefile roots previously missing from the
+  # gate; declared upstream by the Tier 7-28 / census commits. Lake order preserved.
+  PhyslibClassicalSubstrateCite.lean \
+  AeSTFixedAuxVsReducedHessian.lean \
+  AeSTPiPhiBackgroundNotConstraint.lean \
+  AeSTLiveQuadraticLimit.lean \
+  AeSTLiveQuadraticHamiltonian.lean \
+  AeSTHypersurfaceDeformationAlgebra.lean \
+  AeSTNonlinearIRStatus.lean \
+  AeSTFLRWIRScaffold.lean \
+  AeSTDeltaRedContinuity.lean \
+  AeSTNonlinearTransferGap.lean \
+  AeSTSmearedFunctionalBrackets.lean \
+  AeSTPrimarySecondaryLedger.lean \
+  AeSTVectorDiscrepancyLedger.lean \
+  AeSTFLRWQuadraticModes.lean \
+  AeSTHamiltonActionConsistency.lean \
+  AeSTLiveJstdHredInventory.lean \
+  AeSTFLRWModeODE.lean \
+  AeSTEmbeddingObligationLedger.lean \
+  AeSTCovariantADMRemainder.lean \
+  AeSTBoundaryFalloffLedger.lean \
+  AeSTBSZ77Inventory.lean \
+  AeSTVacuumConstraintPrototype.lean \
+  AeSTFLRWQuadraticRequiredTerms.lean \
+  AeSTWeightedFalloffPrototype.lean \
+  AeSTReducedHamiltonSkeleton.lean \
+  AeSTLinearizedVacuumKernel.lean \
+  AeSTFLRWScalarKineticPullback.lean \
+  AeSTShellSurfaceDecay.lean \
+  AeSTEndpointKineticMatrix.lean \
+  AeSTVectorVacuumLinearization.lean \
+  AeSTFLRWCombinedKineticPullback.lean \
+  AeSTBSZ77CoefficientTranscription.lean \
+  AeSTAppendixBEmbedConstruction.lean \
+  AeSTFLRWQuadraticExpansionGap.lean \
+  AeSTR3FalloffSufficiency.lean \
+  AeSTAppendixBAcalTranscription.lean \
+  AeSTBSZ77TermByTermLedger.lean \
+  AeSTEmbedPathObstruction.lean \
+  AeSTFLRWKinematicProgress.lean \
+  AeSTR3ShellAsymptotics.lean \
+  AeSTAppendixBFactorizations.lean \
+  AeSTBSZ77MinkowskiDepth.lean \
+  AeSTEmbedInsufficientWitnesses.lean \
+  AeSTFLRWFrictionIdentity.lean \
+  AeSTR3ShellRatioDecay.lean \
+  AeSTBcalHomogeneity.lean \
+  AeSTBSZ77fFluxConservation.lean \
+  AeSTEmbedConjunctionInsufficiency.lean \
+  AeSTFLRWDeSitterFriction.lean \
+  AeSTR3GeneralShellRatio.lean \
+  AeSTBcalJointScaling.lean \
+  AeSTBSZ77SimultaneousMinkowski.lean \
+  AeSTEmbedUnmetCount.lean \
+  AeSTFLRWKineticConstantH.lean \
+  AeSTR3ConsecutiveRatio.lean \
+  AeSTPrincipalSymbolNorm.lean \
+  AeSTNoRadialKilling.lean \
+  AeSTCanonicalPullbackPhi.lean \
+  AeSTLinearizedHamiltonianConstraint.lean \
+  AeSTRadialMomentumRightInverse.lean \
+  AeSTLongitudinalPiCrosswalk.lean \
+  AeSTPYQuadraticCoeff.lean \
+  AeSTPXZeroWitness.lean \
+  AeSTIntegrabilityScopeWall.lean \
+  AeSTAppendixBBcalPi.lean \
+  AeSTAppendixBAcalIAj.lean \
+  AeSTAppendixBAcalIPhi.lean \
+  AeSTAppendixBBcalPiI.lean \
+  AeSTAppendixBCurvedInventoryWall.lean \
+  AeSTAppendixBAcalQMomentum.lean \
+  AeSTAppendixBAcalAKinetic.lean \
+  AeSTAppendixBXiCDefs.lean \
+  AeSTEmbedGateStillOpen.lean \
+  AeSTAppendixBMomKinInventory.lean \
+  AeSTAppendixBAcalQChiSector.lean \
+  AeSTAppendixBAcalAChiSector.lean \
+  AeSTAppendixBMinkowskiAcalJoint.lean \
+  AeSTBSZ77bSchematicDepth.lean \
+  AeSTAppendixBChiSectorWall.lean \
+  AeSTBSZKinv.lean \
+  AeSTBSZSigmaInv.lean \
+  AeSTBSZEInv.lean \
+  AeSTBSZLegendreRoundtrip.lean \
+  AeSTBSZLegendreScopeWall.lean \
+  AeSTFLRWCurvatureDensitization.lean \
+  AeSTADMGRKernel.lean \
+  AeSTAcalOrnamentRemainder.lean \
+  AeSTEmbedObl4Probe.lean \
+  AeSTFLRWGRKernelScopeWall.lean \
+  AeSTFLRW77bSpecialization.lean \
+  AeSTBSZ77bMinkowskiSeal.lean \
+  AeSTEmbedObl4RatioDivergence.lean \
+  AeSTFLRWHBlockMarker.lean \
+  AeSTTier25ScopeWall.lean \
+  AeSTBSZ77dMinkowskiSeal.lean \
+  AeSTFLRW77dSpecialization.lean \
+  AeSTBSZ77bdJointMinkowski.lean \
+  AeSTFLRWHBlockInventory.lean \
+  AeSTTier26ScopeWall.lean \
+  AeSTBSZ77fMinkowskiSeal.lean \
+  AeSTBSZ77MinkowskiFullCount.lean \
+  AeSTR3ShellMarker.lean \
+  AeSTEmbedGateMarker.lean \
+  AeSTTier27ScopeWall.lean \
+  AeSTFLRW77fSpecialization.lean \
+  AeSTBSZ77JointEightFreeze.lean \
+  AeSTFLRWHBlockInventoryT28.lean \
+  AeSTCurvedVsPinnedWall.lean \
+  AeSTTier28ScopeWall.lean \
+  SubstrateIdentificationPacket.lean \
+  ConstitutiveSelectionPacket.lean \
+  Bridge001DDiracSlice.lean \
+  EffectiveFluidPacket.lean \
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
@@ -417,6 +533,9 @@ _roots=$(awk '
   capture && /^[[:space:]]*][[:space:]]*$/ { done=1; next }
   capture { print }
 ' lakefile.lean | grep -oE '`[A-Za-z0-9_.]+' | tr -d '`' | tr '.' '/' | sort)
+_roots=$(awk '/roots := #\[/{f=1} f{print} f&&/^[[:space:]]*\]/{exit}' lakefile.lean \
+         | grep -v '^[[:space:]]*--' \
+         | grep -oE '`[A-Za-z0-9_.]+' | tr -d '`' | tr '.' '/' | sort)
 _targets=$(printf '%s\n' "${TARGETS[@]}" | sed 's/\.lean$//' | sort)
 if [ "$_roots" != "$_targets" ]; then
   echo "FATAL: verify_all_proofs.sh TARGETS != lakefile.lean roots." >&2
