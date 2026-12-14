@@ -1,0 +1,14 @@
+claim_id: RN-H3-004
+title: C to D promotion flag in this slice is defined false
+domain: GR_Recovery
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.no_C_to_D
+    role: primary_theorem
+  - lean_name: ResNova.Bridge001DDiracSlice.C_promoted_to_D
+    role: definition_anchor
+kill_criterion:
+  condition: C_promoted_to_D is defined as False and the theorem is its negation. This does not prove that a promotion is physically impossible.
+  locked_prediction_id: null

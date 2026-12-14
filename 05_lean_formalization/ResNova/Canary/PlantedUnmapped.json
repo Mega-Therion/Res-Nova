@@ -1,0 +1,5 @@
+{
+  "claim_id": "CANARY-UNMAPPED",
+  "status": "UNMAPPED",
+  "note": "Fixture only. run_canary_suite.py must refuse a release while this status is UNMAPPED."
+}
