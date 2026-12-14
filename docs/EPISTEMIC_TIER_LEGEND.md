@@ -8,7 +8,7 @@ vocabularies found by the corpus inventory.
 
 | tag | meaning | test for using it |
 | :-- | :-- | :-- |
-| `[P]` | **Proved.** A machine-checked theorem, in Lean with no `sorry`, on standard axioms. | Name the module and theorem. If you cannot, it is not `[P]`. |
+| `[P]` | **Proved.** A machine-checked mathematical theorem, in Lean with no `sorry`, on approved axioms. | Name the module and theorem. For any associated physical claim, also cite its complete R14 mapping row; `[P]` alone proves no physical conclusion. |
 | `[D]` | **Derived here.** Follows by explicit argument from stated premises in this corpus. Not machine-checked, but written out and checkable by a reader. | Point at the derivation. |
 | `[D*]` | **Derived given one named empirical input.** The argument is complete; one external number it rests on is not yet confirmed against its source. | Name the input and what would confirm it. Clears to `[D]` when confirmed. |
 | `[C]` | **Cited.** Taken from the published literature. | Give the DOI. |
@@ -18,7 +18,7 @@ vocabularies found by the corpus inventory.
 | `[X]` | **Killed.** Falsified, retracted, or superseded. | Give the date and the reason. |
 | `[A]` | **Axiom.** Assumed, not derived. | Say why it is assumed. |
 | `[P/O]` | **Compound.** Some components proved, some open. A pointer, not a tier — see below; any use must say which is which. | Decompose it, or score at the weakest component. |
-| `[arith]` | **Arithmetic.** A Lean module that quantifies over `ℝ` rather than over a manifold, group or operator: the kernel certifies the arithmetic, and the physics is supplied by the surrounding prose. | See `docs/grounding_ledger.yaml`. |
+| `[arith]` | **Arithmetic.** A Lean module that quantifies over `ℝ` rather than over a manifold, group or operator: the kernel certifies the encoded arithmetic only. Any physical interpretation must independently satisfy R14 and be recorded in the physical-ontology ledger; otherwise the result remains mathematical support, not physical evidence. | See `docs/grounding_ledger.yaml` and `RULINGS.md` R14. |
 
 ## The IO-OI five-tier taxonomy
 
@@ -67,7 +67,7 @@ weakest component.
 
 ## Scope
 
-The tiers apply to claims, not to documents. A single paper routinely contains
+The tiers apply to claims, not to documents. They describe the kind of epistemic support and do not replace the separate R14 physical-ontology status. A single paper routinely contains
 `[P]`, `[C]` and `[O]` statements, and marking the paper is meaningless. Mark
 the claim.
 

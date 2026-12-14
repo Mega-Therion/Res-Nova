@@ -103,15 +103,18 @@ These labels are audit classifications, not replacements for the project's epist
 
 ### 3.4 Horizon thermodynamics and the acceleration scale
 
-**Physical system.** An observer with proper acceleration a and a de Sitter horizon with expansion scale H, using the Unruh and Gibbons–Hawking temperature expressions.
+**Physical system.** A uniformly accelerated detector in four-dimensional de Sitter spacetime, with proper acceleration a and background expansion rate H. Distinguish three quantities: the Minkowski Unruh temperature scale, the comoving de Sitter Gibbons–Hawking temperature, and the actual response temperature of an accelerated detector in de Sitter.
 
-T_U = ħa/(2π c k_B), and T_GH = ħH/(2π k_B).
+The separately defined scales are T_U^M = ħa/(2π c k_B) and T_GH = ħH/(2π k_B). Equating these two expressions is an exact algebraic scale comparison and gives a = cH because the common 2π cancels. It is not, by itself, thermal equilibrium of an accelerated detector in de Sitter: the two expressions refer to different background/observer settings.
 
-Equating these temperatures gives a = cH. The same 2π appears in both denominators and cancels. This is an exact algebraic consequence of the assumed temperature formulas and equilibrium condition.
+For a uniformly accelerated detector in de Sitter, Deser and Levin derive the response-temperature relation
+T_dS(a) = ħ/(2π c k_B) sqrt(a² + c²H²)
+(Deser & Levin, 1997, DOI: 10.1088/0264-9381/14/9/003). Equivalently, T_dS(a)² = (T_U^M)² + T_GH². This reduces to T_GH for a = 0 and increases above it for nonzero acceleration. Res-Nova's Lean theorem `desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq` formalizes the squared algebraic decomposition after taking this literature relation as input; it does not derive the detector response from the live Res-Nova action.
 
-**Critical boundary.** The canonical relation a0 = cH0/(2π) is an adopted scale input [A]; the physical origin of the extra divisor 2π remains open [O]. The de Sitter static-patch lapse vanishing at r = c/H (or r = 1/H in c=1 units) locates the horizon. Positivity of the expression cH/(2π) does not derive its identity with a0. A one-radian cone, circle latitude tanh ψ = 1/(2π), corner-charge normalization, trace-anomaly scaling and conical-Casimir shape functions are separate inputs/models; the mapped theorems show they do not force the required latitude.
+**Critical boundary.** The canonical relation a0 = cH0/(2π) remains an adopted scale input [A]; its physical origin remains open [O]. The scale-equality theorem `kms_cancellation_equilibrium` proves only that the separately defined Minkowski Unruh and comoving de Sitter GH expressions coincide iff a = cH. It does not describe detector equilibrium in de Sitter and does not derive a0. The de Sitter static-patch lapse vanishing at r = c/H (or r = 1/H in c=1 units) locates the horizon. Positivity of cH/(2π) does not derive its identity with a0. A one-radian cone, circle latitude tanh ψ = 1/(2π), corner-charge normalization, trace-anomaly scaling, and conical-Casimir shape functions are separate inputs/models; the mapped theorems do not force the required latitude.
 
-**Required physical bridge.** A derivation must specify a covariant action and a stated equilibrium condition in which the desired factor survives all cancellations. It must define the detector/observer state, the physically measured acceleration, the horizon geometry and the observable relation to galactic dynamics. A numerical match or an inverse calculation of H0 from an assumed a0 relation is not an independent derivation.
+**Required physical bridge.** To connect a0 to horizon physics, specify the physical observer/detector state, the actual spacetime and worldline, derive the relevant response from quantum fields on that background, and then derive—rather than insert—the constitutive link to the galaxy acceleration from the live covariant action. The detector formula in the cited literature is not a derivation of a0, and a numerical match or inverse calculation of H0 from an assumed a0 relation is not an independent derivation.
+
 
 ### 3.5 Chiral band, rapidity, and Fisher information
 
@@ -210,3 +213,8 @@ The proof declarations were inventoried from fetched source files and tied to bl
 - 04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.md and O4_JWST_A0Z_RECORD_2026-11-26.md — cosmological data outcomes and limits.
 - PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-12.csv — theorem-level source-linked mapping.
 - PHYSICAL_ONTOLOGY_CLAIM_LEDGER_2026-12-12.csv — source-linked physical mapping of 16 major claims/data products.
+
+
+## Successor proof-ledger snapshot — 2026-12-13
+
+This 2026-12-12 report remains a historical 502-row / 57-module mapping snapshot with its original status table and audit scope preserved. Its successor theorem ledger is `PHYSICAL_ONTOLOGY_PROOF_LEDGER_2026-12-13.csv`, which contains 514 rows across the same 57 source modules: 274 `PARTIAL`, 151 `PURE-MATH`, 57 `DEFINITION-ONLY`, and 32 `QUARANTINED`. The successor refreshes one stale `BalancedArithmetic.lean` source hash, adds eleven new PURE-MATH declarations, and maps the twelve `HorizonScale` declarations individually. It does not extend coverage to the still-uninventoried remainder of the 302-module gated corpus. See `docs/audits/R14_PHYSICAL_PROOF_LEDGER_REFRESH_2026-12-13.md`.
