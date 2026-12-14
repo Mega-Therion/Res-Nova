@@ -1,0 +1,26 @@
+claim_id: RN-H3-002
+title: Bridge promotion gate is not satisfied
+domain: GR_Recovery
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.Bridge001DDiracSlice.gate_open
+    role: primary_theorem
+  - lean_name: ResNova.Bridge001DDiracSlice.obl1.eq_1
+    role: supporting_lemma
+  - lean_name: ResNova.Bridge001DDiracSlice.obl4.eq_1
+    role: supporting_lemma
+  - lean_name: ResNova.Bridge001DDiracSlice.gate
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.obl1
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.obl2
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.obl3
+    role: definition_anchor
+  - lean_name: ResNova.Bridge001DDiracSlice.obl4
+    role: definition_anchor
+kill_criterion:
+  condition: The theorem is the negation of gate. It dies if obl1 and obl4 are both met in this file. It does not say a physical gate opened.
+  locked_prediction_id: null

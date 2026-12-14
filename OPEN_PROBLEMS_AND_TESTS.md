@@ -22,6 +22,34 @@ Authority: `EPISTEMIC_BOUNDARY_v1.5.0.md`. Nothing in this file is a result unle
 
 ---
 
+## O1 check — spinor holonomy does not supply the `2π` (2026-12-13)
+
+**This check does not close O1.** Tier stays `[O]`. The O1 section above is unchanged.
+
+**What was asked.** Whether the open factor in `a0 = c H_0 / (2π)` is the holonomy of one closed loop: a `2π` trip returns a fermion multiplied by `-1`, and a second trip returns `+1`, so the scale might have been `4π`, or a leftover `i` from a Wick rotation.
+
+**What is standard `[C]`.** Wick rotation `t → -iτ` spends the `i`. The Euclidean weight is real. Unruh and Gibbons–Hawking each carry a `2π`, and those cancel, leaving `a = c H_0` (F3 in `RES_NOVA_VERIFICATION_LEDGER.md`). A fermion is antiperiodic on that circle: the holonomy of one loop is `-1`, and the holonomy of the loop traversed twice is `+1`. The base point does not move. The sign is the holonomy, not a new frame.
+
+**What fails `[D]` against the numbers already in O1.** `A0_DISTANCE_CORRECTED_2026-09-16.json` gives `a0 = 1.1606685226039266×10^{-10}` and `c H_0 / (2π) = 1.0421152108506952×10^{-10}`. Replacing the denominator by `4π` halves the horizon value to `5.211×10^{-11}`, which sits below the SPARC bootstrap floor `0.972×10^{-10}`. Read the other way, the same SPARC `a0` with a `4π` denominator forces `H_0` near `150 km s^{-1} Mpc^{-1}`, twice the `75.1` that the `2π` inversion gives. `√(2π)` and `2π r²` are the wrong dimension for a divisor of a rate.
+
+**What remains `[O]`.** The holonomy is a `Z_2` sign on the fermion. `μ_std` is a real function of `|∇Φ|/a0`. Neither is the missing continuous factor `1/(2π)`. No identification of the holonomy with O1 is granted.
+
+**Rebuild without the inserted π (2026-12-13) `[D]`.** In `PRD_Relativistic_Extension.tex` the fraction `χ₀² c H₀ / (π κ)` with `κ ≡ 2 χ₀² = 1` has its `π` removed. The Stiefel bound then leaves `c H₀ / 2`. Using `c H₀ / (2π) = 1.0421152108506952×10^{-10}` from the same ledger, `c H₀ / 2 = 3.274×10^{-10}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The proved thermal result remains `a = c H = 6.548×10^{-10}`, also outside the interval. Dropping the inserted `π` does not close O1.
+
+**Static equation (2026-12-13).** The modified Poisson equation asserted in that draft is now written. After repairing the dimensions of `L_T`, the static linear system about `χ₀ = 1/√2` is `∇²Ψ = 4π G ρ_b` and `(-∇² + m²) δχ = ρ_b / M_pl²` with `m² = 4 λ_χ M_pl²` and `Ψ_eff = Ψ + δχ`. No `H_0` enters. The only new scale is `m^{-1}`. `μ_std` is not a solution.
+
+## O1 closure — the derivation is closed (2026-12-13)
+
+The quarantined O1 section above is unchanged. This is the named closure attempt that section asks for.
+
+**KMS `[P]`, already proved.** `HorizonScale.kms_cancellation_equilibrium` leaves `a = c H`. `HorizonScale.two_pi_divisor_not_derived` says that equilibrium is not `c H / (2π)`. The factor does not survive the cancellation.
+
+**Inserted π `[D]`.** The only written fraction that equalled `c H_0 / (2π)` had a `π` typed into the denominator (`PRD_Relativistic_Extension.tex`). Removing it leaves `c H_0 / 2 = 3.274×10^{-10}`, above the SPARC bootstrap ceiling `1.295×10^{-10}`. The thermal value `a = c H = 6.548×10^{-10}` is farther above it. Holonomy, `4π`, `√(2π)`, and `2π r²` do not supply the factor either.
+
+**Closed.** No stated action plus equilibrium produces `1/(2π)`. The search for that derivation stops. `a0` remains the empirical acceleration in the quarantine sentence, numerically consistent with `c H_0 / (2π)` inside the SPARC interval. The identity is not a derivation. Do not say “derived.”
+
+---
+
 ## O2 — Reading of `\xi`
 
 **Claim (not granted):** `\xi = a0/(c H_0)` is a fundamental order-unity coupling.
@@ -39,6 +67,18 @@ Authority: `EPISTEMIC_BOUNDARY_v1.5.0.md`. Nothing in this file is a result unle
 **Test path:** same as O1. If `\xi` is constant, `a0(z)/[c H(z)]` is flat. If `a0` is a universal constant, that ratio falls as `1/H(z)`.
 
 **Quarantine:** “`\xi` is the measured ratio of two dimensionally identical quantities.” Never: “`\xi` proves horizon thermodynamics.”
+
+## O2 closure — the coupling claim is closed (2026-12-13)
+
+The O2 section above is unchanged. The 2026-10-16 blocker said this row cannot close because O1 is still open. That blocker is retired. The O1 derivation was closed in `d80b1894`: no action plus equilibrium produces `1/(2π)`.
+
+**Closed.** There is no identity that makes `\xi` a coupling. The search for one stops. `\xi = a0 / (c H_0) = 0.177` (bootstrap 68% `[0.162, 0.188]`) stays the measured ratio of two accelerations, already `[D]`. Do not say “`\xi` proves horizon thermodynamics.”
+
+**Redshift run (2026-12-13) `[O]`.** `audits/2026-11-18/a0z_zgt15_manifest.py` was executed on the provenance-checked RC100 subset (Nestor Shachar+2023) with RC41 inclinations (Genzel+2020). The output matches the stored manifest. Full `z>1.5` sample: `N=51`, median `z=2.18`, `χ²` constant / Hubble `71.279 / 77.361`, `Δχ²=6.083` (2.47σ), slope `n=-0.745` with 95% interval `[-2.253, 0.923]`. Inclination-verified subset: `N=18`, `Δχ²=-0.467` (0.68σ), `n=0.889` with interval `[-1.352, 7.541]`. Both intervals contain `n=0` and `n=1`. The test does not separate a constant `a0` from `a0 ∝ H(z)`. The median offset, 2.4–3.4 times the local SPARC value, is not a detection. The withdrawn 20-point table was not used.
+
+**Pressure scale (2026-12-13) `[D]`.** `scripts/a0_highz_pressure_scale_test.py` was executed on the full RC100 table. The output matches `02_galaxy_dynamics/A0_HIGHZ_PRESSURE_SCALE_TEST.json`. Median `σ₀/V_c = 0.202`. At the published Burkert correction (`s=1`, `N=95`) the shape slope is `n=-0.277` with 95% interval `[-0.719, 0.152]`: constant (`n=0`) is inside, Hubble (`n=1`) is outside. Removing the correction (`s=0`) gives `n=-0.279`, interval `[-0.792, 0.235]`. Doubling it (`s=2`) gives `n=0.313`, interval `[-0.062, 0.712]`, still excluding `n=1`. Tripling it (`s=3`) gives `n=0.648`, interval `[0.235, 1.097]`, which excludes a constant and includes Hubble. The published correction does not manufacture an `H(z)` shape. A correction about three times the published term would. Kretschmer et al. (arXiv:2010.04629), equation (12), gives `α(R_e) = 3.36` for a self-gravitating exponential disk (`s = 1`). Their VELA galaxies at `z = 1–5` have `α ≃ 1` to `2.5` at `R_e` (`s ≃ 0.3` to `0.74`) and `α = 4` only at `5 R_e` (`s ≃ 1.2`). The Hubble slope needs `s ≥ 3`, which is `α(R_e) ≃ 10`, outside that range.
+
+**Beam smearing (2026-12-13) `[D]`.** `scripts/a0_highz_resolution_test.py` was executed on the same RC100 rows. The output matches `02_galaxy_dynamics/A0_HIGHZ_RESOLUTION_TEST.json`. One median beam, `0.53"` (per-galaxy PSFs are not in the table). `N=95`. Spearman of `ln a0` against `beam/R_e` is `-0.023` (`p=0.83`). The OLS slope of `ln a0` on `ln(beam/R_e)`, with `z` and mass controlled, is `0.195` with 95% interval `[-0.233, 0.604]`, which contains zero. Across `z=0.6` to `2.6` that interval moves `ln a0` by `[-0.085, 0.219]`. The Hubble shape moves it by `+1.026`. This proxy does not produce the Hubble trend. It does not use a per-galaxy PSF, so mixed AO and seeing-limited beams remain untested.
 
 ---
 
@@ -119,6 +159,8 @@ does not have to derive it from a Lean theorem name.
 `\chi` are the same object, and `\chi \ge 1/\sqrt2`.
 
 **Status:** `[O]` on the identification. The bound below is `[P]` conditional on the premise; the premise is open.
+
+**Formal record (2026-12-12):** the conditional interval is now given a named Lean theorem, `ResNova.GateHolonomy.kappa_ge_invsqrt2_iff_theta_band`, in `05_lean_formalization/GateHolonomySusceptibility.lean` (PR #351; full Lean gate pending). This proves only the stated real-algebra implication. It does not prove the identification or the chiral lower bound; O8 remains open on that premise.
 
 **The constraint.** From `\kappa(\theta) = \sqrt{\theta(2-\theta)}` on `0 \le \theta \le 2` and the cap identity
 `capArea/hemisphereArea = gate \phi = \theta`, the premise `\kappa(\theta) \ge 1/\sqrt2` is equivalent to
@@ -234,3 +276,12 @@ In order, and without romance:
 3. Run O1's redshift test or withdraw horizon language from the abstract.
 4. Leave O3 out of the letter; it is a different paper or it is nothing.
 5. ~~Walk O5 and O6 so a referee can reproduce without `/home/mega`.~~ — done: O6 closed 2026-09-08 (CI gate, cold fetch, RUN_008), O5 closed 2026-09-09 (RUN_009).
+
+
+## O1 detector-ontology correction — 2026-12-13
+
+The O1 closure notes above remain correct about one point: the standalone Unruh/Gibbons–Hawking scale comparison does not derive the extra divisor in a0 = cH0/(2π). However, the older shorthand calling this a thermal-equilibrium condition is not a correct description of an accelerated detector in de Sitter.
+
+The Lean theorem `HorizonScale.kms_cancellation_equilibrium` compares two separately defined expressions: the Minkowski Unruh scale T_U^M = ħa/(2π c k_B) and the comoving de Sitter Gibbons–Hawking scale T_GH = ħH/(2π k_B). Their algebraic equality gives a = cH; it is not a detector-equilibrium equation in one de Sitter spacetime. Deser & Levin (1997, DOI 10.1088/0264-9381/14/9/003) give the accelerated de Sitter detector response T_dS(a) = ħ/(2π c k_B) sqrt(a² + c²H²), equivalently T_dS² = (T_U^M)² + T_GH².
+
+The theorem `HorizonScale.desitter_detector_temp_sq_eq_unruh_sq_add_gh_sq` now formalizes the squared decomposition, taking the cited detector-response formula as physical input. It does not derive that formula from the live Res-Nova action, does not derive a0, and does not close O1. The O1 scale divisor remains adopted/open [A]/[O]; the distinction between a formal scale equality and an actual detector response must be maintained in all future summaries.

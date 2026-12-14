@@ -237,6 +237,90 @@ theorem kappa_eq_sin_coneHalfAngleFromGate {θ : ℝ} (h0 : 0 ≤ θ) (h2 : θ �
     _ = Real.sin (coneHalfAngleFromGate θ) :=
       kappa_gate_eq_sin (Real.arccos_nonneg _) (Real.arccos_le_pi _)
 
+
+/-! ## 5. Conditional ADCCL threshold band
+
+The physical identification of this module's kappa with the ADCCL chiral invariant
+chi is not assumed or proved here. The next result is only the exact real-algebra
+consequence of the conditional premise kappa(theta) >= 1/sqrt(2).
+-/
+
+/-- The exact square of the geometric threshold. -/
+theorem one_over_sqrt_two_sq :
+    (1 / Real.sqrt 2) ^ 2 = (1 / 2 : ℝ) := by
+  rw [div_pow, one_pow, Real.sq_sqrt (by norm_num : (0 : ℝ) ≤ 2)]
+
+/-- A symmetric two-sided interval is equivalent to the corresponding
+absolute-value square bound. -/
+theorem theta_band_iff_square {θ c : ℝ} (hc : 0 ≤ c) :
+    (1 - c ≤ θ ∧ θ ≤ 1 + c) ↔ (1 - θ) ^ 2 ≤ c ^ 2 := by
+  constructor
+  · rintro ⟨hlo, hhi⟩
+    have hxlo : -c ≤ 1 - θ := by linarith
+    have hxhi : 1 - θ ≤ c := by linarith
+    nlinarith
+  · intro hs
+    constructor
+    · by_contra h
+      have hx : 0 < (1 - θ) - c := by linarith
+      have hy : 0 < (1 - θ) + c := by linarith [hc]
+      have hprod := mul_pos hx hy
+      nlinarith
+    · by_contra h
+      have hx : 0 < c - (1 - θ) := by linarith
+      have hy : 0 < -((1 - θ) + c) := by linarith
+      have hprod := mul_pos hx hy
+      nlinarith
+
+/-- Conditional O8 theorem. On 0 <= theta <= 2, the premise
+kappa(theta) >= 1/sqrt(2) is equivalent to the two-sided band
+1 - 1/sqrt(2) <= theta <= 1 + 1/sqrt(2).
+
+This proves the band from the assumed inequality; it does not establish
+kappa = chi, does not independently measure chi, and does not select theta = 0.70.
+-/
+theorem kappa_ge_invsqrt2_iff_theta_band {θ : ℝ}
+    (h0 : 0 ≤ θ) (h2 : θ ≤ 2) :
+    1 / Real.sqrt 2 ≤ kappa θ ↔
+      1 - 1 / Real.sqrt 2 ≤ θ ∧ θ ≤ 1 + 1 / Real.sqrt 2 := by
+  let c : ℝ := 1 / Real.sqrt 2
+  have hc : 0 < c := by
+    dsimp [c]
+    positivity
+  have hc_nonneg : 0 ≤ c := le_of_lt hc
+  have hc_sq : c ^ 2 = 1 / 2 := by
+    dsimp [c]
+    exact one_over_sqrt_two_sq
+  have hk_nonneg : 0 ≤ kappa θ := by
+    unfold kappa
+    positivity
+  have hk_sq : kappa θ ^ 2 = 1 - (1 - θ) ^ 2 := kappa_sq h0 h2
+  constructor
+  · intro h
+    have hprod : 0 ≤ (kappa θ - c) * (kappa θ + c) :=
+      mul_nonneg (sub_nonneg.mpr h) (add_nonneg hk_nonneg hc_nonneg)
+    have hsq : c ^ 2 ≤ kappa θ ^ 2 := by nlinarith
+    have htheta : (1 - θ) ^ 2 ≤ c ^ 2 := by
+      rw [hc_sq, hk_sq] at hsq
+      linarith
+    have hband := (theta_band_iff_square hc_nonneg).2 htheta
+    simpa [c] using hband
+  · intro hband
+    have htheta : (1 - θ) ^ 2 ≤ c ^ 2 :=
+      (theta_band_iff_square hc_nonneg).1 (by simpa [c] using hband)
+    have hsq : c ^ 2 ≤ kappa θ ^ 2 := by
+      rw [hc_sq, hk_sq]
+      linarith
+    by_contra h
+    have hgt : 0 < c - kappa θ := by linarith
+    have hsum : 0 < c + kappa θ := add_pos_of_pos_of_nonneg hc hk_nonneg
+    have hprod := mul_pos hgt hsum
+    nlinarith
+
+#print axioms one_over_sqrt_two_sq
+#print axioms theta_band_iff_square
+#print axioms kappa_ge_invsqrt2_iff_theta_band
+
 /-! ## 5. Axiom audit -/
 
 #print axioms kappa_sq

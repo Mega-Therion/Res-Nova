@@ -1,0 +1,30 @@
+claim_id: RN-H5-001
+title: Quartic tracker equation of state is one third
+domain: Cosmology
+epistemic_tier_declared: P
+ontology_status: PURE-MATH
+disputed: false
+linked_declarations:
+  - lean_name: ResNova.EffectiveFluidPacket.w_one_third
+    role: primary_theorem
+  - lean_name: ResNova.EffectiveFluidPacket.rho_closed
+    role: supporting_lemma
+  - lean_name: ResNova.EffectiveFluidPacket.pressure_closed
+    role: supporting_lemma
+  - lean_name: ResNova.EffectiveFluidPacket.cs2_one_third
+    role: supporting_lemma
+  - lean_name: ResNova.EffectiveFluidPacket.rho_scales_as_a_inv4
+    role: supporting_lemma
+  - lean_name: ResNova.EffectiveFluidPacket.F
+    role: definition_anchor
+  - lean_name: ResNova.EffectiveFluidPacket.rho
+    role: definition_anchor
+  - lean_name: ResNova.EffectiveFluidPacket.pressure
+    role: definition_anchor
+  - lean_name: ResNova.EffectiveFluidPacket.w
+    role: definition_anchor
+  - lean_name: ResNova.EffectiveFluidPacket.cs2
+    role: definition_anchor
+kill_criterion:
+  condition: Dies if w_one_third fails for F = -c Q^4 under the stated hypotheses, or if a later census reports sorryAx on that theorem. The cosmological reading is RN-H5-003, not this identity.
+  locked_prediction_id: null
