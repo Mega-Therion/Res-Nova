@@ -185,7 +185,7 @@ theorem hasDerivAt_Jparam_deriv {Y lam a : ℝ}
         (Real.sqrt (a ^ 2 + Y)) ^ 4 =
             ((Real.sqrt (a ^ 2 + Y)) ^ 2) ^ 2 := by ring
         _ = (a ^ 2 + Y) ^ 2 := by rw [hroot]
-    rw [hroot, hroot4, hYroot]
+    rw [hroot, hYroot]
     ring
   have hformula := hquot.congr_deriv hcalc
   have heq :
@@ -240,7 +240,7 @@ theorem Jparam_gradient_kinetic_pos {Y lam a : ℝ}
         (Real.sqrt (a ^ 2 + Y)) ^ 4 =
             ((Real.sqrt (a ^ 2 + Y)) ^ 2) ^ 2 := by ring
         _ = (a ^ 2 + Y) ^ 2 := by rw [hroot]
-    rw [hroot, hroot4, hYroot]
+    rw [hroot, hYroot]
     ring
   rw [hcombine]
   positivity
