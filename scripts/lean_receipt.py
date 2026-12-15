@@ -61,7 +61,10 @@ the continuation lines.
 FAIL-CLOSED CHECKS (the log is refused: exit 2, nothing written)
   * the log holds exactly one `[gate] ... (N modules)` line and, after it,
     exactly one `RESULT: PASS` and one `verified: N / N` line, N equal to the
-    number of OK lines, and the OK targets equal the .lean files on disk;
+    number of OK lines, and the OK targets equal the production .lean files on
+    disk. Production means every .lean file except lakefile.lean and files
+    declared as roots of a non-default lake target (the gate/canary/audit
+    targets deliberately built outside verify_all_proofs.sh);
   * per target, the number of axiom messages equals the number of `#print
     axioms` commands in its source outside comments and strings. A log that
     lost messages is refused rather than recorded;
@@ -256,6 +259,52 @@ def read_pins(lean_dir: Path) -> tuple[str, dict[str, str]]:
     return toolchain, pins
 
 
+ROOTS_START_RE = re.compile(r"\broots\s*:=\s*#\[")
+ROOT_RE = re.compile(r"\broot\s*:=\s*`([A-Za-z0-9_.]+)")
+BACKTICK_MOD_RE = re.compile(r"`([A-Za-z0-9_.]+)")
+
+
+def non_gate_files_from_lakefile(lean_dir: Path) -> set[str]:
+    """`.lean` paths declared only in non-production lake targets.
+
+    The first `roots` array is the production library mirrored by
+    verify_all_proofs.sh. Later arrays belong to deliberately separate targets
+    (the ResNova gate import lock and canaries); `root :=` belongs to the audit
+    executable. Those files must exist on disk, but they are not expected among
+    the gate's OK lines. Parse lakefile.lean itself rather than hard-coding
+    directory names so a new audit/canary module cannot silently escape the
+    disk scan: if it is on disk, it must either be a production OK target or be
+    explicitly declared in a non-production target here.
+    """
+    code = lean_code_only((lean_dir / "lakefile.lean").read_text(encoding="utf-8"))
+    modules: set[str] = set()
+    capture = False
+    roots_block = 0
+    for line in code.splitlines():
+        start = ROOTS_START_RE.search(line)
+        if start:
+            roots_block += 1
+            capture = True
+            rest = line[start.end():]
+            close = rest.find("]")
+            if close >= 0:
+                if roots_block > 1:
+                    modules.update(BACKTICK_MOD_RE.findall(rest[:close]))
+                capture = False
+            continue
+        if capture:
+            close = line.find("]")
+            content = line[:close if close >= 0 else len(line)]
+            if roots_block > 1:
+                modules.update(BACKTICK_MOD_RE.findall(content))
+            if close >= 0:
+                capture = False
+            continue
+        if (root := ROOT_RE.search(line)):
+            modules.add(root.group(1))
+    return {mod.replace(".", "/") + ".lean" for mod in sorted(modules)}
+
+
 def build_receipt(log_text: str, lean_dir: Path) -> str:
     lines = clean_lines(log_text)
 
@@ -286,7 +335,9 @@ def build_receipt(log_text: str, lean_dir: Path) -> str:
 
     # Targets may live in subdirectories (e.g. ChyrenLogic/); OK lines carry
     # repo-relative paths, so the disk scan must too. Prune hidden dirs (.lake)
-    # and audits_* scratch dirs, whose .lean files are not gate targets.
+    # and audits_* scratch dirs. Non-production gate/canary/audit modules are
+    # not hard-coded here: they must be declared in lakefile.lean, and every
+    # other .lean file on disk must be a production OK target.
     on_disk = []
     for dirpath, dirnames, filenames in os.walk(lean_dir):
         dirnames[:] = sorted(d for d in dirnames
@@ -295,10 +346,19 @@ def build_receipt(log_text: str, lean_dir: Path) -> str:
         on_disk += [(rel / name).as_posix() for name in filenames
                     if name.endswith(".lean") and name != "lakefile.lean"]
     on_disk.sort()
-    if sorted(ok) != on_disk:
+    non_gate = non_gate_files_from_lakefile(lean_dir)
+    missing_non_gate = sorted(non_gate - set(on_disk))
+    if missing_non_gate:
         raise ReceiptError(
-            "OK targets differ from the .lean files on disk: "
-            f"log-only {sorted(set(ok) - set(on_disk))}, disk-only {sorted(set(on_disk) - set(ok))}")
+            "lakefile.lean declares non-production Lean roots missing on disk: "
+            f"{missing_non_gate}")
+    production_on_disk = sorted(set(on_disk) - non_gate)
+    if sorted(ok) != production_on_disk:
+        raise ReceiptError(
+            "OK targets differ from the production .lean files on disk: "
+            f"log-only {sorted(set(ok) - set(production_on_disk))}, "
+            f"disk-only {sorted(set(production_on_disk) - set(ok))}; "
+            f"declared non-production {sorted(non_gate)}")
 
     toolchain, pins = read_pins(lean_dir)
 
@@ -527,7 +587,18 @@ def _fixture(root: Path) -> tuple[Path, str]:
     (lean / "lake-manifest.json").write_text(json.dumps({"version": "1.2.0", "packages": [
         {"name": "mathlib", "rev": "a" * 40}, {"name": "batteries", "rev": "b" * 40}]}),
         encoding="utf-8")
-    (lean / "lakefile.lean").write_text("-- not a target\n", encoding="utf-8")
+    (lean / "lakefile.lean").write_text(
+        "-- not a target itself\n"
+        "package test\n"
+        "lean_lib Test where\n"
+        "  roots := #[`Alpha, `Beta, `Gamma, `Sub.Delta]\n"
+        "lean_lib GateLock where\n"
+        "  roots := #[`Audit.Lock]\n"
+        "lean_exe audit where\n"
+        "  root := `Audit.Env\n", encoding="utf-8")
+    (lean / "Audit").mkdir()
+    (lean / "Audit" / "Lock.lean").write_text("-- gate import lock fixture\n", encoding="utf-8")
+    (lean / "Audit" / "Env.lean").write_text("-- audit executable fixture\n", encoding="utf-8")
     (lean / "Alpha.lean").write_text(
         "/-! Module doc. Verified by `#print axioms` below.\n"
         "#print axioms Commented.out\n"
@@ -648,6 +719,8 @@ def self_test() -> int:
             expect(line in text.splitlines(), f"receipt line missing: {line!r}")
         expect(count_print_axioms((lean / "Alpha.lean").read_text(encoding="utf-8")) == 3,
                "comment/string-aware #print axioms count")
+        expect(non_gate_files_from_lakefile(lean) == {"Audit/Lock.lean", "Audit/Env.lean"},
+               "lakefile parser finds non-production gate/audit roots")
         digest = sha256_hex(text.encode("utf-8"))
 
         # Same content, other block order, positions and CRLF endings: same bytes.
@@ -696,6 +769,14 @@ def self_test() -> int:
         (lean / "Extra.lean").write_text("", encoding="utf-8")
         refused(log, lean, "target missing from the log", "Extra.lean")
         (lean / "Extra.lean").unlink()
+        (lean / "Audit" / "Orphan.lean").write_text("", encoding="utf-8")
+        refused(log, lean, "undeclared audit-tree file escapes the scan", "Audit/Orphan.lean")
+        (lean / "Audit" / "Orphan.lean").unlink()
+        lakefile = (lean / "lakefile.lean").read_text(encoding="utf-8")
+        (lean / "lakefile.lean").write_text(
+            lakefile + "lean_lib Missing where\n  roots := #[`No.Such]\n", encoding="utf-8")
+        refused(log, lean, "declared non-production root missing on disk", "No/Such.lean")
+        (lean / "lakefile.lean").write_text(lakefile, encoding="utf-8")
         manifest = (lean / "lake-manifest.json").read_text(encoding="utf-8")
         (lean / "lake-manifest.json").write_text(manifest.replace('"mathlib"', '"mathlib5"'),
                                                  encoding="utf-8")
