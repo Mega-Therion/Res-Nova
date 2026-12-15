@@ -277,6 +277,14 @@ modules:
     denotes: "the exactness algebra of the eight Euler-Lagrange residuals of the AeST dragged/stealth ghost-condensate configuration on Painleve-Gullstrand Schwarzschild (D3 note 7 section 34), the residual expressions transcribed from the symbolic CAS check [D]: every metric residual factors exactly through the condensate deviation (Q0 - Q1), all eight vanish as polynomial identities at the condensate minimum Q1 = Q0 (dragged_branch_exact_at_minimum) -- the algebraic content of the metric being exactly GR on the dragged branch, gamma = beta = 1, alpha1 = alpha2 = 0 -- and exactness forces the minimum (exactness_forces_condensate_minimum, the areal residual E_s = 2 K2 (Q0-Q1)^2 the witness). The transcription variable is proved to be the PG river velocity (pg_velocity_factor: sqrt2 sqrtM sqrt(1/r) = sqrt(2M/r)). NOT denoted here: the Euler-Lagrange variation itself (the residual expressions are imported, not re-derived), any Einstein tensor, and branch selection (D7 [O]) -- on the held branch none of this applies."
     observable: "Solar System PPN bounds (gamma=beta=1, alpha1=alpha2=0) and the condensate anchoring Q1 = Q0 of the AeST scalar minimum, conditional on dragged-branch selection"
     falsifier: "detection of nonzero preferred-frame PPN alpha1, alpha2 > 1e-4 in the solar system, or a CAS/kernel refutation of the transcribed residual expressions against the pinned AeST action"
+  - module: AeSTC2LiftAlphaBound
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 2
+    denotes: "the exclusion algebra of the c2-lifted static AeST branch (D3 working note 1 section 29): the effective coupling c14_eff = (K_B lam_s + 2)/(1 + lam_s) transcribed from the linearized Einstein-aether PPN pipeline output [D], alpha1 = -4 c14_eff. Proved [P]: the split form c14_eff = K_B + (2 - K_B)/(1 + lam_s), the exact excess identity c14_eff - K_B = (2 - K_B)/(1 + lam_s), the floor c14_eff >= K_B for 0 <= K_B <= 2 and lam_s >= 0, the monotone approach to the floor in lam_s, the magnitude bound |alpha1| >= 4 K_B, and the exclusion scale at the Skordis-Zlosnik point K_B = 1/2: |alpha1| >= 2 = 20000 x 1e-4 against the LLR bound, more than four orders of magnitude. NOT denoted here: the PPN extraction itself (pipeline output, validated against Foster-Jacobson numerically, not re-derived in Lean), and the dragged branch where the metric is exactly GR for a different reason (AeSTDraggedBranchExactness)."
+    observable: "lunar laser ranging preferred-frame bound |alpha1| <~ 1e-4 and solar-system PPN constraints on the c2-lifted static AeST branch"
+    falsifier: "a derivation error in the linearized pipeline (refuted against Foster-Jacobson 2006), or a K_B small enough that 4 K_B < 1e-4 with the c2 lift, or a kernel refutation of the transcribed closed form against the pipeline output"
 
   - module: NavierStokesCorticalBound
     tier: ARITH

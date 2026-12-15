@@ -136,6 +136,7 @@ TARGETS=(
   AQUALWeakFormDraft.lean
   AeSTStealthSector.lean
   AeSTDraggedBranchExactness.lean
+  AeSTC2LiftAlphaBound.lean
   PPNLimitsStd.lean
   LambdaSBound.lean
   PrecessionBound.lean
