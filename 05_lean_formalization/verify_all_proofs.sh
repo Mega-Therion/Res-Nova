@@ -137,6 +137,7 @@ TARGETS=(
   AeSTStealthSector.lean
   AeSTDraggedBranchExactness.lean
   AeSTC2LiftAlphaBound.lean
+  AeSTScalarSubluminality.lean
   PPNLimitsStd.lean
   LambdaSBound.lean
   PrecessionBound.lean
