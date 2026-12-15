@@ -62,6 +62,15 @@ modules:
     observable: "none"
     falsifier: "none"
 
+  - module: E8CartanDeterminant
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. Exact finite integer matrix arithmetic for the explicit E8 Cartan matrix already defined in E8Roots: determinant 1, nonzero determinant, and doubled simple-root Gram determinant 4^8 = 65536. No lattice span/generation theorem, lattice unimodularity theorem, theta series, operator, mass gap, or physical carrier is represented."
+    observable: "none"
+    falsifier: "none (finite integer matrix arithmetic; no measurement discriminates until lattice generation and a physical carrier are independently constructed)"
+
   - module: ChiralCellularDuality
     tier: ARITH
     theorems: 3

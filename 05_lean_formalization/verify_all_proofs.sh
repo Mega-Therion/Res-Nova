@@ -167,6 +167,7 @@ TARGETS=(
   ListInitialAlgebra.lean
   BinaryPrefixBasis.lean
   E8Roots.lean
+  E8CartanDeterminant.lean
   E8Branching.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
