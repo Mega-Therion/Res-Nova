@@ -168,6 +168,7 @@ TARGETS=(
   BinaryPrefixBasis.lean
   E8Roots.lean
   E8CartanDeterminant.lean
+  E8CartanInverseLaws.lean
   E8Branching.lean
   E8SimpleRootGeneration.lean
   E8SimpleRootRealIndependence.lean
@@ -175,6 +176,7 @@ TARGETS=(
   E8SimpleRootCovolume.lean
   E8SimpleRootLatticeTransport.lean
   E8SimpleRootNormalizedTransport.lean
+  E8NormalizedSimpleRootGram.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
   AeSTHamiltonianLegendre.lean

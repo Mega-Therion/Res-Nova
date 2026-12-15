@@ -192,6 +192,11 @@ E8SimpleRootNormalizedTransport.lean # ADDED 2026-12-15. Half-scaled set-level
                                  # corpus' doubled E8 lattice. NOT self-duality,
                                  # theta modularity, an operator, mass gap, or
                                  # physics. Not Table 2.
+E8NormalizedSimpleRootGram.lean   # ADDED 2026-12-15. Normalized real Gram matrix
+                                 # of the simple-root basis equals the Cartan
+                                 # matrix. Generator-level lattice algebra only.
+                                 # NOT dual-lattice self-duality, theta
+                                 # modularity, or physics. Not Table 2.
 OctonionHopfShells.lean          # GUT/E8 programme (Safa BLK-1408/1411): octonion
                                  # composition, Hopf-equivariant C^4 -> O isometry,
                                  # CP2 family of quaternion S3 shells, Z3 <= SU(3)
@@ -643,6 +648,10 @@ E8CartanDeterminant.lean          # ADDED 2026-12-15. Exact finite Cartan determ
                                   # det(cartanE8)=1 and doubled simple-root Gram
                                   # determinant 4^8=65536. Matrix arithmetic only.
                                   # NOT lattice generation, lattice unimodularity,
+                                  # theta modularity, or physics.
+E8CartanInverseLaws.lean          # ADDED 2026-12-15. Inverse-free integer Cartan
+                                  # inverse laws from det(cartanE8)=1. Matrix
+                                  # algebra only. NOT dual-lattice self-duality,
                                   # theta modularity, or physics.
 StringTheoryBridge.lean           # Two tagged E8 root copies (480), rank bookkeeping (16),
                                   # and their sum (496). Does not construct the E8 Lie
