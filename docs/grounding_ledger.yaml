@@ -402,6 +402,15 @@ modules:
     observable: "none"
     falsifier: "none (finite integer arithmetic; no measurement discriminates until an analytic operator or physical carrier is independently constructed)"
 
+  - module: EisensteinDeltaCoefficients
+    tier: STRUCT
+    theorems: 30
+    structures: 14
+    plain_real_defs: 0
+    denotes: "none physical. Pinned-mathlib level-one modular-form arithmetic: the q-expansion numerator E4^3-E6^2 is 1728 times the cusp-form discriminant, and finite complex coefficients through q^6 equal the explicit Ramanujan window embedded in C. This represents actual modular forms and power-series coefficients, but no lattice theta series, general tau/Hecke theory, operator, mass gap, or physical carrier."
+    observable: "none"
+    falsifier: "none (modular-form coefficient arithmetic; no measurement discriminates until an analytic operator or physical carrier is independently constructed)"
+
   - module: RapidityEquipartition
     tier: ARITH
     theorems: 4
