@@ -672,6 +672,14 @@ E8ThetaRamanujanHeckeReceipt.lean # ADDED 2026-12-15. Companion exact integer re
                                  # zero unfinished proof terms, no axioms. NOT claimed: general
                                  # Hecke multiplicativity/recursion, modularity, Deligne bounds,
                                  # any operator, mass gap, or physical prediction. Not Table 2.
+EisensteinDeltaCoefficients.lean # ADDED 2026-12-15. Pinned-mathlib analytic
+                                 # coefficient receipt: inside actual level-one modular-form
+                                 # q-expansions, E4^3-E6^2 = 1728 * discriminant and the
+                                 # discriminant coefficients through q^6 are the Ramanujan
+                                 # window (1,-24,252,-1472,4830,-6048). Uses mathlib's proved
+                                 # Jacobi discriminant identity; coefficients are finite exact
+                                 # arithmetic. NOT lattice theta modularity, general tau/Hecke
+                                 # theory, an operator, mass gap, or physics. Not Table 2.
 BernoulliLegendreShell.lean      # Bernoulli-Legendre invariance, AQUAL acoustic anisotropy, D=4
                                  # Weyl Maxwell invariance, DBI membrane tilt (25 thms). Companion
                                  # to E.H.Y.E.H. Folio V; not Table 2.

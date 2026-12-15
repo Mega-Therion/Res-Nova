@@ -523,6 +523,9 @@ lean_lib «ResNovaFormal» where
     -- Companion q^4-q^6 coefficient and initial Hecke spot-check receipt;
     -- adjacent finite arithmetic, not general Hecke theory or physics.
     `E8ThetaRamanujanHeckeReceipt,
+    -- ADDED 2026-12-15. Pinned-mathlib analytic discriminant coefficient
+    -- receipt through q^6; modular-form arithmetic only, not lattice theta.
+    `EisensteinDeltaCoefficients,
     `BernoulliLegendreShell,
     `RimOffset,
     `IharaGraphRH,
