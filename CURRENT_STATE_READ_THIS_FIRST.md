@@ -824,6 +824,12 @@ one place, unambiguous, checked first, every time.
   Scope wall: the residual EXPRESSIONS are still CAS-imported `[D]` — the Euler–Lagrange variation is not
   re-derived in Lean — so D3 §34 reads `[P]` algebraic core on `[D]` transcription legs, still conditional
   on D7 branch selection.
+- **Added 2026-12-15 — `AeSTC2LiftAlphaBound.lean` carries the c₂-lift exclusion algebra `[P]`.** The
+  c₂(∇·A)² lift of the static-branch zero mode makes α₁, α₂ defined and excluded: with the transcribed
+  pipeline output α₁ = −4c₁₄,eff, c₁₄,eff = (K_B λ_s + 2)/(1+λ_s) `[D]`, the module proves the exact
+  excess c₁₄,eff − K_B = (2−K_B)/(1+λ_s), the floor |α₁| ≥ 4K_B for 0 ≤ K_B ≤ 2, λ_s ≥ 0, and at
+  K_B = 1/2 the exclusion |α₁| ≥ 2 = 20000×10⁻⁴ against LLR's 10⁻⁴. Scope wall: the PPN extraction is
+  not re-derived in Lean — what upgrades is the bound algebra given the transcription.
 
 ### 2. The substrate is V₂(ℝ³) via Cartan triality, NOT V₂₄₀(ℝ^N)
 

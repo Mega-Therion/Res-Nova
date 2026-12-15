@@ -236,11 +236,12 @@ The common $2\pi$ cancels identically in this standalone-scale comparison, givin
 > `ring`, and its PPN theorems are `rfl` on values it defines. The result holds only on the dragged
 > branch; branch selection is open (D7).
 
-* **Epistemic Classification:** `[D]` Symbolic CAS Verification (residual expressions) / `[P]` Lean (kinematic identities + algebraic exactness core, upgraded 2026-12-14)
+* **Epistemic Classification:** `[D]` Symbolic CAS Verification (residual expressions) / `[P]` Lean (kinematic identities + algebraic exactness core + c₂-lift exclusion algebra, upgraded 2026-12-14/15)
 * **File Paths:**
   - [`exploration/d3_alpha/dragged_branch_exact_check.py`](exploration/d3_alpha/dragged_branch_exact_check.py)
   - [`05_lean_formalization/AeSTStealthSector.lean`](05_lean_formalization/AeSTStealthSector.lean)
   - [`05_lean_formalization/AeSTDraggedBranchExactness.lean`](05_lean_formalization/AeSTDraggedBranchExactness.lean)
+  - [`05_lean_formalization/AeSTC2LiftAlphaBound.lean`](05_lean_formalization/AeSTC2LiftAlphaBound.lean) (c₂-lift exclusion algebra, added 2026-12-15)
   - [`PEER_REVIEW_READINESS.md`](PEER_REVIEW_READINESS.md) §1 Target D3
 * **Lean identities (`AeSTStealthSector.lean`):**
   - $P^{00} = -1 + (1)(1) = 0$ (`P00_vanishes`); hence $\mathcal{Y} = 0$ in the free-fall frame (`Y_stealth_is_zero`).
@@ -259,6 +260,8 @@ The common $2\pi$ cancels identically in this standalone-scale comparison, givin
   - `residS/F/H/Phi_ne_zero_off_minimum` `[P]`: sharpness — off the minimum the residuals are nonzero under positivity, so the exactness is genuinely conditional on the condensate sitting at its minimum.
   - `lamDragged` / `lamDragged_at_minimum`: transcription of the multiplier fixed by the $A_t$ equation; only its algebraic normalization is machine-checked.
   - **Scope wall, unchanged:** the Euler–Lagrange variation producing the residual expressions is NOT re-derived in Lean (`eulerLagrange_variation_in_lean` sealed `False`); the expressions remain CAS-imported `[D]`. What is `[P]` is the exactness and necessity algebra GIVEN those expressions. No Einstein-tensor statement, no PPN derivation, and branch selection (D7) remains open.
+
+* **Lean c₂-lift exclusion algebra (`AeSTC2LiftAlphaBound.lean`, added 2026-12-15):** the complementary exclusion — lifting the static-branch zero mode with a $c_2(\nabla\cdot A)^2$ term makes $\alpha_1, \alpha_2$ defined, and they are excluded. The pipeline output $\alpha_1 = -4c_{14,\mathrm{eff}}$, $c_{14,\mathrm{eff}} = (K_B\lambda_s + 2)/(1+\lambda_s)$ (independent of $c_2$ and $\mathcal{K}_2$) is transcribed `[D]`; the module proves `[P]` the split form and exact excess $c_{14,\mathrm{eff}} - K_B = (2-K_B)/(1+\lambda_s)$ (`c14eff_minus_KB`), the floor $c_{14,\mathrm{eff}} \ge K_B$ for $0 \le K_B \le 2$, $\lambda_s \ge 0$ (`c14eff_ge_KB`), its monotone approach in $\lambda_s$ (`c14eff_antitone`), the magnitude bound $|\alpha_1| \ge 4K_B$ (`alpha1_abs_bound`), and at the Skordis–Złośnik point $K_B = 1/2$ the exclusion $|\alpha_1| \ge 2 = 20000\times 10^{-4}$ against LLR's $10^{-4}$ (`alpha1_sz_point_excluded`) — the c₂-lifted static branch is excluded by more than four orders of magnitude. The PPN extraction itself is not re-derived in Lean (sealed in-module); validated numerically against Foster–Jacobson 2006, transcription cross-checked in exact rational arithmetic at three parameter points (6/6 MATCH, `exploration/d3_alpha/C2LIFT_ALPHA1_BOUND_RECEIPT.txt`).
 
 
 
