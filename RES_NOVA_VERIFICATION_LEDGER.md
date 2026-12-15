@@ -240,6 +240,7 @@ The common $2\pi$ cancels identically in this standalone-scale comparison, givin
 * **File Paths:**
   - [`exploration/d3_alpha/dragged_branch_exact_check.py`](exploration/d3_alpha/dragged_branch_exact_check.py)
   - [`05_lean_formalization/AeSTStealthSector.lean`](05_lean_formalization/AeSTStealthSector.lean)
+  - [`05_lean_formalization/AeSTC2LiftAlphaBound.lean`](05_lean_formalization/AeSTC2LiftAlphaBound.lean) (c₂-lift exclusion algebra, added 2026-12-15)
   - [`PEER_REVIEW_READINESS.md`](PEER_REVIEW_READINESS.md) §1 Target D3
 * **Lean identities (`AeSTStealthSector.lean`):**
   - $P^{00} = -1 + (1)(1) = 0$ (`P00_vanishes`); hence $\mathcal{Y} = 0$ in the free-fall frame (`Y_stealth_is_zero`).
@@ -249,6 +250,7 @@ The common $2\pi$ cancels identically in this standalone-scale comparison, givin
   - Evaluated on Painlevé–Gullstrand Schwarzschild geometry with radial inflow $v = \sqrt{2M/r}$, non-zero expansion $\theta = -(3/2)\sqrt{2M/r^3}$, and $\phi = Q_0 T$.
   - All 8 Euler–Lagrange field equation residuals ($E_f, E_h, E_k, E_s, E_{A_t}, E_{A_r}, E_\phi, E_\lambda$) vanish identically to 0 at the condensate minimum ($F_Q(Q_0)=0$).
   - Negative control (re-run 2026-09-30, exit 0): with $Q_1 = 1.1\,Q_0$ five residuals are nonzero, so the check is not vacuous.
+* **Lean c₂-lift exclusion algebra (`AeSTC2LiftAlphaBound.lean`, added 2026-12-15):** the complementary exclusion — lifting the static-branch zero mode with a $c_2(\nabla\cdot A)^2$ term makes $\alpha_1, \alpha_2$ defined, and they are excluded. The pipeline output $\alpha_1 = -4c_{14,\mathrm{eff}}$, $c_{14,\mathrm{eff}} = (K_B\lambda_s + 2)/(1+\lambda_s)$ (independent of $c_2$ and $\mathcal{K}_2$) is transcribed `[D]`; the module proves `[P]` the split form and exact excess $c_{14,\mathrm{eff}} - K_B = (2-K_B)/(1+\lambda_s)$ (`c14eff_minus_KB`), the floor $c_{14,\mathrm{eff}} \ge K_B$ for $0 \le K_B \le 2$, $\lambda_s \ge 0$ (`c14eff_ge_KB`), its monotone approach in $\lambda_s$ (`c14eff_antitone`), the magnitude bound $|\alpha_1| \ge 4K_B$ (`alpha1_abs_bound`), and at the Skordis–Złośnik point $K_B = 1/2$ the exclusion $|\alpha_1| \ge 2 = 20000\times 10^{-4}$ against LLR's $10^{-4}$ (`alpha1_sz_point_excluded`) — the c₂-lifted static branch is excluded by more than four orders of magnitude. The PPN extraction itself is not re-derived in Lean (sealed in-module); validated numerically against Foster–Jacobson 2006, transcription cross-checked in exact rational arithmetic at three parameter points (6/6 MATCH, `exploration/d3_alpha/C2LIFT_ALPHA1_BOUND_RECEIPT.txt`).
 
 
 

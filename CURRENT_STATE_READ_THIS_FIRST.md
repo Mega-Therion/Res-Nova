@@ -9,7 +9,7 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-14 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-15 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
 **2026-12-14 — readiness score records the O1 and O2 closures, canon unchanged:** `PEER_REVIEW_READINESS.md` now cites the 2026-12-13 O1 derivation-search closure and the O2 coupling closure. The quotable line stays 2/12 [P] (D2, D9). O1 stays [A]; the `2π` identity is not promoted. `ξ = 0.177` stays the measured ratio. **NOT claimed:** a new [P] or a new [D].
@@ -816,6 +816,12 @@ one place, unambiguous, checked first, every time.
   `rfl` on values it *defines* as γ = β = 1, α₁ = α₂ = 0. The "all 8 AeST field-equation residuals vanish
   on PG Schwarzschild" statement rests on the D3 note 7 §34 symbolic check `[D]` and on Skordis &
   Vokrouhlický 2024 `[C]`, not on this module, and applies only if the dragged branch is selected (D7, open).
+- **Added 2026-12-15 — `AeSTC2LiftAlphaBound.lean` carries the c₂-lift exclusion algebra `[P]`.** The
+  c₂(∇·A)² lift of the static-branch zero mode makes α₁, α₂ defined and excluded: with the transcribed
+  pipeline output α₁ = −4c₁₄,eff, c₁₄,eff = (K_B λ_s + 2)/(1+λ_s) `[D]`, the module proves the exact
+  excess c₁₄,eff − K_B = (2−K_B)/(1+λ_s), the floor |α₁| ≥ 4K_B for 0 ≤ K_B ≤ 2, λ_s ≥ 0, and at
+  K_B = 1/2 the exclusion |α₁| ≥ 2 = 20000×10⁻⁴ against LLR's 10⁻⁴. Scope wall: the PPN extraction is
+  not re-derived in Lean — what upgrades is the bound algebra given the transcription.
 
 ### 2. The substrate is V₂(ℝ³) via Cartan triality, NOT V₂₄₀(ℝ^N)
 
