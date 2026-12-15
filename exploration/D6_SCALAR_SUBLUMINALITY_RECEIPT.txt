@@ -1,0 +1,22 @@
+D6 SCALAR SUBLUMINALITY — TRANSCRIPTION RECEIPT (2026-12-15)
+===========================================================
+
+Source [C]: Skordis-Zlosnik arXiv:2109.13287 scalar mode speed
+  cs^2 = (2 - K_B)(1 + K_B lambda_s/2)/(K2 K_B)
+and Jacobson & Mattingly 2004 spin-1 front speed
+  s^2 = (2 c1 - c1^2 + c3^2)/(2 c14 (1 - c13))
+as quoted in TARGET_D6_RELATIVISTIC_STABILITY.md closure (2026-09-27).
+
+Cross-check method: exact rational arithmetic (fractions.Fraction) against the
+closure document's quoted evaluations.
+
+threshold at K_B=1/2 lam=1:   15/4 = 3.75   (quoted 3.75)   MATCH
+cs2 at K2=75:                 1/20          (closure: c_s = 67,000 km/s; c/sqrt(20) = 67036 km/s rounds to 67,000)  MATCH
+cs2 at K2=7.5e5:              1/200000      (closure: c_s = 670 km/s; c*sqrt(5e-6) = 670.4 km/s)                  MATCH
+spin-1 at c3=-c1 c4=0:        numerator 2c1, denominator 2c1 -> s^2 = 1 for c1 != 0 (pure algebra)              MATCH
+
+The closed forms transcribed into 05_lean_formalization/AeSTScalarSubluminality.lean
+reproduce the closure document's evaluations exactly in rational arithmetic.
+
+Scope: the mode-speed derivations are NOT re-derived in Lean. What the module
+proves [P] is the inequality algebra given the transcribed formulas.

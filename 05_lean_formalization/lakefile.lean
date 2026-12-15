@@ -144,6 +144,7 @@ lean_lib «ResNovaFormal» where
     `MuStdSelection,
     `MuStdFoundations,
     `AeSTStealthSector,
+    `AeSTScalarSubluminality,
     `PPNLimitsStd,
     `LambdaSBound,
     `PrecessionBound,
