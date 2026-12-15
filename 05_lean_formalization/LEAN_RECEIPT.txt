@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 365
+targets-verified: 377
 target: AGLPIndex.lean
 target: AQUALFirstVariation.lean
 target: AQUALFluxAdditivity.lean
@@ -207,8 +207,20 @@ target: DynamicalWaveSpeed.lean
 target: E6LightSlots.lean
 target: E6TwentySevenSU5.lean
 target: E8Branching.lean
+target: E8CartanDeterminant.lean
+target: E8CartanInverseLaws.lean
+target: E8NormalizedSimpleRootGram.lean
 target: E8Roots.lean
+target: E8SimpleRootCovolume.lean
+target: E8SimpleRootGeneration.lean
+target: E8SimpleRootLatticeBasis.lean
+target: E8SimpleRootLatticeTransport.lean
+target: E8SimpleRootNormalizedTransport.lean
+target: E8SimpleRootRealIndependence.lean
+target: E8ThetaRamanujanBridge.lean
+target: E8ThetaRamanujanHeckeReceipt.lean
 target: EffectiveFluidPacket.lean
+target: EisensteinDeltaCoefficients.lean
 target: EquipartitionRestEnergy.lean
 target: EuclidWeakLensingTheory.lean
 target: ExchangeStep.lean
@@ -375,7 +387,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 972
+axiom-footprints: 1052
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_le_sq_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -725,10 +737,90 @@ axioms: E8Branching.lean 'ResNova.E8Branching.d5_gram_eq_four_cartan' depends on
 axioms: E8Branching.lean 'ResNova.E8Branching.e6_gram_eq_four_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Branching.lean 'ResNova.E8Branching.e8_to_so10_branching' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Branching.lean 'ResNova.E8Branching.su3_gram_eq_four_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanDeterminant.lean 'E8CartanDeterminant.cartanE8_determinant_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanDeterminant.lean 'E8CartanDeterminant.cartanE8_determinant_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanDeterminant.lean 'E8CartanDeterminant.simpleRootGram_determinant_eq_65536' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanDeterminant.lean 'E8CartanDeterminant.simpleRootGram_determinant_eq_four_pow_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanDeterminant.lean 'E8CartanDeterminant.simpleRootGram_eq_four_smul_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_det_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_inverse_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.normalizedSimpleRootRealBasis_dot_eq_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.simpleRootRealBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.simpleRootRealBasis_dot_eq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.e8_root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.gram_eq_four_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.root_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.root_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootCovolume.lean 'ResNova.E8SimpleRootCovolume.doubledE8SimpleRootSpan_covolume_eq_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootCovolume.lean 'ResNova.E8SimpleRootCovolume.normalizedE8SimpleRootSpan_covolume_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootCovolume.lean 'ResNova.E8SimpleRootCovolume.simpleRootMatrixReal_determinant_eq_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootCovolume.lean 'ResNova.E8SimpleRootCovolume.simpleRootRealVec_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootGeneration.lean 'ResNova.E8SimpleRootGeneration.coeffNumerator_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootGeneration.lean 'ResNova.E8SimpleRootGeneration.coeff_eq_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootGeneration.lean 'ResNova.E8SimpleRootGeneration.simpleRoot_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeBasis.lean 'ResNova.E8SimpleRootLatticeBasis.lattice_simpleRootCombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeBasis.lean 'ResNova.E8SimpleRootLatticeBasis.simpleRootCoeff_combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeBasis.lean 'ResNova.E8SimpleRootLatticeBasis.simpleRoot_coefficient_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeBasis.lean 'ResNova.E8SimpleRootLatticeBasis.simpleRoot_lattice_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeTransport.lean 'ResNova.E8SimpleRootLatticeTransport.doubledE8SimpleRootSpan_eq_latticeRealImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeTransport.lean 'ResNova.E8SimpleRootLatticeTransport.realVecOfIntVec_simpleRootCombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootLatticeTransport.lean 'ResNova.E8SimpleRootLatticeTransport.simpleRootRealVec_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootNormalizedTransport.lean 'ResNova.E8SimpleRootNormalizedTransport.normalizedE8SimpleRootSpan_eq_scaledLatticeRealImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootNormalizedTransport.lean 'ResNova.E8SimpleRootNormalizedTransport.normalizedE8SimpleRootSpan_eq_smul_doubledSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootNormalizedTransport.lean 'ResNova.E8SimpleRootNormalizedTransport.normalizedSimpleRootRealBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootMatrixInt_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootMatrixInt_determinant_eq_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootMatrixReal_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootMatrixReal_eq_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootReal_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_coeff1_exact' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_coeff2_exact' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_coeff3_exact' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_initial_differences_exact' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.eisenstein4_cube_initial_coefficients' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.eisenstein4_initial_coefficients' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.eisenstein4_linear_coefficient_matches_e8_root_count' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.eisenstein6_initial_coefficients' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.eisenstein6_square_initial_coefficients' does not depend on any axioms
+axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.ramanujan_tau_initial_coefficients' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.delta_coefficients_q1_to_q6_exact' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.eisenstein4_coefficients_q4_to_q6' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.eisenstein4_cube_coefficients_q4_to_q6' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.eisenstein6_coefficients_q4_to_q6' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.eisenstein6_square_coefficients_q4_to_q6' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.ramanujan_hecke_initial_spot_checks' does not depend on any axioms
+axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.ramanujan_tau_q1_to_q6_values' does not depend on any axioms
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₆_qExpansion_coeff_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₆_qExpansion_coeff_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₆_qExpansion_coeff_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₆_qExpansion_coeff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₆_qExpansion_coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_coeff_of_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.cuspDiscriminant_qExpansion_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_eq_1728_smul_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.eisensteinDeltaNumerator_qExpansion_eq_1728_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.bose_mesner_singlet_quadrupole_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.gglDeltaSigma_btfr_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.gglDeltaSigma_inverse_R_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
