@@ -177,6 +177,7 @@ TARGETS=(
   E8SimpleRootLatticeTransport.lean
   E8SimpleRootNormalizedTransport.lean
   E8NormalizedSimpleRootGram.lean
+  E8NormalizedSimpleRootIntegrality.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
   AeSTHamiltonianLegendre.lean
