@@ -1,0 +1,23 @@
+DRAGGED-BRANCH SYMBOLIC RESIDUALS (Q1 symbolic) — extracted 2026-12-14
+Source: same pipeline as dragged_branch_exact_check.py, but printing each residual
+with Q_1 UNSUBSTITUTED after the multiplier lambda is fixed by the A_t equation.
+v-combination note: everywhere sqrt(2)*sqrt(M)*sqrt(1/r) appears it is the PG river
+velocity sqrt(2M/r) [proved: AeSTDraggedBranchExactness.pg_velocity_factor].
+Cross-check: at Q1 = 1.1 Q0 these reproduce the negative-control column of
+DRAGGED_BRANCH_EXACT_CHECK.txt in exact rational arithmetic (all five MATCH).
+E_f (g_tt): K_2*r**2*(-Q_0**2 + Q_1**2)
+   factored: -K_2*r**2*(Q_0 - Q_1)*(Q_0 + Q_1)
+E_h (g_tr): 2*sqrt(2)*K_2*sqrt(M)*r**2*(-Q_0**2 + Q_1**2)*sqrt(1/r)
+   factored: -2*sqrt(2)*K_2*sqrt(M)*r**2*(Q_0 - Q_1)*(Q_0 + Q_1)*sqrt(1/r)
+E_k (g_rr): K_2*r*(2*M*Q_0**2 - 2*M*Q_1**2 + Q_0**2*r - 2*Q_0*Q_1*r + Q_1**2*r)
+   factored: K_2*r*(Q_0 - Q_1)*(2*M*Q_0 + 2*M*Q_1 + Q_0*r - Q_1*r)
+E_s (areal): 2*K_2*(Q_0 - Q_1)**2
+   factored: 2*K_2*(Q_0 - Q_1)**2
+E_At: 0
+   factored: 0
+E_Ar: 0
+   factored: 0
+E_phi: 6*sqrt(2)*K_2*sqrt(M)*r*(Q_0 - Q_1)*sqrt(1/r)
+   factored: 6*sqrt(2)*K_2*sqrt(M)*r*(Q_0 - Q_1)*sqrt(1/r)
+E_lam (constraint): 0
+   factored: 0

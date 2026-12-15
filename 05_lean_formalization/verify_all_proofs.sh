@@ -135,6 +135,7 @@ TARGETS=(
   MasterEquationCore.lean
   AQUALWeakFormDraft.lean
   AeSTStealthSector.lean
+  AeSTDraggedBranchExactness.lean
   PPNLimitsStd.lean
   LambdaSBound.lean
   PrecessionBound.lean

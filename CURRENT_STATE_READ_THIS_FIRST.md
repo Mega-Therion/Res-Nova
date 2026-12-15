@@ -9,7 +9,7 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-14 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-15 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
 
 **2026-12-14 — readiness score records the O1 and O2 closures, canon unchanged:** `PEER_REVIEW_READINESS.md` now cites the 2026-12-13 O1 derivation-search closure and the O2 coupling closure. The quotable line stays 2/12 [P] (D2, D9). O1 stays [A]; the `2π` identity is not promoted. `ξ = 0.177` stays the measured ratio. **NOT claimed:** a new [P] or a new [D].
@@ -816,6 +816,14 @@ one place, unambiguous, checked first, every time.
   `rfl` on values it *defines* as γ = β = 1, α₁ = α₂ = 0. The "all 8 AeST field-equation residuals vanish
   on PG Schwarzschild" statement rests on the D3 note 7 §34 symbolic check `[D]` and on Skordis &
   Vokrouhlický 2024 `[C]`, not on this module, and applies only if the dragged branch is selected (D7, open).
+- **Upgraded 2026-12-14 — `AeSTDraggedBranchExactness.lean` carries the exactness algebra `[P]`.** The
+  residuals with Q₁ symbolic were extracted in closed form and transcribed; the module proves every metric
+  residual factors exactly through the condensate deviation (Q₀−Q₁), that ALL 8 residuals vanish as
+  polynomial identities at Q₁ = Q₀ (`dragged_branch_exact_at_minimum`), that exactness forces Q₁ = Q₀
+  (`exactness_forces_condensate_minimum`, the areal residual the witness), and off-minimum sharpness.
+  Scope wall: the residual EXPRESSIONS are still CAS-imported `[D]` — the Euler–Lagrange variation is not
+  re-derived in Lean — so D3 §34 reads `[P]` algebraic core on `[D]` transcription legs, still conditional
+  on D7 branch selection.
 
 ### 2. The substrate is V₂(ℝ³) via Cartan triality, NOT V₂₄₀(ℝ^N)
 
