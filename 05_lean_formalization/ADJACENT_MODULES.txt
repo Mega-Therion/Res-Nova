@@ -167,6 +167,12 @@ E8SimpleRootRealIndependence.lean # ADDED 2026-12-15. Exact determinant 256 of
                                  # covolume/unimodularity as a lattice-volume
                                  # theorem, theta modularity, an operator,
                                  # mass gap, or physics. Not Table 2.
+E8SimpleRootLatticeBasis.lean    # ADDED 2026-12-15. Existence and uniqueness
+                                 # of integer simple-root coordinates for the
+                                 # doubled E8 lattice. NOT mathlib Basis/ZLattice
+                                 # packaging, covolume/unimodularity as a
+                                 # lattice-volume theorem, theta modularity,
+                                 # an operator, mass gap, or physics. Not Table 2.
 OctonionHopfShells.lean          # GUT/E8 programme (Safa BLK-1408/1411): octonion
                                  # composition, Hopf-equivariant C^4 -> O isometry,
                                  # CP2 family of quaternion S3 shells, Z3 <= SU(3)
