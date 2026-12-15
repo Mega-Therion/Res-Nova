@@ -1,7 +1,7 @@
 # TARGET — transport the E8 simple-root span back to the corpus lattice
 
-Date: 2026-12-15  
-Agent: Devin  
+Date: 2026-12-15
+Agent: Devin
 Status: lattice-set transport receipt `[P]`; adjacent receipt, canon unchanged
 
 ## Why this rung exists
@@ -45,7 +45,7 @@ This artifact does **not** prove:
 - theta-series modularity, Poisson summation, or `Theta_E8 = E4`;
 - any operator, spectral gap, mass gap, or physical interpretation.
 
-It also does not merge or alter the parallel covolume artifact. A later
+It also does not alter the covolume artifact now present in main. A later
 integration module should import both artifacts and prove the namespace-object
 alignment before transporting covolume or attacking normalized/self-duality
 rungs.
@@ -116,7 +116,7 @@ the fresh full-kernel gate for this integration because this PR touches
 ## Next honest rungs
 
 1. Integrate this transport theorem with the covolume namespace objects after
-   both branches land.
+   this transport branch lands.
 2. Prove the corresponding `1/2`-normalized lattice-set transport theorem.
 3. Formalize the inner-product dual lattice and prove the E8 self-duality
    boundary.

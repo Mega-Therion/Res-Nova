@@ -173,6 +173,7 @@ TARGETS=(
   E8SimpleRootRealIndependence.lean
   E8SimpleRootLatticeBasis.lean
   E8SimpleRootLatticeTransport.lean
+  E8SimpleRootCovolume.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
   AeSTHamiltonianLegendre.lean

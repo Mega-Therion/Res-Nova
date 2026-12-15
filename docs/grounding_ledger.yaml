@@ -429,6 +429,15 @@ modules:
     observable: "none"
     falsifier: "none (finite integer lattice arithmetic; no measurement discriminates until lattice-volume packaging and a physical carrier are independently constructed)"
 
+  - module: E8SimpleRootCovolume
+    tier: STRUCT
+    theorems: 4
+    structures: 30
+    plain_real_defs: 0
+    denotes: "none physical. Mathlib measure/linear-algebra lattice packaging of the E8 simple-root spans: the doubled simple-root integer span has covolume 256 and its half-scaled normalization has covolume 1. No lattice-set transport back to the original InE8Lattice embedding, dual-lattice self-duality, theta series, operator, mass gap, or physical carrier is represented."
+    observable: "none"
+    falsifier: "none (measure-theoretic lattice arithmetic; no measurement discriminates until lattice-set transport, analytic theta structure, and a physical carrier are independently constructed)"
+
   - module: E8SimpleRootLatticeTransport
     tier: ARITH
     theorems: 3
