@@ -188,6 +188,7 @@ TARGETS=(
   BandCircle.lean
   SovereignConstants.lean
   E8ThetaRamanujanBridge.lean
+  E8ThetaRamanujanHeckeReceipt.lean
   BernoulliLegendreShell.lean
   RimOffset.lean
   IharaGraphRH.lean

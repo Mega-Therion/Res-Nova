@@ -665,6 +665,13 @@ E8ThetaRamanujanBridge.lean    # ADDED 2026-12-15. Exact integer coefficient rec
                                  # NOT claimed: modularity, analytic theta identities,
                                  # higher tau coefficients, exceptional-Lie-algebra E6, any
                                  # operator, mass gap, or physical prediction. Not Table 2.
+E8ThetaRamanujanHeckeReceipt.lean # ADDED 2026-12-15. Companion exact integer receipt
+                                 # extending E4^3-E6^2 coefficient arithmetic through q^6
+                                 # and recording finite Hecke spot checks tau(2)tau(3)=tau(6),
+                                 # tau(2)^2-2^11=tau(4). PROVED initial-window arithmetic only,
+                                 # zero unfinished proof terms, no axioms. NOT claimed: general
+                                 # Hecke multiplicativity/recursion, modularity, Deligne bounds,
+                                 # any operator, mass gap, or physical prediction. Not Table 2.
 BernoulliLegendreShell.lean      # Bernoulli-Legendre invariance, AQUAL acoustic anisotropy, D=4
                                  # Weyl Maxwell invariance, DBI membrane tilt (25 thms). Companion
                                  # to E.H.Y.E.H. Folio V; not Table 2.
