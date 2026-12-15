@@ -517,6 +517,9 @@ lean_lib «ResNovaFormal» where
     `EuclidWeakLensingTheory,
     `BandCircle,
     `SovereignConstants,
+    -- ADDED 2026-12-15. Exact initial q-coefficient receipt for the classical
+    -- E8 theta / Eisenstein / Ramanujan discriminant bridge; adjacent arithmetic, not physics.
+    `E8ThetaRamanujanBridge,
     `BernoulliLegendreShell,
     `RimOffset,
     `IharaGraphRH,

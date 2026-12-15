@@ -187,6 +187,7 @@ TARGETS=(
   EuclidWeakLensingTheory.lean
   BandCircle.lean
   SovereignConstants.lean
+  E8ThetaRamanujanBridge.lean
   BernoulliLegendreShell.lean
   RimOffset.lean
   IharaGraphRH.lean
