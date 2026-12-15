@@ -205,6 +205,10 @@ lean_lib «ResNovaFormal» where
     -- E8 lattice; lattice algebra only, not ZLattice/covolume packaging,
     -- theta modularity, or physics.
     `E8SimpleRootLatticeBasis,
+    -- ADDED 2026-12-15. Mathlib ZLattice covolume packaging of the simple-root
+    -- spans: doubled covolume 256 and half-scaled covolume 1; not lattice-set
+    -- transport, self-duality, theta modularity, or physics.
+    `E8SimpleRootCovolume,
     -- ADDED 2026-11-17. Octonionic Complex-Hopf S7 isometry, CP2 quaternionic S3
     -- shells, and Z3 <= SU(3) <= G2 diagonal subalgebra selection (BLK-1408, BLK-1411).
     `OctonionHopfShells,
