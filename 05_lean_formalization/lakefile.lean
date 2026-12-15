@@ -205,6 +205,10 @@ lean_lib «ResNovaFormal» where
     -- E8 lattice; lattice algebra only, not ZLattice/covolume packaging,
     -- theta modularity, or physics.
     `E8SimpleRootLatticeBasis,
+    -- ADDED 2026-12-15. Set-level transport identifying the integer simple-root
+    -- span in real coordinate space with the corpus' doubled E8 lattice image;
+    -- lattice algebra only, not covolume, self-duality, theta modularity, or physics.
+    `E8SimpleRootLatticeTransport,
     -- ADDED 2026-12-15. Mathlib ZLattice covolume packaging of the simple-root
     -- spans: doubled covolume 256 and half-scaled covolume 1; not lattice-set
     -- transport, self-duality, theta modularity, or physics.

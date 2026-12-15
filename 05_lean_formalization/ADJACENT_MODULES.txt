@@ -173,6 +173,12 @@ E8SimpleRootLatticeBasis.lean    # ADDED 2026-12-15. Existence and uniqueness
                                  # packaging, covolume/unimodularity as a
                                  # lattice-volume theorem, theta modularity,
                                  # an operator, mass gap, or physics. Not Table 2.
+E8SimpleRootLatticeTransport.lean # ADDED 2026-12-15. Set-level identification
+                                 # of the integer simple-root span in real
+                                 # coordinate space with the real embedding of
+                                 # the corpus' doubled E8 lattice. NOT covolume,
+                                 # self-duality, theta modularity, an operator,
+                                 # mass gap, or physics. Not Table 2.
 E8SimpleRootCovolume.lean        # ADDED 2026-12-15. Mathlib ZLattice covolume
                                  # packaging of the simple-root spans: doubled
                                  # covolume 256 and half-scaled covolume 1.
