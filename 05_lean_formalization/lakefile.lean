@@ -186,10 +186,17 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-11-11. The E8 root system: 240 roots on the doubled integer
     -- lattice, classification, root-system axioms, simple roots + Cartan matrix.
     `E8Roots,
+    -- ADDED 2026-12-15. Exact finite Cartan/Gram determinant receipt;
+    -- matrix algebra only, not yet lattice generation or unimodularity.
+    `E8CartanDeterminant,
     -- ADDED 2026-11-15. The E8 → SO(10) branching at the weight level:
     -- 248 = (8,1) ⊕ (1,78) ⊕ (3,27) ⊕ (3̄,27̄) under E6 × SU(3), then
     -- E6 ⊃ SO(10) × U(1). Builds on E8Roots.
     `E8Branching,
+    -- ADDED 2026-12-15. Constructive generation of the doubled E8 lattice by
+    -- the eight simple roots; integer-span algebra only, not independence,
+    -- covolume, theta modularity, or physics.
+    `E8SimpleRootGeneration,
     -- ADDED 2026-12-15. Exact simple-root coordinate determinant and real
     -- linear independence; algebraic linear algebra only, not generation,
     -- covolume, theta modularity, or physics.
@@ -527,6 +534,9 @@ lean_lib «ResNovaFormal» where
     -- Companion q^4-q^6 coefficient and initial Hecke spot-check receipt;
     -- adjacent finite arithmetic, not general Hecke theory or physics.
     `E8ThetaRamanujanHeckeReceipt,
+    -- ADDED 2026-12-15. Pinned-mathlib analytic discriminant coefficient
+    -- receipt through q^6; modular-form arithmetic only, not lattice theta.
+    `EisensteinDeltaCoefficients,
     `BernoulliLegendreShell,
     `RimOffset,
     `IharaGraphRH,

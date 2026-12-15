@@ -167,7 +167,9 @@ TARGETS=(
   ListInitialAlgebra.lean
   BinaryPrefixBasis.lean
   E8Roots.lean
+  E8CartanDeterminant.lean
   E8Branching.lean
+  E8SimpleRootGeneration.lean
   E8SimpleRootRealIndependence.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
@@ -190,6 +192,7 @@ TARGETS=(
   SovereignConstants.lean
   E8ThetaRamanujanBridge.lean
   E8ThetaRamanujanHeckeReceipt.lean
+  EisensteinDeltaCoefficients.lean
   BernoulliLegendreShell.lean
   RimOffset.lean
   IharaGraphRH.lean
