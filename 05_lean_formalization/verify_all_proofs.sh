@@ -171,6 +171,7 @@ TARGETS=(
   E8Branching.lean
   E8SimpleRootGeneration.lean
   E8SimpleRootRealIndependence.lean
+  E8SimpleRootLatticeBasis.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
   AeSTHamiltonianLegendre.lean
