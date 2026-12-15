@@ -106,7 +106,7 @@ theorem spin1_speed_sq_eq_one {c1 : ℝ} (hc1 : c1 ≠ 0) :
 
 /- Scope markers. -/
 
-/-- The mode-speed formulas are re-derived in Lean. -/
+/-- Scope marker for the unproved mode-speed derivations; the proposition is `False` because those derivations are not re-derived in Lean. -/
 def mode_speed_derivation_in_lean : Prop := False
 
 theorem no_mode_speed_derivation_in_lean : ¬ mode_speed_derivation_in_lean :=

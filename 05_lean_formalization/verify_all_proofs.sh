@@ -134,7 +134,9 @@ TARGETS=(
   MuStdFoundations.lean
   MasterEquationCore.lean
   AQUALWeakFormDraft.lean
-  AeSTStealthSector.lean \
+  AeSTStealthSector.lean
+  AeSTDraggedBranchExactness.lean
+  AeSTC2LiftAlphaBound.lean
   AeSTScalarSubluminality.lean
   PPNLimitsStd.lean
   LambdaSBound.lean
