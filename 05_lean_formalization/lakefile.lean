@@ -189,6 +189,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-15. Exact finite Cartan/Gram determinant receipt;
     -- matrix algebra only, not yet lattice generation or unimodularity.
     `E8CartanDeterminant,
+    -- ADDED 2026-12-15. Inverse-free integer Cartan inverse laws from det=1;
+    -- matrix algebra only, not lattice self-duality, theta modularity, or physics.
+    `E8CartanInverseLaws,
     -- ADDED 2026-11-15. The E8 → SO(10) branching at the weight level:
     -- 248 = (8,1) ⊕ (1,78) ⊕ (3,27) ⊕ (3̄,27̄) under E6 × SU(3), then
     -- E6 ⊃ SO(10) × U(1). Builds on E8Roots.
@@ -217,6 +220,9 @@ lean_lib «ResNovaFormal» where
     -- simple-root span with the standard real image of the corpus' doubled E8
     -- lattice; lattice algebra only, not self-duality, theta modularity, or physics.
     `E8SimpleRootNormalizedTransport,
+    -- ADDED 2026-12-15. Normalized simple-root Gram matrix in real coordinates;
+    -- lattice algebra only, not dual-lattice self-duality, theta modularity, or physics.
+    `E8NormalizedSimpleRootGram,
     -- ADDED 2026-11-17. Octonionic Complex-Hopf S7 isometry, CP2 quaternionic S3
     -- shells, and Z3 <= SU(3) <= G2 diagonal subalgebra selection (BLK-1408, BLK-1411).
     `OctonionHopfShells,
