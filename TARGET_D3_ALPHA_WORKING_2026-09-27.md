@@ -759,3 +759,25 @@ screening that uses only AeST's own fields, with no new operators. In the dragge
 at all, because the MOND channel is off. The duality screening S(η) of paper §6 is therefore not required
 for Cassini. It becomes an alternative that predicts differently for MW satellites: dragged gives Newtonian,
 S(η) gives near-MOND.
+
+## 35. Boundary certificate: the uncompensated uniform-gradient matrix has no static zero mode `[D]`; compensation design `[O]`
+Files: `exploration/d3_alpha/zero_mode_boundary_certificate.py`,
+`exploration/d3_alpha/ZERO_MODE_BOUNDARY_CERTIFICATE_K275.json`, and
+`exploration/d3_alpha/ZERO_MODE_COMPENSATED_BACKGROUND_DESIGN.md`.
+
+At the exact rational test point `x = 3/4` (`J' = 3/5`, `2YJ'' = 48/125`,
+`g = 10731/200000000`, `k = 100`, `qbar = 0`, `omega = 0`, with `K_B = 1/2`,
+`K2 = 75`, `Q0 = 1/10`):
+
+- at `g = 0` the static re-slicing direction `du_z = i k Lambda`,
+  `δφ = -Q0 Lambda` is an exact null vector in both par/perp matrices, and the finite-field rank
+  certificate gives exact rank 9/nullity 1;
+- at the nonzero uniform gradient both matrices have finite-field rank 10 with determinant residues 277401
+  (parallel) and 674900 (perpendicular) modulo 1000033, certifying exact rank 10/nullity 0 over `Q(i)`.
+
+The flat static-shift residual at nonzero `g` is concentrated in `h00,hzz,uz` (parallel) or `h0x,hxz,ux`
+(perpendicular). This is therefore an exact boundary on the uncompensated local matrix, not numerical noise.
+It does **not** decide the spiral branch. It says the `qbar`-offset inertia measurement cannot yet be treated
+as the homogeneous zero-mode inertia of a consistent local MOND background. The next honest computation is the
+compensated-background operator of the design note, followed by direct `∇²ϕ`-lift extraction. Until then
+the spiral row remains undetermined, exactly as scoped in §26.

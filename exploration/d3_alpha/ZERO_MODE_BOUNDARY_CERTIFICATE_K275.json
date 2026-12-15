@@ -1,0 +1,112 @@
+{
+  "artifact": "d3_alpha uncompensated uniform-gradient zero-mode boundary certificate",
+  "boundary_statement": "For both propagation orientations, the uncompensated uniform-gradient constrained matrix is exactly invertible at omega=0 at this test point. The static re-slicing direction is an exact null mode at g=0 but is not a homogeneous zero mode for nonzero g. This is a boundary on the uncompensated local matrix, not a decision of the spiral held/dragged branch.",
+  "directions": {
+    "par": {
+      "flat_g0": {
+        "exact_null_vector": true,
+        "exact_nullity_certified": 1,
+        "exact_rank_certified": 9,
+        "finite_field_determinant_residue": 0,
+        "finite_field_rank": 9,
+        "static_shift_vector": {
+          "all_other_components": 0,
+          "phi": "-Q0*Lambda",
+          "uz": "i*k*Lambda"
+        }
+      },
+      "matrix_snapshot": "zero_mode_matrix_par_K275.snapshot.json",
+      "matrix_snapshot_sha256": "61d40caeb7cbd5fb99b7244bcec9b74a853be441f84ad041035ceb1e345d44e9",
+      "uniform_gradient": {
+        "exact_full_rank_certified": true,
+        "exact_nullity_certified": 0,
+        "finite_field_determinant_residue": 277401,
+        "finite_field_rank": 10,
+        "static_shift_residual_rows": [
+          {
+            "coefficient": "3959739*I/50000000",
+            "row": "h00"
+          },
+          {
+            "coefficient": "-32193*I/12500000",
+            "row": "hzz"
+          },
+          {
+            "coefficient": "42491959209*I/500000000000000",
+            "row": "uz"
+          }
+        ]
+      }
+    },
+    "perp": {
+      "flat_g0": {
+        "exact_null_vector": true,
+        "exact_nullity_certified": 1,
+        "exact_rank_certified": 9,
+        "finite_field_determinant_residue": 0,
+        "finite_field_rank": 9,
+        "static_shift_vector": {
+          "all_other_components": 0,
+          "phi": "-Q0*Lambda",
+          "uz": "i*k*Lambda"
+        }
+      },
+      "matrix_snapshot": "zero_mode_matrix_perp_K275.snapshot.json",
+      "matrix_snapshot_sha256": "a7e0b6cd1a05d150b7ddb737982dd36973df11a983eedb959721e5954cc46ca2",
+      "uniform_gradient": {
+        "exact_full_rank_certified": true,
+        "exact_nullity_certified": 0,
+        "finite_field_determinant_residue": 674900,
+        "finite_field_rank": 10,
+        "static_shift_residual_rows": [
+          {
+            "coefficient": "32193/20000",
+            "row": "h0x"
+          },
+          {
+            "coefficient": "-32193*I/12500000",
+            "row": "hxz"
+          },
+          {
+            "coefficient": "32193/20000",
+            "row": "ux"
+          }
+        ]
+      }
+    }
+  },
+  "evidence_class": "[D] exact linear algebra at one rational test point; not a physical branch decision",
+  "field_order": [
+    "h00",
+    "h0x",
+    "h0z",
+    "hxx",
+    "hyy",
+    "hzz",
+    "hxz",
+    "ux",
+    "uz",
+    "phi"
+  ],
+  "finite_field": {
+    "imaginary_unit_check": "350504^2 = -1 mod 1000033",
+    "imaginary_unit_residue": 350504,
+    "method": "exact rational-complex matrix entries are reduced modulo p; nonzero rank/determinant residues imply the corresponding exact statements over Q(i)",
+    "prime": 1000033
+  },
+  "matrix_constants": {
+    "K2": "75",
+    "K_B": "1/2",
+    "Q0": "1/10"
+  },
+  "test_point": {
+    "Jl_2YJpp": "48/125",
+    "Jp": "3/5",
+    "g": "10731/200000000",
+    "k": "100",
+    "note": "x=3/4 makes sqrt(1+x^2)=5/4, so every substituted coefficient is exact rational; g is the documented terminating decimal 3/4*(2*3.577e-5)",
+    "omega": "0",
+    "qbar": "0",
+    "x": "3/4"
+  }
+}

@@ -384,6 +384,24 @@ modules:
     observable: "none"
     falsifier: "none"
 
+  - module: E8ThetaRamanujanBridge
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. Exact integer arithmetic for the first three coefficients of normalized Eisenstein series products E4^3 and E6^2, and equality of the first E4 coefficient with the finite E8 root count enumerated in SovereignConstants. The analytic theta/Eisenstein identities are imported classical context only and are not proved in Lean; no modular form, lattice theta series as an analytic object, operator, or physical mass gap is represented."
+    observable: "none"
+    falsifier: "none (finite integer arithmetic; no measurement discriminates until an analytic operator or physical carrier is independently constructed)"
+
+  - module: E8ThetaRamanujanHeckeReceipt
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. Exact integer arithmetic extending the Eisenstein coefficient convolution receipt through q^6 and finite initial Hecke spot checks. No modular form, lattice theta series as an analytic object, general Hecke theorem, operator, or physical mass gap is represented."
+    observable: "none"
+    falsifier: "none (finite integer arithmetic; no measurement discriminates until an analytic operator or physical carrier is independently constructed)"
+
   - module: RapidityEquipartition
     tier: ARITH
     theorems: 4
