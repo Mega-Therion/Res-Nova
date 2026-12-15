@@ -173,6 +173,12 @@ E8SimpleRootLatticeBasis.lean    # ADDED 2026-12-15. Existence and uniqueness
                                  # packaging, covolume/unimodularity as a
                                  # lattice-volume theorem, theta modularity,
                                  # an operator, mass gap, or physics. Not Table 2.
+E8SimpleRootCovolume.lean        # ADDED 2026-12-15. Mathlib ZLattice covolume
+                                 # packaging of the simple-root spans: doubled
+                                 # covolume 256 and half-scaled covolume 1.
+                                 # NOT lattice-set transport, self-duality,
+                                 # theta modularity, an operator, mass gap,
+                                 # or physics. Not Table 2.
 OctonionHopfShells.lean          # GUT/E8 programme (Safa BLK-1408/1411): octonion
                                  # composition, Hopf-equivariant C^4 -> O isometry,
                                  # CP2 family of quaternion S3 shells, Z3 <= SU(3)
