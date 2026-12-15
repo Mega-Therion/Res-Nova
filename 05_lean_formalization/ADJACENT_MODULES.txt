@@ -153,6 +153,13 @@ E8Roots.lean                     # GUT/E8 programme: the 240-root system and
 E8Branching.lean                 # GUT/E8 programme: E8 -> E6 x SU(3) ->
                                  # SO(10) weight-level branching. Builds on
                                  # E8Roots. Scoped here 2026-11-17.
+E8SimpleRootRealIndependence.lean # ADDED 2026-12-15. Exact determinant 256 of
+                                 # the doubled simple-root coordinate matrix and
+                                 # real linear independence of the eight simple
+                                 # roots. NOT lattice generation by itself,
+                                 # covolume/unimodularity as a lattice-volume
+                                 # theorem, theta modularity, an operator,
+                                 # mass gap, or physics. Not Table 2.
 OctonionHopfShells.lean          # GUT/E8 programme (Safa BLK-1408/1411): octonion
                                  # composition, Hopf-equivariant C^4 -> O isometry,
                                  # CP2 family of quaternion S3 shells, Z3 <= SU(3)

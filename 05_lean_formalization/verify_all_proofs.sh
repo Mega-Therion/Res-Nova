@@ -168,6 +168,7 @@ TARGETS=(
   BinaryPrefixBasis.lean
   E8Roots.lean
   E8Branching.lean
+  E8SimpleRootRealIndependence.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
   AeSTHamiltonianLegendre.lean
