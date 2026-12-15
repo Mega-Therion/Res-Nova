@@ -40,7 +40,7 @@
 | **F8** | Empirical Provenance & Out-of-Sample Validation | `[D]` Cross-Validation / Bootstrap | `02_galaxy_dynamics/A0_MEASUREMENT.json` | 171 galaxies (3,375 points), bootstrap + honest CV |
 | **F9** | Kerr Rapidity Equipartition & Sovereign Spin Ceiling | `[P]` (algebra) / `[O]` (dynamical action) | `06_unification_and_spin/rapidity_uniqueness_proof.py`, `two_channel_ceiling_proof.py` | Exact $\operatorname{arsinh}(1) = \ln(1+\sqrt{2}) = \operatorname{artanh}(1/\sqrt{2})$ and $\chi_s = \sqrt{\sqrt{2}-1/2} \approx 0.956145$ verified `[P]` at 100 dps |
 | **F10** | Canonical $\mu_{\text{std}}$ Foundations, Gradient Characteristic Speed & Monopole Tail (corrected 2026-09-30) | `[P]` Kernel Verified / `[D]` Ephemerides | `05_lean_formalization/MuStdFoundations.lean`, `scripts/verify_mu_std_cassini_and_limits.py` | Derivative identity $F_{\text{std}}'=x\mu_{\text{std}}$, strict convexity $F_{\text{std}}''>0$, P(X)-completion speed along the gradient $c_\parallel^2 = xF''/F' = (x^2+2)/(x^2+1) \in (1,2]$ (**superluminal**), and Saturn monopole tail $1-\mu_{\text{std}} \le 2\times10^{-12}$ `[P]`. **Retracted:** "$c_s^2\in[1/2,1)$, subluminal" (was $1/c_\parallel^2$) and "Cassini clearance" (monopole ≠ $\gamma-1$; EFE quadrupole fails) |
-| **F11** | AeST Stealth / Dragged Branch Exact GR Sector & Vanishing Residuals (scope corrected 2026-09-30) | `[D]` Symbolic CAS (residuals) / `[P]` Kernel (kinematic identities only) / `[C]` Skordis & Vokrouhlický 2024 | `exploration/d3_alpha/dragged_branch_exact_check.py`, `05_lean_formalization/AeSTStealthSector.lean` | All 8 field-equation residuals vanish on PG Schwarzschild at $F_Q(Q_0)=0$ and not at $Q_1 = 1.1Q_0$ (negative control) `[D]`. The Lean module proves only $P^{00}=0$, $\mathcal{Y}=0$, $Q=Q_0$; its PPN theorems are `rfl` on defined values. Applies only on the dragged branch (D7 branch selection `[O]`) |
+| **F11** | AeST Stealth / Dragged Branch Exact GR Sector & Vanishing Residuals (scope corrected 2026-09-30; algebraic core upgraded 2026-12-14) | `[D]` Symbolic CAS (residual expressions) / `[P]` Kernel (kinematic identities + exactness/necessity algebra) / `[C]` Skordis & Vokrouhlický 2024 | `exploration/d3_alpha/dragged_branch_exact_check.py`, `05_lean_formalization/AeSTStealthSector.lean` | All 8 field-equation residuals vanish on PG Schwarzschild at $F_Q(Q_0)=0$ and not at $Q_1 = 1.1Q_0$ (negative control) `[D]`. The Lean module proves only $P^{00}=0$, $\mathcal{Y}=0$, $Q=Q_0$; its PPN theorems are `rfl` on defined values. Applies only on the dragged branch (D7 branch selection `[O]`) |
 
 ---
 
@@ -236,10 +236,11 @@ The common $2\pi$ cancels identically in this standalone-scale comparison, givin
 > `ring`, and its PPN theorems are `rfl` on values it defines. The result holds only on the dragged
 > branch; branch selection is open (D7).
 
-* **Epistemic Classification:** `[D]` Symbolic CAS Verification (residuals) / `[P]` Lean (kinematic identities only)
+* **Epistemic Classification:** `[D]` Symbolic CAS Verification (residual expressions) / `[P]` Lean (kinematic identities + algebraic exactness core + c₂-lift exclusion algebra, upgraded 2026-12-14/15)
 * **File Paths:**
   - [`exploration/d3_alpha/dragged_branch_exact_check.py`](exploration/d3_alpha/dragged_branch_exact_check.py)
   - [`05_lean_formalization/AeSTStealthSector.lean`](05_lean_formalization/AeSTStealthSector.lean)
+  - [`05_lean_formalization/AeSTDraggedBranchExactness.lean`](05_lean_formalization/AeSTDraggedBranchExactness.lean)
   - [`05_lean_formalization/AeSTC2LiftAlphaBound.lean`](05_lean_formalization/AeSTC2LiftAlphaBound.lean) (c₂-lift exclusion algebra, added 2026-12-15)
   - [`PEER_REVIEW_READINESS.md`](PEER_REVIEW_READINESS.md) §1 Target D3
 * **Lean identities (`AeSTStealthSector.lean`):**
@@ -250,6 +251,16 @@ The common $2\pi$ cancels identically in this standalone-scale comparison, givin
   - Evaluated on Painlevé–Gullstrand Schwarzschild geometry with radial inflow $v = \sqrt{2M/r}$, non-zero expansion $\theta = -(3/2)\sqrt{2M/r^3}$, and $\phi = Q_0 T$.
   - All 8 Euler–Lagrange field equation residuals ($E_f, E_h, E_k, E_s, E_{A_t}, E_{A_r}, E_\phi, E_\lambda$) vanish identically to 0 at the condensate minimum ($F_Q(Q_0)=0$).
   - Negative control (re-run 2026-09-30, exit 0): with $Q_1 = 1.1\,Q_0$ five residuals are nonzero, so the check is not vacuous.
+* **Lean algebraic exactness core (`AeSTDraggedBranchExactness.lean`, added 2026-12-14):**
+  - The residuals with $Q_1$ symbolic were extracted from the same CAS harness in closed form and transcribed: $E_f = K_2 r^2(Q_1^2-Q_0^2)$, $E_h = 2K_2 r^2 v(Q_1^2-Q_0^2)$, $E_k = K_2 r(2M Q_0^2 - 2M Q_1^2 + Q_0^2 r - 2Q_0Q_1 r + Q_1^2 r)$, $E_s = 2K_2(Q_0-Q_1)^2$, $E_\varphi = 6K_2 r v(Q_0-Q_1)$, $E_{A_t}=E_{A_r}=E_\lambda=0$ identically, where $v$ denotes $\sqrt{2}\sqrt{M}\sqrt{1/r}$. Transcription cross-checked against the $Q_1 = 1.1\,Q_0$ negative-control column.
+  - `pg_velocity_factor`: the transcription variable is exactly the PG river velocity, $\sqrt{2}\sqrt{M}\sqrt{1/r} = \sqrt{2M/r}$ — proved, not asserted.
+  - `residF_factored` / `residH_factored` / `residK_factored`: every metric residual factors exactly through the condensate deviation $(Q_0-Q_1)$, matching the CAS `sp.factor` output.
+  - `dragged_branch_exact_at_minimum` `[P]`: ALL eight residuals vanish as polynomial identities at $Q_1 = Q_0$ — exact algebra, not numerical cancellation. This is the machine-checked content of "the metric can be exactly GR on the dragged branch".
+  - `exactness_forces_condensate_minimum` `[P]`: the necessity direction — if the branch is exact and $K_2 \neq 0$, then $Q_1 = Q_0$; the areal residual $E_s = 2K_2(Q_0-Q_1)^2$ alone is the witness.
+  - `residS/F/H/Phi_ne_zero_off_minimum` `[P]`: sharpness — off the minimum the residuals are nonzero under positivity, so the exactness is genuinely conditional on the condensate sitting at its minimum.
+  - `lamDragged` / `lamDragged_at_minimum`: transcription of the multiplier fixed by the $A_t$ equation; only its algebraic normalization is machine-checked.
+  - **Scope wall, unchanged:** the Euler–Lagrange variation producing the residual expressions is NOT re-derived in Lean (`eulerLagrange_variation_in_lean` sealed `False`); the expressions remain CAS-imported `[D]`. What is `[P]` is the exactness and necessity algebra GIVEN those expressions. No Einstein-tensor statement, no PPN derivation, and branch selection (D7) remains open.
+
 * **Lean c₂-lift exclusion algebra (`AeSTC2LiftAlphaBound.lean`, added 2026-12-15):** the complementary exclusion — lifting the static-branch zero mode with a $c_2(\nabla\cdot A)^2$ term makes $\alpha_1, \alpha_2$ defined, and they are excluded. The pipeline output $\alpha_1 = -4c_{14,\mathrm{eff}}$, $c_{14,\mathrm{eff}} = (K_B\lambda_s + 2)/(1+\lambda_s)$ (independent of $c_2$ and $\mathcal{K}_2$) is transcribed `[D]`; the module proves `[P]` the split form and exact excess $c_{14,\mathrm{eff}} - K_B = (2-K_B)/(1+\lambda_s)$ (`c14eff_minus_KB`), the floor $c_{14,\mathrm{eff}} \ge K_B$ for $0 \le K_B \le 2$, $\lambda_s \ge 0$ (`c14eff_ge_KB`), its monotone approach in $\lambda_s$ (`c14eff_antitone`), the magnitude bound $|\alpha_1| \ge 4K_B$ (`alpha1_abs_bound`), and at the Skordis–Złośnik point $K_B = 1/2$ the exclusion $|\alpha_1| \ge 2 = 20000\times 10^{-4}$ against LLR's $10^{-4}$ (`alpha1_sz_point_excluded`) — the c₂-lifted static branch is excluded by more than four orders of magnitude. The PPN extraction itself is not re-derived in Lean (sealed in-module); validated numerically against Foster–Jacobson 2006, transcription cross-checked in exact rational arithmetic at three parameter points (6/6 MATCH, `exploration/d3_alpha/C2LIFT_ALPHA1_BOUND_RECEIPT.txt`).
 
 

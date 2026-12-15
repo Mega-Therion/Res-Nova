@@ -816,6 +816,14 @@ one place, unambiguous, checked first, every time.
   `rfl` on values it *defines* as γ = β = 1, α₁ = α₂ = 0. The "all 8 AeST field-equation residuals vanish
   on PG Schwarzschild" statement rests on the D3 note 7 §34 symbolic check `[D]` and on Skordis &
   Vokrouhlický 2024 `[C]`, not on this module, and applies only if the dragged branch is selected (D7, open).
+- **Upgraded 2026-12-14 — `AeSTDraggedBranchExactness.lean` carries the exactness algebra `[P]`.** The
+  residuals with Q₁ symbolic were extracted in closed form and transcribed; the module proves every metric
+  residual factors exactly through the condensate deviation (Q₀−Q₁), that ALL 8 residuals vanish as
+  polynomial identities at Q₁ = Q₀ (`dragged_branch_exact_at_minimum`), that exactness forces Q₁ = Q₀
+  (`exactness_forces_condensate_minimum`, the areal residual the witness), and off-minimum sharpness.
+  Scope wall: the residual EXPRESSIONS are still CAS-imported `[D]` — the Euler–Lagrange variation is not
+  re-derived in Lean — so D3 §34 reads `[P]` algebraic core on `[D]` transcription legs, still conditional
+  on D7 branch selection.
 - **Added 2026-12-15 — `AeSTC2LiftAlphaBound.lean` carries the c₂-lift exclusion algebra `[P]`.** The
   c₂(∇·A)² lift of the static-branch zero mode makes α₁, α₂ defined and excluded: with the transcribed
   pipeline output α₁ = −4c₁₄,eff, c₁₄,eff = (K_B λ_s + 2)/(1+λ_s) `[D]`, the module proves the exact
