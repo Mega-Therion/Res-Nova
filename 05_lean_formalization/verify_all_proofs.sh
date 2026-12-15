@@ -170,6 +170,7 @@ TARGETS=(
   E8CartanDeterminant.lean
   E8Branching.lean
   E8SimpleRootGeneration.lean
+  E8SimpleRootRealIndependence.lean
   OctonionHopfShells.lean
   AeSTWeakFieldCondensate.lean
   AeSTHamiltonianLegendre.lean

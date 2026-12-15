@@ -197,6 +197,10 @@ lean_lib «ResNovaFormal» where
     -- the eight simple roots; integer-span algebra only, not independence,
     -- covolume, theta modularity, or physics.
     `E8SimpleRootGeneration,
+    -- ADDED 2026-12-15. Exact simple-root coordinate determinant and real
+    -- linear independence; algebraic linear algebra only, not generation,
+    -- covolume, theta modularity, or physics.
+    `E8SimpleRootRealIndependence,
     -- ADDED 2026-11-17. Octonionic Complex-Hopf S7 isometry, CP2 quaternionic S3
     -- shells, and Z3 <= SU(3) <= G2 diagonal subalgebra selection (BLK-1408, BLK-1411).
     `OctonionHopfShells,

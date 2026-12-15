@@ -411,6 +411,15 @@ modules:
     observable: "none"
     falsifier: "none (finite integer lattice arithmetic; no measurement discriminates until an analytic operator or physical carrier is independently constructed)"
 
+  - module: E8SimpleRootRealIndependence
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical. Exact finite integer/real linear algebra for the doubled E8 simple-root coordinate matrix: determinant 256 and real linear independence of the eight simple roots. No lattice-generation theorem by itself, covolume/unimodularity as a lattice-volume theorem, theta series, operator, mass gap, or physical carrier is represented."
+    observable: "none"
+    falsifier: "none (finite matrix arithmetic and algebraic linear independence; no measurement discriminates until lattice packaging and a physical carrier are independently constructed)"
+
   - module: EisensteinDeltaCoefficients
     tier: STRUCT
     theorems: 30
