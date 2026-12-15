@@ -52,6 +52,7 @@ noncomputable def alpha1 (KB lam : ℝ) : ℝ := -4 * c14eff KB lam
 /-- Split form: c₁₄,eff = K_B + (2 − K_B)/(1 + λ_s). -/
 theorem c14eff_split (KB lam : ℝ) (hlam : lam ≠ -1) :
     c14eff KB lam = KB + (2 - KB) / (1 + lam) := by
+  have h1 : (1 : ℝ) + lam ≠ 0 := fun hz => hlam (by linarith)
   unfold c14eff
   field_simp
   ring
@@ -92,7 +93,7 @@ theorem alpha1_abs_bound {KB lam : ℝ} (hKB0 : 0 ≤ KB) (hKB2 : KB ≤ 2) (hla
   have hfloor := c14eff_ge_KB hKB2 hlam
   have hpos : 0 ≤ c14eff KB lam := le_trans hKB0 hfloor
   unfold alpha1
-  rw [abs_neg, abs_of_nonneg (by positivity : (0:ℝ) ≤ 4 * c14eff KB lam)]
+  rw [neg_mul, abs_neg, abs_of_nonneg (mul_nonneg (by norm_num) hpos)]
   linarith
 
 /-- The exclusion at the Skordis–Złośnik point K_B = 1/2: for every λ_s ≥ 0,
@@ -104,11 +105,11 @@ theorem alpha1_sz_point_excluded {lam : ℝ} (hlam : 0 ≤ lam) :
   norm_num at h ⊢
   exact h
 
-/-- Independence note, definitional: `c14eff` and `alpha1` take no c₂ or 𝒦₂ argument.
+/- Independence note, definitional: `c14eff` and `alpha1` take no c₂ or 𝒦₂ argument.
 The pipeline's row-by-row numeric independence is `[D]`; in this module the
 independence is literal — there is nothing to vary. -/
 
-/-- Scope markers. -/
+/- Scope markers. -/
 
 /-- The PPN extraction α₁ = −4 c₁₄,eff is re-derived in Lean. -/
 def ppn_extraction_in_lean : Prop := False
