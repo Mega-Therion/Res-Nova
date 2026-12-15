@@ -197,6 +197,11 @@ E8NormalizedSimpleRootGram.lean   # ADDED 2026-12-15. Normalized real Gram matri
                                  # matrix. Generator-level lattice algebra only.
                                  # NOT dual-lattice self-duality, theta
                                  # modularity, or physics. Not Table 2.
+E8NormalizedSimpleRootIntegrality.lean # ADDED 2026-12-15. Integrality of real
+                                 # coordinate inner products across the integer
+                                 # normalized simple-root span. Lattice algebra
+                                 # only. NOT the dual converse, self-duality,
+                                 # theta modularity, or physics. Not Table 2.
 OctonionHopfShells.lean          # GUT/E8 programme (Safa BLK-1408/1411): octonion
                                  # composition, Hopf-equivariant C^4 -> O isometry,
                                  # CP2 family of quaternion S3 shells, Z3 <= SU(3)
