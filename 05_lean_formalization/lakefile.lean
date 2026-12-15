@@ -190,6 +190,10 @@ lean_lib «ResNovaFormal» where
     -- 248 = (8,1) ⊕ (1,78) ⊕ (3,27) ⊕ (3̄,27̄) under E6 × SU(3), then
     -- E6 ⊃ SO(10) × U(1). Builds on E8Roots.
     `E8Branching,
+    -- ADDED 2026-12-15. Constructive generation of the doubled E8 lattice by
+    -- the eight simple roots; integer-span algebra only, not independence,
+    -- covolume, theta modularity, or physics.
+    `E8SimpleRootGeneration,
     -- ADDED 2026-11-17. Octonionic Complex-Hopf S7 isometry, CP2 quaternionic S3
     -- shells, and Z3 <= SU(3) <= G2 diagonal subalgebra selection (BLK-1408, BLK-1411).
     `OctonionHopfShells,
