@@ -1,0 +1,27 @@
+C2-LIFT ALPHA1 BOUND — TRANSCRIPTION RECEIPT (2026-12-15)
+=========================================================
+
+Source [D]: TARGET_D3_ALPHA_WORKING_2026-09-27.md section 29 and
+exploration/d3_alpha/aest_c2_ppn_pipeline.py — the linearized Einstein-aether
+PPN pipeline validated against Foster-Jacobson 2006 (generic c's, 3 coupling
+sets, exact) and GR. Result: alpha1 = -4 c14_eff with
+c14_eff = (K_B lambda_s + 2)/(1 + lambda_s), independent of c2 and K2.
+
+Cross-check method: exact rational arithmetic (fractions.Fraction) against the
+alpha1 values printed in AEST_C2_NUMERIC.txt (K2 = 0 rows; alpha1 is constant
+across c2 and K2 within each (K_B, lambda_s) block, consistent with the
+documented independence).
+
+K_B=1/2 lam=1:   c14_eff=5/4  alpha1=-5     vs numeric -5     MATCH
+                 c14 - K_B = 3/4  = (2-K_B)/(1+lam)          MATCH
+K_B=1/4 lam=2:   c14_eff=5/6  alpha1=-10/3  vs numeric -10/3 MATCH
+                 c14 - K_B = 7/12 = (2-K_B)/(1+lam)          MATCH
+K_B=1   lam=1/2: c14_eff=5/3  alpha1=-20/3  vs numeric -20/3 MATCH
+                 c14 - K_B = 2/3  = (2-K_B)/(1+lam)          MATCH
+
+6/6 exact rational matches. The closed form transcribed into
+05_lean_formalization/AeSTC2LiftAlphaBound.lean reproduces the pipeline output
+exactly at all tested parameter points.
+
+Scope: the PPN extraction itself is NOT re-derived in Lean. What the module
+proves [P] is the bound algebra given the transcribed closed form.
