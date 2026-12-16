@@ -866,7 +866,9 @@ one place, unambiguous, checked first, every time.
   Formalizes the Will–Nordtvedt PPN inversion (`ppn_inversion`), the `B`-independence of `α₁`
   (`alpha1_eq_neg_two_A_div_u0_sub_eight`), the extraction `α₁ = −4c₁₄,eff` from `A/u₀ = 2c₁₄,eff − 4`
   (`alpha1_from_c14eff`), and the GR validation point `a_V = −7/2, a_W = −1/2, α₁ = α₂ = 0`
-  (`gr_ppn_vanishes`).
+  (`gr_ppn_vanishes`). This supersedes the immediately preceding extraction scope wall for the
+  inversion/extraction algebra only; the pipeline variation that produces `A/u₀` and branch
+  selection remain outside the Lean theorem boundary.
 
 ### 2. The substrate is V₂(ℝ³) via Cartan triality, NOT V₂₄₀(ℝ^N)
 

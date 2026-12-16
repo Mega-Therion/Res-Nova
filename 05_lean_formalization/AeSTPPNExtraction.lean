@@ -78,4 +78,9 @@ theorem gr_ppn_vanishes (u0 : ℝ) (hu0 : u0 ≠ 0) :
   unfold aV_from_amplitudes aW_from_amplitudes extract_alpha1 extract_alpha2
   refine ⟨?_, ?_, ?_, ?_⟩ <;> field_simp <;> ring
 
+#print axioms ppn_inversion
+#print axioms alpha1_eq_neg_two_A_div_u0_sub_eight
+#print axioms alpha1_from_c14eff
+#print axioms gr_ppn_vanishes
+
 end ResNova.AeSTPPNExtraction
