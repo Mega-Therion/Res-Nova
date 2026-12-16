@@ -146,6 +146,7 @@ lean_lib «ResNovaFormal» where
     `AeSTStealthSector,
     `AeSTDraggedBranchExactness,
     `AeSTC2LiftAlphaBound,
+    `AeSTPPNExtraction,
     `AeSTScalarSubluminality,
     `PPNLimitsStd,
     `LambdaSBound,
