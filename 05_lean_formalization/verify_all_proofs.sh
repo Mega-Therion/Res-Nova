@@ -201,6 +201,7 @@ TARGETS=(
   E8ThetaRamanujanBridge.lean
   E8ThetaRamanujanHeckeReceipt.lean
   EisensteinDeltaCoefficients.lean
+  E8ThetaInitialCoefficients.lean
   BernoulliLegendreShell.lean
   RimOffset.lean
   IharaGraphRH.lean

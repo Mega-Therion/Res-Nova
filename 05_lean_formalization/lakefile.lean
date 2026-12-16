@@ -566,6 +566,9 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-15. Pinned-mathlib analytic discriminant coefficient
     -- receipt through q^6; modular-form arithmetic only, not lattice theta.
     `EisensteinDeltaCoefficients,
+    -- ADDED 2026-12-16. Initial finite E8 lattice-shell comparison with
+    -- actual E4 q-expansion coefficients; no analytic theta modularity.
+    `E8ThetaInitialCoefficients,
     `BernoulliLegendreShell,
     `RimOffset,
     `IharaGraphRH,
