@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 377
+targets-verified: 378
 target: AGLPIndex.lean
 target: AQUALFirstVariation.lean
 target: AQUALFluxAdditivity.lean
@@ -210,6 +210,7 @@ target: E8Branching.lean
 target: E8CartanDeterminant.lean
 target: E8CartanInverseLaws.lean
 target: E8NormalizedSimpleRootGram.lean
+target: E8NormalizedSimpleRootIntegrality.lean
 target: E8Roots.lean
 target: E8SimpleRootCovolume.lean
 target: E8SimpleRootGeneration.lean
@@ -387,7 +388,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 1052
+axiom-footprints: 1059
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_le_sq_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -748,6 +749,13 @@ axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_mul_inverse' depe
 axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.normalizedSimpleRootRealBasis_dot_eq_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.simpleRootRealBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.simpleRootRealBasis_dot_eq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_int_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_int_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_integral_of_mem_normalizedSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedSimpleRootIntegrality.lean 'ResNova.E8NormalizedSimpleRootIntegrality.dotReal_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.e8_root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.gram_eq_four_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8Roots.lean 'ResNova.E8Roots.root_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
