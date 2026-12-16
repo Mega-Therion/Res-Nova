@@ -226,6 +226,10 @@ lean_lib «ResNovaFormal» where
     -- ADDED 2026-12-15. Integrality of normalized simple-root span inner products;
     -- lattice algebra only, not the dual converse, self-duality, theta modularity, or physics.
     `E8NormalizedSimpleRootIntegrality,
+    -- ADDED 2026-12-16. Inverse-coefficient converse and coordinate self-duality
+    -- of the normalized simple-root span. NOT theta modularity, Poisson
+    -- summation, Theta_E8=E4, an operator, a mass gap, or physics.
+    `E8NormalizedLatticeSelfDuality,
     -- ADDED 2026-11-17. Octonionic Complex-Hopf S7 isometry, CP2 quaternionic S3
     -- shells, and Z3 <= SU(3) <= G2 diagonal subalgebra selection (BLK-1408, BLK-1411).
     `OctonionHopfShells,

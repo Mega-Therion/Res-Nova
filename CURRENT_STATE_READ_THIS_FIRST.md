@@ -9,8 +9,10 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-15 (UTC). The audit-cycle state below supersedes
+**Last verified against the physics:** 2026-12-16 (UTC). The audit-cycle state below supersedes
 any pre-2026-09-16 substrate claim not updated by it.
+
+**2026-12-16 — normalized E8 coordinate self-duality receipt [P] adjacent, canon unchanged:** `E8NormalizedLatticeSelfDuality.lean` proves the inverse-coefficient converse `mem_normalizedSpan_of_forall_generator_dot_integral`: a real coordinate vector integral against every normalized simple root lies in `normalizedE8SimpleRootSpan`. With the merged span-integrality theorem, that span equals its coordinate dual, and transport identifies the dual with `normalizedE8LatticeRealImage`. The span is the already-proved covolume-`1` object. **NOT claimed:** theta modularity, Poisson summation, `Theta_E8=E4`, an operator, a mass gap, or any physics. See `TARGET_E8_NORMALIZED_LATTICE_SELF_DUALITY.md`; adjacent, not manuscript core.
 
 **2026-12-15 — E8 simple-root covolume receipt [P] adjacent, canon unchanged:** `E8SimpleRootCovolume.lean` packages the independent doubled simple roots as a mathlib real basis, restricts that basis to an integer `ZLattice` basis, and proves covolume `256` for the doubled simple-root span and covolume `1` after the standard `1/2` scaling. **NOT claimed:** the separate set transport identifying these mathlib spans with the real embedding of `InE8Lattice`, dual-lattice self-duality, theta modularity, Poisson summation, `Theta_E8=E4`, an operator/mass gap, or any physics. See `TARGET_E8_SIMPLE_ROOT_COVOLUME.md`; adjacent, not manuscript core.
 
