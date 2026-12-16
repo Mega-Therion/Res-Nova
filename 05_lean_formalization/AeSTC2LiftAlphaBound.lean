@@ -111,10 +111,11 @@ independence is literal — there is nothing to vary. -/
 
 /- Scope markers. -/
 
-/-- The PPN extraction α₁ = −4 c₁₄,eff is re-derived in Lean. -/
-def ppn_extraction_in_lean : Prop := False
+/-- This bound module does not itself re-derive the PPN extraction
+α₁ = −4 c₁₄,eff. That extraction leg is now carried by `AeSTPPNExtraction`. -/
+def ppn_extraction_in_this_module : Prop := False
 
-theorem no_ppn_extraction_in_lean : ¬ ppn_extraction_in_lean :=
+theorem no_ppn_extraction_in_this_module : ¬ ppn_extraction_in_this_module :=
   fun h => nomatch h
 
 #print axioms c14eff_split
