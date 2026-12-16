@@ -746,6 +746,13 @@ EisensteinDeltaCoefficients.lean # ADDED 2026-12-15. Pinned-mathlib analytic
                                  # Jacobi discriminant identity; coefficients are finite exact
                                  # arithmetic. NOT lattice theta modularity, general tau/Hecke
                                  # theory, an operator, mass gap, or physics. Not Table 2.
+E8ThetaInitialCoefficients.lean  # ADDED 2026-12-16. Finite doubled-lattice
+                                 # zero/first-shell comparison joined to actual
+                                 # pinned-mathlib E4 coefficients 1 and 240.
+                                 # Coefficient-level consistency only. NOT theta
+                                 # modularity, Poisson summation, full
+                                 # Theta_E8=E4, q^2+ shell counts, an operator,
+                                 # mass gap, or physics. Not Table 2.
 BernoulliLegendreShell.lean      # Bernoulli-Legendre invariance, AQUAL acoustic anisotropy, D=4
                                  # Weyl Maxwell invariance, DBI membrane tilt (25 thms). Companion
                                  # to E.H.Y.E.H. Folio V; not Table 2.
