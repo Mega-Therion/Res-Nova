@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 378
+targets-verified: 379
 target: AGLPIndex.lean
 target: AQUALFirstVariation.lean
 target: AQUALFluxAdditivity.lean
@@ -209,6 +209,7 @@ target: E6TwentySevenSU5.lean
 target: E8Branching.lean
 target: E8CartanDeterminant.lean
 target: E8CartanInverseLaws.lean
+target: E8NormalizedLatticeSelfDuality.lean
 target: E8NormalizedSimpleRootGram.lean
 target: E8NormalizedSimpleRootIntegrality.lean
 target: E8Roots.lean
@@ -388,7 +389,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 1059
+axiom-footprints: 1073
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_le_sq_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -746,6 +747,20 @@ axioms: E8CartanDeterminant.lean 'E8CartanDeterminant.simpleRootGram_eq_four_smu
 axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_det_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_inverse_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8CartanInverseLaws.lean 'E8CartanInverseLaws.cartanE8_mul_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.basisCoord_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.cast_inverse_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.dotReal_basis_eq_cartan_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.dotReal_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.dotReal_sum_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.dual_subset_normalizedSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.generatorIntegralSet_eq_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.generatorIntegral_of_mem_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.mem_dual_of_generatorIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.mem_normalizedSpan_of_forall_generator_dot_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.mul_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.normalizedE8LatticeRealImage_eq_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.normalizedE8SimpleRootSpan_eq_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8NormalizedLatticeSelfDuality.lean 'ResNova.E8NormalizedLatticeSelfDuality.normalizedSpan_subset_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.normalizedSimpleRootRealBasis_dot_eq_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.simpleRootRealBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8NormalizedSimpleRootGram.lean 'ResNova.E8NormalizedSimpleRootGram.simpleRootRealBasis_dot_eq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
