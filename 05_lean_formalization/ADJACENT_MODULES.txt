@@ -202,6 +202,14 @@ E8NormalizedSimpleRootIntegrality.lean # ADDED 2026-12-15. Integrality of real
                                  # normalized simple-root span. Lattice algebra
                                  # only. NOT the dual converse, self-duality,
                                  # theta modularity, or physics. Not Table 2.
+E8NormalizedLatticeSelfDuality.lean # ADDED 2026-12-16. Generator-tested
+                                 # inverse-coefficient converse and equality of
+                                 # the normalized simple-root span with its
+                                 # coordinate dual, transported to the
+                                 # half-scaled corpus lattice image. NOT theta
+                                 # modularity, Poisson summation, Theta_E8=E4,
+                                 # an operator, a mass gap, or physics.
+                                 # Not Table 2.
 OctonionHopfShells.lean          # GUT/E8 programme (Safa BLK-1408/1411): octonion
                                  # composition, Hopf-equivariant C^4 -> O isometry,
                                  # CP2 family of quaternion S3 shells, Z3 <= SU(3)
