@@ -1,0 +1,127 @@
+{
+  "tier": "[C] conjecture",
+  "spec": "GGB-1 v3+v4 frozen",
+  "n_galaxies": 171,
+  "flags": {
+    "gas_sigma_missing": 1.0,
+    "efe_missing": 1.0,
+    "lambda_policy": "lambda:=0 (EFE unidentified); K1/K2 scored on kappa term alone"
+  },
+  "kernel_0.05Rd": {
+    "n_points": 3375,
+    "kappa": 0.060498213225255316,
+    "kappa_sigma": 0.00022914082153690677,
+    "a_dagger": 1.1996034456478166e-10,
+    "a_dagger_rar": 8.767785897060143e-11,
+    "chi2_ggb1": 205284.87807985628,
+    "chi2_rar": 238139.6247601877,
+    "chi2_baryons": 1607978.539324706,
+    "BIC_ggb1": 205301.1263810629,
+    "BIC_rar": 238147.748910791,
+    "BIC_baryons": 1607978.539324706,
+    "dBIC_vs_rar": -32846.622529728105,
+    "clipped_fraction_mean": 0.0997457413423352,
+    "clipped_fraction_max": 0.5555555555555556,
+    "regime_residuals": {
+      "bulge_dominated": {
+        "n": 15,
+        "median_resid": -0.07200721092470985
+      },
+      "gas_dominated": {
+        "n": 17,
+        "median_resid": -0.06305519321392161
+      },
+      "dwarf_slow_rising": {
+        "n": 61,
+        "median_resid": -0.25603391187608615
+      },
+      "other": {
+        "n": 78,
+        "median_resid": -0.06535937844532569
+      }
+    }
+  },
+  "kernel_0.1Rd": {
+    "n_points": 3375,
+    "kappa": 0.058653548640120894,
+    "kappa_sigma": 0.00022317050302016035,
+    "a_dagger": 1.1996034456478166e-10,
+    "a_dagger_rar": 8.767785897060143e-11,
+    "chi2_ggb1": 205918.4208175211,
+    "chi2_rar": 238139.6247601877,
+    "chi2_baryons": 1607978.539324706,
+    "BIC_ggb1": 205934.66911872773,
+    "BIC_rar": 238147.748910791,
+    "BIC_baryons": 1607978.539324706,
+    "dBIC_vs_rar": -32213.079792063276,
+    "clipped_fraction_mean": 0.10088555510781477,
+    "clipped_fraction_max": 0.5555555555555556,
+    "regime_residuals": {
+      "bulge_dominated": {
+        "n": 15,
+        "median_resid": -0.07701874616388338
+      },
+      "gas_dominated": {
+        "n": 17,
+        "median_resid": -0.06691960122308416
+      },
+      "dwarf_slow_rising": {
+        "n": 61,
+        "median_resid": -0.25731037563406645
+      },
+      "other": {
+        "n": 78,
+        "median_resid": -0.07201610221713661
+      }
+    }
+  },
+  "kernel_0.2Rd": {
+    "n_points": 3375,
+    "kappa": 0.05467825328816206,
+    "kappa_sigma": 0.00021255196153712933,
+    "a_dagger": 1.1996034456478166e-10,
+    "a_dagger_rar": 8.767785897060143e-11,
+    "chi2_ggb1": 208816.70945557352,
+    "chi2_rar": 238139.6247601877,
+    "chi2_baryons": 1607978.539324706,
+    "BIC_ggb1": 208832.95775678015,
+    "BIC_rar": 238147.748910791,
+    "BIC_baryons": 1607978.539324706,
+    "dBIC_vs_rar": -29314.79115401086,
+    "clipped_fraction_mean": 0.09726889483384006,
+    "clipped_fraction_max": 0.5555555555555556,
+    "regime_residuals": {
+      "bulge_dominated": {
+        "n": 15,
+        "median_resid": -0.06993691130082169
+      },
+      "gas_dominated": {
+        "n": 17,
+        "median_resid": -0.07476996077588005
+      },
+      "dwarf_slow_rising": {
+        "n": 61,
+        "median_resid": -0.25974369937479125
+      },
+      "other": {
+        "n": 78,
+        "median_resid": -0.07156879200724209
+      }
+    }
+  },
+  "cassini": {
+    "mechanism": "S_tilde = d ln(Sigma_tilde+floor)/d ln r -> 0 outside baryonic disk; no galactic Sigma gradient at Saturn => correction = 0",
+    "predicted_anomaly_ms2": 0.0,
+    "bound_ms2": 1e-14,
+    "verdict": "pass (K5)"
+  },
+  "kill_criteria": {
+    "K1_kappa_neg_significant": false,
+    "K2_BIC_not_worse_plus10": true,
+    "K3_global_only": true,
+    "K4_lensing": "not scored (no lensing dataset; single-potential no-slip)",
+    "K5_cassini": true,
+    "K6_kernel_invariant": false
+  },
+  "verdict": "GGB-1 killed: see criteria"
+}
