@@ -756,6 +756,8 @@ lean_lib «ResNovaFormal» where
     `WindingW,
     `ax_GenerationIndex,
     `yang_mills_sovereign,
+    `SovereignGovernor,
+    `GoldenThreadPolicy,
   ]
 
 /-!

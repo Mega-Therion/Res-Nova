@@ -1114,3 +1114,7 @@ TorsionfulModularHamiltonian.lean
 WindingW.lean
 ax_GenerationIndex.lean
 yang_mills_sovereign.lean
+
+# --- Untitled Essays #1-#3 formal closure ---
+SovereignGovernor.lean           # Untitled Essay #2: fail-closed §4.6 state machine, empty decryption domain, 2-of-3 collusion boundary, Watcher Game threshold + C>=D vacuity (9 theorems, 0 sorry).
+GoldenThreadPolicy.lean          # Untitled Essay #3: 3-of-5 multisig quorum & correlated-pair bound, 4-act separation, KERI pre-rotation under injective H, Pareto gate (9 theorems, 0 sorry).
