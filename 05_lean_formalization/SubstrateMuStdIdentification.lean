@@ -61,8 +61,67 @@ theorem non_derivation_contract (p x μ : ℝ)
     μ = mu_std x ∧ AQUALConstitutiveConvention ResNova.MuStdUniqueness.F_std mu_std :=
   ⟨odds_algebra_mu_std p x μ hA1 hA2, aqual_constitutive_integral⟩
 
+/-! ## Three Equivalent Selector Faces (`BLK-3409`) & Two-Parameter ODE Separation -/
+
+/-- Group-theoretic / rapidity face (`BLK-3409`):
+    If `x = sinh η` and `μ = tanh η`, then `μ = mu_std x`. -/
+theorem rapidity_selector_gives_mu_std (η x μ : ℝ)
+    (hx : x = Real.sinh η) (hmu : μ = Real.tanh η) :
+    μ = mu_std x := by
+  rw [hmu, hx, Real.tanh_eq_sinh_div_cosh]
+  unfold mu_std
+  have hcosh_pos : 0 < Real.cosh η := Real.cosh_pos η
+  have hid : 1 + Real.sinh η ^ 2 = Real.cosh η ^ 2 := by
+    linarith [Real.cosh_sq_sub_sinh_sq η]
+  rw [hid, Real.sqrt_sq hcosh_pos.le]
+
+/-- Kinematic face (`BLK-3409`):
+    If `γ > 0`, `γ^2 * (1 - β^2) = 1`, `x = γ * β`, and `μ = β`, then `μ = mu_std x`. -/
+theorem kinematic_selector_gives_mu_std (γ β x μ : ℝ)
+    (hγ : 0 < γ) (hrel : γ ^ 2 * (1 - β ^ 2) = 1)
+    (hx : x = γ * β) (hmu : μ = β) :
+    μ = mu_std x := by
+  rw [hmu, hx]
+  unfold mu_std
+  have hid : 1 + (γ * β) ^ 2 = γ ^ 2 := by linarith
+  rw [hid, Real.sqrt_sq hγ.le]
+  have hγ_ne : γ ≠ 0 := hγ.ne'
+  field_simp [hγ_ne]
+
+/-- Energetic face (`BLK-3409`):
+    The hyperbolic dispersion `E(x) = sqrt(1 + x^2)` has derivative `mu_std x`. -/
+theorem dispersion_deriv_gives_mu_std (x : ℝ) :
+    HasDerivAt (fun t : ℝ => Real.sqrt (1 + t ^ 2)) (mu_std x) x := by
+  have hpos : 0 < 1 + x ^ 2 := by positivity
+  have hbase : HasDerivAt (fun t : ℝ => 1 + t ^ 2) (2 * x) x :=
+    ((hasDerivAt_const x (1 : ℝ)).add (hasDerivAt_pow 2 x)).congr_deriv (by norm_num)
+  have hsqrt := hbase.sqrt hpos.ne'
+  convert hsqrt using 1
+  unfold mu_std
+  have hsqrt_ne : Real.sqrt (1 + x ^ 2) ≠ 0 := (Real.sqrt_pos.mpr hpos).ne'
+  field_simp [hsqrt_ne]
+
+/-- Bet correction (`BLK-3409`):
+    The simple MOND law `μ₁(x) = x / (1 + x)` satisfies `μ₁'(x) = (1 - μ₁(x)) ^ 2`
+    rather than `(1 - μ₁(x)^2)^κ`, and at `x = 1` its derivative `1/4` disagrees with
+    `(1 - (1/2)^2)^2 = 9/16`. -/
+theorem mu_one_satisfies_p1_ode_not_p2 (x : ℝ) (hx : 0 ≤ x) :
+    HasDerivAt (fun t : ℝ => t / (1 + t)) ((1 - x / (1 + x)) ^ 2) x ∧
+    (1 - (1 : ℝ) / (1 + 1)) ^ 2 ≠ (1 - ((1 : ℝ) / (1 + 1)) ^ 2) ^ 2 := by
+  constructor
+  · have hden_ne : 1 + x ≠ 0 := by linarith
+    have hden : HasDerivAt (fun t : ℝ => 1 + t) 1 x :=
+      ((hasDerivAt_const x (1 : ℝ)).add (hasDerivAt_id x)).congr_deriv (by norm_num)
+    have hdiv := (hasDerivAt_id x).div hden hden_ne
+    exact hdiv.congr_deriv (by simp only [id_eq]; field_simp [hden_ne]; ring)
+  · norm_num
+
 #print axioms odds_algebra_mu_std
 #print axioms aqual_constitutive_integral
 #print axioms non_derivation_contract
+#print axioms rapidity_selector_gives_mu_std
+#print axioms kinematic_selector_gives_mu_std
+#print axioms dispersion_deriv_gives_mu_std
+#print axioms mu_one_satisfies_p1_ode_not_p2
 
 end SubstrateMuStdIdentification
