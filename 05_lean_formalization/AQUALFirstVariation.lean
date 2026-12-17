@@ -362,6 +362,154 @@ theorem aqual_stationary_iff_weakSolution {n : ℕ} (Ω : Set (Point n)) (a0 G :
       hgPhi hgv hF_int hb_int hsrc_int
     exact h1.congr_deriv (hsol.2.2 v hadmv).2.2
 
+
+/-!
+## G.O.D./AQUAL band pullback and local response coefficients
+
+The physical identification of the chiral coordinate with mu_std(g/a0) remains
+conditional. The results below prove the algebraic pullback and a conservative
+ellipticity enclosure for the local flux-Jacobian eigenvalues only.
+-/
+namespace GODAQUALBandPullback
+
+open ResNova.MuStdUniqueness
+noncomputable section
+
+def chiralBandKappa : ℝ := Real.sqrt (91 / 100)
+def accelerationBandUpper : ℝ := Real.sqrt 91 / 3
+def muStdLogSlope (x : ℝ) : ℝ := x * deriv mu_std x / mu_std x
+
+theorem mu_std_deriv_explicit (x : ℝ) :
+    deriv mu_std x = 1 / Real.sqrt (1 + x ^ 2) ^ 3 := by
+  have hquot :=
+    (hasDerivAt_id x).div (hasDerivAt_sqrt_one_add_sq x) (sqrt_one_add_sq_ne x)
+  have hsq := sq_sqrt_one_add_sq x
+  have hvalue :
+      (1 * Real.sqrt (1 + x ^ 2) -
+        x * (x / Real.sqrt (1 + x ^ 2))) / Real.sqrt (1 + x ^ 2) ^ 2 =
+      1 / Real.sqrt (1 + x ^ 2) ^ 3 := by
+    field_simp [sqrt_one_add_sq_ne x]
+    rw [hsq]
+    ring
+  have h := hquot.congr_deriv hvalue
+  exact h.deriv
+
+theorem mu_std_log_slope_exact (x : ℝ) (hx : 0 < x) :
+    muStdLogSlope x = 1 / (1 + x ^ 2) := by
+  unfold muStdLogSlope
+  rw [mu_std_deriv_explicit]
+  unfold mu_std
+  have hsquare := sq_sqrt_one_add_sq x
+  field_simp [hx.ne', sqrt_one_add_sq_ne x]
+  rw [hsquare]
+  ring
+
+theorem mu_std_at_unit :
+    mu_std 1 = 1 / Real.sqrt 2 := by
+  simp [mu_std]
+
+theorem chiralBandKappa_sq :
+    chiralBandKappa ^ 2 = 91 / 100 := by
+  unfold chiralBandKappa
+  rw [Real.sq_sqrt (by norm_num : (0 : ℝ) ≤ 91 / 100)]
+
+theorem mu_std_at_band_upper :
+    mu_std accelerationBandUpper = chiralBandKappa := by
+  have hsqrt91 : (Real.sqrt 91) ^ 2 = 91 :=
+    Real.sq_sqrt (by norm_num : (0 : ℝ) ≤ 91)
+  have hrad :
+      1 + (Real.sqrt 91 / 3) ^ 2 = (10 / 3 : ℝ) ^ 2 := by
+    rw [div_pow, hsqrt91]
+    norm_num
+  have hroot :
+      Real.sqrt (1 + (Real.sqrt 91 / 3) ^ 2) = (10 / 3 : ℝ) := by
+    rw [hrad, Real.sqrt_sq (by norm_num : (0 : ℝ) ≤ 10 / 3)]
+  unfold mu_std accelerationBandUpper chiralBandKappa
+  rw [hroot]
+  field_simp
+  ring
+
+def aqualTransverseEigenvalue (x : ℝ) : ℝ := mu_std x
+def aqualParallelEigenvalue (x : ℝ) : ℝ :=
+  mu_std x * (1 + 1 / (1 + x ^ 2))
+
+lemma mu_std_bounds_on_unit_ray {x : ℝ} (hx : 1 ≤ x) :
+    0 < mu_std x ∧ mu_std x ≤ 1 := by
+  have hs : 0 < Real.sqrt (1 + x ^ 2) := sqrt_one_add_sq_pos x
+  have hxpos : 0 < x := lt_of_lt_of_le zero_lt_one hx
+  have habs : |mu_std x| ≤ 1 := by
+    rw [mu_std, abs_div, abs_of_nonneg (Real.sqrt_nonneg _), div_le_one hs]
+    exact Real.abs_le_sqrt (by nlinarith [sq_nonneg x])
+  constructor
+  · unfold mu_std
+    positivity
+  · exact le_trans (le_abs_self _) habs
+
+lemma mu_std_lower_on_unit_ray {x : ℝ} (hx : 1 ≤ x) :
+    1 / Real.sqrt 2 ≤ mu_std x := by
+  have hx2 : 1 ≤ x ^ 2 := by nlinarith
+  have hmu2 : mu_std x ^ 2 = x ^ 2 / (1 + x ^ 2) := by
+    unfold mu_std
+    rw [div_pow, sq_sqrt_one_add_sq]
+  have hden : 0 < 1 + x ^ 2 := by positivity
+  have hfrac : 1 / 2 ≤ x ^ 2 / (1 + x ^ 2) := by
+    rw [le_div_iff₀ hden]
+    nlinarith
+  have htarget2 : (1 / Real.sqrt 2) ^ 2 = 1 / 2 := by
+    rw [div_pow, Real.sq_sqrt (by norm_num : (0 : ℝ) ≤ 2)]
+    norm_num
+  have htargetpos : 0 < 1 / Real.sqrt 2 := by positivity
+  have hmupos : 0 < mu_std x := (mu_std_bounds_on_unit_ray hx).1
+  by_contra hnot
+  have hlt : mu_std x < 1 / Real.sqrt 2 := lt_of_not_ge hnot
+  have hprod : 0 < (1 / Real.sqrt 2 - mu_std x) *
+      (1 / Real.sqrt 2 + mu_std x) :=
+    mul_pos (sub_pos.mpr hlt) (add_pos htargetpos hmupos)
+  rw [show (1 / Real.sqrt 2 - mu_std x) *
+      (1 / Real.sqrt 2 + mu_std x) =
+      (1 / Real.sqrt 2) ^ 2 - mu_std x ^ 2 by ring] at hprod
+  nlinarith [hmu2]
+
+theorem aqual_eigenvalues_uniformly_elliptic {x : ℝ} (hx : 1 ≤ x) :
+    (1 / Real.sqrt 2 ≤ aqualTransverseEigenvalue x ∧
+      aqualTransverseEigenvalue x ≤ 3 / 2) ∧
+    (1 / Real.sqrt 2 ≤ aqualParallelEigenvalue x ∧
+      aqualParallelEigenvalue x ≤ 3 / 2) := by
+  have hmu := mu_std_bounds_on_unit_ray hx
+  have hmulower := mu_std_lower_on_unit_ray hx
+  have hden : 0 < 1 + x ^ 2 := by positivity
+  have hL0 : 0 ≤ 1 / (1 + x ^ 2) := by positivity
+  have hparallel_lower :
+      mu_std x ≤ mu_std x * (1 + 1 / (1 + x ^ 2)) := by
+    nlinarith [hmu.1, hL0]
+  have hparallel_upper :
+      mu_std x * (1 + 1 / (1 + x ^ 2)) ≤ 3 / 2 := by
+    calc
+      mu_std x * (1 + 1 / (1 + x ^ 2))
+          ≤ 1 * (1 + 1 / (1 + x ^ 2)) :=
+            mul_le_mul_of_nonneg_right hmu.2 (by linarith)
+      _ ≤ 1 * (3 / 2) := by
+            apply mul_le_mul_of_nonneg_left
+            · rw [div_le_iff₀ hden]
+              nlinarith
+            · norm_num
+      _ = 3 / 2 := by ring
+  constructor
+  · constructor
+    · exact hmulower
+    · exact le_trans hmu.2 (by norm_num)
+  · constructor
+    · exact le_trans hmulower hparallel_lower
+    · exact hparallel_upper
+
+#print axioms mu_std_deriv_explicit
+#print axioms mu_std_log_slope_exact
+#print axioms mu_std_at_unit
+#print axioms mu_std_at_band_upper
+#print axioms aqual_eigenvalues_uniformly_elliptic
+
+end GODAQUALBandPullback
+
 #print axioms MasterEquation.AQUAL.abs_mu_std_le_one
 #print axioms MasterEquation.AQUAL.mu_std_le_one
 #print axioms MasterEquation.AQUAL.continuous_F_std
