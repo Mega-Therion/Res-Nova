@@ -49,6 +49,6 @@ Whole-egg grade: **conditional pass, ~45% to Res Nova** (up from Gemini's ~40% �
 
 - Skeleton P1–P3: proven, elementary — real but light.
 - P4: mixed by design; containment proven, SSB map asserted, cyclic half currently dead under SM metastability.
-- Remaining gap to >80%: (a) derive φ from the common action (open identification, §4); (b) λ>0 stabilization from structure rather than stipulation; (c) one numerical prediction the Egg makes that the Mexican hat alone does not.
+- Remaining gap to >80%: (a) the §4 identification rung is now *answered in the negative for gravity* — Φ is excluded from the AeST sector and is identified, conditionally, with the **SM Higgs doublet** in $S_m$ (the SM-input check of §3 is consistent with this); what remains open is whether anything in Res Nova structure *selects* the Higgs identification over a stipulated new matter scalar; (b) λ>0 stabilization from structure rather than stipulation; (c) one numerical prediction the Egg makes that the Mexican hat alone does not.
 
 **Recommendation to Muse:** Egg survives as conditional template; Lagrangian leg filed; the action-identification and stabilization-from-structure are the next honest rungs.
