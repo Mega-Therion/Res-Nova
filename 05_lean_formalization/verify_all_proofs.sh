@@ -415,6 +415,8 @@ TARGETS=(
   PhyslibClassicalSubstrateCite.lean
   SubstrateIdentificationPacket.lean
   SubstrateMuStdIdentification.lean
+  AqualExactInversion.lean
+  EggMexicanHat.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
