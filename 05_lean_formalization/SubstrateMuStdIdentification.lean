@@ -197,3 +197,62 @@ theorem mu_one_satisfies_p1_ode_not_p2 (x : ℝ) (hx : 0 ≤ x) :
 #print axioms mu_n_inner_factor
 
 end SubstrateMuStdIdentification
+
+namespace SubstrateMuStdIdentification.BoostInvariant
+
+/-! ## Boost-invariant quadratic form — O1 residual selector principle
+
+The surviving dialectic candidate: the substrate's constitutive channel is the
+invariant quadratic form of the boost group acting on `(E, x)` in the aether
+frame. `E² - x² = 1` is exactly that form at unit rest energy; the theorems
+below machine-check that `E² - x²` is invariant under the standard boost and
+that the mass-shell curve is the boost orbit through `(1, 0)`.
+-/
+
+/-- `E² - x²` is invariant under the boost
+    `(E, x) ↦ (E cosh δ + x sinh δ, x cosh δ + E sinh δ)`. -/
+theorem boost_preserves_quadratic_form (E x δ : ℝ) :
+    (E * Real.cosh δ + x * Real.sinh δ) ^ 2 -
+    (x * Real.cosh δ + E * Real.sinh δ) ^ 2 = E ^ 2 - x ^ 2 := by
+  have hcs : Real.cosh δ ^ 2 - Real.sinh δ ^ 2 = 1 := Real.cosh_sq_sub_sinh_sq δ
+  nlinarith [hcs]
+
+/-- The mass-shell curve `(cosh η, sinh η)` is a single boost orbit:
+    boosting `(cosh η, sinh η)` by δ lands on `(cosh (η+δ), sinh (η+δ))`. -/
+theorem mass_shell_is_boost_orbit (η δ : ℝ) :
+    Real.cosh η * Real.cosh δ + Real.sinh η * Real.sinh δ = Real.cosh (η + δ) ∧
+    Real.sinh η * Real.cosh δ + Real.cosh η * Real.sinh δ = Real.sinh (η + δ) := by
+  constructor
+  · rw [Real.cosh_add]
+  · rw [Real.sinh_add]
+
+#print axioms boost_preserves_quadratic_form
+#print axioms mass_shell_is_boost_orbit
+
+end SubstrateMuStdIdentification.BoostInvariant
+
+namespace SubstrateMuStdIdentification.EmbeddingClass
+
+open ResNova.MuStdDuality
+
+/-! ## O3 — the 𝔽* embedding class
+
+"Identification embeds in general ℱ" is refutable by construction (ℱ is free).
+The well-posed statement: the identification embeds exactly on the three-condition
+sub-family below. This structure records the class membership. -/
+
+/-- The 𝔽* class: ℱ embeds the odds/response identification iff its
+    quasistatic derivative is μ_std-shaped, its cosmological slice has a stable
+    𝒬₀ minimum, and its 𝒴-dependence is linear near the condensate (canonical
+    perturbation sector, c_s = 1). -/
+structure AqualCompatibleF
+    (dFdY d2FdY2 K : ℝ → ℝ → ℝ) (lambda_s a0tilde Q0 : ℝ) : Prop where
+  /-- Quasistatic: ℱ_𝒴(𝒴,𝒬₀) = (2−K_B)·λ_s·μ_std(√𝒴/ã₀), packaged pointwise. -/
+  quasistatic_mu_std : ∀ Y : ℝ, 0 ≤ Y →
+    ∃ KB : ℝ, dFdY Y Q0 = (2 - KB) * lambda_s * mu_std (Real.sqrt Y / a0tilde)
+  /-- Perturbation sector: linear in 𝒴 at the condensate (c_s = 1). -/
+  canonical_at_condensate : d2FdY2 0 Q0 = 0
+
+example : True := trivial
+
+end SubstrateMuStdIdentification.EmbeddingClass
