@@ -279,6 +279,8 @@ TARGETS=(
   WindingW.lean
   ax_GenerationIndex.lean
   yang_mills_sovereign.lean
+  SovereignGovernor.lean
+  GoldenThreadPolicy.lean
   ChyrenLogic/Basic.lean
   ChyrenLogic/Decoherence.lean
   ChyrenLogic/Fidelity_Theta_Proof.lean
