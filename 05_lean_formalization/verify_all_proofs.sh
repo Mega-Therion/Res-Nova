@@ -414,6 +414,7 @@ TARGETS=(
   EffectiveFluidPacket.lean
   PhyslibClassicalSubstrateCite.lean
   SubstrateIdentificationPacket.lean
+  SubstrateMuStdIdentification.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
