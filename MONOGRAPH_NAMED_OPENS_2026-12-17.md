@@ -15,6 +15,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 - **Statement:** derive the acceleration scale `a₀` from Res Nova structure rather than importing it as an empirical input.
 - **Evidence state:** live fitted value `a₀ = 1.1607×10⁻¹⁰ m/s²` [D empirical]; SPARC bootstrap ceiling 1.295×10⁻¹⁰; Manus's `a₀ = 1.116×10⁻¹⁰` axiom superseded/struck. `ξ = a₀/(cH₀) = 0.177` is a measured ratio, not a derived coupling.
 - **Protocol locked:** `exploration/a0_z_protocol_amendment_v2.md` — H0/H1/H2 separated, exact AQUAL inversion `x(y) = √((y²+y√(y²+4))/2)`, preregistered discrimination target σ_η < 1/3 (≥3σ between η=0 and η=1); fails closed to inconclusive.
+- **Inversion now machine-checked [P]:** `AqualExactInversion.lean` — `inversion_solves` (the stated x(y) satisfies x·μ_std(x)=y), `inversion_unique` (no other non-negative x does), `xOfY_left_inverse`; axioms std-3.
 - **Closes when:** a₀ is computed from the common action's parameters and matches the measured band, or the measured band falsifies the computation.
 
 ## O3 — AeST general embedding  `[named open]`
@@ -25,6 +26,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 ## O4 — Egg Φ selection within the matter sector  `[named open — identification narrowed]`
 - **Statement:** determine whether Res Nova structure selects the SM Higgs doublet (rather than a stipulated new matter scalar) as the Egg's Φ.
 - **Evidence state:** identification *answered in the negative for gravity* — AeST's φ is shift-symmetric and cannot carry a Mexican-hat potential (breaks shift symmetry, destroys the dust+Λ slice). Φ therefore lives in `S_m`; SM-input check reproduces v=246 GeV, T_c≈160 GeV (consistency, not prediction). Egg survives as conditional template, grade ~45%.
+- **Potential math now machine-checked [P]:** `EggMexicanHat.lean` — `mexican_hat_vacuum` (min −m²/4λ iff φ²=m/2λ), `restored_phase` (cT²≥m ⟹ unique global min φ=0), `broken_phase_min` (v(T)²=(m−cT²)/2λ, depth −(m−cT²)²/4λ), `critical_temperature` (T_c=√(m/c)), `vacuum_continuous_at_tc` (v(T_c)²=0, continuous transition); axioms std-3.
 - **Closes when:** a structural argument selects Higgs vs. new scalar, or the conditional-Higgs reading produces a distinguishing prediction (see O5).
 
 ## O5 — Egg falsification edge  `[named open]`

@@ -503,6 +503,10 @@ lean_lib «ResNovaFormal» where
     `SubstrateIdentificationPacket,
     -- ADDED 2026-12-17 (H-09). Substrate -> mu_std conditional identification (BLK-3385).
     `SubstrateMuStdIdentification,
+    -- ADDED 2026-12-17 (BLK-3385). Exact AQUAL inversion x(y), unique positive solution.
+    `AqualExactInversion,
+    -- ADDED 2026-12-17 (W5/BLK-3373). Egg Mexican-hat + finite-T phase structure.
+    `EggMexicanHat,
     -- ADDED 2026-12-13 (H1). Constitutive μ_std selection packet.
     `ConstitutiveSelectionPacket,
     -- ADDED 2026-12-13 (H3). Bridge 001D Dirac stratum slice.
