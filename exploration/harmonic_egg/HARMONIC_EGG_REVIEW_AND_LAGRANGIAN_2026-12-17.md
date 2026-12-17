@@ -24,18 +24,18 @@ The Egg is the phase portrait of a **single real scalar field over a temperature
 
 ## 3. The missing piece — minimal Lagrangian (Gemini's ~40% gap)
 
-The concrete minimal Lagrangian the Egg's upper half *is*:
+The concrete minimal Lagrangian the Egg's upper half *is* (using the standard complex-doublet / real-component normalization $\Phi = \frac{1}{\sqrt{2}}(0, v + h)^T$, so $|\Phi|^2 = \frac{1}{2}\phi_r^2$):
 
-$$\mathcal{L} = \partial_\mu\varphi^*\,\partial^\mu\varphi - V(\varphi,T), \qquad V(\varphi,T) = -\mu^2|\varphi|^2 + \lambda|\varphi|^4 + cT^2|\varphi|^2$$
+$$\mathcal{L} = \partial_\mu\Phi^\dagger\,\partial^\mu\Phi - V(\Phi,T), \qquad V(\Phi,T) = -\mu^2|\Phi|^2 + \lambda|\Phi|^4 + cT^2|\Phi|^2$$
 
-- **Apex (φ=0)**: for T > T_c = μ/√c the quadratic coefficient cT²−μ² > 0 — the symmetric point is the unique minimum. **This is the Egg's upper pinch.**
-- **Brim**: for T < T_c the minimum moves to v(T)² = (μ²−cT²)/λ — a circle of degenerate vacua. **This is the Egg's widest section.** Egg radius ρ_Egg(t) ∝ v(T(t)); the brim sits at T=0: v(0) = μ/√λ.
-- **Dirichlet modes**: the sin(nπt) tower is the mode expansion of fluctuations pinned to vanish at the pinch points — consistent with the P4 containment inequality.
-- **Z2 spine**: φ → −φ is the exact discrete symmetry of V; its breaking is the t≈½ equator crossing.
+- **Apex ($\Phi=0$):** for $T > T_c = \mu/\sqrt{c}$ the quadratic coefficient $cT^2 - \mu^2 > 0$ — the symmetric point is the unique minimum. **This is the Egg's upper pinch.**
+- **Brim:** for $T < T_c$, $\frac{\partial V}{\partial |\Phi|^2} = -\mu^2 + cT^2 + 2\lambda|\Phi|^2 = 0$ minimizes at $|\Phi|_{\min}^2 = \frac{\mu^2 - cT^2}{2\lambda}$. Substituting $|\Phi|_{\min}^2 = \frac{1}{2}v(T)^2$ cancels the factor of $2$ and gives $v(T)^2 = \frac{\mu^2 - cT^2}{\lambda}$ — a circle of degenerate vacua. **This is the Egg's widest section.** Egg radius $\rho_{\mathrm{Egg}}(t) \propto v(T(t))$; the brim sits at $T=0$: $v(0) = \mu/\sqrt{\lambda}$.
+- **Dirichlet modes:** the $\sin(n\pi t)$ tower is the mode expansion of fluctuations pinned to vanish at the pinch points — consistent with the P4 containment inequality.
+- **Z2 spine:** $\phi_r \to -\phi_r$ is the exact discrete symmetry of $V$; its breaking is the $t\approx \frac{1}{2}$ equator crossing.
 
-**The one number it hands back:** with SM inputs μ² = (88.4 GeV)², λ ≈ 0.13, c ≈ 0.3 (thermal coefficient), this gives v = 246 GeV and **T_c ≈ 160 GeV** — reproducing BLK-3372's stated T_c ~ 160 GeV exactly. The minimal Lagrangian is real; it is also textbook — this is the standard finite-temperature Mexican hat, not a new derivation.
+**SM input consistency check (not an Egg prediction):** with SM inputs $\mu^2 = (88.4\text{ GeV})^2$, $\lambda \approx 0.13$, $c \approx 0.3$ (thermal coefficient), this gives $v(0) \approx 245.2\text{ GeV}$ ($\approx 246\text{ GeV}$) and $T_c \approx 161.4\text{ GeV}$ ($\approx 160\text{ GeV}$) — consistent with BLK-3372's stated $T_c \sim 160\text{ GeV}$. This is a textbook SM consistency check, not a new Egg prediction.
 
-**λ>0 stabilization (for the cyclic lower half):** the SM's λ_eff runs negative near ~10¹⁰ GeV, which is why the lower half is currently killed. Minimal fix that exists: a real-singlet scalar portal, V ⊃ κ|φ|²|S|² + λ_S|S|⁴, lifting β_λ positive. **[D] textbook; [C] as a Res Nova claim** — the portal is stipulated, not derived from the lattice.
+**$\lambda>0$ stabilization (for the cyclic lower half):** the SM's $\lambda_{\mathrm{eff}}$ runs negative near $\sim 10^{10}\text{ GeV}$, which is why the lower half is currently killed. Minimal fix that exists: a real-singlet scalar portal, $V \supset \kappa|\Phi|^2|S|^2 + \lambda_S|S|^4$, lifting $\beta_\lambda$ positive. **[D] textbook; [C] as a Res Nova claim — stipulated, not derived from the lattice (stays conjecture).**
 
 **Honest ceiling:** writing this Lagrangian does not derive it from Res Nova structure. It is the correct minimal classical model of the Egg's upper half. The derivation gap — which Res Nova field *is* φ — is the open identification.
 
