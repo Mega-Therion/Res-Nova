@@ -501,6 +501,8 @@ lean_lib «ResNovaFormal» where
     `AeSTTier28ScopeWall,
     -- ADDED 2026-12-13 (H0). Substrate identification SIP packet.
     `SubstrateIdentificationPacket,
+    -- ADDED 2026-12-17 (H-09). Substrate -> mu_std conditional identification (BLK-3385).
+    `SubstrateMuStdIdentification,
     -- ADDED 2026-12-13 (H1). Constitutive μ_std selection packet.
     `ConstitutiveSelectionPacket,
     -- ADDED 2026-12-13 (H3). Bridge 001D Dirac stratum slice.
