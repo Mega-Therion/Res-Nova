@@ -11,7 +11,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 - **Selector identified (2026-12-17 dialectic, hood dossier `2026-12-17__devin__mu-std-selector-modus/`):** three equivalent faces — kinematic (`x=γβ`, `μ=β`; *demoted to analogy* after AGY's signature-gap correction: γβ is timelike, ‖∇Φ‖ spacelike), energetic (`μ = dE/dx` on `E² = 1+x²`), group-theoretic (`x=sinh η`, `μ=tanh η`) — each uniquely pins `μ = x/√(1+x²)` = μ_std and excludes the entire counterexample family. Physical claim, post-Bet: *the substrate's dispersion relation is the unit hyperbola `E² = 1+x²` in the aether frame, with `μ = dE/dx` as the response*.
 - **Machine-checked status:** `SubstrateMuStdIdentification.lean` (PR #480) — `rapidity_selector_gives_mu_std`, `kinematic_selector_gives_mu_std`, `dispersion_deriv_gives_mu_std`, `mu_one_satisfies_p1_ode_not_p2`, `odds_algebra_mu_std`, `aqual_constitutive_integral`, `non_derivation_contract`; axioms std-3, 0 sorry.
 - **Empirical discriminator:** the counterexample family is a two-parameter ODE family `μ' = (1−μ^p)^κ` — μ_n: (p=n, κ=(n+1)/n); tanh: (p=2, κ=1); μ_std: (p=2, κ=3/2). Fitting the pair (p, κ) on the observational sector tests all rivals at once. κ-estimation required in the a₀(z)/SPARC protocol (v3 amendment).
-- **Closes when:** the hyperbolic dispersion `E² = 1+x²` is *derived* from the AeST substrate (rather than postulated), or the spacelike-gradient↔momentum identification is independently justified.
+- **Closes when (sharpened, 2026-12-17 dialectic):** the substrate's constitutive response is *boost-invariant* — machine-checked that `E²−x²` is the invariant quadratic form and `(cosh η, sinh η)` its orbit (`BoostInvariant.*`); `E²=1+x²` is then unique. Residual postulate is now one symmetry statement (constitutive Lorentz invariance), whose perturbation-sector consequence is c_s=1 — which is also O3's condition 3: **O1 and O3 are the same wall**. Counter-pressure on file: Bernoulli/Fisher information geometry selects the *logistic* rival (dossier S4 kill).
 
 ## O2 — a₀ from first principles  `[named open]`
 - **Statement:** derive the acceleration scale `a₀` from Res Nova structure rather than importing it as an empirical input.
@@ -23,13 +23,18 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 ## O3 — AeST general embedding  `[named open]`
 - **Statement:** show the adopted postulates/μ_std identification embed in the *general* AeST action (`ℱ(𝒴,𝒬)` free function of two scalars), not only in the dust+Λ/weak-field slice where the correspondence is already proven.
 - **Evidence state:** `COMMON_ACTION_SPEC_2026-12-17.md` §2–§4 — the weak-field slice reproduces RAR/AQUAL in the λ_s→0 limit; the general-ℱ sector and the full `K_B` sector are parametrized but the embedding of the odds/response identification is not proven outside the slice.
-- **Closes when:** the identification is derived (or falsified) for general ℱ.
+- **Reformulated (2026-12-17):** general-ℱ derivation is refutable by construction (ℱ free). The closing object is the 𝔽* characterization — three conditions: (i) `ℱ_𝒴(𝒴,𝒬₀)=(2−K_B)λ_s μ_std(√𝒴/ã₀)`, (ii) `𝒦(𝒬)=−½ℱ(0,𝒬)` stable minimum at 𝒬₀, (iii) `ℱ_𝒴𝒴(0,𝒬₀)≈0` (canonical perturbation sector, c_s=1, forced by O1's selector). Conditions 1+3 define the a₀ knee: μ_std is the profile of the substrate's linear→nonlinear crossover. Lean structure `EmbeddingClass.AqualCompatibleF` records membership. Open residue: construct an explicit ℱ ∈ 𝔽*.
+- **Closes when:** an explicit ℱ satisfying all three conditions is constructed, or no such ℱ exists (which would refute the identification's AeST embedding outright).
 
 ## O4 — Egg Φ selection within the matter sector  `[named open — identification narrowed]`
 - **Statement:** determine whether Res Nova structure selects the SM Higgs doublet (rather than a stipulated new matter scalar) as the Egg's Φ.
 - **Evidence state:** identification *answered in the negative for gravity* — AeST's φ is shift-symmetric and cannot carry a Mexican-hat potential (breaks shift symmetry, destroys the dust+Λ slice). Φ therefore lives in `S_m`; SM-input check reproduces v=246 GeV, T_c≈160 GeV (consistency, not prediction). Egg survives as conditional template, grade ~45%.
 - **Potential math now machine-checked [P]:** `EggMexicanHat.lean` — `mexican_hat_vacuum` (min −m²/4λ iff φ²=m/2λ), `restored_phase` (cT²≥m ⟹ unique global min φ=0), `broken_phase_min` (v(T)²=(m−cT²)/2λ, depth −(m−cT²)²/4λ), `critical_temperature` (T_c=√(m/c)), `vacuum_continuous_at_tc` (v(T_c)²=0, continuous transition); axioms std-3.
 - **Closes when:** a structural argument selects Higgs vs. new scalar, or the conditional-Higgs reading produces a distinguishing prediction (see O5).
+
+## O5 — Egg distinguishing prediction  `[named open — two tests filed]`
+- **Filed (2026-12-17, hood dossier `O5_EGG_DISTINGUISHING_PREDICTION`):** EP-1 — the pinch exists iff Φ's transition is first order; first-order ⇒ stochastic GW background at `f_* ≈ 2.6×10⁻⁵ Hz·(T_*/100 GeV)` (LISA/PTA depending on T_*); a confirmed pure crossover *also kills the pinch* (mHz-SGWB null or crossover ⇒ Egg dead for that T_*). EP-2 — late-pinch branch (T_* ≲ eV): step/feature in w(z) at z_* ~ O(1), Euclid/DESI-testable over z ∈ [0.3, 3].
+- **Closes when:** EP-1 or EP-2 executes against data, or an explicit ℱ/dynamics computation supplies the amplitude the kill criteria need.
 
 ## O5 — Egg falsification edge  `[named open]`
 - **Statement:** one numerical prediction the Egg makes that a plain Mexican hat (SM finite-T potential alone) does not.
@@ -84,11 +89,11 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 ## Ledger status
 | # | Item | State |
 |---|---|---|
-| O1 | R′ derivation | named open (candidate selector identified; closes on dispersion derivation) |
+| O1 | R′ derivation | named open (residual = constitutive boost-invariance; same wall as O3) |
 | O2 | a₀ first principles | named open (protocol locked, data stage ahead) |
-| O3 | AeST general embedding | named open |
+| O3 | AeST general embedding | named open (reformulated: 𝔽* 3-condition characterization filed; global-ℱ claim refuted) |
 | O4 | Egg Φ selection | named open (narrowed: not AeST; Higgs vs new scalar) |
-| O5 | Egg distinguishing prediction | named open (nothing filed) |
+| O5 | Egg distinguishing prediction | named open (EP-1 SGWB/transition-order + EP-2 w(z) step filed, preregistered) |
 | O6 | λ>0 stabilization | named open |
 | O7 | E8 → spectrum | named open (weight-level proven only) |
 | O8 | Euclid lock | named open (external corpus) |
