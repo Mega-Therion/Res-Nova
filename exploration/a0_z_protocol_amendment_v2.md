@@ -17,6 +17,7 @@ $$x(y) = \sqrt{\frac{y^2 + y\sqrt{y^2 + 4}}{2}}, \qquad g = a_0\,x(y).$$
 3. **H2 (Exact Normalization):** $a_0(z) = \xi\,c\,H(z)$ with $\xi = 1/(2\pi)$ (tested separately from fitted $\eta$).
 
 ## 4. Likelihood, Nuisance Parameters & Kill Criteria
+- **Discrimination target (BLK-3385, preregistered):** the experiment must deliver $\sigma_\eta < 1/3$ on the fitted $\eta$ in H1, so that $\eta = 0$ vs. $\eta = 1$ are separated at $\ge 3\sigma$. If the achievable $\sigma_\eta \ge 1/3$ under the full covariance/nuisance model, the design does not meet the dispatch target and evolution must be reported as inconclusive.
 - **Galaxy-level likelihood/covariance:** Full rotation-curve covariance including distance $D$, inclination $i$, baryonic mass-to-light ratio $\Upsilon_\star$, pressure support/asymmetric drift, and beam smearing.
 - **Software validation:** Synthetic recovery tests of injected $\eta = 0$ and $\eta = 1$ signals under realistic covariance/nuisance structure are software validation only, not empirical evidence.
 - **Kill criteria:**
