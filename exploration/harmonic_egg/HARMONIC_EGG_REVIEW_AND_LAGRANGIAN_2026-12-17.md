@@ -33,7 +33,7 @@ $$\mathcal{L} = \partial_\mu\Phi^\dagger\,\partial^\mu\Phi - V(\Phi,T), \qquad V
 - **Dirichlet modes:** the $\sin(n\pi t)$ tower is the mode expansion of fluctuations pinned to vanish at the pinch points — consistent with the P4 containment inequality.
 - **Z2 spine:** $\phi_r \to -\phi_r$ is the exact discrete symmetry of $V$; its breaking is the $t\approx \frac{1}{2}$ equator crossing.
 
-**SM input consistency check (not an Egg prediction):** with SM inputs $\mu^2 = (88.4\text{ GeV})^2$, $\lambda \approx 0.13$, $c \approx 0.3$ (thermal coefficient), this gives $v(0) \approx 245.2\text{ GeV}$ ($\approx 246\text{ GeV}$) and $T_c \approx 161.4\text{ GeV}$ ($\approx 160\text{ GeV}$) — consistent with BLK-3372's stated $T_c \sim 160\text{ GeV}$. This is a textbook SM consistency check, not a new Egg prediction.
+**SM input consistency check (not an Egg prediction):** with SM inputs $\mu^2 = (88.4\text{ GeV})^2$, $\lambda \approx 0.13$, and $c \approx 0.3$ (order-of-magnitude SM 1-loop thermal coefficient; full SM gives $c \approx 0.35\text{--}0.40$ and lattice $T_c \approx 159.5\text{ GeV}$ as a smooth crossover), this gives $v(0) \approx 245.2\text{ GeV}$ ($\approx 246\text{ GeV}$) and $T_c \approx 161.4\text{ GeV}$ ($\approx 160\text{ GeV}$) — consistent with BLK-3372's stated $T_c \sim 160\text{ GeV}$. This is a textbook SM consistency check, not a new Egg prediction.
 
 **$\lambda>0$ stabilization (for the cyclic lower half):** the SM's $\lambda_{\mathrm{eff}}$ runs negative near $\sim 10^{10}\text{ GeV}$, which is why the lower half is currently killed. Minimal fix that exists: a real-singlet scalar portal, $V \supset \kappa|\Phi|^2|S|^2 + \lambda_S|S|^4$, lifting $\beta_\lambda$ positive. **[D] textbook; [C] as a Res Nova claim — stipulated, not derived from the lattice (stays conjecture).**
 
@@ -41,7 +41,7 @@ $$\mathcal{L} = \partial_\mu\Phi^\dagger\,\partial^\mu\Phi - V(\Phi,T), \qquad V
 
 ## 4. Res Nova placement
 
-Filed as `exploration/harmonic_egg/` — **conditional component** per the joint scope ruling (W5: Egg conditional until mapped to the common action). The live identification candidate: the AeST scalar sector in `COMMON_ACTION_SPEC_2026-12-17.md` already carries a live scalar with a potential; whether the Egg's φ is that scalar or a new matter-sector field is an open identification and is flagged, not forced. The Egg enters the monograph only as "structural template under conditional review," never as established physics.
+Filed as `exploration/harmonic_egg/` — **conditional component** per the joint scope ruling (W5: Egg conditional until mapped to the common action). **Action-identification correction:** in `COMMON_ACTION_SPEC_2026-12-17.md` (§2), the AeST scalar $\varphi$ is **shift-symmetric** ($\varphi \to \varphi + \text{const}$; only gradients $\nabla_\mu\varphi$ enter via $\mathcal{Y}$ and $\mathcal{Q}$) and therefore **does not** carry a $V(\varphi) = -\mu^2|\varphi|^2 + \lambda|\varphi|^4$ potential. Adding a Mexican-hat potential to the AeST $\varphi$ would break shift symmetry and destroy the dust+$\Lambda$ cosmological slice ($\mathcal{K}(\bar{Q})$). Consequently, the Egg's $\Phi$ **cannot** be the gravitational AeST scalar $\varphi$; it must live in the **matter sector $S_m[g_{\mu\nu}, \psi]$** (either as the SM Higgs doublet $\Phi$ or as a new matter-sector scalar). The Egg enters the monograph only as "structural template under conditional review," never as established physics.
 
 ## 5. Grade
 
