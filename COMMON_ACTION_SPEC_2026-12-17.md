@@ -8,9 +8,11 @@ ratified joint statement. It consolidates `TARGET_D7_COVARIANT_COMPLETION.md` §
 `MasterEquationSpec.md` into one audited parameter/action contract.
 
 **Claim boundary (per BLK-3376):** this action is the *live covariant candidate*.
-It is not yet checked as the common governing action (W11 stays open until the
-Lean/audit receipts below exist). The galaxy interpolation `mu_std` and the
-acceleration scale `a0` are **adopted inputs**, not derived results.
+It is not yet checked as the common governing action: this document *files* the
+Phase-B specification (the deliverable), but **W11 itself stays open** until the
+Lean/audit receipts of §8 exist — filing the spec discharges Phase B, not W11.
+The galaxy interpolation `mu_std` and the acceleration scale `a0` are
+**adopted inputs**, not derived results.
 
 ---
 
@@ -50,7 +52,7 @@ sector carries the single parameter K_B.
 | 𝒥(𝒴) ≡ ℱ(𝒴,𝒬₀)/(2−K_B) | quasistatic/galaxy slice | [C] |
 | K_B | aether coupling | constrained: c_T=c sector + PPN α₁ = −2K_B ⇒ |K_B| ≲ 5×10⁻⁵ [P bound cited via D8] |
 | λ_s | scalar-tracking slope (𝒥' normalization) | [C] model parameter; G_N/Ĝ relation |
-| a0 | acceleration scale ~1.2×10⁻¹⁰ m/s² | **[INPUT — empirical, not derived]** (O1 closed: no derivation) |
+| a0 | acceleration scale ~1.2×10⁻¹⁰ m/s² | **[INPUT — empirical, not derived]** (TARGET_O1 closed: no derivation; distinct from named-opens ledger O1, which tracks R′-1/R′-2) |
 | ã0 = (1+λ_s)a0 | tracking scale | derived from λ_s, a0 [D] |
 | μ_std(x) = x/√(1+x²) | galaxy interpolation, via 𝒥'_std = λ_s·μ_std(x̃) | **[INPUT — adopted constitutive choice]**, live branch `SZStdEmbedding.lean` |
 | 𝒥'_tot branch [O] | total-law finite-λ_s candidate, η=λ_s/(1+λ_s), λ_s<11.2788 | model choice, unresolved vs _std |
@@ -82,8 +84,11 @@ g₀₀=−1−2Ψ, g_ij=(1−2Φ)γ_ij, A^0=1−Ψ, φ=φ̄+φ̃, Φ=Φ̂+φ̃:
 ```
 
 Matter feels Φ = Φ̂ + φ̃ — literal dual channel. With 𝒥'_std = λ_s·μ_std(x̃),
-x̃ = |∇φ̃|/ã0, this reproduces the RAR/AQUAL sector in the λ_s→0 limit;
-finite-λ_s total law is the [O] branch above.
+x̃ = |∇φ̃|/ã0, the scalar equation is of AQUAL form (effective scale set by
+ã0 = (1+λ_s)a0); the RAR/AQUAL sector is reproduced in the small-λ_s regime
+where the scalar channel's tracking is subleading — the λ_s→0 edge itself is
+the deep-MOND/singular limit, not the RAR match. The finite-λ_s total law is
+the [O] branch above.
 
 ## 6. Perturbative stability in the claimed regime
 
@@ -100,7 +105,7 @@ finite-λ_s total law is the [O] branch above.
 
 ## 7. What this spec does NOT claim
 
-- a0 derived — no (O1 closed; empirical input).
+- a0 derived — no (TARGET_O1 closed; empirical input).
 - μ_std derived from ℱ — no; it is the adopted slice of the free function.
 - One action covering Chyren Lindblad sector — no; `CHY-LINDBLAD-001` remains
   a separate framework pending a typed bridge contract.

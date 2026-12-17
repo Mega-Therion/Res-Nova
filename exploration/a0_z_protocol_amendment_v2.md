@@ -25,3 +25,11 @@ $$x(y) = \sqrt{\frac{y^2 + y\sqrt{y^2 + 4}}{2}}, \qquad g = a_0\,x(y).$$
   - If real-data likelihood does not distinguish $\eta = 0$ from $\eta = 1$ at the preregistered threshold, report evolution as inconclusive.
   - If fitted $\xi$ is inconsistent with $1/(2\pi)$ under the preregistered uncertainty model, reject exact $1/(2\pi)$ normalization while keeping any separately supported evolution result distinct.
   - No post-hoc binning, priors, or sample changes without a versioned amendment before unblinding.
+
+## 5. Amendment v3 — dataset lock, confounders, prior-kill relationship (S5 review, Devin 2026-12-17)
+
+Three gaps closed before unblinding is meaningful:
+
+- **Dataset lock (required):** the real-data stage must name its dataset and inclusion criteria *in this document* before unblinding. A preregistered protocol without a named sample leaves the sample choice itself as a post-hoc degree of freedom. Until a dataset row is committed here, the protocol is locked-but-unarmed. The O4-next gate architecture applies: Arm 1 must be an **independent** high-$z$ sample ($N \ge 50$, $z \ge 0.6$) through the same pipeline; Arm 2 a low-$z$ control through the identical pipeline.
+- **Prior-kill relationship (required):** Paper 5's kills ledger already kills $a_0 \propto H(z)$ at ~4σ on RC100 (shape-only test, $\chi^2_{\mathrm{const}} = 0.63$ vs $\chi^2_{\mathrm{horizon}} = 17.19$). Re-running $\eta = 1$ on the *same* RC100 data is not independent evidence and cannot un-kill the prior result. The H1 test is only meaningful on an independent sample; if the locked dataset overlaps RC100, that overlap must be stated and the result scoped accordingly.
+- **Confounder coverage (required):** the H1 $\eta$ fit cannot by itself distinguish true $H(z)$-tracking from the two surviving readings — formation-freeze ($a_0 \propto H(z_{\mathrm{form}})$) and EFE-weakening (less developed structure at high $z$ → less suppression → larger apparent $a_0$). The nuisance model must therefore carry (a) an **environment/EFE covariate** (local large-scale-structure proxy or external-field estimate per galaxy) and (b) a **stellar-age / formation-epoch proxy** per galaxy. Without these, a measured $\eta$ reports only "H($z$)-shape vs constant," with the freeze/EFE degeneracy explicitly unresolved — conclusions must be scoped to that statement.
