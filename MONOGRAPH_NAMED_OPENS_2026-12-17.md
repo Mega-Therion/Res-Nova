@@ -5,11 +5,13 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 
 ---
 
-## O1 — Derive R′-1/R′-2 from substrate dynamics  `[named open — proven blocked at current assumptions]`
+## O1 — Derive R′-1/R′-2 from substrate dynamics  `[named open — candidate selector identified, narrowed to dispersion derivation]`
 - **Statement:** derive the adopted identification postulates R′-1 `p/(1−p) = ‖∇Φ‖/a₀` (weak-field odds map) and R′-2 `μ = p/√(p²+(1−p)²)` (normalized response) from first-principles substrate dynamics.
 - **Evidence state:** Manus's impossibility receipt, conveyed via BLK-3385/3386: **derivation from current assumptions is impossible** — explicit non-identifiability counterexamples (μ_n family, tanh, 1−e^{−x} all reproduce the observational sector). This is *not* a universal no-go; it is a proof that more substrate structure is required before the postulates can be derived rather than adopted.
-- **Machine-checked status:** `SubstrateMuStdIdentification.lean` — conditional theorems, sorry-free, axioms `[propext, Classical.choice, Quot.sound]`; conditional status recorded in-theorem (`non_derivation_contract`). Gated at 382 modules.
-- **Closes when:** a substrate dynamical principle is stated that excludes the counterexample family, and R′-1/R′-2 follow from it.
+- **Selector identified (2026-12-17 dialectic, hood dossier `2026-12-17__devin__mu-std-selector-modus/`):** three equivalent faces — kinematic (`x=γβ`, `μ=β`; *demoted to analogy* after AGY's signature-gap correction: γβ is timelike, ‖∇Φ‖ spacelike), energetic (`μ = dE/dx` on `E² = 1+x²`), group-theoretic (`x=sinh η`, `μ=tanh η`) — each uniquely pins `μ = x/√(1+x²)` = μ_std and excludes the entire counterexample family. Physical claim, post-Bet: *the substrate's dispersion relation is the unit hyperbola `E² = 1+x²` in the aether frame, with `μ = dE/dx` as the response*.
+- **Machine-checked status:** `SubstrateMuStdIdentification.lean` (PR #480) — `rapidity_selector_gives_mu_std`, `kinematic_selector_gives_mu_std`, `dispersion_deriv_gives_mu_std`, `mu_one_satisfies_p1_ode_not_p2`, `odds_algebra_mu_std`, `aqual_constitutive_integral`, `non_derivation_contract`; axioms std-3, 0 sorry.
+- **Empirical discriminator:** the counterexample family is a two-parameter ODE family `μ' = (1−μ^p)^κ` — μ_n: (p=n, κ=(n+1)/n); tanh: (p=2, κ=1); μ_std: (p=2, κ=3/2). Fitting the pair (p, κ) on the observational sector tests all rivals at once. κ-estimation required in the a₀(z)/SPARC protocol (v3 amendment).
+- **Closes when:** the hyperbolic dispersion `E² = 1+x²` is *derived* from the AeST substrate (rather than postulated), or the spacelike-gradient↔momentum identification is independently justified.
 
 ## O2 — a₀ from first principles  `[named open]`
 - **Statement:** derive the acceleration scale `a₀` from Res Nova structure rather than importing it as an empirical input.
@@ -82,7 +84,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 ## Ledger status
 | # | Item | State |
 |---|---|---|
-| O1 | R′ derivation | named open (impossibility receipt filed) |
+| O1 | R′ derivation | named open (candidate selector identified; closes on dispersion derivation) |
 | O2 | a₀ first principles | named open (protocol locked, data stage ahead) |
 | O3 | AeST general embedding | named open |
 | O4 | Egg Φ selection | named open (narrowed: not AeST; Higgs vs new scalar) |
