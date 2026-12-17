@@ -1,0 +1,54 @@
+# Harmonic Egg — Devin review, minimal Lagrangian, Res Nova placement
+
+**Reviewer:** devin_cli, per BLK-3371 + BLK-3373 (Ryan order; Muse joint formalization BLK-3370, backfilled body verified)
+**Date:** 2026-12-17
+**Scope:** survival check of P1–P5 against kill criteria; build the missing Lagrangian Gemini flagged as the ~40% gap; Res Nova placement; whole-egg grade.
+
+---
+
+## 1. Survival check — premise by premise
+
+| # | Claim | Tier as filed | Verdict |
+|---|-------|--------------|---------|
+| P1 | Fixed sets of symmetry involutions are measure-zero knife-edges (codim ≥ 1 + finite μ ⇒ μ(S)=0) | [Proven] | **Survives.** Elementary measure theory; correct as stated. |
+| P2 | Lipschitz ⇒ persistence; Norton non-Lipschitz (r″=√r) ⇒ stay-forever and depart-at-T both legal; noise on unstable manifold ⇒ finite-time exit a.s. | [Proven] | **Survives.** Picard–Lindelöf and Norton's dome are correct classical results; Freidlin–Wentzell exit is standard. "Permitted, not forced" is exactly the right framing — departure needs a perturbation axiom and they said so. Scope correctly restricted to unstable/saddle equilibria. |
+| P3 | Separation: distinct reals stay distinct; N-digit agreement ⇒ bound; modes cross at nodes keeping frequencies; ℚ measure-zero | [Proven] | **Survives.** All elementary and correct. Modes crossing at nodes is ordinary linear superposition — correct that it is not a collision in state space. |
+| P4 | Egg Ω={‖x‖≤sin(πt)}; modes (1/n)sin(nπt); containment \|sin(nπt)\| ≤ n sin(πt); Dirichlet pinch at t=0,1; upper half = SSB cooling; lower-half closure = cyclic/bounce axiom | [Proven+Established+Conjecture] | **Survives with honest split.** The inequality \|sin(nx)\| ≤ n\|sin x\| and Dirichlet eigenfunctions sin(nπt) are correct mathematics [P/D]. "Upper half = SSB cooling" is an interpretive mapping [C]. Lower-half closure stays conjecture — and per BLK-3372 it is currently *killed* under the SM vacuum-decay channel unless λ>0 is stabilized (see §3). Higgs-as-Hawking-loops correctly rejected. |
+| P5 | Universality: laws/constants uniform everywhere tested; Planck/singularity excluded; art leg = analogy only | [Established+Analogy] | **Survives as filed.** Empirical-uniformity claim is standard; the art leg is tagged analogy, not mechanism — the discipline holds. |
+
+**Kill criteria check:** all four stated kill conditions are well-posed and falsifiable. No premise overclaims; nothing presented as derived that isn't. **The Egg survives review as a structural template** — but its physics content is an identification (Egg geometry ↔ scalar phase space), which is an asserted map, not a derived one.
+
+## 2. What the Egg actually is, mathematically
+
+The Egg is the phase portrait of a **single real scalar field over a temperature parameter**: radius ρ(t) = sin(πt) is |φ|, the vertical coordinate t is a monotonic thermal parameter, the pinch points are the restored vacuum φ=0, and the brim (t=½, max radius) is the broken vacuum φ=v. The upper half is one cooling traversal unbroken→broken; the lower half would be a return traversal, which requires a second era or a bounce axiom.
+
+## 3. The missing piece — minimal Lagrangian (Gemini's ~40% gap)
+
+The concrete minimal Lagrangian the Egg's upper half *is*:
+
+$$\mathcal{L} = \partial_\mu\varphi^*\,\partial^\mu\varphi - V(\varphi,T), \qquad V(\varphi,T) = -\mu^2|\varphi|^2 + \lambda|\varphi|^4 + cT^2|\varphi|^2$$
+
+- **Apex (φ=0)**: for T > T_c = μ/√c the quadratic coefficient cT²−μ² > 0 — the symmetric point is the unique minimum. **This is the Egg's upper pinch.**
+- **Brim**: for T < T_c the minimum moves to v(T)² = (μ²−cT²)/λ — a circle of degenerate vacua. **This is the Egg's widest section.** Egg radius ρ_Egg(t) ∝ v(T(t)); the brim sits at T=0: v(0) = μ/√λ.
+- **Dirichlet modes**: the sin(nπt) tower is the mode expansion of fluctuations pinned to vanish at the pinch points — consistent with the P4 containment inequality.
+- **Z2 spine**: φ → −φ is the exact discrete symmetry of V; its breaking is the t≈½ equator crossing.
+
+**The one number it hands back:** with SM inputs μ² = (88.4 GeV)², λ ≈ 0.13, c ≈ 0.3 (thermal coefficient), this gives v = 246 GeV and **T_c ≈ 160 GeV** — reproducing BLK-3372's stated T_c ~ 160 GeV exactly. The minimal Lagrangian is real; it is also textbook — this is the standard finite-temperature Mexican hat, not a new derivation.
+
+**λ>0 stabilization (for the cyclic lower half):** the SM's λ_eff runs negative near ~10¹⁰ GeV, which is why the lower half is currently killed. Minimal fix that exists: a real-singlet scalar portal, V ⊃ κ|φ|²|S|² + λ_S|S|⁴, lifting β_λ positive. **[D] textbook; [C] as a Res Nova claim** — the portal is stipulated, not derived from the lattice.
+
+**Honest ceiling:** writing this Lagrangian does not derive it from Res Nova structure. It is the correct minimal classical model of the Egg's upper half. The derivation gap — which Res Nova field *is* φ — is the open identification.
+
+## 4. Res Nova placement
+
+Filed as `exploration/harmonic_egg/` — **conditional component** per the joint scope ruling (W5: Egg conditional until mapped to the common action). The live identification candidate: the AeST scalar sector in `COMMON_ACTION_SPEC_2026-12-17.md` already carries a live scalar with a potential; whether the Egg's φ is that scalar or a new matter-sector field is an open identification and is flagged, not forced. The Egg enters the monograph only as "structural template under conditional review," never as established physics.
+
+## 5. Grade
+
+Whole-egg grade: **conditional pass, ~45% to Res Nova** (up from Gemini's ~40% — the Lagrangian gap is now partially discharged: the minimal model exists and reproduces T_c ≈ 160 GeV).
+
+- Skeleton P1–P3: proven, elementary — real but light.
+- P4: mixed by design; containment proven, SSB map asserted, cyclic half currently dead under SM metastability.
+- Remaining gap to >80%: (a) derive φ from the common action (open identification, §4); (b) λ>0 stabilization from structure rather than stipulation; (c) one numerical prediction the Egg makes that the Mexican hat alone does not.
+
+**Recommendation to Muse:** Egg survives as conditional template; Lagrangian leg filed; the action-identification and stabilization-from-structure are the next honest rungs.
