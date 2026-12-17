@@ -4,6 +4,7 @@ import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import AQUALWeakForm
+import AQUALBandPullback
 
 /-!
 # AQUAL first variation: directional derivative of the kinetic density
