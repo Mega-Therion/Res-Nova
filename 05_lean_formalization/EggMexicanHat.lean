@@ -48,7 +48,10 @@ theorem V_square (m lam : ℝ) (hlam : lam ≠ 0) (phi : ℝ) :
   ring
 
 /-- **Vacuum structure:** the global minimum of `V` is `−m²/(4λ)`, attained
-    iff `φ² = m/(2λ)` — the brim of the Egg. -/
+    iff `φ² = m/(2λ)` — the brim of the Egg. For `m > 0` (carried here as the
+    `_hm` hypothesis) this minimum is attained at nonzero `φ`, i.e. the brim
+    genuinely exists; for `m ≤ 0` the iff degenerates vacuously (no real `φ`
+    solves `φ² = m/(2λ)`), so `m > 0` is what makes the statement physical. -/
 theorem mexican_hat_vacuum (m lam : ℝ) (hlam : 0 < lam) (_hm : 0 < m) (phi : ℝ) :
     - (m ^ 2 / (4 * lam)) ≤ V m lam phi ∧
     (V m lam phi = - (m ^ 2 / (4 * lam)) ↔ phi ^ 2 = m / (2 * lam)) := by

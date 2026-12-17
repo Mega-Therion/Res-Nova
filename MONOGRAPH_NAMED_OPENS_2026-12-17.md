@@ -7,7 +7,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 
 ## O1 — Derive R′-1/R′-2 from substrate dynamics  `[named open — proven blocked at current assumptions]`
 - **Statement:** derive the adopted identification postulates R′-1 `p/(1−p) = ‖∇Φ‖/a₀` (weak-field odds map) and R′-2 `μ = p/√(p²+(1−p)²)` (normalized response) from first-principles substrate dynamics.
-- **Evidence state:** Muse/Safa joint closure (BLK-3385/3386): **derivation from current assumptions is impossible** — explicit non-identifiability counterexamples (μ_n family, tanh, 1−e^{−x} all reproduce the observational sector). This is *not* a universal no-go; it is a proof that more substrate structure is required before the postulates can be derived rather than adopted.
+- **Evidence state:** Manus's impossibility receipt, conveyed via BLK-3385/3386: **derivation from current assumptions is impossible** — explicit non-identifiability counterexamples (μ_n family, tanh, 1−e^{−x} all reproduce the observational sector). This is *not* a universal no-go; it is a proof that more substrate structure is required before the postulates can be derived rather than adopted.
 - **Machine-checked status:** `SubstrateMuStdIdentification.lean` — conditional theorems, sorry-free, axioms `[propext, Classical.choice, Quot.sound]`; conditional status recorded in-theorem (`non_derivation_contract`). Gated at 382 modules.
 - **Closes when:** a substrate dynamical principle is stated that excludes the counterexample family, and R′-1/R′-2 follow from it.
 
@@ -46,16 +46,36 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 
 ## O8 — Euclid DR1 forecast lock  `[named open — blocked on external corpus]`
 - **Statement:** freeze an in-repo, timestamped Euclid DR1 forecast (the 12.34% dipole).
+- **Mandatory disclosure (carried from Paper 5, non-removable):** the 12.34% dipole / 123.9σ figures are a provisional forecast — set by three hand-chosen constants in the mapping code, computed on a 19,438 deg² mask rather than Euclid's ~14,000 deg², with unweighted averages (area-weighting alone moves 12.34% → 16.45%), and 96% of the forecast signal sits in modes a shear survey cannot see. The figure must never be quoted without this disclosure.
 - **Evidence state:** `predictions/LOCKED_PREDICTIONS.json` self-reports NOT_LOCKED/NOT_STAMPED — the forecast lives in another corpus (Zenodo DOI 10.5281/zenodo.24109539); `ots` not installed, so no Bitcoin timestamp exists in-repo. Recorded as-is; nothing invented. Mid-2027 appointment stands.
 - **Closes when:** the forecast file is committed in-repo (with hash) and independently timestamped, or the prediction is withdrawn before DR1.
 
 ## O9 — Bullet Cluster / lensing falsifier  `[named open — live falsifier]`
 - **Statement:** the colliding-cluster lensing/mass offset under the shear-selective operator.
-- **Evidence state:** claim index — `[D] fails toy as written; open`. The phantom-dust falsifier is the standing honest gap; it is a *live threat*, not a formality.
+- **Evidence state:** the "toy" is the 2026-12-13 Bullet computation recorded in `02_galaxy_dynamics/SHEAR_SELECTIVE_OPERATOR.md` and `CURRENT_STATE_READ_THIS_FIRST.md`: on a 96³ grid, QUMOND `ρ_ph` from `μ_std` with the gas heavier than the galaxies puts the projected lensing peak **on the gas** at separations 200 and 250 kpc; omitting gas shifts the peak only one 31 kpc cell at lighter masses and leaves it on the gas at `2×10¹⁴ M_sun`. `[D] fails toy as written; open`. The phantom-dust falsifier is the standing honest gap; it is a *live threat*, not a formality.
 - **Closes when:** the offset is reproduced or the affected sector is falsified and scoped.
 
 ## O10 — Conjectural extensions held out of scope  `[named open — scope decision, ratified]`
 - Per BLK-3376: Number 274 / α-fineness resemblance `[O]` (numerology, not a physical result); MAI and Golden Thread excluded from the monograph; Harmonic Egg conditional per O4–O6. These are deliberately parked, not forgotten — re-entry requires the stated trigger for each.
+
+## O11 — Screen sector  `[named open — carried from Paper 5 open ledger]`
+- **Statement:** the tidal screen is a proven non-relativistic phenomenology, not a complete theory.
+- **Evidence state:** relativistic completion `[O]`; full VNT `[O]`; the working constant `C = 0.579125` adopted, not derived from a symmetry — three zero-parameter candidates on the table (`C_P = 0.381374`, `C_F = 0.532840`, `C_cube = 1/√3 = 0.577350`), all inside the Oort window, no selection principle.
+- **Closes when:** a relativistic completion exists and C follows from structure, or the screen is rescoped as permanent phenomenology.
+
+## O12 — High-redshift a₀ confounders  `[named open — empirical gate]`
+- **Statement:** the flat ~2.5× elevation on RC100 admits three readings (H(z)-shape killed; formation-freeze and EFE-weakening survive) that no current protocol separates.
+- **Evidence state:** MUSE-DARK III measures a₀ *rising* (γ = 0.78 ± 0.15, γ=0 excluded at 5.3σ) — flatly contradicting RC100 flatness; RC100 selection function uncomputed; EFE environment split not in the record; predicted local scatter-vs-age amplitude unquantified (blocks the SPARC test).
+- **Closes when:** the O4-next gate (Arm 1 independent high-z sample, Arm 2 low-z control through identical pipeline) resolves which reading survives, and the predicted scatter amplitude is computed and pre-registered.
+
+## O13 — P1 dipole has no live test  `[named open — protocol gap]`
+- **Statement:** the Euclid dipole prediction is invisible to shear (spin-2 transfer T₁² = 0) and must be tested through magnification bias; that protocol is in preparation (AGY, BLK-1399) but unfiled.
+- **Closes when:** the magnification-bias protocol is filed and pre-registered; a magnification measurement excluding the dipole at forecast level then kills P1.
+
+## O14 — Spin^c generation-count sector  `[named open — carried from Paper 5]`
+- **Statement:** the Dirac-index count of three generations rests on two stipulated lockings and leaves the sector's sharpest problems open.
+- **Evidence state:** L1 (E8 triplet index ≡ Dirac zero-mode index) is [C], necessary by a proven no-go, scope-restricted to the (3,16); L2 (E6 U(1) ≡ Hopf structure group, giving Q=1) is [C], unproven, with a fatal-sign failure mode; the surplus (1,16) at Q=3 contributes 10 zero modes and the (3,1)(4) singlets 15 each — without a removal mechanism the sector predicts 3+10 light families, which is falsified; a single diagonal VEV splits the triplet at most 2+1 [D] — the 1+1+1 hierarchy needs a second breaking; CP²'s physical status (internal space / parameter space / classifier) unsettled; the general AeST Noether proof blocked on Mathlib infrastructure (no Lorentzian metric, no variational calculus).
+- **Closes when:** the lockings are derived or killed, a singlet-removal mechanism exists, and the matter action can be written (requires the CP² decision).
 
 ---
 
@@ -72,5 +92,9 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 | O8 | Euclid lock | named open (external corpus) |
 | O9 | Bullet Cluster | named open (live falsifier) |
 | O10 | Parked extensions | named open by ratified scope |
+| O11 | Screen sector | named open (relativistic completion, full VNT, C from deeper principle) |
+| O12 | High-z a₀ confounders | named open (EFE/environment split, RC100 selection function, MUSE-DARK contradiction, scatter-amplitude quantification) |
+| O13 | P1 dipole live test | named open (magnification-bias protocol unfiled — P1 has no live test until it lands) |
+| O14 | Spin^c generation sector | named open (L1/L2 lockings, surplus-singlet removal, second-breaking hierarchy, CP² physical status, general Noether proof) |
 
 **Rule:** every item above carries its own closure condition. The monograph is complete *as a research framework* when this ledger exists and is cited — per the joint title ceiling, "unresolved conjectural extensions" is a category the document owns, not hides.
