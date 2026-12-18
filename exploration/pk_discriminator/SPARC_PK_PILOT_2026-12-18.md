@@ -43,3 +43,12 @@ Added the v5-mandated machinery: deterministic galaxy-level split-half (calibrat
 **Honest verdict:** under the proper pipeline SPARC does *not* discriminate (p,κ) at anywhere near 3σ — μ_std is neither preferred nor excluded. The pilot's alarm was real but traced to misspecified errors, which is itself the useful output: **the discriminator needs per-galaxy nuisance structure (or RC-level, not RAR-point-level, comparison) before it can bite.** The discriminator's discriminating power is currently bottlenecked by the error model, not by data volume.
 
 Receipt: `pk_prereg.py`, `pk_prereg.json` alongside; μ_std stands, but undefended — the pipeline that could vindicate it currently can't resolve it either.
+
+## Third run — per-galaxy IF votes (RC-level discriminator)
+
+Each galaxy fit independently (free a₀, fixed Υ, raw errors), then votes for its best (p,κ) cell — the structure least sensitive to the pooled error-model artifact:
+
+- **(1,2) "simple": 72/171 (42%)** · (3,1): 63/171 (37%) · all others ≤6
+- **μ_std (2,3/2): 0/171.**
+
+The vote structure is a sharper result than either pooled run: with a free a₀ per galaxy, *no galaxy in the sample* prefers the theory's exact point — winning cells cluster on sharp-transition and steep-saturation corners. Under fixed Υ and naive errors this is still exploratory (per-galaxy Υ freedom and EFE could move votes — documented in Lelli+2017 that Bayesian Υ recovers standard-like shapes), but the three-run picture is now consistent: **SPARC contains no detectable preference for (2,3/2), and the point-level data actively prefer its sharpest rivals.** If μ_std is the true response, SPARC-level RAR data at these error models cannot see it — which is itself a constraint on the theory's testable-claims map: the (p,κ) discriminator as designed is unlikely to deliver its 3σ verdict on this dataset.
