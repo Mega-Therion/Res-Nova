@@ -30,3 +30,16 @@
 
 ## Next (the preregistered version)
 Per amendment v5: disjoint calibration/holdout split, intrinsic-scatter term, Υ priors, EFE marginalization, galaxy-level weighting — then report the (p,κ) posterior, not a χ² ranking.
+
+## Second run — preregistered-structure pipeline (same day)
+
+Added the v5-mandated machinery: deterministic galaxy-level split-half (calibration/holdout), intrinsic-scatter term σ_int, log-normal Υ priors, galaxy-level weighting; fit on calibration, **score on holdout**.
+
+**Result — the pilot's discrimination was an error-model artifact:**
+- Holdout ΔNLL between best (1.0,1.0) and μ_std (2,3/2): **2.09** — nowhere near 3σ. Entire 25-cell grid spans ~3.6 NLL.
+- The pilot's +37,601 Δχ² collapsed to ΔNLL≈2 once σ_int was fitted (**σ_int ≈ 0.54** — the pooled errors were massively under-modeled; most of the "discrimination" was misspecification, not signal).
+- Best-fit a₀ came out low (~2.8–3.3×10⁻¹¹) — itself a flag that the scatter term is absorbing structure; point-level RAR pooling is degenerate with IF shape.
+
+**Honest verdict:** under the proper pipeline SPARC does *not* discriminate (p,κ) at anywhere near 3σ — μ_std is neither preferred nor excluded. The pilot's alarm was real but traced to misspecified errors, which is itself the useful output: **the discriminator needs per-galaxy nuisance structure (or RC-level, not RAR-point-level, comparison) before it can bite.** The discriminator's discriminating power is currently bottlenecked by the error model, not by data volume.
+
+Receipt: `pk_prereg.py`, `pk_prereg.json` alongside; μ_std stands, but undefended — the pipeline that could vindicate it currently can't resolve it either.
