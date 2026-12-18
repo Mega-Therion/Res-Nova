@@ -27,3 +27,16 @@ Secondary: angular two-point correlation `w(θ)` of the photometric sample vs th
 
 ## 4. Falsification symmetry
 Both outcomes bind: H1 gives Res-Nova a named observational signature for the wrap (compact red source ≠ high-z object — and explains why the population looked anomalous to the field). H0 closes the LRD door for the wrap line and is recorded in the kills ledger. No result is "inconclusive by design."
+
+## 5. First run — result (2026-12-18, exploratory pass on the control arm)
+
+**Dataset:** lrd-zoo merged compilation @ `15c43b02` (6631 unique objects, 10,429 paper-rows, z_type flagged). Crossmatch 0.5″; 193 objects carry both spec-z and phot-z. Manifest + subset frozen in `MANIFEST.json` / `dz_pairs.json`.
+
+**Control arm fired:** `median(Δz) = −0.170 ± 0.080` (2.1σ), 68.9% negative, n=193. Per §3 protocol logic a nonzero control arm = pipeline systematic, not physics — and −0.17 is exactly the direction and magnitude of the *known* LRD photo-z bias (V-shaped SEDs push photometric z high vs spectroscopic). The statistic is contaminated by the very systematic it was meant to expose.
+
+**Protocol flaw found by running it (this is why you run the control):** Δz requires spec-z — but the test arm is phot-only *by scope*. The primary statistic can never be evaluated on the objects it was designed to test. v1's primary leg was structurally dead; the control arm did its job by revealing it cheaply.
+
+**v2 revision (filed, not yet executed):**
+- Primary statistic becomes **N(z) shape discordance** — phot-only arm's z_phot distribution vs the spec-confirmed arm's, both propagated through each field's selection function; plus the clustering leg (unchanged, spec-free).
+- Secondary: recompute Δz on spec-confirmed objects *per field/per photo-z method* to map the systematic — a bias model is required before any residual can be attributed anywhere.
+- Honest bound for the record: LRD Δz data constrain the wrap-z interpretation *weakly at best* via this statistic; wrap is neither confirmed nor excluded. This outcome is logged as a bound per §4's power clause, not a claim.
