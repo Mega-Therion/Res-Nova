@@ -140,6 +140,8 @@ lean_lib «ResNovaFormal» where
     `MuNDuality,
     -- ADDED 2026-09-27. D9 on the live branch by calculus: J_std(Y)=F_std(sqrt Y) differentiates to mu_std/2.
     `SZStdEmbedding,
+    -- Galactic F_std of Y. Derivative recovers mu_std. Hessian signs. Anisotropic remainders.
+    `FStdGalaxyTensorSpeed,
     `GateHolonomySusceptibility,
     `MuStdSelection,
     `MuStdFoundations,

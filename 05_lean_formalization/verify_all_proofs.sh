@@ -128,6 +128,7 @@ TARGETS=(
   MuStdDuality.lean
   MuNDuality.lean
   SZStdEmbedding.lean
+  FStdGalaxyTensorSpeed.lean
   AeSTTotalScalarCorrespondence.lean
   GateHolonomySusceptibility.lean
   MuStdSelection.lean
