@@ -1059,3 +1059,12 @@ modules:
     denotes: "the conditional identification accepted in BLK-3386: under adopted postulates A1 (weak-field odds map p/(1-p) = x) and A2 (normalized two-component response) and convention C1 (F' = x*mu), the normalized response equals mu_std(x) = x/sqrt(1+x^2). Denotes the adopted galaxy-law shape mu_std as a conditional consequence, not a derivation of the postulates."
     observable: "the galaxy-law response mu(g/a0) on the SPARC/RC100 rotation-curve datasets, conditional on A1/A2/C1"
     falsifier: "retirement of A1 or A2 (withdraws the conditional), or retirement of mu_std as the adopted shape; the conditional algebra is proved"
+
+  - module: FStdGalaxyTensorSpeed
+    tier: STRUCT
+    theorems: 18
+    structures: 36
+    plain_real_defs: 0
+    denotes: "algebraic factors of the galaxy-law kinetic function F_std of the Bekenstein-Milgrom argument Y: F_std'(x^2) = mu_std(x) for x >= 0, a nonnegative transverse factor deriv F_std, a nonnegative longitudinal factor, positive anisotropic remainders for Y > 0, and the model bound k/sqrt(k^2+m^2) < 1. The metric principal-symbol count and the on-shell cancellation of isotropic -F/2 are outside this module."
+    observable: "none in this module. mu_std is scored on galactic rotation curves elsewhere; this file records no tensor-speed measurement."
+    falsifier: "an algebraic failure of F_std'(x^2) = mu_std(x) for some x >= 0, or a sign failure of the transverse, longitudinal, or anisotropic factor for some Y > 0. Retirement of mu_std as the adopted galaxy-law shape withdraws the physical reading."
