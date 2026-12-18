@@ -91,7 +91,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 |---|---|---|
 | O1 | R′ derivation | named open (residual = constitutive boost-invariance; same wall as O3) |
 | O2 | a₀ first principles | named open (protocol locked, data stage ahead) |
-| O3 | AeST general embedding | named open (reformulated: 𝔽* 3-condition characterization filed; global-ℱ claim refuted) |
+| O3 | AeST general embedding | named open (𝔽* NONEMPTY — explicit ℱ constructed+SymPy-verified; condition iii sector-corrected to dust condensate; deep-MOND ℱ_𝒴𝒴 divergence recorded) |
 | O4 | Egg Φ selection | named open (narrowed: not AeST; Higgs vs new scalar) |
 | O5 | Egg distinguishing prediction | named open (EP-1 SGWB/transition-order + EP-2 w(z) step filed, preregistered) |
 | O6 | λ>0 stabilization | named open |
