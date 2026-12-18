@@ -40,3 +40,13 @@ Both outcomes bind: H1 gives Res-Nova a named observational signature for the wr
 - Primary statistic becomes **N(z) shape discordance** — phot-only arm's z_phot distribution vs the spec-confirmed arm's, both propagated through each field's selection function; plus the clustering leg (unchanged, spec-free).
 - Secondary: recompute Δz on spec-confirmed objects *per field/per photo-z method* to map the systematic — a bias model is required before any residual can be attributed anywhere.
 - Honest bound for the record: LRD Δz data constrain the wrap-z interpretation *weakly at best* via this statistic; wrap is neither confirmed nor excluded. This outcome is logged as a bound per §4's power clause, not a claim.
+
+## 6. v2 execution — N(z) arm result (2026-12-18)
+
+LRD-filtered sample (paper `sample_is_lrd` or row `lrd` flag): 4,371 phot-only / 140 spec-confirmed objects.
+
+- Full-sample KS(confirmed vs phot-only z_phot): D=0.781, p≈1e-73 — dominated by spectroscopic targeting bias (spectroscopy preferentially confirms bright high-z candidates); not interpretable as physics.
+- **z≥4 subsample (selection-matched): n_conf=134, n_po=803; KS D=0.310, p=2.9e-10; medians 5.66 (confirmed) vs 7.24 (phot-only).**
+- Direction: the unknown arm sits at *higher* apparent z — opposite the wrap/intrinsic-z prediction of a foreground (lower-z) admixture. The excess is internally consistent with the control-arm Δz<0 finding: unconfirmed high-z candidates are enriched in photo-z catastrophes, the same systematic from the other side.
+- Clustering leg: not executed — raw pair counts without per-field random catalogs and footprint masks are uninterpretable (fields are disjoint patches). Deferred until a proper randoms build; recorded, not faked.
+- **Verdict:** no support for a wrap-z admixture; phot-only population reads as genuinely distant. Bound: any intrinsic-z component cannot dominate the phot-only sample (would pull the z≥4 median *down*, observed up). Wrap LRD interpretation weakened; logged as bound toward kill unless a spec-free fingerprint survives.
