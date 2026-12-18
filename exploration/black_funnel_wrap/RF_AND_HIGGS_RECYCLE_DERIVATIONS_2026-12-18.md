@@ -70,3 +70,12 @@ Setting the problem as equations: the wrap is a thermal membrane at `T_H` carryi
 **Why the bump is sharper than Part III claimed:** the channel's total weight `∝ (v(T)/T)²` *peaks below T_c and vanishes at it* — `v(T)→0` at `T_c ≈ 160 GeV`. The luminosity-vs-M profile therefore has a **cut-off feature**, not merely a bump: sorted emission exists only in the window `T_H ∈ (T_QCD-ish, T_c)`, i.e. `M ∈ (6.6×10⁷ kg, ~10⁹–10¹⁰ kg)`.
 
 **Load-bearing caveat [O]:** `v(T_wrap)` — the condensate *at the wrap* — is not necessarily the cosmological `v(T)`: the wrap's local thermodynamics (a membrane at T_H in the horizon's tidal field) could hold `v` nonzero past T_c or displace it. If `v_wrap ≠ v(T)`, the gate temperature moves — which *also* predicts where the bump sits. Either way the bump's location is a measurement of `v_wrap`, a theory-determined quantity once the wrap's finite-T effective potential is computed — **that is the next derivation: `v_wrap(T_H)` under horizon boundary conditions.**
+
+## Part V — R_f convergence: the fold radius problem closes
+
+Attempted: fix R_f from the theory's own density scale `ρ ~ a₀²/G = 2.2×10⁻¹⁰ kg/m³` (the substrate's characteristic density).
+- Cap radius: `r_cap = c√(3/8πGρ) ≈ 28 pc` — needs `r_s ≳ r_cap` ⇒ `M_min ≈ 3×10¹⁴ M☉`. **No astrophysical BH reaches this** — a cosmological-density cap cannot fit inside any real horizon.
+- EW-density cap: 3.8 cm → 350-lunar-mass remnant — observationally excluded (Part I).
+- Leaves **Planck-density cap only** — which is precisely the standard literature assumption → P-FW-1 **converges to the standard Planck-scale remnant**: no theory-distinct remnant mass, bound reverts to the generic `Ω_PBH-remnant` limits. Logged as convergence-to-prior-art, not a kill: the wrap keeps its interpretation value but the remnant observable is no longer theory-distinctive.
+
+The funnel-wrap line's surviving theory-distinct observables are therefore: **(a) the M_c = 6.6×10⁷ kg sorted-emission edge (P-FW-2), and (b) the O1/O3 boost-invariance wall upstream.** Both now stand alone as the load-bearing content.

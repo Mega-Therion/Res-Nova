@@ -50,3 +50,8 @@ LRD-filtered sample (paper `sample_is_lrd` or row `lrd` flag): 4,371 phot-only /
 - Direction: the unknown arm sits at *higher* apparent z — opposite the wrap/intrinsic-z prediction of a foreground (lower-z) admixture. The excess is internally consistent with the control-arm Δz<0 finding: unconfirmed high-z candidates are enriched in photo-z catastrophes, the same systematic from the other side.
 - Clustering leg: not executed — raw pair counts without per-field random catalogs and footprint masks are uninterpretable (fields are disjoint patches). Deferred until a proper randoms build; recorded, not faked.
 - **Verdict:** no support for a wrap-z admixture; phot-only population reads as genuinely distant. Bound: any intrinsic-z component cannot dominate the phot-only sample (would pull the z≥4 median *down*, observed up). Wrap LRD interpretation weakened; logged as bound toward kill unless a spec-free fingerprint survives.
+
+## 7. Clustering leg — executed crudely, qualitative bound only
+
+Per-field angular `w(θ)` vs bounding-box randoms (KD-tree, 10× randoms, seed frozen). Interpretable fields (UDS, EGS, COSMOS, EDF-*, GOODS-S, CEERS): `w ≈ 0.5–10` at small scales — **LRDs cluster like a distant population; no field shows the near-zero clustering a foreground/wrap admixture would imprint on its dominant component.** Garbage bins on wide-field rows (SDSS, perger2025, baccus2026 — multi-patch pointings make bounding-box randoms meaningless) discarded.
+Caveat stands: bounding-box randoms ignore real footprint masks/depth — qualitative bound only. Combined with §6: **wrap-z is now bound on both arms; the LRD channel is effectively closed for the funnel-wrap line** pending a spec-free fingerprint nobody has named.

@@ -105,3 +105,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 | O14 | Spin^c generation sector | named open (L1/L2 lockings, surplus-singlet removal, second-breaking hierarchy, CP² physical status, general Noether proof) |
 
 **Rule:** every item above carries its own closure condition. The monograph is complete *as a research framework* when this ledger exists and is cited — per the joint title ceiling, "unresolved conjectural extensions" is a category the document owns, not hides.
+
+## Addendum 2026-12-18 — boost-invariance wall: attempted fourth derivation route (Devin)
+Route tried: derive constitutive boost-invariance from the substrate's condensate structure — if the vacuum sector's excitations are exactly the Lorentz-covariant SM fields (the wrap's condensate content), the response function inheriting the boost group is *suggested* by condensate structure, not postulated.
+**Honest verdict: insufficient.** The condensate's SM content gives the *matter* sector's Lorentz invariance; whether the substrate's own constitutive law (the μ-map) respects the same group is exactly the gap — a preferred-frame medium generically does not. The wall stands with its sharpest known statement: O1/O3 close iff substrate constitutive law respects the emergent Lorentz group. No fourth route survived contact.
