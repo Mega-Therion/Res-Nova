@@ -55,3 +55,8 @@ LRD-filtered sample (paper `sample_is_lrd` or row `lrd` flag): 4,371 phot-only /
 
 Per-field angular `w(θ)` vs bounding-box randoms (KD-tree, 10× randoms, seed frozen). Interpretable fields (UDS, EGS, COSMOS, EDF-*, GOODS-S, CEERS): `w ≈ 0.5–10` at small scales — **LRDs cluster like a distant population; no field shows the near-zero clustering a foreground/wrap admixture would imprint on its dominant component.** Garbage bins on wide-field rows (SDSS, perger2025, baccus2026 — multi-patch pointings make bounding-box randoms meaningless) discarded.
 Caveat stands: bounding-box randoms ignore real footprint masks/depth — qualitative bound only. Combined with §6: **wrap-z is now bound on both arms; the LRD channel is effectively closed for the funnel-wrap line** pending a spec-free fingerprint nobody has named.
+
+## 8. External literature check (2026-12-18, two independent reviews via NSN digests)
+- **Pacucci & Cappellari — DCBH scenario**: simulated direct-collapse-BH SED + ordinary dust reproduces the LRD V-shape without starlight; dense gas explains the X-ray null. Explains LRD properties *within standard physics*.
+- **Cook/Kokorev — BH* (dense cocoon) spectrum (GLIMPSE 17775)**: five independent dense-gas signatures in one 40-feature NIRSpec spectrum — scattered broad-line wings, strong He, O fluorescence, Fe pattern, blue drop-off. Community direction is converging on LRDs = distant growing SMBHs in cocoons.
+- **Bearing:** both results agree with our §6/§7 bound — LRDs are genuinely distant objects. The field's open question is now *growth speed*, not distance; wrap-z is doubly disfavored (data direction + Occam: standard models explain the anomalies). LRD channel recorded CLOSED for the wrap line.
