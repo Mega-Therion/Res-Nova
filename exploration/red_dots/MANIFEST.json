@@ -1,0 +1,25 @@
+{
+  "protocol": "LRD_SPECTRUM_DISTANCE_PROTOCOL_2026-12-18.md v1",
+  "frozen_utc": "2026-12-18",
+  "source": {
+    "repo": "Zijian-astro/lrd-zoo",
+    "commit": "15c43b027bf2fbfcf9bfca65ef86d198a9ea0d4c",
+    "role": "merged LRD compilation, 6631 objects / 10429 paper-rows, per-row z_type flags"
+  },
+  "subset": {
+    "file": "dz_pairs.json",
+    "sha256_16": "9a05b9ef20654408",
+    "n_objects": 193,
+    "selection": "spatial crossmatch 0.5 arcsec across all per-paper objects.csv; object kept iff it carries >=1 z_type=spec and >=1 z_type=phot measurement"
+  },
+  "control_arm_result": {
+    "median_dz": -0.17,
+    "sd": 0.891,
+    "se_median": 0.08,
+    "significance_sigma": 2.1,
+    "frac_negative": 0.689,
+    "verdict": "NEGATIVE CONTROL FIRED: control arm (spec-confirmed LRDs) shows median Dz=-0.170 at 2.1 sigma. Under protocol logic this is a photo-z pipeline systematic, not wrap physics \u2014 consistent with literature-known LRD photo-z bias (overestimated photometric z from V-shaped SEDs)."
+  },
+  "protocol_flaw_found": "Delta-z requires spec-z, but the test arm is phot-only by scope. The statistic can never be computed on the objects it was designed to test. Revision required: test-arm statistic must use spec-independent proxies (N(z) shape, clustering, grism/MIRI coverage) or await spectroscopy.",
+  "result_status": "BOUND, not claim (per protocol power caveat): wrap hypothesis neither confirmed nor excluded on LRDs via Delta-z; naive Delta-z shown contaminated by intrinsic photo-z systematics. Honest outcome: control did its job."
+}
