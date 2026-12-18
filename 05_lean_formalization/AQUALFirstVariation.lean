@@ -402,11 +402,11 @@ theorem mu_std_log_slope_exact (x : ℝ) (hx : 0 < x) :
   have hsquare := sq_sqrt_one_add_sq x
   field_simp [hx.ne', sqrt_one_add_sq_ne x]
   rw [hsquare]
-  ring
 
 theorem mu_std_at_unit :
     mu_std 1 = 1 / Real.sqrt 2 := by
-  simp [mu_std]
+  unfold mu_std
+  norm_num
 
 theorem chiralBandKappa_sq :
     chiralBandKappa ^ 2 = 91 / 100 := by
@@ -424,10 +424,13 @@ theorem mu_std_at_band_upper :
   have hroot :
       Real.sqrt (1 + (Real.sqrt 91 / 3) ^ 2) = (10 / 3 : ℝ) := by
     rw [hrad, Real.sqrt_sq (by norm_num : (0 : ℝ) ≤ 10 / 3)]
-  unfold mu_std accelerationBandUpper chiralBandKappa
-  rw [hroot]
+  have hk : chiralBandKappa = Real.sqrt 91 / 10 := by
+    unfold chiralBandKappa
+    rw [show (91 / 100 : ℝ) = (Real.sqrt 91 / 10) ^ 2 by
+      rw [div_pow, hsqrt91]; norm_num, Real.sqrt_sq (by positivity)]
+  unfold mu_std accelerationBandUpper
+  rw [hroot, hk]
   field_simp
-  ring
 
 def aqualTransverseEigenvalue (x : ℝ) : ℝ := mu_std x
 def aqualParallelEigenvalue (x : ℝ) : ℝ :=
@@ -490,8 +493,10 @@ theorem aqual_eigenvalues_uniformly_elliptic {x : ℝ} (hx : 1 ≤ x) :
             mul_le_mul_of_nonneg_right hmu.2 (by linarith)
       _ ≤ 1 * (3 / 2) := by
             apply mul_le_mul_of_nonneg_left
-            · rw [div_le_iff₀ hden]
-              nlinarith
+            · have hhalf : 1 / (1 + x ^ 2) ≤ 1 / 2 := by
+                rw [div_le_iff₀ hden]
+                nlinarith
+              linarith
             · norm_num
       _ = 3 / 2 := by ring
   constructor
@@ -508,6 +513,7 @@ theorem aqual_eigenvalues_uniformly_elliptic {x : ℝ} (hx : 1 ≤ x) :
 #print axioms mu_std_at_band_upper
 #print axioms aqual_eigenvalues_uniformly_elliptic
 
+end
 end GODAQUALBandPullback
 
 #print axioms MasterEquation.AQUAL.abs_mu_std_le_one
