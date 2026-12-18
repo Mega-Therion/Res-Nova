@@ -507,6 +507,8 @@ lean_lib «ResNovaFormal» where
     `AqualExactInversion,
     -- ADDED 2026-12-17 (W5/BLK-3373). Egg Mexican-hat + finite-T phase structure.
     `EggMexicanHat,
+    -- ADDED 2026-12-18 (BLK-3433 wrap line). Hawking-ledger monotonicity + sorted-channel edge.
+    `BlackFunnelWrap,
     -- ADDED 2026-12-13 (H1). Constitutive μ_std selection packet.
     `ConstitutiveSelectionPacket,
     -- ADDED 2026-12-13 (H3). Bridge 001D Dirac stratum slice.
