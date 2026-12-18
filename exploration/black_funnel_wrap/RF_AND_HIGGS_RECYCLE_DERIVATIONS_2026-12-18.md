@@ -36,3 +36,22 @@ ry's mechanism, formalized: the wrap **is** the vacuum condensate layer (membran
 ## Status
 - P-FW-1: **[X] EW branch dead; [C] Planck branch prior art** — no novel prediction survives here unless a third floor-fixing mechanism is proposed.
 - P-FW-2: **[O→filed]** mechanism stated (condensate-mediated emission ∝ y_f), discriminant computed (mass-sorted spectrum + self-terminating bump at T_c). Needs: the S-matrix argument deriving `A_f ∝ y_f` from first principles (currently adopted, like R′-1/R′-2 were), and greybody-weighted absolute rates.
+
+## Part III — The `A_f ∝ y_f` amplitude: derivation attempt and honest status
+
+**Result of the attempt:** the amplitude does **not** follow from semiclassical pair production — and that non-derivation is itself the finding. Two emission paradigms give orthogonal spectra:
+
+| Paradigm | Emission mechanism | Species weighting | Status |
+|---|---|---|---|
+| Vacuum pair production (standard Hawking/Unruh) | gravitational mode splitting at horizon — universal, coupling-blind | greybody `Γ_s(m_f/T)` only — suppresses heavy species | [C] standard |
+| **Wrap contact decay** (the recycle channel) | thermal surface carrying the condensate emits by decay through SM vertices — membrane-paradigm stretched horizon with SM field content | **`A_f ∝ y_f·v(T_wrap)` ⇒ `W_f ∝ y_f²·v(T)²·Γ_s`** — sorts heavy species upward | **[O] adopted — distinguishable, not derivable from GR** |
+
+The form is not derivable from GR because gravitational production is universal; it *is* derivable as the natural vertex if the wrap is a physical membrane carrying the SM condensate — a decay-rate analogy: `Γ(h→f f̄) ∝ y_f²` is the same vertex structure. **The epistemic standing is identical to R′-1/R′-2 before the selector: an adopted postulate whose discriminating power is precisely what makes it worth having.** P-FW-2 therefore tests the *emission mechanism itself*, not merely a parameter.
+
+### The self-terminating bump — sharpened with numbers
+
+The channel carries its own gate: emission vertex `∝ y_f·v(T_wrap)` where `v(T)² = (m−cT²)/2λ` (machine-checked, `EggMexicanHat.lean`) vanishes at `T_c ≈ 160 GeV`. So the recycle channel **turns on below T_c and off above it** — a feature in `L(M)` at the crossing mass:
+
+`M_c = ℏc³/(8πG·k_BT_c) = 6.63×10⁷ kg` (≈66 kt BH, `r_s ≈ 10⁻¹⁹ m`), reached after `t ≈ 2.7×10¹² yr` of evaporation from a 10¹² kg PBH — i.e., in the terminal phase of exactly the PBH class live-searched now.
+
+**P-FW-2 final form [preregistered]:** in the terminal phase, emitted species fractions sort **upward** in mass (∝ `y_f²`, `W_top/W_e ~ 10¹¹` over democratic baseline) for `T_H < T_c`, with a sharp **spectral bump** as `T_H` sweeps across `T_c` — versus the smooth `L ∝ 1/M²` standard curve. Both prongs are simultaneously falsifiable and *mutually reinforcing*: sorted spectrum without the bump, or bump without sorting, falsifies the specific channel while leaving a generic membrane model alive.
