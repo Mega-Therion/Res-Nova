@@ -1,0 +1,1 @@
+{"dataset":"SPARC MassModels_Lelli2016c.mrt","source":"https://astroweb.case.edu/SPARC/","retrieved":"2026-12-18","points":3389,"galaxies":175,"ML_priors":{"disk":0.5,"bulge":0.7},"band":"3.6um","script":"rar_pk_fit2.py","grid":"p in {0.8,1.0,1.5,2.0,2.5,3.0} x k in {0.8,1.0,1.25,1.5,1.75,2.0}, a0 in [0.6,3]e-10 80pts","status":"exploratory pilot — NOT the preregistered test"}
