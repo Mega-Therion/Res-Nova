@@ -67,7 +67,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 
 ## O11 — Screen sector  `[named open — carried from Paper 5 open ledger]`
 - **Statement:** the tidal screen is a proven non-relativistic phenomenology, not a complete theory.
-- **Evidence state:** relativistic completion `[O]`; full VNT `[O]`; the working constant `C = 0.579125` adopted, not derived from a symmetry — three zero-parameter candidates on the table (`C_P = 0.381374`, `C_F = 0.532840`, `C_cube = 1/√3 = 0.577350`), all inside the Oort window, no selection principle.
+- **Evidence state:** relativistic completion `[O]`; full VNT `[O]`; the working constant `C = 0.579125` adopted, not derived from a symmetry — three candidates requiring no per-galaxy fitted parameters on the table (`C_P = 0.381374`, `C_F = 0.532840`, `C_cube = 1/√3 = 0.577350`), all inside the Oort window, no selection principle.
 - **Closes when:** a relativistic completion exists and C follows from structure, or the screen is rescoped as permanent phenomenology.
 
 ## O12 — High-redshift a₀ confounders  `[named open — empirical gate]`

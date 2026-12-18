@@ -1023,3 +1023,39 @@ modules:
     denotes: "none. Rational arithmetic on the three-decimal endpoints copied from the 2026-12-11 registered-fit scripts, including the quartile drop. It checks that 1 lies outside each printed interval and does not derive a scale."
     observable: "none"
     falsifier: "none"
+
+  - module: AqualExactInversion
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the exact AQUAL inversion for the adopted galaxy law mu_std(x) = x/sqrt(1+x^2): given Newtonian field y = g_N/a0 > 0, the physical field x = g/a0 is the unique non-negative solution of x*mu_std(x) = y, given in closed form. It denotes the response-map inverse used by the a0(z) protocol amendment v2, not a new force law."
+    observable: "rotation-curve / acceleration-pair (g_N, g) inference wherever the AQUAL algebraic route replaces a numerical solve"
+    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inversion algebra is proved"
+
+  - module: BlackFunnelWrap
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical as filed. The module machine-checks only the conditional algebraic steps of the funnel-wrap exploration series (real-arithmetic identities over the Hawking ledger). The wrap-as-condensate-membrane and amplitude identifications are explicitly not asserted; the module denotes conditional mathematics awaiting a physical carrier."
+    observable: "none"
+    falsifier: "none at this layer; a falsifier attaches only if the exploration write-up's [O]/[I] identifications are promoted"
+
+  - module: EggMexicanHat
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the potential structure of the Harmonic Egg minimal model: V(phi) = -mu^2 phi^2 + lambda phi^4 and its finite-T completion V_T(phi) = (cT^2 - m)phi^2 + lambda phi^4. Denotes the scalar potential and its symmetry-restoration threshold in that model, with the normalization convention stated (vacuum at phi^2 = mu^2/(2 lambda))."
+    observable: "none yet; a thermal phase-transition observable attaches only if the Egg identification is promoted from structural template"
+    falsifier: "none; potential-theory facts. The Egg-to-physics identification is separately tagged [C]/[O] in the review document"
+
+  - module: SubstrateMuStdIdentification
+    tier: STRUCT
+    theorems: 12
+    structures: 10
+    plain_real_defs: 0
+    denotes: "the conditional identification accepted in BLK-3386: under adopted postulates A1 (weak-field odds map p/(1-p) = x) and A2 (normalized two-component response) and convention C1 (F' = x*mu), the normalized response equals mu_std(x) = x/sqrt(1+x^2). Denotes the adopted galaxy-law shape mu_std as a conditional consequence, not a derivation of the postulates."
+    observable: "the galaxy-law response mu(g/a0) on the SPARC/RC100 rotation-curve datasets, conditional on A1/A2/C1"
+    falsifier: "retirement of A1 or A2 (withdraws the conditional), or retirement of mu_std as the adopted shape; the conditional algebra is proved"
