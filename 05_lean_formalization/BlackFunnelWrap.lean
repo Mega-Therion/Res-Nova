@@ -34,6 +34,8 @@ namespace BlackFunnelWrap
 
 open Real Set
 
+variable {C D E κ s Tc : ℝ}
+
 /-- Hawking temperature `T(M) = C/M`, `C > 0` packaging `ħc³/(8πGk_B)`. -/
 noncomputable def hawkingTemp (C M : ℝ) : ℝ := C / M
 
