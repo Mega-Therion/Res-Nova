@@ -419,6 +419,7 @@ TARGETS=(
   SubstrateMuStdIdentification.lean
   AqualExactInversion.lean
   EggMexicanHat.lean
+  BlackFunnelWrap.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
