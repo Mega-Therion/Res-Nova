@@ -1127,3 +1127,8 @@ AeSTOffEndpointHessian.lean      # T8.6: closed-form off-endpoint reduced Hessia
                                  # determinant; unique rank-drop at the endpoint
                                  # vertex on the physical branch. Dirac-table
                                  # bookkeeping, not a manuscript physics claim.
+AeSTLiveQuadraticBrackets.lean   # T8.8: term-by-term smeared brackets of the live
+                                 # quadratic constraint set (T7.6): {C_Psi,C_Psi}=0,
+                                 # {D,C_Psi} via h-channel only, {D,D}=0 at
+                                 # truncation. Linearized HSD bookkeeping, not a
+                                 # manuscript physics claim.

@@ -394,6 +394,7 @@ TARGETS=(
   AeSTPiPhiBackgroundNotConstraint.lean
   AeSTPrimarySecondaryLedger.lean
   AeSTOffEndpointHessian.lean
+  AeSTLiveQuadraticBrackets.lean
   AeSTPrincipalSymbolNorm.lean
   AeSTR3ConsecutiveRatio.lean
   AeSTR3FalloffSufficiency.lean
