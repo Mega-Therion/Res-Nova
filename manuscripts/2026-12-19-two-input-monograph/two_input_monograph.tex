@@ -28,7 +28,7 @@
 \newpage
 
 \section*{Abstract}
-This paper states Res Nova as it stands. It does not derive every constant. No physical theory does. The theory carries two inputs: the acceleration scale $a_0$ and the shape $\mu_{\mathrm{std}}$. Everything else in the closed rows is a consequence of those inputs, a measurement scored against them, or a separate proved identity that is not asked to produce them. Four items stay open: the Bullet lensing toy, the redshift dependence of $a_0$, the integral for $\phi(r)$ on a spherical star, and the ghost-freedom of $K_B$. The AeST coupling is not one of them. The holdout does not choose a finite $\lambda_s$.
+This paper states Res Nova as it stands. It does not derive every constant. No physical theory does. The theory carries two inputs: the acceleration scale $a_0$ and the shape $\mu_{\mathrm{std}}$. Everything else in the closed rows is a consequence of those inputs, a measurement scored against them, or a separate proved identity that is not asked to produce them. Three items stay open: the Bullet lensing toy, the redshift dependence of $a_0$, and the ghost-freedom of $K_B$. On a star whose matter does not depend on $\phi$, the radial integral of $\phi'$ is zero. The AeST coupling is not one of them. The holdout does not choose a finite $\lambda_s$.
 
 \section{What a finished paper is}
 A finished paper names its inputs, shows what follows, and keeps the unclosed parts unclosed. The demand that $\mu_{\mathrm{std}}$, $a_0$, the particle content, and the cosmological parameters all fall out of one substrate with no remainder is not the standard used here. That demand has not been met by Newtonian gravity, general relativity, or the Standard Model, and it is not the bar for this manuscript.
@@ -87,7 +87,7 @@ These are the remainder under the two-input bar. Closing the paper does not clos
 \item \textbf{Which AeST branch.} Section~\ref{sec:aest} applies the holdout. A finite $\lambda_s$ inside the bound is not chosen. The scored law stays $\lambda_s=0$.
 \item \textbf{The Bullet toy.} The 2026-12-13 lensing toy fails as written. Section~\ref{sec:bullet} is the kill page. The unscreened hydrostatic cluster route at $R_{200}$ is a separate death, already recorded on the measured X-COP profiles \tier{X}.
 \item \textbf{Redshift dependence of $a_0$.} The high-redshift test on the superseded scale $1.116\times 10^{-10}$ was confounded. On the live scale the dependence is not separated from the data. The protocol fails closed to inconclusive. $a_0(z)$ stays open.
-\item \textbf{The spherical star.} For a static spherical host the center that is regular is Minkowski, and a smooth throat is excluded. The radial integral that would give $\phi(r)$ for a star of finite radius has not been carried out. The vacuum photon orbit at $3r_s/2$ is a control on Schwarzschild. It is not that integral.
+\item \textbf{The spherical star.} Section~\ref{sec:phi} carries the integral. For a regular star whose matter does not depend on $\phi$, $\phi(R)=\phi(0)$. The vacuum photon orbit at $3r_s/2$ is a Schwarzschild control. It is not this integral.
 \item \textbf{Ghost-freedom of $K_B$.} The action used for the galaxy law has two pieces, the Ricci scalar and $F(Y)$. It has no Weyl-squared term. A positive $C_+$ sample does not decide whether $K_B$ is ghost-free. The linear-order assignment on the ledger is not that decision. Ghost-freedom stays open.
 \end{enumerate}
 
@@ -104,6 +104,24 @@ the window in which the total law stays exact. The tolerance used here is the ga
 The measurement is the profile already filed in \texttt{02\_galaxy\_dynamics/d9\_sparc\_profile\_2026-12-01.json} (171 galaxies, 3,375 points, seed 20261201, 134 train, 37 held out). At the anchor that produces the tier-1 median $3.360$, training selects $\lambda_s=2.51$, which sits inside the window. On the held-out galaxies, with the per-galaxy mass-to-light nuisance, the median is $2.025$ at $\lambda_s=0$ and $2.278$ at $2.51$. The selected coupling is worse by $0.25$. The fixed mass-to-light held-out median moves from $9.42$ to $10.65$, also worse.
 
 The full-sample nuisance median does fall, $3.360$ to $2.864$. That drop reuses the training galaxies, so it is not the decision. Under the holdout rule, no scanned coupling inside the window is chosen. The scored galaxy law stays $\lambda_s=0$, which is the total-law $\mu_{\mathrm{std}}$. Couplings below $11.28$ remain allowed by the exact-law theorem. The data do not pick one of them.
+
+\section{The stellar integral}
+\label{sec:phi}
+The missing integral was $\phi(R)-\phi(0)$ for a star of finite radius. The chart is static and spherical, with $A>0$ and $B$ finite and positive, and the center is regular. The matter action does not depend on $\phi$, so the scalar equation is still
+\[
+\frac{d}{dr}\!\left[r^2\sqrt{\frac{A}{B}}\,F_{\mathrm{std}}'\,\phi'\right]=0.
+\]
+With $F_{\mathrm{std}}'(Y)=\sqrt{Y/(1+Y)}$ and $Y=\phi'^2/B$ the current is
+\[
+J=r^2\sqrt{A}\,\frac{\phi'\,|\phi'|}{\sqrt{B}\,\sqrt{B+\phi'^2}}.
+\]
+A regular center has $\phi'=O(r)$, so $J\to 0$ and the constant is $0$. The prefactor is positive, so $\phi'=0$ on the star. The integral is
+\[
+\phi(R)-\phi(0)=\int_0^R\phi'\,dr=0.
+\]
+The metric is not integrated. With $\phi'=0$, $F_{\mathrm{std}}=0$, and the Einstein equation is the ordinary one for the fluid. That is general relativity. A direct coupling of the fluid to $\phi$, a horizon, and a shell are outside this integral.
+
+Receipt: \texttt{phi\_integral.py} exit 0, Hood \texttt{85c1985c7}.
 
 \section{The Bullet page}
 \label{sec:bullet}
@@ -134,7 +152,7 @@ Leaving the gas out of the phantom source moves the peak by one cell, $31\,\math
 \textbf{Not fatal for the galaxy law.} The flux scored on rotation curves uses one potential, $\Phi=\Psi$, and does not claim this cluster. The ledger says that flux is the galaxy-plus-solar object and is not a Bullet lens. The failure stays inside O9. It does not move the SPARC scores, and it does not raise or lower the 2/12 proved count. The scope call that would pull the failure onto the galaxy law has not been made.
 
 \section{What this paper is for}
-A reader can now see the theory in one place. The inputs are $a_0$ and $\mu_{\mathrm{std}}$. The First Rung, the rapidity postulate, the AeST speed and the $\lambda_s$ bound, the horizon bit count, and the recorded heterotic rows are what is closed around those inputs. The four gaps are the work that remains. A later ruling can move a gap. This manuscript cannot.
+A reader can now see the theory in one place. The inputs are $a_0$ and $\mu_{\mathrm{std}}$. The First Rung, the rapidity postulate, the AeST speed and the $\lambda_s$ bound, the horizon bit count, and the recorded heterotic rows are what is closed around those inputs. The three gaps are the work that remains. A later ruling can move a gap. This manuscript cannot.
 
 \vfill
 \begin{center}
