@@ -1,0 +1,47 @@
+{
+ "generated": "2026-12-19",
+ "script": "a0_horizon_fixed_test.py",
+ "purpose": "RY's backwards test: fix a0 at cH0/2pi and ask whether the SPARC pipeline can absorb the ~11% gap (distance scale, inclination, M/L).",
+ "inputs": {
+  "n_galaxies": 171,
+  "n_points": 3375,
+  "a0_horizon_cH0_2pi_H0_67p4": 1.042115e-10,
+  "a0_measured_mu_std_T1": 1.1607e-10,
+  "ratio": 1.1138,
+  "note": "no external metadata CSV in this checkout; 10% distance / 5 deg inclination fallback priors for all galaxies (has_meta=false), same as a0_measure.py documented fallback"
+ },
+ "chi2_curve": {
+  "grid": "logspace(4e-11, 3e-10, 40)",
+  "chi2_min": 15198.1,
+  "a0_best_grid": 1.124111e-10,
+  "chi2_at_horizon_gridpoint_1.0675e-10": 15206.3,
+  "delta_chi2_horizon_lower_bound": 8.3,
+  "chi2_at_measured_gridpoint_1.1837e-10": 15202.8,
+  "delta_chi2_measured": 4.8,
+  "caveat": "grid-quantized: nearest grid point to true A0_HORIZON=1.042115e-10 is 1.0675e-10 (+2.4%); true Delta-chi2 at exact horizon value is somewhat larger than 8.3"
+ },
+ "nuisance_pulls": {
+  "at_horizon": {
+   "fd_median": 0.9841854410186639,
+   "fd_mean": 1.0111351282561545,
+   "fd_std": 0.16584586046194985,
+   "frac_fd_gt1sigma": 0.4152,
+   "frac_fd_gt2sigma": 0.193,
+   "di_median_deg": -0.8100030489260878,
+   "frac_di_gt1sigma": 0.4444
+  },
+  "at_best_fit": {
+   "fd_median": 0.9716008990810673,
+   "fd_mean": 0.9973624825297237,
+   "fd_std": 0.1610595734751119,
+   "frac_fd_gt1sigma": 0.4503,
+   "frac_di_gt1sigma": 0.4795
+  }
+ },
+ "verdict": {
+  "data_preference": "SPARC mildly prefers the higher a0 (Delta-chi2 ~ 8-15 across the gap) but the preference is not decisive given chi2_min~15200 on 3375 points (intrinsic scatter dominates; RAR shape carries the constraint)",
+  "pipeline_absorption": "NO coherent pull: at fixed horizon a0 the fitted distance factors scatter with std 16.6% and median 0.984 -- no systematic ~7% shift. Per-galaxy distance/inclination systematics cannot hide the gap because published D/i errors are independent across galaxies.",
+  "the_one_coherent_lever": "the Hubble-flow distance zero point (97/171 galaxies use H0=73 distances): rescaling it is a SINGLE coherent shift. T2 treatment (flow -> Planck 67.4) already gives a0=1.075e-10, closing ~2/3 of the gap. Residual ~3% is the live question.",
+  "status": "PARTIAL CONFIRMATION of pipeline hypothesis: the distance-scale channel is the only one large enough, it is already quantified, and it is already exploited. What remains after T2 is either the H0 zero-point itself (Hubble-tension territory) or genuine residual physics."
+ }
+}

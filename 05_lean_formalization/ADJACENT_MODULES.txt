@@ -1121,3 +1121,19 @@ GoldenThreadPolicy.lean          # Untitled Essay #3: 3-of-5 multisig quorum & c
 
 # --- Exploration series (not manuscript physics) ---
 EggMexicanHat.lean               # harmonic_egg exploration: minimal-model potential structure; scalar-potential mathematics, not a result of this manuscript.
+
+# --- Constraint-structure bookkeeping (Bridge 001J sector) ---
+AeSTOffEndpointHessian.lean      # T8.6: closed-form off-endpoint reduced Hessian
+                                 # determinant; unique rank-drop at the endpoint
+                                 # vertex on the physical branch. Dirac-table
+                                 # bookkeeping, not a manuscript physics claim.
+AeSTLiveQuadraticBrackets.lean   # T8.8: term-by-term smeared brackets of the live
+                                 # quadratic constraint set (T7.6): {C_Psi,C_Psi}=0,
+                                 # {D,C_Psi} via h-channel only, {D,D}=0 at
+                                 # truncation. Linearized HSD bookkeeping, not a
+                                 # manuscript physics claim.
+AeSTHHCubicStructure.lean        # T8.9: {H[N],H[M]} computed from the live
+                                 # quadratic Hamiltonian — pure charge-density
+                                 # form in covariant momentum; sector weights
+                                 # 4*c_kin*c_grad. Dirac-program bookkeeping,
+                                 # not a manuscript physics claim.

@@ -1,0 +1,102 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{xcolor,tikz,amsmath,amssymb,eso-pic,titlesec,enumitem,fancyhdr,booktabs}
+\usepackage{resnova}
+\newcommand{\tier}[1]{\texttt{\color{cyan}[#1]}}
+\newcommand{\lab}[1]{{\ttfamily\color{cyan}\small #1}}
+\titleformat{\section}{\display\Large\color{ink}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\display\large\color{ink}}{\thesubsection}{0.6em}{}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\lab{RES NOVA / THE 2PI WINDING}}\fancyhead[R]{\lab{\thepage}}\renewcommand{\headrule}{{\color{gold}\hrule height 0.6pt}}
+\setlist{itemsep=2pt,topsep=3pt}
+\begin{document}\sloppy
+\thispagestyle{empty}
+\vspace*{1.4cm}
+\noindent\lab{GEOMETRICALLY ORDERED DYNAMICS \quad / \quad WORKING NOTE}\\[2.0cm]
+{\display\fontsize{36}{42}\selectfont\color{ink} The $2\pi$ is a Winding Number}\\[0.35cm]
+{\display\Large\color{gold} One closed loop in the whole theory}\\[1.2cm]
+{\color{gold}\rule{0.55\linewidth}{0.6pt}}\\[0.6cm]
+{\color{cyan}\small What the $1/(2\pi)$ in $a_0 = cH_0/2\pi$ is, what it is not, and the 11 percent that stays open.}
+\vfill
+\noindent\lab{R. W. Yett \textbullet\ Independent researcher \textbullet\ ORCID 0009-0001-1303-7190}\\[2pt]
+\noindent\lab{2026-12-19 \textbullet\ from TWOPI\_HUBBLE\_FORM\_AUDIT\_2026-09-16 and HorizonScale.lean}\\[6pt]
+\noindent{\color{cyan}\ttfamily\scriptsize [P] proved \textbullet\ [D] derived or measured \textbullet\ [C] cited \textbullet\ [O] open \textbullet\ [X] killed}
+\newpage
+
+\section*{Abstract}
+The acceleration anchor $a_0 = cH_0/2\pi$ is a declared input \tier{A}; its
+$1/(2\pi)$ is the theory's oldest open factor \tier{O}. This note records what
+the 2026-09-16 obligation-3 audit established to the stated limit: among every
+$2\pi$ that can covariantly exist in the framework, there is exactly one ---
+the Euclidean closure of the boost orbit. The $2\pi$ in the anchor is the
+winding number of that thermal circle: the loop closes once. It is not a free
+normalization, not a spatial circumference, and not the spinor double cover.
+What remains genuinely open is narrower than ``explain $a_0$'': it is why the
+measured ratio $\xi_{a_0}=a_0/(cH_0)=0.177$ sits $11\%$ off the pure-circle
+value $1/2\pi=0.159$.
+
+\section{The cancellation that creates the question}
+Matching the Unruh temperature of an accelerated detector,
+$T_U=\hbar a/2\pi c k_B$, to the Gibbons--Hawking temperature of the de~Sitter
+horizon, $T_{dS}=\hbar H_0/2\pi k_B$, gives $a=cH_0$ with the $2\pi$'s
+cancelling identically \tier{P} (\texttt{HorizonScale.lean}:
+\texttt{kms\_cancellation\_equilibrium}). Both temperatures carry the
+\emph{same} $2\pi$ --- the Euclidean-time period of the horizon --- so thermal
+matching alone can never emit a residual $1/(2\pi)$. The factor in the anchor
+is what the cancellation did not produce. That is why no amount of redefining
+the information-tension tensor can absorb it: the tensor side and the horizon
+side share one Euclidean period, and absorbing the factor into a definition
+re-emits it unchanged on the other side.
+
+\section{Every covariant $2\pi$, enumerated}
+The audit checked all three candidate sources \tier{D}
+(\texttt{TWOPI\_HUBBLE\_FORM\_AUDIT\_2026-09-16.md}, 11/11 machine checks):
+
+\begin{itemize}
+\item \textbf{S1 --- the thermal circle of the boost orbit.} The unit-norm
+orbit $(\cosh\psi,\sinh\psi)$ is unbounded in real time; Wick rotation
+$\psi\to i\theta$ turns it into the unit circle, $\cosh(i\theta)=\cos\theta$,
+period exactly $2\pi$. A hyperbolic observer of proper acceleration $a$ closes
+in imaginary proper time with period $2\pi/a$ --- the Unruh/KMS circle itself.
+\textbf{This is the only $2\pi$ that composes with the covariant boost
+sector}: it lives on the orbit, not in a separate sector. Winding number
+$n=1$.
+\item \textbf{S2 --- a spatial rim winding \tier{X}.} The bookkeeping identity
+$c/a_0 = 2\pi/H_0$ is a true rearrangement, not a mechanism: a winding needs a
+clock, and the only covariant clock on the orbit is S1's thermal circle. The
+``circumference of the horizon'' reading is recorded and retired --- the rim
+of an $S^2$ is not an orbit of anything in the theory.
+\item \textbf{S3 --- the spinor double cover \tier{X}.} In the substrate a
+$2\pi$ rotation is $-1$ (the central sheet flip, machine-checked). That $2\pi$
+lives in the compact rotation sector; the boost sector has no real period and
+closes only through S1. The sectors do not share their $2\pi$.
+\end{itemize}
+
+\textbf{Finding \tier{D}:} the anchor's $2\pi$ has exactly one covariant home
+--- the Euclidean closure of the boost orbit. The discrepancy and the
+requirement are the same $2\pi$: the anchor is off from $cH_0$ by precisely
+one winding of the thermal circle, because the acceleration scale is set by
+the loop, not the radius.
+
+\section{What this does and does not claim}
+\begin{itemize}
+\item It \emph{locates} the factor: $1/(2\pi)$ is the reciprocal circumference
+of the theory's only closed loop \tier{D}. It is structural, not tunable.
+\item It does \emph{not} derive $a_0$'s value: which horizon's circle closes
+the orbit, and why the acceleration scale is tied to it, remain open \tier{O}.
+\item The measured ratio $\xi_{a_0}=0.177$ \tier{D} is $11\%$ above the pure
+circle $1/2\pi=0.159$: the winding explains the factor's existence, not the
+measured size. The residual is the true open problem \tier{O}.
+\item No priority is claimed for $2\pi a_0\approx cH_0$ (Milgrom's empirical
+observation) \tier{C}; the de~Sitter $\Lambda$-form misses the data at
+$1.439\times$, the bare $cH_0$ form at exactly $2\pi$ \tier{D}.
+\end{itemize}
+
+\section{The honest headline}
+The theory's oldest ``unexplained constant'' is a winding number: the boost
+orbit closes once around imaginary time, and $a_0$ inherits the reciprocal
+circumference. The open problem is no longer ``where does $2\pi$ come from''
+but ``why $0.177$ and not $0.159$'' --- a numerical question, eleven percent
+wide, with a falsifier attached.
+
+\end{document}
