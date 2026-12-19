@@ -9,7 +9,9 @@ or any file described as "archived," "legacy," or "historical." Those are frozen
 past states, kept for provenance, not current physics. This file and the two it points to
 are the only current physics.**
 
-**Last verified against the physics:** 2026-12-18 (UTC).
+**Last verified against the physics:** 2026-12-19 (UTC).
+
+**2026-12-19 — Lean receipt refresh, no new claim:** PR #503 updated `05_lean_formalization/LEAN_RECEIPT` at 05:08 UTC after the galactic tensor-speed modules were already on main. The receipt is the same 388 verified modules. No canon line moved. The two-input monograph is `manuscripts/2026-12-19-two-input-monograph/` (this pull request). It states `a_0` and `μ_std` as inputs and leaves the five gaps open. It does not raise the 2/12 [P] count.
 
 **2026-12-18 — Slim-disk spin equilibrium vs χ_s [D] numerical, adjacent, canon unchanged:** `06_unification_and_spin/slim_disk_spin_equilibrium.py` computes the spin-equilibrium root of `dJ/dM = L_ms − a*·E_ms − κ*` as a function of the photon-trapping fraction. Trapped photons co-move with the gas, so trapping alone removes the Thorne ceiling rather than lowering it (no root below a*=1). Pinning `a_eq = χ_s = 0.956145158` requires a non-co-moving sink; the needed jet-torque coefficient is κ* ≈ 0.337–0.432, nearly flat across f_trap ∈ [0,1]. Results in `slim_disk_spin_equilibrium_results.json` (PR #499). **NOT claimed:** that MAD/GRMHD jets deliver κ ~ 0.4 at this spin (open follow-up); any modification of the spin-ceiling derivation; any canon or manuscript promotion.
 
