@@ -46,7 +46,7 @@ Three verdicts:
 | **ψ** | rapidity (celerity x = sinh ψ) | wavefunction — medium collision in a physics text |
 | **c_T, c_s** | tensor speed, scalar sound speed | conventional ✓ |
 | **α₁, α₂, γ, β (PPN)** | PPN parameters | standard PPN names ✓ |
-| **x = g/a₀, μ_std, μ_dual** | MOND-standard dimensionless acceleration + interpolating functions | conventional ✓ |
+| **x = g/a₀, μ_std** | MOND-standard dimensionless acceleration + interpolating function | conventional ✓ (the dual interpolant was falsified 2026-09-12 — do not use) |
 | **K_ij, Π^{ij}, N, N^i, q_ij, R_ij** | ADM canonical variables | standard canonical gravity ✓ |
 | **H[N], D[ξ]** | smeared Hamiltonian / diffeo constraints | standard canonical gravity ✓ (but D[ξ] reuses ξ — see above) |
 | **Acal, Bcal** | BSZ Hamilton-equation coefficients (77a–77h) | matches cited source arXiv:2307.15126 ✓ |
