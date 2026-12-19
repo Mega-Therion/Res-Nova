@@ -393,6 +393,7 @@ TARGETS=(
   AeSTPYQuadraticCoeff.lean
   AeSTPiPhiBackgroundNotConstraint.lean
   AeSTPrimarySecondaryLedger.lean
+  AeSTOffEndpointHessian.lean
   AeSTPrincipalSymbolNorm.lean
   AeSTR3ConsecutiveRatio.lean
   AeSTR3FalloffSufficiency.lean
