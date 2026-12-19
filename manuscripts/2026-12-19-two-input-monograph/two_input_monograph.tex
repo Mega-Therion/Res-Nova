@@ -84,7 +84,7 @@ At $\theta=0.70$ this is $0.91$, so $\kappa=\sqrt{0.91}$. At the geometric floor
 These five are the remainder under the two-input bar. Closing the paper does not close them.
 
 \begin{enumerate}
-\item \textbf{Which AeST branch.} The bound on $\lambda_s$ keeps the law exact. The galaxies do not choose a value inside that bound. Branch selection stays open.
+\item \textbf{Which AeST branch.} Section~\ref{sec:aest} applies the holdout. A finite $\lambda_s$ inside the bound is not chosen. The scored law stays $\lambda_s=0$.
 \item \textbf{The Bullet toy.} The 2026-12-13 lensing toy fails as written. Section~\ref{sec:bullet} is the kill page. The unscreened hydrostatic cluster route at $R_{200}$ is a separate death, already recorded on the measured X-COP profiles \tier{X}.
 \item \textbf{Redshift dependence of $a_0$.} The high-redshift test on the superseded scale $1.116\times 10^{-10}$ was confounded. On the live scale the dependence is not separated from the data. The protocol fails closed to inconclusive. $a_0(z)$ stays open.
 \item \textbf{The spherical star.} For a static spherical host the center that is regular is Minkowski, and a smooth throat is excluded. The radial integral that would give $\phi(r)$ for a star of finite radius has not been carried out. The vacuum photon orbit at $3r_s/2$ is a control on Schwarzschild. It is not that integral.
@@ -92,6 +92,18 @@ These five are the remainder under the two-input bar. Closing the paper does not
 \end{enumerate}
 
 Egg, the E8 families, and the Euclid dipole forecast are not part of this walk. They do not share the static host, the de Sitter tensor mode, or the map from $F_{\mathrm{std}}$ to $\mu_{\mathrm{std}}$. The Euclid figures $12.34$ percent and $123.9\sigma$ use three hand-chosen constants and a mask that is not Euclid's. They are not quoted as predictions.
+
+\section{The AeST branch}
+\label{sec:aest}
+The open sentence was whether galaxy data pick a finite scalar coupling inside the proved window
+\[
+\lambda_s<\frac{27+12\sqrt{6}}{5}\approx 11.28,
+\]
+the window in which the total law stays exact. The tolerance used here is the gap between the recorded tier-1 median and the MOND control, $3.41-3.36=0.05$. A value counts as chosen only if it improves the held-out median reduced chi-squared by more than $0.05$. A gain on the galaxies that were used to pick the value does not count.
+
+The measurement is the profile already filed in \texttt{02\_galaxy\_dynamics/d9\_sparc\_profile\_2026-12-01.json} (171 galaxies, 3,375 points, seed 20261201, 134 train, 37 held out). At the anchor that produces the tier-1 median $3.360$, training selects $\lambda_s=2.51$, which sits inside the window. On the held-out galaxies, with the per-galaxy mass-to-light nuisance, the median is $2.025$ at $\lambda_s=0$ and $2.278$ at $2.51$. The selected coupling is worse by $0.25$. The fixed mass-to-light held-out median moves from $9.42$ to $10.65$, also worse.
+
+The full-sample nuisance median does fall, $3.360$ to $2.864$. That drop reuses the training galaxies, so it is not the decision. Under the holdout rule, no scanned coupling inside the window is chosen. The scored galaxy law stays $\lambda_s=0$, which is the total-law $\mu_{\mathrm{std}}$. Couplings below $11.28$ remain allowed by the exact-law theorem. The data do not pick one of them.
 
 \section{The Bullet page}
 \label{sec:bullet}
