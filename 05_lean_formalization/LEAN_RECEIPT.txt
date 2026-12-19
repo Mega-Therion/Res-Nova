@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 379
+targets-verified: 388
 target: AGLPIndex.lean
 target: AQUALFirstVariation.lean
 target: AQUALFluxAdditivity.lean
@@ -106,6 +106,7 @@ target: AeSTLongitudinalPiCrosswalk.lean
 target: AeSTNoRadialKilling.lean
 target: AeSTNonlinearIRStatus.lean
 target: AeSTNonlinearTransferGap.lean
+target: AeSTPPNExtraction.lean
 target: AeSTPXZeroWitness.lean
 target: AeSTPYQuadraticCoeff.lean
 target: AeSTParameterizedNormalization.lean
@@ -138,6 +139,7 @@ target: AeSTWeightedFalloffPrototype.lean
 target: AetherShear.lean
 target: ApproximateTritSieve.lean
 target: AqualDispersionLandmarks.lean
+target: AqualExactInversion.lean
 target: BalancedArithmetic.lean
 target: BalancedArithmeticValuation.lean
 target: BandCircle.lean
@@ -146,6 +148,7 @@ target: BenfordDigitHypothesis.lean
 target: BernoulliLegendreShell.lean
 target: BinaryPrefixBasis.lean
 target: BinaryTetrahedral.lean
+target: BlackFunnelWrap.lean
 target: Bridge001DDiracSlice.lean
 target: CP2SpincIndex.lean
 target: CartanTrialityGenerations.lean
@@ -219,15 +222,18 @@ target: E8SimpleRootLatticeBasis.lean
 target: E8SimpleRootLatticeTransport.lean
 target: E8SimpleRootNormalizedTransport.lean
 target: E8SimpleRootRealIndependence.lean
+target: E8ThetaInitialCoefficients.lean
 target: E8ThetaRamanujanBridge.lean
 target: E8ThetaRamanujanHeckeReceipt.lean
 target: EffectiveFluidPacket.lean
+target: EggMexicanHat.lean
 target: EisensteinDeltaCoefficients.lean
 target: EquipartitionRestEnergy.lean
 target: EuclidWeakLensingTheory.lean
 target: ExchangeStep.lean
 target: ExpanderQuantumChannel.lean
 target: ExpanderTomographyBridge.lean
+target: FStdGalaxyTensorSpeed.lean
 target: FataMorganaKTRisk.lean
 target: Fidelity_Theta_Proof.lean
 target: FiniteSU2Envelope.lean
@@ -245,6 +251,7 @@ target: GenerationCycleChirality.lean
 target: GenerationIndex.lean
 target: GeometrodynamicaFormal.lean
 target: Gods.lean
+target: GoldenThreadPolicy.lean
 target: GraphCurvature.lean
 target: HBK_SelfAdjoint.lean
 target: Hamilgrangian.lean
@@ -350,6 +357,7 @@ target: ShadowLadderStreams.lean
 target: SingleMetricSlipCancellation.lean
 target: SkordisZlosnikEmbedding.lean
 target: SovereignConstants.lean
+target: SovereignGovernor.lean
 target: SovereignSemiotics.lean
 target: SovereignSpinCeiling.lean
 target: SpectralGap.lean
@@ -358,6 +366,7 @@ target: StiefelLaplaceEigenvalue.lean
 target: StiefelProjector.lean
 target: StringTheoryBridge.lean
 target: SubstrateIdentificationPacket.lean
+target: SubstrateMuStdIdentification.lean
 target: SymplecticSpinGlassBridge.lean
 target: T14Constructor.lean
 target: TensorSpeed.lean
@@ -389,10 +398,15 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 1073
+axiom-footprints: 1127
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_le_sq_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.GODAQUALBandPullback.aqual_eigenvalues_uniformly_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.GODAQUALBandPullback.mu_std_at_band_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.GODAQUALBandPullback.mu_std_at_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.GODAQUALBandPullback.mu_std_deriv_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.GODAQUALBandPullback.mu_std_log_slope_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.abs_mu_std_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.aqualKineticDensity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.aqualKineticDensity_norm_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -487,6 +501,10 @@ axioms: AeSTHamiltonianLegendre.lean 'ResNova.AeSTHamiltonianLegendre.mu_zero_sh
 axioms: AeSTHamiltonianLegendre.lean 'ResNova.AeSTHamiltonianLegendre.transverse_non_spherical_det_C_AB_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AeSTHamiltonianLegendre.lean 'ResNova.AeSTHamiltonianLegendre.yOfMuDeriv_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AeSTHamiltonianLegendre.lean 'ResNova.AeSTHamiltonianLegendre.yOfMu_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AeSTPPNExtraction.lean 'ResNova.AeSTPPNExtraction.alpha1_eq_neg_two_A_div_u0_sub_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AeSTPPNExtraction.lean 'ResNova.AeSTPPNExtraction.alpha1_from_c14eff' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AeSTPPNExtraction.lean 'ResNova.AeSTPPNExtraction.gr_ppn_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AeSTPPNExtraction.lean 'ResNova.AeSTPPNExtraction.ppn_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AeSTParameterizedNormalization.lean 'ResNova.AeSTParameterizedNormalization.Jparam_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AeSTParameterizedNormalization.lean 'ResNova.AeSTParameterizedNormalization.Jparam_gradient_kinetic_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AeSTParameterizedNormalization.lean 'ResNova.AeSTParameterizedNormalization.Jparam_half_one' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -547,6 +565,9 @@ axioms: AqualDispersionLandmarks.lean 'AqualDispersionLandmarks.fisher_std_at_so
 axioms: AqualDispersionLandmarks.lean 'AqualDispersionLandmarks.golden_inflection_f2_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AqualDispersionLandmarks.lean 'AqualDispersionLandmarks.sonic_throat_full_rank_det' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AqualDispersionLandmarks.lean 'AqualDispersionLandmarks.two_rim_rt_product_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AqualExactInversion.lean 'AqualExactInversion.inversion_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AqualExactInversion.lean 'AqualExactInversion.inversion_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: AqualExactInversion.lean 'AqualExactInversion.xOfY_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: BalancedArithmetic.lean 'BalancedArithmetic.absorbing_eq_zero_subsingleton' does not depend on any axioms
 axioms: BalancedArithmetic.lean 'BalancedArithmetic.balAdd_idem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: BalancedArithmetic.lean 'BalancedArithmetic.balAdd_not_distrib_tand' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -797,6 +818,13 @@ axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.
 axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootMatrixReal_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootMatrixReal_eq_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8SimpleRootRealIndependence.lean 'ResNova.E8SimpleRootRealIndependence.simpleRootReal_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.eisenstein4_qExpansion_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.eisenstein4_qExpansion_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.eq_zero_of_normSq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.first_shell_card_240' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.first_shell_eq_root_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.initial_theta_coefficient_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: E8ThetaInitialCoefficients.lean 'ResNova.E8ThetaInitialCoefficients.zero_shell_eq_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_coeff1_exact' does not depend on any axioms
 axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_coeff2_exact' does not depend on any axioms
 axioms: E8ThetaRamanujanBridge.lean 'E8ThetaRamanujanBridge.delta_coeff3_exact' does not depend on any axioms
@@ -814,6 +842,11 @@ axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.eisenste
 axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.eisenstein6_square_coefficients_q4_to_q6' does not depend on any axioms
 axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.ramanujan_hecke_initial_spot_checks' does not depend on any axioms
 axioms: E8ThetaRamanujanHeckeReceipt.lean 'E8ThetaRamanujanHeckeReceipt.ramanujan_tau_q1_to_q6_values' does not depend on any axioms
+axioms: EggMexicanHat.lean 'EggMexicanHat.broken_phase_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EggMexicanHat.lean 'EggMexicanHat.critical_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EggMexicanHat.lean 'EggMexicanHat.mexican_hat_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EggMexicanHat.lean 'EggMexicanHat.restored_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EggMexicanHat.lean 'EggMexicanHat.vacuum_continuous_at_tc' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_five' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_four' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EisensteinDeltaCoefficients.lean 'EisensteinDeltaCoefficients.E₄_qExpansion_coeff_six' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -931,6 +964,15 @@ axioms: GenerationCycleChirality.lean 'GenerationCycle.cycle_orientation_asymmet
 axioms: GenerationCycleChirality.lean 'GenerationCycle.orientation_disagrees_everywhere' depends on axioms: [propext]
 axioms: GenerationCycleChirality.lean 'GenerationCycle.sigma_squared_ne_id' depends on axioms: [propext, Quot.sound]
 axioms: GenerationCycleChirality.lean 'GenerationCycle.three_cycle_chiral_two_cycle_not' depends on axioms: [propext]
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.any_pair_cannot_certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.correlated_pair_cannot_certify' depends on axioms: [propext]
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.keeper_never_decrypts' does not depend on any axioms
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.pareto_rejects_presence_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.pareto_rejects_privacy_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.pareto_requires_strict_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.prerotation_blocks_wrong_key' does not depend on any axioms
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.quorum_cannot_forge_participant_auth' does not depend on any axioms
+axioms: GoldenThreadPolicy.lean 'ResNova.GoldenThreadPolicy.single_refusal_survives_quorum' depends on axioms: [propext]
 axioms: HeldOddsFixedPoint.lean 'HeldOddsFixedPoint.directions_meet_at_half' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HeldOddsFixedPoint.lean 'HeldOddsFixedPoint.half_odds_mu_std' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HeldOddsMu.lean 'HeldOddsMu.down_odds_is_mu_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1304,6 +1346,15 @@ axioms: SovereignConstants.lean 'SovereignConstants.ternary4_involution' does no
 axioms: SovereignConstants.lean 'SovereignConstants.ternary4_nonzero_80_and_40_pairs' does not depend on any axioms
 axioms: SovereignConstants.lean 'SovereignConstants.ternary4_unique_fixed_point' does not depend on any axioms
 axioms: SovereignConstants.lean 'SovereignConstants.y14_and_so10_branching' does not depend on any axioms
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.cleared_only_from_forensic_open' depends on axioms: [propext]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.cooperation_dominates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.no_decryption_role_exists' does not depend on any axioms
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.no_unilateral_clear_from_bricked_or_suspect' depends on axioms: [propext]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.objective_fault_fail_closed' depends on axioms: [propext]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.single_accuser_cannot_brick' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.timeout_forces_shatter' depends on axioms: [propext]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.two_colluders_satisfy_corroboration' depends on axioms: [propext]
+axioms: SovereignGovernor.lean 'ResNova.SovereignGovernor.vacuity_when_cost_exceeds_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SovereignSpinCeiling.lean 'SovereignSpinCeiling.novikov_thorne_torque_apparent_spin_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SovereignSpinCeiling.lean 'SovereignSpinCeiling.sovereign_spin_ceiling_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SovereignSpinCeiling.lean 'SovereignSpinCeiling.sovereign_spin_ceiling_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1329,6 +1380,18 @@ axioms: StringTheoryBridge.lean 'ResNova.StringTheoryBridge.e8xE8_rank_count' de
 axioms: StringTheoryBridge.lean 'ResNova.StringTheoryBridge.e8xE8_root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: StringTheoryBridge.lean 'ResNova.StringTheoryBridge.e8xE8_root_plus_rank_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: StringTheoryBridge.lean 'ResNova.StringTheoryBridge.simpleRoot_gram_eq_reindexed_cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.BoostInvariant.boost_preserves_quadratic_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.BoostInvariant.mass_shell_is_boost_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.aqual_constitutive_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.dispersion_deriv_gives_mu_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.kinematic_selector_gives_mu_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.mu_n_inner_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.mu_one_satisfies_p1_ode_not_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.mu_std_satisfies_p2_k32_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.non_derivation_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.odds_algebra_mu_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.rapidity_selector_gives_mu_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: SubstrateMuStdIdentification.lean 'SubstrateMuStdIdentification.tanh_satisfies_p2_k1_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SymplecticSpinGlassBridge.lean 'ResNova.SymplecticSpinGlassBridge.bbpEigenvalue_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SymplecticSpinGlassBridge.lean 'ResNova.SymplecticSpinGlassBridge.bbp_critical_point' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: SymplecticSpinGlassBridge.lean 'ResNova.SymplecticSpinGlassBridge.bbp_supercritical_deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
