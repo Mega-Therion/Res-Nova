@@ -394,7 +394,7 @@ Open pull request [Mega-Therion/Res-Nova#520](https://github.com/Mega-Therion/Re
 
 `docs/T8_10_H3P2_GAUGE_FIXED_HAMILTONIAN.md` is on #520 and is absent from `03ccc871`. This monograph does not treat it as merged canon. What that note claims, and what this addendum does not re-check:
 
-- The Lean file named there is `05_lean_formalization/AeSTH3P2GaugeFixedPositivity.lean`. The note says `0` sorry and an axiom set `{propext, Classical.choice, Quot.sound}`. That compile was not repeated here, so the `[P]` tag stays a claim of #520.
+- The Lean file named on #520 is missing from this commit. The note there claims zero `sorry` and the axiom set `{propext, Classical.choice, Quot.sound}`. That compile was not repeated here, and this monograph does not adopt a machine-checked tag for it.
 - The checker named there is `scripts/verify_t89_h3p2_diffeo_reduced_hamiltonian.py`. It was not re-run here.
 - The note's stated physical lesson is that the negative Schur directions in T8.9b sit on the unfixed time-reparametrization gauge orbit, and that T8.10 pairs `C_Ψ = 0` with the unitary khronon gauge `φ_s = 0` and pairs `D_lin = 0` with the longitudinal gauge `h_s = h̄` on `k ≠ 0`. Read the note on #520 for the algebra. Nothing in this paragraph promotes a cosmological or galactic conclusion.
 
