@@ -395,6 +395,7 @@ TARGETS=(
   AeSTPrimarySecondaryLedger.lean
   AeSTOffEndpointHessian.lean
   AeSTLiveQuadraticBrackets.lean
+  AeSTHHCubicStructure.lean
   AeSTPrincipalSymbolNorm.lean
   AeSTR3ConsecutiveRatio.lean
   AeSTR3FalloffSufficiency.lean
