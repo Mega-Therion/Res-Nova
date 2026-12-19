@@ -1132,3 +1132,8 @@ AeSTLiveQuadraticBrackets.lean   # T8.8: term-by-term smeared brackets of the li
                                  # {D,C_Psi} via h-channel only, {D,D}=0 at
                                  # truncation. Linearized HSD bookkeeping, not a
                                  # manuscript physics claim.
+AeSTHHCubicStructure.lean        # T8.9: {H[N],H[M]} computed from the live
+                                 # quadratic Hamiltonian — pure charge-density
+                                 # form in covariant momentum; sector weights
+                                 # 4*c_kin*c_grad. Dirac-program bookkeeping,
+                                 # not a manuscript physics claim.

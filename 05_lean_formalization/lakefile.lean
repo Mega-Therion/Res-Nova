@@ -285,6 +285,12 @@ lean_lib «ResNovaFormal» where
     -- T7.6 constraint set: {C_Psi,C_Psi}=0, {D,C_Psi} via h-channel only,
     -- {D,D}=0 at the quadratic truncation (linearized HSD pattern).
     `AeSTLiveQuadraticBrackets,
+    -- ADDED 2026-12-19 (Tier 8.9). Computed {H[N],H[M]} from the live T7.6
+    -- quadratic Hamiltonian: pure charge-density form in the covariant
+    -- momentum, sector weights w_f = 4*c_kin*c_grad (field-dependent
+    -- structure functions). Coefficient-level seal of the lattice
+    -- computation in scripts/verify_t89_hh_cubic_structure.py.
+    `AeSTHHCubicStructure,
     -- ADDED 2026-12-12 (Tier 8.6). Vector-equation b vs Fu 2b discrepancy ledger;
     -- action-derived b authoritative for pinned D7; erratum/BSZ check [O].
     `AeSTVectorDiscrepancyLedger,
