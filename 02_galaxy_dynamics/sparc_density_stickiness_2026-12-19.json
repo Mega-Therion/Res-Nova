@@ -1,0 +1,56 @@
+{
+  "a0_m_s2": 1.1607e-10,
+  "upsilon_disk": 0.5,
+  "upsilon_bulge": 0.7,
+  "n_kinematic_galaxies": 171,
+  "excluded_no_positive_stellar_sb": [
+    "UGC00891",
+    "UGC05999"
+  ],
+  "controls": [
+    "ln g_bar"
+  ],
+  "dropped": "ln E(z); SPARC is the local sample",
+  "rc100_reference": {
+    "coef_ln_sigma": -0.146,
+    "se": 0.046,
+    "sigma": -3.2,
+    "sample": "RC100 N=100, z=0.6-2.5"
+  },
+  "one_point_median_radius": {
+    "n": 169,
+    "coef_ln_sigma": -0.05731249904080864,
+    "se_ols": 0.039197774303757996,
+    "sigma_ols": -1.462136564098588,
+    "coef_ln_gbar": 0.12760449570103216,
+    "partial_spearman": -0.06837551588682811,
+    "partial_spearman_p": 0.377063948861409
+  },
+  "one_point_peak_sigma": {
+    "n": 169,
+    "coef_ln_sigma": 0.037458484569624056,
+    "se_ols": 0.09834975650117221,
+    "sigma_ols": 0.38087013025983035,
+    "coef_ln_gbar": 0.04221360114232827,
+    "partial_spearman": 0.010409726020585751,
+    "partial_spearman_p": 0.8931450179177449
+  },
+  "resolved_points_galaxy_bootstrap": {
+    "n": 3086,
+    "coef_ln_sigma": -0.03731588473487311,
+    "se_ols": 0.0048094067764236585,
+    "sigma_ols": -7.758937114198877,
+    "coef_ln_gbar": 0.09187819628878546,
+    "partial_spearman": -0.056647776245789684,
+    "partial_spearman_p": 0.001643142264222027,
+    "n_galaxies": 169,
+    "se_galaxy_bootstrap": 0.012084080836080296,
+    "sigma_galaxy_bootstrap": -3.0880201184567078,
+    "ci95_galaxy_bootstrap": [
+      -0.06047542386614913,
+      -0.012490584667622939
+    ],
+    "bootstrap_draws": 1000,
+    "bootstrap_seed": 20261219
+  }
+}
