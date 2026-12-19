@@ -103,9 +103,11 @@ def make_E_aest(h, om0, ob_h2, w0, r):
 
 def mu_inv_mpc(w0, h=H_FIT, om0=OM_FIT, kb=KB):
     """mu = sqrt(2 K2/(2-KB)) Q0 ; w0 = 3 H0^2 Om0 / (2 mu^2 (2-KB))
-    => mu^-1 [Mpc] = sqrt(w0 (2-KB) / (3 H0^2 Om0))."""
+    => mu^-1 [Mpc] = sqrt(2 w0 (2-KB) / (3 H0^2 Om0)).
+    CORRECTED 2026-12-19: the factor 2 was dropped in the first run;
+    without it SZ's point gives 6.7 kpc instead of their 10 kpc."""
     H0 = h / 2997.92458                      # Mpc^-1
-    return math.sqrt(w0 * (2 - kb) / (3 * H0**2 * om0))
+    return math.sqrt(2.0 * w0 * (2 - kb) / (3 * H0**2 * om0))
 
 
 def build_likelihoods():

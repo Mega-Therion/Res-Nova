@@ -1,5 +1,14 @@
 # K(Q) Cosh background vs CMB + BAO + SN, and r_C vs SPARC (2026-12-19)
 
+> **CORRECTION (same day, `KQ_CANDIDATE_SPEC` commit):** `mu_inv_mpc`
+> dropped a factor 2 — the D5 §1.3 box is w₀ = 3H₀²Ω₀/[2μ²(2−K_B)], so
+> μ⁻¹ = √(2w₀(2−K_B)/3H₀²Ω₀). Every μ⁻¹ in this doc and its JSON is low
+> by √2: "μ⁻¹ ≈ 1 Mpc" rows are actually **1.41 Mpc**; SZ's point is
+> 9.5 kpc (their stated 10 kpc — the correction is validated by it).
+> All χ² values, Δχ², w(10⁻⁴), c²_ad, r_C fractions, and every
+> qualitative conclusion are **unchanged** — the window simply sits at
+> μ⁻¹ ~ 0.8–2.5 Mpc rather than 0.5–1.8. JSONs patched in place.
+
 - **Script:** `kq_aest_background_fit.py`
 - **Numbers:** `KQ_AEST_BACKGROUND_FIT.json`
 - **Motivation:** `TARGET_D7_COVARIANT_COMPLETION.md` §3 leaves
