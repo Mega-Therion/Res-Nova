@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 388
+targets-verified: 391
 target: AGLPIndex.lean
 target: AQUALFirstVariation.lean
 target: AQUALFluxAdditivity.lean
@@ -93,6 +93,7 @@ target: AeSTFLRWQuadraticModes.lean
 target: AeSTFLRWQuadraticRequiredTerms.lean
 target: AeSTFLRWScalarKineticPullback.lean
 target: AeSTFixedAuxVsReducedHessian.lean
+target: AeSTHHCubicStructure.lean
 target: AeSTHamiltonActionConsistency.lean
 target: AeSTHamiltonianLegendre.lean
 target: AeSTHypersurfaceDeformationAlgebra.lean
@@ -100,12 +101,14 @@ target: AeSTIntegrabilityScopeWall.lean
 target: AeSTLinearizedHamiltonianConstraint.lean
 target: AeSTLinearizedVacuumKernel.lean
 target: AeSTLiveJstdHredInventory.lean
+target: AeSTLiveQuadraticBrackets.lean
 target: AeSTLiveQuadraticHamiltonian.lean
 target: AeSTLiveQuadraticLimit.lean
 target: AeSTLongitudinalPiCrosswalk.lean
 target: AeSTNoRadialKilling.lean
 target: AeSTNonlinearIRStatus.lean
 target: AeSTNonlinearTransferGap.lean
+target: AeSTOffEndpointHessian.lean
 target: AeSTPPNExtraction.lean
 target: AeSTPXZeroWitness.lean
 target: AeSTPYQuadraticCoeff.lean
