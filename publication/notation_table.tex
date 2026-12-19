@@ -1,0 +1,53 @@
+\subsection{Notation and trained collisions}
+\label{sec:notation}
+
+Several glyphs in this paper carry a standard meaning elsewhere in gravitational
+physics. Where our usage differs, the Res-Nova meaning is stated here once and
+subscripted in the text; the collision ledger is
+\texttt{docs/NOTATION\_COLLISION\_LEDGER.md}.
+
+\begin{center}
+\begin{tabular}{lll}
+\hline
+Glyph & Res-Nova meaning & Same glyph elsewhere \\
+\hline
+$\xi_{a_0}$ & measured ratio $a_0/(cH_0) = 0.177$ [D]; the KMS
+  cancellation gives its theoretical value $\xi_{a_0}=1$ [P] & nonminimal
+  coupling ($\xi R\varphi^2$), correlation function \\
+$\xi_G$ & linear growth enhancement $G_{\mathrm{eff}}/G$ & (same glyph
+  family, disambiguated by subscript) \\
+$\kappa_{\mathrm{band}}$ & chiral-band upper edge $\sqrt{0.91}\approx0.9539$
+  (ruling R3) & $8\pi G/c^4$; horizon surface gravity \\
+$\kappa_{\mathrm{gap}}$ & assumed spectral gap in
+  \texttt{YettParadigm.lean} & (same family) \\
+$K_B$ & AeST kinetic-coupling combination of the BSZ transcription
+  ($K_B = 1/2$ at the Skordis--Z\l{}o\'snik point) & $k_B$, Boltzmann
+  constant; this manuscript never writes the bare $K_B$ in a
+  thermodynamic sentence \\
+$\mathcal{K}_2$ & AeST quadratic-kinetic coefficient & kinetic energy \\
+$Q$, $Q_0$ & AeST auxiliary scalar and background value (BSZ convention) &
+  charge; deceleration parameter $q$ \\
+$\chi$, $\Xi$ & AeST auxiliary scalar / denominator combination
+  (BSZ convention) & susceptibility; Xi baryon, grand potential \\
+$s = \tanh\psi$ & chirality field of the band model & spin, entropy,
+  Mandelstam $s$ \\
+$\tau(p)$ & resolution tension of a held trit (binary entropy of the
+  lean), $k_BT\ln 2\,\tau(p)$ the free-energy price & lifetime, optical
+  depth, torque \\
+$\mu_{\mathrm{std}}, \mu_{\mathrm{dual}}$ & MOND-family interpolating
+  functions of $x = g/a_0$ & standard MOND usage (kept) \\
+$a_0$, $c_T$, $\alpha_{1,2}$, $\beta$, $\gamma$ (PPN) &
+  \multicolumn{2}{l}{conventional --- no collision} \\
+$\mathcal{A}, \mathcal{B}$ (\texttt{Acal}, \texttt{Bcal}) &
+  BSZ Hamilton-equation coefficients (77a--77h) & matches arXiv:2307.15126
+  verbatim \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent Square-bracket tags $\mathbf{[P],[D],[C],[A],[O],[X]}$ are
+epistemic tiers (\S\ref{sec:epistemic}), not citations. Lean module names
+in \texttt{typewriter} refer to \texttt{05\_lean\_formalization}; the gate
+certifies elaboration of the encoded definitions, and symbol bindings to
+physical readings are recorded per module in
+\texttt{docs/grounding\_ledger.yaml} under the R14 ontology headers.
