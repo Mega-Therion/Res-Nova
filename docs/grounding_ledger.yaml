@@ -1068,3 +1068,1020 @@ modules:
     denotes: "algebraic factors of the galaxy-law kinetic function F_std of the Bekenstein-Milgrom argument Y: F_std'(x^2) = mu_std(x) for x >= 0, a nonnegative transverse factor deriv F_std, a nonnegative longitudinal factor, positive anisotropic remainders for Y > 0, and the model bound k/sqrt(k^2+m^2) < 1. The metric principal-symbol count and the on-shell cancellation of isotropic -F/2 are outside this module."
     observable: "none in this module. mu_std is scored on galactic rotation curves elsewhere; this file records no tensor-speed measurement."
     falsifier: "an algebraic failure of F_std'(x^2) = mu_std(x) for some x >= 0, or a sign failure of the transverse, longitudinal, or anisotropic factor for some Y > 0. Retirement of mu_std as the adopted galaxy-law shape withdraws the physical reading."
+  - module: AeSTADMGRKernel
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Vacuum Einstein response of the Hamiltonian constraint variation w.r.t. the spatial metric — before AeST ornaments. Finite-dim component chart; ¬live Ricci values"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTAcalOrnamentRemainder
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "These are AeST vector/scalar stress and potential contributions to the metric-momentum equation — physically real in the theory, but not yet expanded as Lean tensors"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTAppendixBAcalAChiSector
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "χ-coupled vector response in (77d). Finite-dim; ¬curl/`εDB` live"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTAppendixBAcalAKinetic
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Kinetic response of the vector-momentum equation `Π̇^i ≈ -N Acal_(A_i) + …` (77d) to `(C₁,Π^i,A^i)`. Finite-dim ℝ charts; ¬live curl tensors"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTAppendixBAcalIAj
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "This is the derivative-of-lapse coefficient in `Π̇^i ≈ -N Acal_(A_i) - Acal^j_(A_i) D_j N + …` (77d). The Levi-Civita and antisym gradient pieces are the physical vector-sector response to `B` and to the shear of `(A,Dφ)`. Finite-dim ℝ charts; ¬live 3-tensors"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTAppendixBAcalIPhi
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`Acal^i_(φ)` is the flux density in `Π̇ ≈ D_i (Π N^i - N Acal^i_(φ))` (77f) — the physical scalar-momentum conservation current. Finite-dim ℝ charts; ¬covariant divergence on a manifold; ¬live curved tensors"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTAppendixBAcalQChiSector
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "χ-weighted vector–scalar shear response in the metric-momentum equation (77b). Finite-dim ℝ charts; ¬curvature"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTAppendixBAcalQMomentum
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "This sector is the quadratic-momentum response of the Hamiltonian constraint variation w.r.t. the spatial metric — it enters `Π̇^{ij} ≈ -N Acal_(q_ij) + …` (77b). Finite-dim ℝ charts for one component; ¬live 3-tensors; ¬curvature expansion"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTAppendixBAcalTranscription
+    tier: ARITH
+    theorems: 13
+    structures: 0
+    plain_real_defs: 3
+    denotes: "# T14.1 — Appendix-B closed Acal/Bcal identities + Minkowski reductions Source: BSZ arXiv:2307.15126v3, Appendix B (`AB_coeff`). T13.1 sealed the eight Hamilton skeletons and the simplest `Bcal` zeros. This slice seals **closed-form identities** that fit finite-dim symbols and Minkowski reductions cited in BSZ §VI, and inventories the remaining curved `Acal_(q_ij)` / `Acal_(A_i)` / `Acal^i_(φ)` as"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTAppendixBBcalPi
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`Bcal_(Π)` is the coefficient of the smeared Hamiltonian variation w.r.t. the scalar momentum `Π` — it drives `φ̇ ≈ N Bcal_(Π) + N^i D_i φ` (77e). Finite-dim ℝ symbols stand for pointwise scalar charts; ¬PDE on a manifold; ¬live curved tensors"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTAppendixBBcalPiI
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`Bcal_(Π^i)` drives the vector evolution `Ȧ_i ≈ N Bcal_(Π^i) - χ D_i N + …` (77c). On Minkowski (`Dχ=Dφ=A=0`, `χ=1`) it collapses to the kinetic response `(8π G̃)/(K_B √q) Π_i`. Finite-dim ℝ charts; derivative symbols are algebraic placeholders"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTAppendixBChiSectorWall
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Non-claims bound the physical content of the Appendix-B transcription ladder through Tier 22"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTAppendixBCurvedInventoryWall
+    tier: ARITH
+    theorems: 12
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — The remaining `Acal_(q_ij)` and `Acal_(A_i)` chunks contain spatial curvature `R^{ij}`, magnetic `B^i B^j`, and Levi-Civita derivatives that are not yet live Lean tensors. Naming them does not expand them. Embed gate and hard walls 2–5 stay open"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTAppendixBEmbedConstruction
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T13.2 — Appendix-B embed construction ledger T9.4 listed four unmet obligations for `[C]→[D]`. T13.1 named the Appendix-B `Acal`/`Bcal` coefficient *family* from BSZ. This slice records the **construction steps** still required to embed Appendix-B packets on the live constraint surface — without claiming any step is done. Gate (unchanged): `[C]→[D]` requires `(obl1 ∧ obl2 ∧ obl3) ∨ obl4`."
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTAppendixBFactorizations
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T15.1 — Appendix-B finite-dim factorizations (harden toward `[D]`) T14.1 sealed closed zeros and Minkowski `Bcal_(Π^{ij})=0`. This slice seals additional **algebraic factorizations** that are true on the finite-dim proxies without expanding curved `Acal_(q_ij)` as live tensors: * Trace-proportional momenta ⇒ `Bcal_(Π^{ij})` proxy vanishes. * Antisymmetry proxy for `Acal^i_(A_j)` as a finite-dim "
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTAppendixBMinkowskiAcalJoint
+    tier: ARITH
+    theorems: 3
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Background consistency of the vector/metric Hamilton equations on Minkowski. ¬curved EL vs pinned"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTAppendixBMomKinInventory
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Sealing mom/kin sectors is not expanding `R^{ij}` or `ε DB` as live Lean tensors. Hard walls 2–5 unchanged"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTAppendixBXiCDefs
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "These are the auxiliary scalars that repackage the AeST Legendre map (`σ`, `E^i`) into Hamiltonian variables. They appear in every Acal/Bcal coefficient. Finite-dim ℝ charts"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTBSZ77CoefficientTranscription
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 2
+    denotes: "# T13.1 — BSZ Hamilton eqs (77a)–(77h) coefficient transcription (skeletons) Source: Bataki–Skordis–Złośnik, Phys. Rev. D **110**, 044015 (2024), arXiv:2307.15126v3. TeX labels `Hamilton_eq` / `q_ij_dot`…`nu_dot` (published numbering (77a)–(77h) per T10.2 ledger). Appendix B (`AB_coeff`) supplies `Acal`/`Bcal` coefficients. This slice **transcribes the eight Hamilton-equation skeletons** and seals"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTBSZ77Inventory
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T10.2 — BSZ Hamilton eqs (77a)–(77h) field-content inventory BSZ arXiv:2307.15126 Eqs. (77a)–(77h) are Hamilton's equations for the ADM + auxiliary system (with Appendix-B A/B coefficients). This slice inventories **which field velocities** those eight slots cover. It does **not** transcribe or verify the coefficient tensors. Expected content slots (unreduced auxiliary formulation): * metric / e"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTBSZ77JointEightFreeze
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Full vacuum Hamiltonian flow on Minkowski is consistent across the entire BSZ (77) inventory — background consistency for the coupled GR+AeST constraint surface at finite-dim"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77MinkowskiDepth
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T15.2 — BSZ (77) Minkowski specialization depth (harden `[D]`) T14.2 named all eight eqs and sealed Minkowski (77a). This slice seals additional **Minkowski specializations** as finite-dim `[D]` proxies: * (77c) vector sector with `Bcal^i_(Π^j)=-χ`, `N^i=0`, constant `N` ⇒ shift/lapse pieces vanish; residual is the sealed `Bcal_(Π^i)` proxy. * (77e) `φ̇` with `Bcal_(Π)=0`, `N^i=0` ⇒ `φ̇=0`. * (7"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77MinkowskiFullCount
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Completeness of the Minkowski specialization table is a bookkeeping seal on the Hamiltonian flow sector inventory — not a curved-space theorem and not Bridge 001D discharge"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTBSZ77SimultaneousMinkowski
+    tier: ARITH
+    theorems: 3
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T17.2 — Simultaneous Minkowski (77a)+(77e) `[D]` When `Bcal_Pi_ij=0` and `Bcal_Pi=0` with vanishing shifts, both `q̇=0` and `φ̇=0` simultaneously."
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77TermByTermLedger
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T14.2 — Term-by-term BSZ (77) vs pinned D7 action ledger T9.1: if `H = Legendre(L_pinned)` then Hamilton recovers action coeff `b` (finite-dim prototype). T13.1: eight skeletons transcribed. T14.1: closed Appendix-B identities sealed. This slice records **per-equation** status against the pinned action: * schematic RHS named via Acal/Bcal for all eight; * Minkowski specializations that follow fr"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77bMinkowskiSeal
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Minkowski vacuum has vanishing metric momentum evolution — consistency of the Hamiltonian flow on flat space"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77bSchematicDepth
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Inventory is not term-by-term EL proof"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTBSZ77bdJointMinkowski
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Full vacuum Hamiltonian flow freezes both `Π^{ij}` and `Π^i` on flat space — background consistency for the coupled GR+AeST constraint surface"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77dMinkowskiSeal
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Flat-space vector-momentum freezes when AeST vector stress vanishes — Hamiltonian flow consistency on Minkowski"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77fFluxConservation
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T16.2 — (77f) flux-conservation proxy `[D]` BSZ (77f): `Π̇ ≈ D_i (Π N^i - N Acal^i_(φ))`. Finite-dim proxy: the time derivative equals the **divergence of a flux**. When the flux vanishes, `Π̇=0`. Does **not** expand curved `Acal^i_(φ)` or claim term-by-term vs pinned."
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZ77fMinkowskiSeal
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Scalar-momentum conservation current vanishes on Minkowski vacuum — Hamiltonian flow consistency for the φ-sector momentum when the AeST flux density is zero. Promotes (77f) from `schematicNamed` to minkowskiSealed at finite-dim. Minkowski (77) seals → 8/8"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBSZEInv
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Electric-like AeST vector recovered from the vector momentum and the `(σ,χ,Dφ)` chart — the physical vector field strength in the Hamiltonian formulation. Finite-dim component"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTBSZKinv
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Extrinsic curvature recovered from the ADM metric momentum — the physical velocity of the spatial metric in the Hamiltonian formulation. Finite-dim component proxy"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTBSZLegendreRoundtrip
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Invertibility of the metric-momentum Legendre transform — physical configuration velocity ↔ momentum"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTBSZLegendreScopeWall
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Legendre invertibility is necessary for the Hamiltonian picture but is not a global existence / stability claim"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTBSZSigmaInv
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`σ` is the AeST shift-like scalar conjugate to `χ` in the vector sector — recovers the physical normal derivative of `χ` from momenta. Finite-dim"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTBcalHomogeneity
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T16.1 — `Bcal_(Π^{ij})` homogeneity / scaling `[D]` T15.1 sealed trace-proportional vanishing. This slice seals that the finite-dim `Bcal` proxy is **homogeneous of degree 1** in the momentum chart and **linear** in the Newton factor `Gt_over_sqrt_q`."
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTBcalJointScaling
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T17.1 — Joint Bcal scaling `[D]` Combines T16.1 linearities: simultaneous scale of `Gt` by `μ` and momenta by `λ` multiplies Bcal by `μ·λ`."
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTBoundaryFalloffLedger
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T10.1 — Boundary / falloff class ledger (Bridge 001H §1) Bridge 001H assumes spatial integrations by parts remove surface terms under compact slices or falloff conditions. This slice seals the **assumed class** and a 1D prototype identity; it does **not** prove a specific asymptotic falloff for AeST Cauchy data on ℝ³. Assumed admissible classes (markers): * compact support on the spatial slice; "
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: AeSTCanonicalPullbackPhi
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`P_Y` is the live canonical momentum conjugate to the Y-channel; `χ,α` are intermediate ADM/canonical chart fields; `φ` is the AeST scalar perturbation recovered by the live canonical transformation. `k` is comoving wavenumber; `μ² = 2 K₂ Q₀² / b` mass scale; `b = 2 - K_B`"
+    observable: "the sign/magnitude of the named coefficient in the linearized AeST Hamiltonian channel (ghost-free diagnostic on the live branch)"
+    falsifier: "the coefficient attaining the wrong sign at an admitted k, or disagreement with the pinned live quadratic Hamiltonian"
+
+  - module: AeSTCovariantADMRemainder
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T9.5 — Covariant → ADM remainder checklist (Bridge 001J #1 / T7.2b) T7.2b sealed kinematics + momentum bridge (`Q`, `Y`, unreduced `Π`, ν-elim). This slice inventories what remains **cited** vs still **open** for a complete covariant→ADM derivation: | Item | Status | |------|--------| | `Â = χ n + A`, `χ = √(1+|A|²)` | **[D]** T7.2b | | `Q = χσ + A·Dφ`, `Y` ADM form | **[D]** T7.2b | | Unreduced"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTCurvedVsPinnedWall
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Flat-space specialization completeness is not curved-space equation matching. Live Ricci / curved `Acal` tensors are required before curved vs pinned can close — barred by `NO-RICCI-IN-PIN`"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTDeltaRedContinuity
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T8.2 — Off-endpoint `Δ_red` continuity with exact live `J_std` (Bridge 001G/H) Reduced Legendre denominator (Bridge 001H): `Δ_red = 2 K₂ χ² − (b+μ) A² − 2 b J_std''(Y) X² − (b²/K_B) A²`. At the homogeneous endpoint `A=0`, `μ=0`, `X=0`, `χ²=1`: `Δ_red = 2 K₂ ≠ 0` (local IFT chart when `K₂ ≠ 0`). Geometric bound `X² ≤ χ² A² Y` implies the dangerous product `J_std''(Y) · (χ² A² Y)` vanishes as `A →"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTEmbedConjunctionInsufficiency
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T16.3 — Embed conjunction insufficiency `[D]` wall T15.3 sealed each witness alone as insufficient. This slice seals that the **conjunction** of WZ ∧ scaling ∧ packetEnergy is still false (hence cannot discharge), and that a dedicated `conjunction_discharges_gate` flag remains unmet. Gate open. `[C]↛[D]`."
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTEmbedGateMarker
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Packet embedding into a control functional is a physical gate, not a Minkowski specialization count. Completing the (77) Minkowski table does not close the embed gate"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTEmbedGateStillOpen
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Naming more Acal/Bcal closed forms does not embed packets on the live constraint surface or control energy"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTEmbedInsufficientWitnesses
+    tier: ARITH
+    theorems: 12
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T15.3 — Embed insufficient-witness ledger (harden the `[C]` wall) T14.3 sealed that W,Z̸⇒obl1 and scaling̸⇒obl2. This slice seals a concrete **packet-energy proxy** and proves it does not discharge the promotion gate, tightening the insufficiency ledger without claiming obl4 (no-go) or discharging obl1–3."
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTEmbedObl4Probe
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Packet embedding requires energy control by an Appendix-B functional along the amplitude scale (obl3). This witness shows a concrete scale where a quadratic AB bound fails against quartic energy — motivation for obl4 or a better functional, not promotion"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTEmbedObl4RatioDivergence
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "No fixed quadratic AB bound can dominate quartic packet energy at large amplitude — strengthens the obl4 motivation without claiming global discharge"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTEmbedPathObstruction
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T14.3 — Embed-path obstruction depth (promotion gate still open) T9.4 / T13.2: `[C]→[D]` requires `(obl1 ∧ obl2 ∧ obl3) ∨ obl4`. Fixed-background `W,Z` is insufficient. This slice seals **why** two common shortcuts fail, without claiming obl4 (no-go) or discharging obl1–3. * Shortcut A: fixed-background `W,Z` symbols ↛ obl1 (no live ADM data). * Shortcut B: amplitude scaling on a fixed backgroun"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTEmbedUnmetCount
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — # T17.3 — Embed unmet-obligation count = 4 `[D]` Seals `nUnmet = 4` and that the promotion gate remains open. `[C]↛[D]`."
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTEmbeddingObligationLedger
+    tier: ARITH
+    theorems: 11
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T9.4 — Constraint-embedding obligation ledger (T8.3 depth) Promotion of Bridge 001D conditional regular-sector unboundedness `[C]` to a full-theory `[D]` requires **all** of the following obligations. This slice records them as an explicit checklist. None are claimed constructed. Obligations (Bridge 001D / T8.3 / 001J #5): 1. Exact initial data `(q,K,A,φ; Π^{ij},Π^i,Π)` on the live reduced ADM c"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTEndpointKineticMatrix
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T12.2 — Endpoint kinetic matrix → sector H_kin sum T7.3 / T11.2: reduced endpoint velocity Hessian is `diag(K_B, K_B, K_B, 2 K₂)` with `det = 2 K₂ K_B³`. Finite-dim kinetic Hamiltonian for momenta `(Π₁,Π₂,Π₃,Π_σ)`: `H_kin = Σ_{i=1}^3 Πᵢ²/(2 K_B) + Π_σ²/(2 · 2 K₂) = (Π₁²+Π₂²+Π₃²)/(2 K_B) + Π_σ²/(4 K₂)`. This seals the **endpoint kinetic sector** from the known Hessian. It does **not** transcribe "
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTFLRW77bSpecialization
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Isotropic vacuum metric-momentum evolution on an FLRW slice with AeST vector stress off — the GR force term only. ¬term-by-term vs pinned D7. ¬live Ricci"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRW77dSpecialization
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Isotropic vector-momentum response to the AeST kinetic stress on an FLRW slice with no shift"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRW77fSpecialization
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Scalar-momentum response to the AeST kinetic flux density on an FLRW slice with no shift — isotropic conservation current without live curved Div"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWCombinedKineticPullback
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T12.4 — Combined FLRW kinetic pullback (closes Tier 12) Densitize the T12.2 endpoint kinetic sectors by the FLRW volume `a³`: `H_kin^FLRW = (Π₁²+Π₂²+Π₃²)/(2 K_B a³) + Π_σ²/(4 K₂ a³)`. Minkowski limit `a=1` recovers T12.2. Scalar sector matches T11.4. This is a **pullback candidate** from endpoint Hessian + volume factor. It is **not** a derivation of the full FLRW quadratic Hamiltonian."
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWCurvatureDensitization
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Isotropic spatial Einstein response on an FLRW slice — the GR curvature force in `Π̇^{ij}` when vector extras vanish. Finite-dim; ¬generic 3-metric Ricci (`NO-RICCI-IN-PIN`)"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWDeSitterFriction
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T16.4 — FLRW constant-H (de Sitter proxy) friction `[D]` T15.4 sealed `friction(Hubble(ȧ,a))=-3ȧ/a`. This slice seals the **constant-H** specialization: if `ȧ = H₀·a`, then friction `=-3 H₀` independent of `a` (a≠0). Blocks 1,2,4,5 still owed. ¬full FLRW H."
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWFrictionIdentity
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T15.4 — FLRW Hubble↔friction algebraic identity (harden block 3) T14.4 sealed densitization scaling and a friction coefficient marker. This slice seals the **algebraic identity** tying Hubble to the densitization friction factor: `friction_coeff_from_H (hubble ȧ a) = -3 ȧ / a` (a≠0), and upgrades block 3 to `sealed_kinematic_identity` while blocks 1,2,4,5 remain owed. ¬full FLRW H. ¬stability."
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWGRKernelScopeWall
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — FLRW densitization and GR-kernel isolation do not expand live Ricci; the obl4 witness is not a global no-go; embed gate and hard walls 2,4,5 remain open"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTFLRWHBlockInventory
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Evolution equations on FLRW inform the quadratic Hamiltonian construction but do not replace constraint reduction or mode decomposition"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTFLRWHBlockInventoryT28
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Evolution equations inform the quadratic Hamiltonian construction but do not replace constraint reduction or mode decomposition. Completing Minkowski (77) ̸⇒ full FLRW H"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTFLRWHBlockMarker
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Knowing the FLRW GR force term is necessary for quadratic H but not sufficient without constraint reduction and mode decomposition"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTFLRWIRScaffold
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T8.1 — FLRW kinematic IR scaffold (Bridge 001I/001J open #2/#6) Minkowski IR diagnostics (`C₀(k)`, `k_crit`, Appendix-B kernels) are **not** automatically valid on an expanding background. This module seals the kinematic replacement rules and the explicit non-transfer statement: * physical wavenumber `k_phys = k_comov / a` for scale factor `a > 0`; * Hubble rate `H = ȧ / a` (formal quotient; pos"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWKinematicProgress
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T14.4 — FLRW kinematic Hubble / densitization progress T10.4 / T13.3: five blocks owed for a full FLRW quadratic H from live reduced ADM. T12.4 sealed the kinetic pullback densitized by `a³`. This slice seals **kinematic** identities that sit under block 3 (Hubble friction) and the Minkowski recovery of the densitized kinetic sector — without deriving blocks 1,2,4,5 from live `ℋ_red`."
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWKineticConstantH
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T17.4 — FLRW densitized kinetic under constant-H marker `[D]` Seals that under `ȧ = H₀·a`, the friction factor is `-3 H₀`, and that `H_kin` at `a=1` recovers the Minkowski endpoint — without deriving full FLRW H from live ADM (blocks 1,2,4,5 owed)."
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWModeODE
+    tier: ARITH
+    theorems: 13
+    structures: 0
+    plain_real_defs: 1
+    denotes: "# T9.3 — Time-dependent FLRW mode ODE scaffold (deeper than T8.7 pullback) Candidate linear mode templates on the T8.1 / T8.7 kinematic scaffold: * `k_phys(t) = k_comov / a(t)` * `H(t) = ȧ(t) / a(t)` * Propagating: `δ̈ + 3 H δ̇ + ω_X²(k_phys) δ = 0` with `ω_X² = c_s² k_phys² + M²` * Nonpropagating: `ω_Y² = 0` ⇒ `δ̈ + 3 H δ̇ = 0` * de Sitter marker: constant `H`, `k_phys = k_comov · expFactor` Mink"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWQuadraticExpansionGap
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T13.3 — Full FLRW quadratic H expansion gap ledger T10.4 listed five required blocks for a would-be FLRW quadratic Hamiltonian. T11.4 / T12.4 sealed **kinetic pullbacks** densitized by `a³`. Those are **not** a derivation of the full FLRW quadratic Hamiltonian from live reduced ADM. This slice records which blocks are still owed vs which pullbacks exist, and seals that `H_kin^FLRW` (T12.4) ≠ ful"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWQuadraticModes
+    tier: ARITH
+    theorems: 12
+    structures: 0
+    plain_real_defs: 2
+    denotes: "# T8.7 — FLRW/de Sitter quadratic mode pullback (Bridge 001I Open #2) Uses the T8.1 kinematic scaffold (`k_phys = k/a`, `H = ȧ/a`) to write **candidate** FLRW/de Sitter replacements of the Minkowski live-quadratic mode formulas from Bridge 001I: * `c_s² = b/(K₂ K_B)`, `M² = b Q₀² / K_B` * Minkowski: `ω_X² = c_s² k² + M²`, `ω_Y² = 0` * FLRW pullback candidates: same with `k ↦ k_phys` * de Sitter ma"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWQuadraticRequiredTerms
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T10.4 — Required-term ledger for a would-be FLRW quadratic Hamiltonian A derivation of the FLRW/de Sitter live quadratic Hamiltonian from the reduced ADM action would need (at least) the following blocks. This slice lists them. T8.7 / T9.3 only sealed kinematic pullbacks / ODE templates. Required blocks (markers): 1. FLRW background `(a(t), H(t))` plugged into reduced `ℋ_red` 2. Quadratic expans"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFLRWScalarKineticPullback
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T11.4 — FLRW scalar kinetic pullback candidate (closes Tier 11) Endpoint reduced Hessian: `M_σσ = 2 K₂` (T7.3). Finite-dim kinetic Hamiltonian densitized by an FLRW volume factor `a³` gives the candidate `H_kin = Π² / (2 · M_σσ · a³) = Π² / (4 K₂ a³)`. Minkowski limit `a = 1` recovers `Π² / (4 K₂)`. This is a **pullback candidate** from known endpoint kinetic structure. It is **not** a derivatio"
+    observable: "the FLRW-sector coefficient it seals (friction factor / densitized kinetic term / Hubble proxy) on the isotropic slice"
+    falsifier: "a mismatch against the pinned FLRW specialization or the wrong reduction at a-dot = H0*a"
+
+  - module: AeSTFixedAuxVsReducedHessian
+    tier: ARITH
+    theorems: 15
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T7.3 — Fixed-auxiliary Hessian ≠ physical reduced Hessian (Bridge 001G) Bridge 001G correction: evaluating the velocity Jacobian while holding `ν` fixed at the homogeneous live endpoint yields a rank-deficient map (σσ entry `0`). That is **not** the physical reduced Legendre Hessian. After eliminating `ν` via its algebraic equation, the Schur complement is `4 K₂` and the reduced endpoint matter "
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTHamiltonActionConsistency
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T9.1 — Hamilton ↔ pinned-action `b` consistency (Tier-8 retained [O]) Audit 2026-11-17 / T8.6: pinned D7 action ⇒ normalized vector coeff `b` on `B^ν`; Fu et al. (2024) Eq. (4) prints `2b`. The remaining open was whether BSZ Hamilton eqs (77a–h) reproduce `b`. **Conditional seal (this slice):** if the Hamiltonian is the Legendre transform of the **same** pinned Lagrangian, then Hamilton's equati"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTHypersurfaceDeformationAlgebra
+    tier: ARITH
+    theorems: 12
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T7.7 — Hypersurface-deformation algebra structure (Bridge 001H §5–6) Reduced ADM generators (Bridge 001H): `H[N] = ∫ N H_red`, `D[ξ] = ∫ ξ^i H_i`. Standard hypersurface-deformation algebra (BSZ Eqs. (51)–(59); inherited from spacetime diffeomorphism invariance after auxiliary elimination): * `{D[ξ], D[η]} = D[[ξ,η]]` * `{D[ξ], H[N]} = H[ℒ_ξ N]` * `{H[N], H[M]} = D[q^{ij}(N D_j M − M D_j N)]` Thi"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTIntegrabilityScopeWall
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — These flags bound what the algebraic integrability seals do *not* prove about the physical field theory: no PDE existence theory, no global stability, no Bridge 001D promotion"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTLinearizedHamiltonianConstraint
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`H_lin` is the linearized ADM Hamiltonian (scalar) constraint on the AeST+GR sector in Fourier space. `P_α, P_χ` are live canonical momenta; `Π` is the densitized ADM scalar momentum crosswalk; `Φ` is the Newtonian gauge scalar"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTLinearizedVacuumKernel
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T11.3 — Linearized scalar-momentum constraint kernel at vacuum T10.3 placed the homogeneous endpoint on the constraint surface. T7.4: `Π = c · 2 K₂ (σ − Q₀)`. Linearizing at `σ = Q₀`, `Π = 0`: `δΠ = c · 2 K₂ · δσ`. Any first-order pair `(δσ, δΠ)` on this ray satisfies the linearized scalar-momentum constraint. This shows the **tangent kernel is nonempty** at the T10.3 vacuum. It does **not** emb"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTLiveJstdHredInventory
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 1
+    denotes: "# T9.2 — Live `J_std` inventory inside `ℋ_red` (Bridge 001H / 001J #2) Bridge 001H reduced Hamiltonian density: `ℋ_red = (8πG̃/√q)(2Π_{ij}Π^{ij}−Π̂²) − (√q/16πG̃)(³R−2Λ) + Π^i E_i + Π σ + χ D_i Π^i − (√q/16πG̃) ℒ_{Aφ}` with `ℒ_{Aφ} = K_B(E²−B²) + 2b σ A·E + 2b(χ E − A×B)·Dφ + 2K₂(Q−Q₀)² − b 𝒴 − b J_std(𝒴)`. Live `J_std` therefore enters `ℋ_red` through **two channels**: 1. **Direct:** `−C_g ℒ_{Aφ}"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTLiveQuadraticHamiltonian
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 3
+    denotes: "# T7.6 — Complete live quadratic Hamiltonian + constraint set (Bridge 001I §2) After the regulated `ν̄→0` expansion with live `λ₂ = 0` (T7.5), the gravity-coupled quadratic Hamiltonian density has coefficient inventory: * kinetic: `2` on `Π̄^{ij}Π̄_{ij}`, `-1` on `Π̂²`, `1/(2K_B)` on `|Π̄|²`, `1/(4K₂)` on `Π̄²` (overall factor `8π G̃`); * cross: `-b/K_B` on `Π̄ · (∇φ + Q₀ α)`; * potential/grad: `K"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTLiveQuadraticLimit
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 3
+    denotes: "# T7.5 — Regulated `ν̄→0` live quadratic limit (Bridge 001I) Live AeST uses `F_live = b J_std(Y) − 2 K₂ (Q − Q₀)²` with `b = 2 − K_B`, not the BSZ linear-`λ₂` constitutive form `b λ₂ Y − 2 K₂ (Q − Q₀)²`. The *linear* Taylor coefficient of `Y` in the live jet is `λ₂ = 0`, while the nonlinear interpolation amplitude `λ_s > 0` remains in the cubic and higher terms of `J_std`. Regulated BSZ Sec. VI C "
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTLongitudinalPiCrosswalk
+    tier: ARITH
+    theorems: 3
+    structures: 0
+    plain_real_defs: 0
+    denotes: "Choosing longitudinal `Π^i ∝ k^i/k² · (P_α/(16πG)+Q₀ Π)` makes its divergence equal the scalar crosswalk `div Π⃗ = -P_α/(16πG) - Q₀ Π` used in `H_lin`"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTNoRadialKilling
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`f(r)` would be the radial profile of a Euclidean Killing field `X_i = f(r) x_i`. Vanishing means there is no nonzero radial conformal Killing contribution of that ansatz on ℝ³\{0}"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTNonlinearIRStatus
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T7.8 — Nonlinear IR status seal (Bridge 001D / 001I §5–6) Epistemic disposition (do not promote without new proof): * **[D]** Exact high-gradient kernel algebra for the Appendix-B *conditional* regular-sector reduction (Bridge 001D; SymPy `verify_aest_live_high_gradient_coercivity.py`). * **[C]** That conditional functional is unbounded below when the continuum includes modes `0 < k < k_crit`. *"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTNonlinearTransferGap
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T8.3 — Appendix-B nonlinear transfer gap (Bridge 001D [C] ↛ full [D]) Safa transfer audit + Bridge 001D disposition: * **[D]** exact high-gradient Appendix-B kernel algebra; live `V(s)` identities. * **[C]** unboundedness of the *conditional* regular-sector functional when modes `0 < k < k_crit` are admitted. * **[O]** embedding into the exact nonlinear ADM constraint surface `(q,K,A,φ; Π^{ij},Π"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTPXZeroWitness
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`P_X` is the X-channel canonical momentum set to zero by the live constitutive relation"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTPYQuadraticCoeff
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`C₀` is the quadratic coefficient of the live `P_Y` kinetic/mass term in the linearized AeST Hamiltonian density (Bridge 001M/N). Negativity for every nonzero `k` is the ghost-free / wrong-sign diagnostic in that channel"
+    observable: "the sign/magnitude of the named coefficient in the linearized AeST Hamiltonian channel (ghost-free diagnostic on the live branch)"
+    falsifier: "the coefficient attaining the wrong sign at an admitted k, or disagreement with the pinned live quadratic Hamiltonian"
+
+  - module: AeSTPiPhiBackgroundNotConstraint
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 1
+    denotes: "# T7.4 — `Π = 0` is a background value, not a primary constraint (Bridge 001G §4) At the homogeneous endpoint `A_i = 0`, `D_i φ = 0`, the reduced scalar momentum is `Π = c · 2 K₂ (σ − Q₀)` with `c = √q / (8π G̃)`. Hence: * `∂Π/∂σ|_end = c · 2 K₂ ≠ 0` whenever `c K₂ ≠ 0`; * `Π = 0 ↔ σ = Q₀` on that chart — the background value, not an independent primary / endpoint-stratum constraint. The frozen-ν "
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTPrimarySecondaryLedger
+    tier: ARITH
+    theorems: 18
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T8.5 — Primary/secondary classification ledger (live reduced action) Bridge 001J remaining #4: classify constraints from the **live reduced** ADM action before quoting a physical DOF count. Evidence chain (already sealed; this slice is the classification ledger): * T7.3 / 001G: reduced Hessian `diag(K_B,K_B,K_B,2K₂)` full rank when `K_B K₂ ≠ 0` ⇒ no extra primary from the matter velocity map. * "
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTPrincipalSymbolNorm
+    tier: ARITH
+    theorems: 4
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`ξ` is the Fourier/spatial covector of a linearized constraint mode; `X` is a spatial vector field amplitude; `S` is the principal symbol of the linearized momentum-map operator. Units: abstract ℝ³ mode space (dimensionless chart)"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTR3ConsecutiveRatio
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T17.5 — ℝ³ consecutive shell ratio `[D]`; closes Tier 17 `I_n / I_{n-1} = 1/(1+R)²` for concrete n=2,3 at R≠-1. ¬AeST ℝ³ theorem."
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: AeSTR3FalloffSufficiency
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T13.4 — AeST ℝ³ falloff sufficiency class (closes Tier 13) T11.1: 1D product majorant rate `n=1`. T12.1: on ℝ³, shell integrand `fourPi · R²/(1+R)^{2n}`; `n=1` is order-one at `R=1`; `n=2` gives `I₂(1)=fourPi/16` and decays. This slice seals the **sufficiency class**: * necessary shell rate for vanishing surface terms requires product rate `n ≥ 2` in this prototype family; * attaining that class"
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTR3GeneralShellRatio
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T16.5 — ℝ³ general shell ratio `I_n/I_1` (harden; ¬theorem) T15.5 sealed `I₂=I₁/(1+R)²`. This slice seals the general identity `I_n(R) = I_1(R) / (1+R)^{2(n-1)}` for concrete `n=2,3,4` at the proxy level, and monotone decay `I₄ < I₃ < I₂` at `R=99` — still **¬** AeST ℝ³ theorem. Closes Tier 16."
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: AeSTR3ShellAsymptotics
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T14.5 — ℝ³ shell prototype asymptotics (closes Tier 14) T13.4 sealed the sufficiency class `n≥2` at the `R=1` witness. This slice seals the **asymptotic distinction** for the shell family `I_n(R) = fourPi · R²/(1+R)^{2n}`: * `n=1`: `I₁(R) = fourPi · (R/(1+R))²` stays order-one (→ fourPi as R→∞ in the continuum; here sealed by rewrite + large-R witness). * `n≥2`: `I_n` decays; at `R=99`, `I₂ ≪ I₁"
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: AeSTR3ShellMarker
+    tier: ARITH
+    theorems: 5
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — Shell falloff ratios are kinematic bookkeeping on radial shells — not a live 3-geometry theorem of AeST"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTR3ShellRatioDecay
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T15.5 — ℝ³ shell ratio decay (harden asymptotics; ¬theorem) T14.5 sealed `n=1` rewrite and `I₂≪I₁` at `R=99`. This slice seals the **exact ratio identity** on the shell family `I₂(R) = I₁(R) / (1+R)²` (when defined), the large-R witness `I₂/I₁ = 1/10000` at `R=99`, and `I₃ < I₂` there — still **¬** a live AeST ℝ³ falloff theorem. Closes Tier 15."
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: AeSTRadialMomentumRightInverse
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "`F` is the radial source in the linearized momentum constraint; `v(r)` is the radial component of the vector potential solving that constraint (right inverse)"
+    observable: "the discharge status of the named bridge/embedding obligations — which promotion-gate conditions are met"
+    falsifier: "a discharged obligation shown unmet by the pinned checklist, or promotion claimed on an open obligation"
+
+  - module: AeSTReducedHamiltonSkeleton
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T11.2 — Reduced Hamilton slot skeleton (post μ,ν elimination) T10.2 inventoried eight unreduced BSZ (77) slots. After auxiliary elimination (T7.3 / T9.2), the reduced dynamical count is six conjugate pairs: `(qᵢⱼ, Π^{ij})`, `(Aᵢ, Πⁱ)`, `(φ, Π)`. This slice seals a **finite-dim regular Legendre skeleton** for each pair (`q̇ = ∂H/∂Π`, `H = Π²/(2m) + V`) and records the reduced slot count. It does "
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTShellSurfaceDecay
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T12.1 — 3D shell surface integrand decay prototype T11.1 sealed the 1D product majorant at rate `n=1`. On ℝ³, the sphere area factor is `4π R²` (here `fourPi` is a positive placeholder). Rate-`n=1` product yields `I₁(R) = fourPi · R²/(1+R)²`, which at `R=1` equals `fourPi/4` (order-one). Upgrade to product rate `n=2`: `I₂(R) = fourPi · R²/(1+R)⁴`, with `I₂(0)=0` and `I₂(1)=fourPi/16`."
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: AeSTSmearedFunctionalBrackets
+    tier: ARITH
+    theorems: 12
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T8.4 — Explicit smeared functional brackets (beyond T7.7 cite) Bridge 001H §5 / BSZ Eqs. (51)–(59) hypersurface-deformation algebra: * `{D[ξ], D[η]} = D[[ξ,η]]` * `{D[ξ], H[N]} = H[ℒ_ξ N]` * `{H[N], H[M]} = D[q^{ij}(N ∂_j M − M ∂_j N)]` T7.7 sealed **structure shapes** and `N_phys = 6` with citation-level closure markers. This slice expands the **smeared** algebra on an explicit finite-dimension"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTTier25ScopeWall
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — FLRW (77b) specialization and Minkowski (77b) seal do not complete curved vs pinned; obl4 ratio divergence does not discharge global obl4; FLRW H still owed on 3 blocks"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTTier26ScopeWall
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — # T26.5 — Tier 26 scope wall (closes Tier 26) Minkowski (77b)+(77d) sealed; curved vs pinned open; FLRW H 3 blocks owed; live Ricci / ℝ³ / global obl4 / embed gate unchanged."
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTTier27ScopeWall
+    tier: ARITH
+    theorems: 10
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — # T27.5 — Tier 27 scope wall (closes Tier 27) Minkowski (77) finite-dim seals **8/8** including (77f). Curved (77b)/(77d) vs pinned open; live Ricci / ℝ³ theorem / global obl4 / embed gate / full FLRW H unchanged. Bridge 001D open."
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTTier28ScopeWall
+    tier: ARITH
+    theorems: 11
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — # T28.5 — Tier 28 scope wall (closes Tier 28) FLRW (77f) specialized; joint Minkowski 8-freeze sealed; FLRW H still 3 blocks owed; curved vs pinned / live Ricci / ℝ³ / obl4 / embed open."
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: AeSTVacuumConstraintPrototype
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 4
+    denotes: "# T10.3 — Vacuum / homogeneous constraint-surface prototype T9.4 listed embedding obligations for `[C]→[D]`. This slice constructs a **trivial** point on the reduced constraint surface: Minkowski / homogeneous endpoint background with vanishing momenta. This discharges **none** of the Appendix-B packet obligations. It only shows that the constraint surface is nonempty at the background (existence "
+    observable: "vacuum consistency of the pinned Hamiltonian flow on Minkowski — the stated sector freezes/vanishes as claimed"
+    falsifier: "a nonzero sealed sector on the Minkowski vacuum, or a mismatch with the pinned (77) coefficient table"
+
+  - module: AeSTVectorDiscrepancyLedger
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T8.6 — Vector-equation coefficient discrepancy ledger (Bridge 001J #7) Pinned live D7 action (audit 2026-11-17): normalized vector equation carries `b B^ν` with `B^ν := p_μ ∇^ν A^μ − ∇_μ(A^μ p^ν)` and `b := 2 − K_B`. Fu et al. (2024) Eq. (4) prints the same normalized equation with `2 b B^ν` on that bracket only. Algebra already sealed in `AeSTVectorNoetherResidual`: * normalized mismatch = `b B"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: AeSTVectorVacuumLinearization
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T12.3 — Vector-channel linearization at vacuum At the homogeneous endpoint, the vector kinetic mass is `K_B` (T7.3). In the regular Legendre sector, `Π_i = K_B · v_i` with `v_i` the velocity proxy for `E`-like data. Linearizing about `Π = 0`, `E = 0`: `δΠ_i = K_B · δE_i`. Together with T11.3 (`δΠ_σ = c · 2 K₂ · δσ`), both matter kinetic channels have nonempty linearized kernels at the T10.3 vacu"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: AeSTWeightedFalloffPrototype
+    tier: ARITH
+    theorems: 7
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# T11.1 — Weighted 1D poly-decay falloff prototype T10.1 marked compact/rapid classes admissible. This slice advances the **asymptotic-flat class** with an explicit 1D poly-decay prototype: * poly-decay majorant `C / (1+R)ⁿ`; * product of two unit majorants at rate `n=1` is `1/(1+R)²`; * concrete witnesses: `R=9 ⇒ 1/100`, `R=99 ⇒ 1/10000` (larger `R` smaller). This does **not** prove AeST Cauchy d"
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: Bridge001DDiracSlice
+    tier: ARITH
+    theorems: 9
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# H3 — Bridge 001D / Dirac stratum slice ## Method Prove every exact identity available on the regulated AeST endpoint auxiliary block (BSZ Hessian stratum). State the full gravity-coupled Dirac/Poisson algebra and global nonlinear stability as **predictions** the remaining math must satisfy — not as stalls. ## Proved (finite-dim / symbolic stratum) On the regulated potential `U_μ = ã²(μ − μ_max a"
+    observable: "invertibility/coefficient structure of the Legendre map on the reduced sector — the momentum-velocity correspondence it seals"
+    falsifier: "a singular Hessian where invertibility is claimed, or coefficient mismatch against the reduced action"
+
+  - module: ConstitutiveSelectionPacket
+    tier: STRUCT
+    theorems: 9
+    structures: 6
+    plain_real_defs: 0
+    denotes: "# H1 — Constitutive μ_std selection packet ## Method Constitutive inputs that select μ_std are stated as hypotheses. Implications are theorems. Leftovers are predictions. ## Constitutive inputs (H1) * **Postulate R (celerity form):** the interpolating family is `μ_C(x) = x/√(C²+x²)` (integration of rapidity conjugacy). * **Normalization:** `μ′(0) = 1`, equivalently `C = 1`. ## Theorem `C = 1` ∧ fa"
+    observable: "the sealed shell-ratio / falloff rate — the asymptotic bookkeeping constant it pins"
+    falsifier: "a ratio/decay value contradicting the sealed identity at the stated witness radius"
+
+  - module: EffectiveFluidPacket
+    tier: ARITH
+    theorems: 6
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# H5 — Effective fluid packet (AeST Q⁴ radiation tracker) ## Method Constitutive potential `F(0,Q) = −c Q⁴` is an input of the surviving cosmological branch (`Q4_PR226_running_lam_with_CDM`). Algebraic consequences are theorems. Physics leftovers are predictions. ## Constitutive input * Quartic tracker: `F = −c Q⁴` with `c > 0`, `Q ≠ 0`. ## Theorems ("
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
+  - module: PhyslibClassicalSubstrateCite
+    tier: ARITH
+    theorems: 2
+    structures: 0
+    plain_real_defs: 0
+    denotes: "none physical — # Physlib classical substrate — citation pin (Tier 7.1) **Tier:** T7.1 of `physlib-jacobi/TIER7_SPINE.md` **Rule:** cite, do not import. Res-Nova Lean 4.33.0-rc1 cannot lake-depend on physlib (Lean 4.36.0). This module records the closed classical tip so AeST / Bridge 001 work does not re-prove Hilbert-space Jacobi or the EM Legendre template. ## Pinned tip - Repo: `Mega-Therion/physlib` - Branch:"
+    observable: "none"
+    falsifier: "none (scope-wall / bookkeeping seal; bounds non-claims, discriminates no measurement)"
+
+  - module: SubstrateIdentificationPacket
+    tier: ARITH
+    theorems: 14
+    structures: 0
+    plain_real_defs: 0
+    denotes: "# H0 — Substrate Identification Packet (SIP) ## Method (binding) What cannot yet be derived from a more primitive dynamical law is stated as a **constitutive hypothesis** of the theory. Everything that follows from that hypothesis plus algebra is a **theorem**. Whatever physics remains after the theorems is a **prediction**. No laboratory agreement is required to close this packet. ## Constitutive"
+    observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
+    falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
+
