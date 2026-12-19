@@ -28,7 +28,7 @@
 \newpage
 
 \section*{Abstract}
-This paper states Res Nova as it stands. It does not derive every constant. No physical theory does. The theory carries two inputs: the acceleration scale $a_0$ and the shape $\mu_{\mathrm{std}}$. Everything else in the closed rows is a consequence of those inputs, a measurement scored against them, or a separate proved identity that is not asked to produce them. Three items stay open: the Bullet lensing toy, the redshift dependence of $a_0$, and the ghost-freedom of $K_B$. On a star whose matter does not depend on $\phi$, the radial integral of $\phi'$ is zero. The AeST coupling is not one of them. The holdout does not choose a finite $\lambda_s$.
+This paper states Res Nova as it stands. It does not derive every constant. No physical theory does. The theory carries two inputs: the acceleration scale $a_0$ and the shape $\mu_{\mathrm{std}}$. Everything else in the closed rows is a consequence of those inputs, a measurement scored against them, or a separate proved identity that is not asked to produce them. The Bullet toy is a recorded kill. The redshift dependence of $a_0$ is inconclusive. Ghost-freedom of $K_B$ is not settled by the galaxy action. On a star whose matter does not depend on $\phi$, the radial integral of $\phi'$ is zero. The AeST coupling is not one of them. The holdout does not choose a finite $\lambda_s$.
 
 \section{What a finished paper is}
 A finished paper names its inputs, shows what follows, and keeps the unclosed parts unclosed. The demand that $\mu_{\mathrm{std}}$, $a_0$, the particle content, and the cosmological parameters all fall out of one substrate with no remainder is not the standard used here. That demand has not been met by Newtonian gravity, general relativity, or the Standard Model, and it is not the bar for this manuscript.
@@ -86,9 +86,9 @@ These are the remainder under the two-input bar. Closing the paper does not clos
 \begin{enumerate}
 \item \textbf{Which AeST branch.} Section~\ref{sec:aest} applies the holdout. A finite $\lambda_s$ inside the bound is not chosen. The scored law stays $\lambda_s=0$.
 \item \textbf{The Bullet toy.} The 2026-12-13 lensing toy fails as written. Section~\ref{sec:bullet} is the kill page. The unscreened hydrostatic cluster route at $R_{200}$ is a separate death, already recorded on the measured X-COP profiles \tier{X}.
-\item \textbf{Redshift dependence of $a_0$.} The high-redshift test on the superseded scale $1.116\times 10^{-10}$ was confounded. On the live scale the dependence is not separated from the data. The protocol fails closed to inconclusive. $a_0(z)$ stays open.
+\item \textbf{Redshift dependence of $a_0$.} Section~\ref{sec:a0z}. The fit was run. It does not separate a constant from $H(z)$ tracking.
 \item \textbf{The spherical star.} Section~\ref{sec:phi} carries the integral. For a regular star whose matter does not depend on $\phi$, $\phi(R)=\phi(0)$. The vacuum photon orbit at $3r_s/2$ is a Schwarzschild control. It is not this integral.
-\item \textbf{Ghost-freedom of $K_B$.} The action used for the galaxy law has two pieces, the Ricci scalar and $F(Y)$. It has no Weyl-squared term. A positive $C_+$ sample does not decide whether $K_B$ is ghost-free. The linear-order assignment on the ledger is not that decision. Ghost-freedom stays open.
+\item \textbf{Ghost-freedom of $K_B$.} Section~\ref{sec:kb}. The linear notes use $K_B=1/2$. That use is not a ghost-freedom verdict for the galaxy action.
 \end{enumerate}
 
 Egg, the E8 families, and the Euclid dipole forecast are not part of this walk. They do not share the static host, the de Sitter tensor mode, or the map from $F_{\mathrm{std}}$ to $\mu_{\mathrm{std}}$. The Euclid figures $12.34$ percent and $123.9\sigma$ use three hand-chosen constants and a mask that is not Euclid's. They are not quoted as predictions.
@@ -163,8 +163,24 @@ The files refuse the other readings. A 3-cycle on three labels is not a fermion 
 
 Receipt: \texttt{unmapped.py} exit 0, Hood \texttt{5e7600d1c}.
 
+\section{Redshift and the acceleration scale}
+\label{sec:a0z}
+The fit that was run is
+\[
+\ln a_0=c+n\ln E(z)+b(\log\bar M-10.5)
+\]
+on RC100, with RC41 used only as an inclination source. $n=0$ is a constant. $n=1$ is tracking of $E(z)$. The 13 December 2026 re-run of \texttt{a0z\_zgt15\_manifest.py} exits 0. The full sample moves toward a constant by $\Delta\chi^2=6.083$ ($2.47\sigma$). The inclination-verified piece has $\Delta\chi^2=-0.467$. Both 95 percent intervals contain $n=0$ and $n=1$. The earlier full-sample slope on the same manifest is $n=-0.745$, with interval $[-2.25,0.92]$.
+
+The horizon corollary $a_0(z)=a_0(0)\sqrt{\Omega_m(1+z)^3+\Omega_\Lambda}$ is a different sentence. At $z=1$ it is $1.790$ times the local value. On the RC100 dark-matter-fraction bins it misses both sides, $2.597$ against $1.654$ below redshift $1.2$, and $2.286$ against $2.976$ above. The 3 December DynPop record says that high-redshift offset is a property of that route. The 20-point table used by an older inconclusive verdict was withdrawn. No detection that $a_0$ tracks $H(z)$ is claimed.
+
+\section{What $K_B=1/2$ is not}
+\label{sec:kb}
+The linear notes set $K_B=1/2$. In \texttt{TARGET\_D6} the scalar sound speed is subluminal when $\mathcal{K}_2$ is at least $(2-K_B)(1+\tfrac12 K_B\lambda_s)/K_B$, which is $3.75$ at $K_B=1/2$ and $\lambda_s=1$. Both recorded Skordis--Z{\l}o\'snik points, $\mathcal{K}_2=75$ and $\mathcal{K}_2=7.5\times 10^5$, satisfy that front-speed condition. \texttt{TARGET\_D7} runs the satellite forcing at $K_B=1/2$ and notes that $K_B=1/4$ cancels one geometry and not the other.
+
+That is not ghost-freedom of the galaxy action. The action scored on rotation curves is the Ricci scalar plus $F(Y)$. It has no Weyl-squared term. A positive $C_+$ sample does not decide the sign of a kinetic term that action does not contain. The note of 8 September 2026 corrects $\mathcal{F}''$ and a screening ratio. It does not decide that sign.
+
 \section{What this paper is for}
-A reader can now see the theory in one place. The inputs are $a_0$ and $\mu_{\mathrm{std}}$. The First Rung, the rapidity postulate, the AeST speed and the $\lambda_s$ bound, the horizon bit count, and the recorded heterotic rows are what is closed around those inputs. The three gaps are the work that remains. A later ruling can move a gap. This manuscript cannot.
+A reader can now see the theory in one place. The inputs are $a_0$ and $\mu_{\mathrm{std}}$. The First Rung, the rapidity postulate, the AeST speed and the $\lambda_s$ bound, the horizon bit count, and the recorded heterotic rows are what is closed around those inputs. The Bullet toy is a recorded kill. $a_0(z)$ is inconclusive. $K_B$ ghost-freedom is not settled by this action. A later ruling can move a gap. This manuscript cannot.
 
 \vfill
 \begin{center}
