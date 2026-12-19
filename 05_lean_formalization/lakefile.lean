@@ -779,6 +779,7 @@ lean_lib «ResNovaFormal» where
     `yang_mills_sovereign,
     `SovereignGovernor,
     `GoldenThreadPolicy,
+    `AeSTH3P2GaugeFixedPositivity,
   ]
 
 /-!
