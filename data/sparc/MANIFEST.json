@@ -1,0 +1,23 @@
+{
+  "dataset": "SPARC — Lelli, McGaugh & Schombert 2016, MassModels (175 disk galaxies)",
+  "source_url": "https://astroweb.case.edu/SPARC/",
+  "catalog_version": "SPARC_Lelli2016c.mrt (Table 1) + *_rotmod.dat rotation curves",
+  "retrieval_date": "2026-11-05 (catalogue, see sparc_catalogue/CATALOGUE_PROVENANCE_2026-11-05.md); rotmod 2026-12-18 (exploration/pk_discriminator/MANIFEST.json)",
+  "license_terms": "Public research catalog; terms not re-asserted here — see source. Recorded at download time per protocol.",
+  "selection_query": "all 175 galaxies with *_rotmod.dat files; no additional selection",
+  "quality_cuts": "none applied at selection; SPARC Q flag retained as stratification variable (Q=1 high: 98, Q=2 medium: 61, Q=3 low: 12 of the 171 Table-1 rows)",
+  "exclusion_ledger": "none — full 175-galaxy sample enters the split; analysis-level drops (e.g. <5 usable points) belong to downstream scripts, not selection",
+  "split_half_seed": {
+    "seed": 3424,
+    "rule": "strata = Q flag x M*-proxy tercile (L[3.6] luminosity); within each stratum sort by galaxy name, shuffle with Random(f'3424:{stratum_index}'), first half -> calibration. Odd-sized strata give the extra galaxy to calibration. Re-running data/sparc/make_split.py reproduces subset.csv byte-for-byte.",
+    "strata_note": "4 galaxies (CamB, D512-2, D564-8, D631-7) have rotmod files but no Table1 row (no L[3.6]/Q) — assigned to an unstratified stratum and split by the same seeded rule",
+    "counts": {"calibration": 89, "control": 86},
+    "disjointness": "galaxy-level; no galaxy appears in both halves",
+    "relation_to_pilot": "supersedes the exploratory sorted-name parity split in exploration/pk_discriminator/pk_prereg.py (88/87), which was explicitly labelled NOT the preregistered test"
+  },
+  "cosmology": {"H0_km_s_Mpc": 73, "note": "distance method f_D=1 assumes Hubble flow H0=73 km/s/Mpc per SPARC Table1 note; kpc conversions follow the catalogue distances"},
+  "ML_assumptions": {"disk_3p6um": 0.5, "bulge_3p6um": 0.7, "note": "pilot values carried from pk_discriminator; not re-derived here"},
+  "subset_sha256": "030c9ee28f359c11973400af27c9383acda73ff253c59dd97f19a4dc289f7dfa",
+  "extraction_code_commit": "data/sparc/make_split.py (committed alongside this manifest)",
+  "status": "preregistered split committed 2026-12-19 by Devin per BLK-3556 blocker; Arm-2 protocol v5 status ARMED pending Safa concurrence/dissent — this commit satisfies the manifest-seed gate only, not the concurrence gate"
+}
