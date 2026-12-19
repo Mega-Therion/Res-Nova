@@ -134,6 +134,8 @@ All claims are governed by four explicit tiers:
 
 \noindent The canonical tier legend is \texttt{docs/EPISTEMIC\_TIER\_LEGEND.md}. The live claim-by-claim ledger is \texttt{CURRENT\_STATE\_READ\_THIS\_FIRST.md}; the older matrix \texttt{CLAIM\_EVIDENCE\_LEDGER.md} is kept for provenance. A human-readable referee index is in \texttt{FOR\_REFEREES.md}.
 
+\input{publication/notation_table}
+
 \section{No-Go Theorem for the Single-Channel Action (PAPER\_01 Quarantine)}
 \label{sec:nogo}
 
@@ -284,14 +286,14 @@ The interval contains both the horizon anchor $cH_0/(2\pi) \approx 1.042 \times 
 
 \subsection{Horizon Identity --- Open Problem O1}
 
-Thermal equilibrium between the de~Sitter Gibbons--Hawking temperature \cite{GibbonsHawking1977} and the Unruh temperature \cite{Unruh1976} yields $a = cH_0$; the universal KMS $2\pi$ factors cancel identically. This cancellation is now formally proved in Lean~4 (\texttt{HorizonScale.lean}: \texttt{kms\_cancellation\_equilibrium}, $\xi = 1$ $\mathbf{[P]}$). The additional $1/(2\pi)$ divisor in $a_0 = cH_0/(2\pi)$ is therefore not a first-principles derivation. Since 2026-11-21 (Gate~4 of the five-gate closure) the anchor is a \textbf{declared input $\mathbf{[A]}$}, one of the two irreducible inputs, and the origin of its $2\pi$ stays open $\mathbf{[O]}$ (O1): no derivation from the thermal equilibrium condition produces it.
+Thermal equilibrium between the de~Sitter Gibbons--Hawking temperature \cite{GibbonsHawking1977} and the Unruh temperature \cite{Unruh1976} yields $a = cH_0$; the universal KMS $2\pi$ factors cancel identically. This cancellation is now formally proved in Lean~4 (\texttt{HorizonScale.lean}: \texttt{kms\_cancellation\_equilibrium}, $\xi_{a_0} = 1$ $\mathbf{[P]}$). The additional $1/(2\pi)$ divisor in $a_0 = cH_0/(2\pi)$ is therefore not a first-principles derivation. Since 2026-11-21 (Gate~4 of the five-gate closure) the anchor is a \textbf{declared input $\mathbf{[A]}$}, one of the two irreducible inputs, and the origin of its $2\pi$ stays open $\mathbf{[O]}$ (O1): no derivation from the thermal equilibrium condition produces it.
 
 \subsection{Pre-Registered Redshift Test --- O4 Result}
 
 A pre-registered hypothesis test (\texttt{PREREG\_A0\_OF\_Z.md}, written before data evaluation) compares two fully-specified models on 20 MUSE-DARK III / HUDF galaxies ($0.41 \le z \le 1.44$, median $z = 0.94$):
 \begin{itemize}
     \item $H_{\text{const}}$: $a_0(z) = a_0(0)$ (constant; canonical MOND).
-    \item $H_{\text{horizon}}$: $a_0(z) = \xi \cdot c \cdot H(z)$ with $\xi$ frozen from the $z=0$ SPARC anchor.
+    \item $H_{\text{horizon}}$: $a_0(z) = \xi_{a_0} \cdot c \cdot H(z)$ with $\xi_{a_0}$ frozen from the $z=0$ SPARC anchor.
 \end{itemize}
 Both models share the same frozen $\mu(x) = x/(1+x)$ and zero NFW parameters. No parameters are re-fitted at the test stage. The pre-registered verdict threshold is $|\Delta\chi^2| \ge 9.0$ for $3\sigma$ exclusion.
 
@@ -589,17 +591,17 @@ At Saturn's orbit ($x \approx 5.56 \times 10^5 > 5 \times 10^5$), Lean~4 proves 
 
 \subsection{Why uniform MOND enhancement fails}
 
-Linear density perturbations obey $\ddot\delta + 2H\dot\delta = 4\pi G\rho_{\text{eff}}\,\xi\,\delta$ with $\xi = G_{\text{eff}}/G$. In an Einstein--de Sitter-like matter era the growing mode is $D\propto a^\lambda$ with
+Linear density perturbations obey $\ddot\delta + 2H\dot\delta = 4\pi G\rho_{\text{eff}}\,\xi_G\,\delta$ with $\xi_G = G_{\text{eff}}/G$. In an Einstein--de Sitter-like matter era the growing mode is $D\propto a^\lambda$ with
 \begin{equation}
-\lambda = \frac{-1/2 + \sqrt{1/4 + 6\xi}}{2},
+\lambda = \frac{-1/2 + \sqrt{1/4 + 6\xi_G}}{2},
 \end{equation}
-so $\xi=1$ gives $\lambda=1$ ($\Lambda$CDM) while a uniform $\xi=2$ gives $\lambda=1.366$ and $D(z=0)$ larger by a factor $\sim76$ $\mathbf{[D]}$. Non-linear collapse amplifies this further. A universally applied MOND enhancement therefore \emph{catastrophically} overproduces structure --- consistent with the $\nu$HDM difficulties reported by Russell et al.~\cite{Russell2026}.
+so $\xi_G=1$ gives $\lambda=1$ ($\Lambda$CDM) while a uniform $\xi_G=2$ gives $\lambda=1.366$ and $D(z=0)$ larger by a factor $\sim76$ $\mathbf{[D]}$. Non-linear collapse amplifies this further. A universally applied MOND enhancement therefore \emph{catastrophically} overproduces structure --- consistent with the $\nu$HDM difficulties reported by Russell et al.~\cite{Russell2026}.
 
 \subsection{Resolution by scale-dependent screening (void, kept as record $\mathbf{[X]}$)}
 
 \noindent\textbf{Status $\mathbf{[X]}$.} This subsection rests on the void $\mathcal{F}(\mathcal{K})$ of \S\ref{sec:rmond}; its $\mathbf{[P]}$ tag is withdrawn. The live cosmological result is \S\ref{sec:cosmo-live}.
 
-The RMOND embedding of \S\ref{sec:rmond} does not apply MOND universally. Because the cosmological background sits on the Newtonian branch, the linear enhancement is $\xi \approx 1.0023$ rather than $\xi = 2$: the overproduction is suppressed by a factor $\sim429$, from $76\times$ to $0.23\%$ $\mathbf{[P]}$. A sub-percent modification of linear growth is compatible with CMB and large-scale-structure constraints, which is the structural reason RMOND reproduces the acoustic peaks where non-relativistic MOND cosmologies do not.
+The RMOND embedding of \S\ref{sec:rmond} does not apply MOND universally. Because the cosmological background sits on the Newtonian branch, the linear enhancement is $\xi_G \approx 1.0023$ rather than $\xi_G = 2$: the overproduction is suppressed by a factor $\sim429$, from $76\times$ to $0.23\%$ $\mathbf{[P]}$. A sub-percent modification of linear growth is compatible with CMB and large-scale-structure constraints, which is the structural reason RMOND reproduces the acoustic peaks where non-relativistic MOND cosmologies do not.
 
 \begin{tcolorbox}[colback=boxbg,colframe=primary,title=\textbf{Limits of this result $\mathbf{[O]}$}]
 Three limits were stated explicitly; the box is updated 2026-12-02. (i) The $0.23\%$ figure is \emph{linear} theory computed with the void $\mathcal{F}(\mathcal{K})$, so it is withdrawn $\mathbf{[X]}$; the non-linear regime requires N-body simulation in the Thomas et al.~\cite{Thomas2023} formulation and has not been run $\mathbf{[O]}$. (ii) A Boltzmann calculation now exists for the live AeST cosmological sector (\S\ref{sec:cosmo-live}); the old remark that the linear CMB agreement was only inherited from \cite{SkordisZlosnik2021} is superseded. (iii) Cluster scales were tested on X-COP in 2026-11 (O5, \S\ref{sec:open}).
@@ -659,7 +661,7 @@ The Lean~4 suite for this paper (\texttt{05\_lean\_}\allowbreak\texttt{formaliza
 \texttt{DeSitterExtremal.lean} & Horizon lapse vanishing at $r = 1/H$; flat limit; $cH/(2\pi) > 0$ $\mathbf{[P]}$. Does not derive $a_0 = cH_0/(2\pi)$ $\mathbf{[O]}$. \\
 \texttt{DualChannelDerivation.lean} & Channel-balance identity $x - \tfrac{x}{1+x} = \tfrac{x^2}{1+x}$, i.e. $\mathcal{F}_{\text{dual}}'(x) = x\,\mu(x)$; bounds $\mu(x) < x$ and $\mu(x) < 1$ $\mathbf{[P]}$. Does \emph{not} symbolically differentiate $\mathcal{F}_{\text{dual}}$; physical mechanism of channel balance $\mathbf{[O]}$. \\
 \texttt{GODActionKinematics.lean} & Dual-channel polynomial identity; AQUAL simple-$\mu$ ratio; BTFR algebraic scaling $\mathbf{[P]}$. \\
-\texttt{HorizonScale.lean} & KMS thermal equilibrium formally yields $a = cH_0$ ($\xi = 1$); $2\pi$ cancels identically $\mathbf{[P]}$. The $1/(2\pi)$ divisor is an unproved auxiliary postulate $\mathbf{[O]}$. \\
+\texttt{HorizonScale.lean} & KMS thermal equilibrium formally yields $a = cH_0$ ($\xi_{a_0} = 1$); $2\pi$ cancels identically $\mathbf{[P]}$. The $1/(2\pi)$ divisor is an unproved auxiliary postulate $\mathbf{[O]}$. \\
 \texttt{ITActionClosure.lean} & Polynomial $\tau$-law / simple-$\mu$ relation; deep-MOND BTFR; flat rotation curve for $n=2$ $\mathbf{[P]}$. Relativistic stability $\mathbf{[O]}$. \\
 \texttt{MuProjection.lean} & Properties of $\mu(x)$; root uniqueness; power-law solves the dilaton EOM; exponential profile falsified $\mathbf{[P]}$. Physical derivation of closure $\mathbf{[O]}$. \\
 \texttt{MuStdFoundations.lean} & Constitutive derivative $F_{\text{std}}'(x) = x\,\mu_{\text{std}}(x)$; strict convexity $F_{\text{std}}''(x) > 0$; P(X)-completion speed along the gradient $c_\parallel^2 = xF''/F' = (x^2+2)/(x^2+1) \in (1,2]$ (superluminal); monopole tail $1-\mu_{\text{std}} \le 2\times10^{-12}$ at Saturn $\mathbf{[P]}$. Neither a Cassini test nor a Cassini clearance: the solar system is Block~2 (\S\ref{sec:scope}). \\
@@ -687,7 +689,7 @@ The Lean~4 suite for this paper (\texttt{05\_lean\_}\allowbreak\texttt{formaliza
 \texttt{LambdaSBound.lean} & For the residual $\delta g = (1+\lambda_s)^3a_0^2r^2/(2GM)$ and $Q_2 = \delta g/r$: monotonicity in $r$ and $\lambda_s$; a measured ceiling gives $(1+\lambda_s)^3 \le 2GMQ_{\max}/(a_0^2 r)$; an outer body never gives a weaker ceiling $\mathbf{[P]}$. The Cassini comparison it formalises is an out-of-domain extrapolation, not a gate on $\mu_{\text{std}}$ (\S\ref{sec:solar-scope}). \\
 \texttt{PrecessionBound.lean} & The perihelion route to $\lambda_s$: the precession from an isotropic residual is positive, increases with $r$, and a measured bound inverts to a ceiling on $(1+\lambda_s)^3$ $\mathbf{[P]}$. Same out-of-domain scope as the row above. \\
 \texttt{TensorSpeed.lean} & $c_{13} = 0$ identity; disformal falsification; $\alpha_1 = -2K$ $\mathbf{[P]}$. \\
-\texttt{YettParadigm.lean} & Positivity of an \emph{assumed} spectral gap $\kappa^2 \le \lambda_1-\lambda_0$; bounded dissipative trajectories given assumed monotonicity $\mathbf{[P\text{-}cond]}$: no operator/domain construction, no continuum gap proof. \texttt{chiral\_phase\_stable} projects its own hypothesis: $\theta \ge 0.70$ is assumed, not proved $\mathbf{[O]}$. \\
+\texttt{YettParadigm.lean} & Positivity of an \emph{assumed} spectral gap $\kappa_{\mathrm{gap}}^2 \le \lambda_1-\lambda_0$; bounded dissipative trajectories given assumed monotonicity $\mathbf{[P\text{-}cond]}$: no operator/domain construction, no continuum gap proof. \texttt{chiral\_phase\_stable} projects its own hypothesis: $\theta \ge 0.70$ is assumed, not proved $\mathbf{[O]}$. \\
 
 \texttt{AeSTADMGRKernel.lean} & T24.2 --- ADM GR-kernel sector isolation [D]. \\
 \texttt{AeSTAcalOrnamentRemainder.lean} & T24.3 --- AeST ornament remainder ledger [D]. \\
@@ -815,7 +817,7 @@ The Lean~4 suite for this paper (\texttt{05\_lean\_}\allowbreak\texttt{formaliza
 The open and recently closed items, as of 2026-12-02 (detail in \texttt{OPEN\_PROBLEMS\_AND\_TESTS.md} and \texttt{CURRENT\_STATE\_READ\_THIS\_FIRST.md}):
 
 \begin{enumerate}
-    \item \textbf{O1 --- $a_0$--Horizon Identity:} KMS thermal equilibrium formally yields $a = cH_0$ ($\xi = 1$) $\mathbf{[P]}$ (\texttt{HorizonScale.lean}). The anchor $a_0 = cH_0/2\pi$ is a declared input $\mathbf{[A]}$; the $1/(2\pi)$ divisor remains unexplained $\mathbf{[O]}$. The horizon-tied reading of $a_0(z)$ is neither supported nor killed (O4).
+    \item \textbf{O1 --- $a_0$--Horizon Identity:} KMS thermal equilibrium formally yields $a = cH_0$ ($\xi_{a_0} = 1$) $\mathbf{[P]}$ (\texttt{HorizonScale.lean}). The anchor $a_0 = cH_0/2\pi$ is a declared input $\mathbf{[A]}$; the $1/(2\pi)$ divisor remains unexplained $\mathbf{[O]}$. The horizon-tied reading of $a_0(z)$ is neither supported nor killed (O4).
     \item \textbf{O2 --- $\Omega_\Lambda = \ln 2$:} An asymptotic entropy boundary condition, not a dynamical prediction; a covariant derivation has not been written $\mathbf{[O]}$. It is consistent with Pantheon+ alone ($1.37\sigma$; \texttt{O3\_PANTHEONPLUS\_RESULT.json}) and with CMB distance priors, DESI DR2 BAO and Pantheon+ together ($\Delta\chi^2 = 1.73$; \S\ref{sec:cosmo-live}) $\mathbf{[D]}$. Consistency of a definition with data is not evidence for the derivation that remains unwritten.
     \item \textbf{O3 --- Selection of $\mu$:} The live covariant action does not select $\mu_{\text{std}}$; an infinite admissible family remains $\mathbf{[D]}$ (\S\ref{sec:postulate-r}). On galaxies $\mu_{\text{std}}$ is the adopted axiom $\mathbf{[A]}$, and a dynamical realization that would select it is open $\mathbf{[O]}$. The dual-channel mechanism this item once described is retired with $\mu_{\text{dual}}$ $\mathbf{[X]}$.
     \item \textbf{O4 --- $a_0(z)$ Redshift Test:} \textbf{Unseparated.} The pre-registered 20-point test is withdrawn $\mathbf{[X]}$ (2026-09-27): its table could not be traced to the cited MUSE papers, so all results from that protocol are void. On real data (RC100, 100 galaxies at $z = 0.6$--$2.6$; MUSE-DARK III), $a_0$ at $z\sim1$--$2$ is $\sim2$--$2.6\times$ local, with a calibration-limited step from $z=0$ (\path{03_observer_jwst/O4_REAL_DATA_MUSE_DARK_III_2026-09-27.md}) $\mathbf{[C]}$. The pre-registered JWST run of 2026-11-26 is confounded: the mechanical and shape-only comparisons point opposite ways (\S\ref{sec:a0}) $\mathbf{[D]}$. No reading is excluded.
@@ -850,7 +852,7 @@ The research program is subject to clear falsification criteria:
     \item \textbf{CMB Power Spectrum:} If the Skordis--Z\l{}o\'snik completion with $\mathcal{J}_{\text{std}} = F_{\text{std}}(\sqrt{\mathcal{Y}})$ cannot reproduce the Planck CMB acoustic peak positions and amplitudes, the covariant embedding is falsified as a complete cosmological theory. \emph{Status:} computed with CLASS plus an AeST transfer dressing, the AeST $Q^4$ sector fits Planck \texttt{plik\_lite} with DESI DR2 BAO at $\Delta\chi^2 = +1.8$ relative to $\Lambda$CDM (\S\ref{sec:cosmo-live}) $\mathbf{[D]}$; a native Boltzmann implementation would sharpen the test.
     \item \textbf{Structure Growth:} If the predicted matter power spectrum $P(k)$ is inconsistent with BOSS/eBOSS galaxy clustering, the model fails at cosmological scales. \emph{Status:} the linear $P(k, z=0)$ is within $1.4\%$ of $\Lambda$CDM for $k \in [0.10, 0.30]\,\mathrm{Mpc^{-1}}$ $\mathbf{[D]}$; the non-linear regime is untested (O8).
     \item \textbf{Cluster Mass Budgets:} Systematic failure on galaxy cluster rotation/lensing would restrict the framework to galactic scales only. \emph{Status:} the unscreened hydrostatic AeST route fails on X-COP at $R_{200}$ $\mathbf{[X]}$ (O5), so at present the framework is established on galactic scales only.
-    \item \textbf{$a_0(z)$ Redshift Test:} \textbf{Unseparated} $\mathbf{[O]}$. The pre-registered 20-point test is withdrawn (untraceable input table), so its results are void $\mathbf{[X]}$. Real high-$z$ data (RC100, MUSE-DARK III, and the 2026-11-26 JWST run) exclude neither constant $a_0$ nor the horizon-tied $a_0(z) = \xi c H(z)$; a calibration-controlled high-$z$ sample with a common $z=0$ estimator is what would settle it.
+    \item \textbf{$a_0(z)$ Redshift Test:} \textbf{Unseparated} $\mathbf{[O]}$. The pre-registered 20-point test is withdrawn (untraceable input table), so its results are void $\mathbf{[X]}$. Real high-$z$ data (RC100, MUSE-DARK III, and the 2026-11-26 JWST run) exclude neither constant $a_0$ nor the horizon-tied $a_0(z) = \xi_{a_0}\, c\, H(z)$; a calibration-controlled high-$z$ sample with a common $z=0$ estimator is what would settle it.
     \item \textbf{Lean Build Failure:} Failure of \texttt{verify\_all\_proofs.sh} on a clean clone would retract all $\mathbf{[P]}$ claims pending repair.
 \end{enumerate}
 
@@ -885,7 +887,7 @@ The public repository is \url{https://github.com/Mega-Therion/Res-Nova}. The dep
 SPARC rotation-curve tables are not in git. The fetch script downloads Lelli, McGaugh \& Schombert (2016), \path{Rotmod_LTG.zip}, and checks each table against the manifest above.
 
 \section*{Note Added (2026-09-09): Correction of the Linear Screening Ratio}
-This version corrects one published number in the deposited v1.6.2 release archive (Zenodo DOI 10.5281/zenodo.21969121). The linear screening ratio was previously quoted as $\mathcal{F}''/\mathcal{F}' \approx 0.004$, growth enhancement $0.4\%$, $\xi \approx 1.004$, suppression $\sim250\times$. The correct values are $\mathcal{F}''/\mathcal{F}' = 1/(2x_0^2(1+x_0)) \approx 0.00233$, growth enhancement $0.23\%$, $\xi \approx 1.0023$, suppression $\sim429\times$. The error was a missing chain-rule factor in the second derivative of $\mathcal{F}(\mathcal{K}) = \tfrac{1}{2}\mathcal{K} - \sqrt{\mathcal{K}} + \ln(1+\sqrt{\mathcal{K}})$ with respect to $\mathcal{K}$. The note is listed below.
+This version corrects one published number in the deposited v1.6.2 release archive (Zenodo DOI 10.5281/zenodo.21969121). The linear screening ratio was previously quoted as $\mathcal{F}''/\mathcal{F}' \approx 0.004$, growth enhancement $0.4\%$, $\xi_G \approx 1.004$, suppression $\sim250\times$. The correct values are $\mathcal{F}''/\mathcal{F}' = 1/(2x_0^2(1+x_0)) \approx 0.00233$, growth enhancement $0.23\%$, $\xi_G \approx 1.0023$, suppression $\sim429\times$. The error was a missing chain-rule factor in the second derivative of $\mathcal{F}(\mathcal{K}) = \tfrac{1}{2}\mathcal{K} - \sqrt{\mathcal{K}} + \ln(1+\sqrt{\mathcal{K}})$ with respect to $\mathcal{K}$. The note is listed below.
 \begin{itemize}\raggedright
 \item \path{GHOSTFREE_AND_SCREENING_CORRECTION_2026-09-08.md}
 \end{itemize}
