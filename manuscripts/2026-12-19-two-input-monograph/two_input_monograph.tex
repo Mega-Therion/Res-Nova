@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{xcolor,tikz,amsmath,amssymb,eso-pic,titlesec,enumitem,fancyhdr,booktabs}
+\usepackage{resnova}
+\newcommand{\tier}[1]{\texttt{\color{cyan}[#1]}}
+\newcommand{\lab}[1]{{\ttfamily\color{cyan}\small #1}}
+\titleformat{\section}{\display\Large\color{ink}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\display\large\color{ink}}{\thesubsection}{0.6em}{}
+\AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay,line width=0.5pt,draw=cyan!70]
+ \foreach \sx/\sy/\a in {1/-1/north west,-1/-1/north east,1/1/south west,-1/1/south east}{
+  \draw ([xshift=\sx*0.85cm,yshift=\sy*0.85cm]current page.\a) ++(0,\sy*-0.35cm)--++(0,\sy*0.35cm)--++(\sx*0.35cm,0);}
+\end{tikzpicture}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\lab{RES NOVA / TWO INPUTS}}\fancyhead[R]{\lab{\thepage}}\renewcommand{\headrule}{{\color{gold}\hrule height 0.6pt}}
+\setlist{itemsep=2pt,topsep=3pt}
+\begin{document}\sloppy
+\thispagestyle{empty}
+\vspace*{1.4cm}
+\noindent\lab{GEOMETRICALLY ORDERED DYNAMICS \quad / \quad THE WORKING PAPER}\\[2.0cm]
+{\display\fontsize{36}{42}\selectfont\color{ink} Res Nova}\\[0.35cm]
+{\display\Large\color{gold} Two inputs, and what follows from them}\\[1.2cm]
+{\color{gold}\rule{0.55\linewidth}{0.6pt}}\\[0.6cm]
+{\color{cyan}\small The galaxy law, the closed rows, and the five gaps that stay gaps.}
+\vfill
+\noindent\lab{R. W. Yett \textbullet\ Independent researcher \textbullet\ ORCID 0009-0001-1303-7190}\\[2pt]
+\noindent\lab{2026-12-19 \textbullet\ assembled from CANON.md, RULINGS.md, and the First Rung}\\[6pt]
+\noindent{\color{cyan}\ttfamily\scriptsize [P] proved \textbullet\ [D] derived or measured \textbullet\ [A] adopted \textbullet\ [O] open \textbullet\ [X] killed}
+\newpage
+
+\section*{Abstract}
+This paper states Res Nova as it stands. It does not derive every constant. No physical theory does. The theory carries two inputs: the acceleration scale $a_0$ and the shape $\mu_{\mathrm{std}}$. Everything else in the closed rows is a consequence of those inputs, a measurement scored against them, or a separate proved identity that is not asked to produce them. Five items stay open and are written as open: which AeST branch the galaxies select, the Bullet lensing toy, the redshift dependence of $a_0$, the integral for $\phi(r)$ on a spherical star, and the ghost-freedom of $K_B$.
+
+\section{What a finished paper is}
+A finished paper names its inputs, shows what follows, and keeps the unclosed parts unclosed. The demand that $\mu_{\mathrm{std}}$, $a_0$, the particle content, and the cosmological parameters all fall out of one substrate with no remainder is not the standard used here. That demand has not been met by Newtonian gravity, general relativity, or the Standard Model, and it is not the bar for this manuscript.
+
+The quotable proved-physics count on the readiness ledger remains 2 of 12 rows at \tier{P}, the physical-action row and the Skordis--Z{\l}o\'snik embedding. This paper is the walk through the adopted inputs and the closed consequences. It does not raise that count.
+
+\section{The two inputs}
+\begin{center}\fcolorbox{gold}{void}{\parbox{0.88\linewidth}{\centering\vspace{4pt}
+$\mu_{\mathrm{std}}(x)=\dfrac{x}{\sqrt{1+x^2}},\qquad x=\dfrac{|\nabla\Phi|}{a_0}$\\[6pt]
+$a_0=1.1607\times 10^{-10}\,\mathrm{m\,s^{-2}}$\\[4pt]
+\lab{shape [A] \quad scale [D] measured on SPARC}\vspace{4pt}}}\end{center}
+
+The shape is adopted. A one-parameter deformation $F_{\mathrm{std}}(Y)+s Y^2$ of the free function changes the Lagrangian density by $-2Y^2$. At $Y=1$ that derivative is $-2$, not zero, so the variational principle does not select the exponent. $F=0$ is another admissible function with the same Euler--Lagrange shape and a different $\mu$. The identity that does hold is narrower: with $F_{\mathrm{std}}(Y)=\sqrt{Y(1+Y)}-\mathrm{arsinh}\sqrt{Y}$,
+\[
+F_{\mathrm{std}}'(Y)=\mu_{\mathrm{std}}(\sqrt{Y}).
+\]
+That is a derivative check. It is not a derivation of the shape. The declaration $a_0=cH_0/2\pi$ is a separate adopted sentence, and the factor $2\pi$ is open. Removing an inserted $\pi$ from the written fraction leaves $cH_0/2=3.274\times 10^{-10}\,\mathrm{m\,s^{-2}}$, above the SPARC bootstrap ceiling $1.295\times 10^{-10}$. The scale used in the galaxy law is the measured one. The measured ratio $\xi=a_0/(cH_0)=0.177$, with a 68 percent interval $[0.162,0.188]$, is a ratio. It is not a coupling, and it is not a proof of horizon thermodynamics.
+
+\section{The floor under the inputs}
+The First Rung is the logical floor, not a derivation of $\mu_{\mathrm{std}}$. A trit holds $+1$, $-1$, and held. No map from three states to two is injective, and none can be undone \tier{P}. With lean $p$, the resolution tension $\tau(p)$ is the binary entropy, between $0$ and $1$ bit \tier{P}. At equal internal energy the held state stores
+\[
+F_{\mathrm{held}}-F_{\mathrm{resolved}}=k_BT\ln 2\,\tau(p)
+\]
+more free energy than its resolved mixture \tier{P}. The joules, when the store pays out, come from the surroundings. The rung does not produce a field equation, does not fix $T$, and does not set $a_0$.
+
+One further identity is proved and is not an extra input. The Fisher angle equals the slope angle if and only if the celerity is $x=\sinh\psi$, which is the rapidity postulate \tier{P}. In field form that equilibrium is the chirality field $s=\tanh\psi$ with potential $\tfrac12(\psi-\tanh\psi)$ \tier{P}. The temperature-ratio algebra $\mu_{\mathrm{std}}(a/a_H)=T_{\mathrm{Minkowski}}/T_{\mathrm{de\,Sitter}}$ is proved as algebra. The physical reading of that ratio stays open.
+
+\section{What the galaxy law does}
+Where accelerations are low, $\mu_{\mathrm{std}}$ with the measured $a_0$ is the law that is scored. On the recorded SPARC comparison the median reduced chi-squared is $11.08$ at tier 0 and $3.36$ at tier 1, against $3.41$ for the MOND control and $5.62$ for the cosmological NFW prior. At fixed acceleration, denser galaxies in the RC100 sample get less boost, at $-3.2\sigma$ on that sample \tier{D}.
+
+Where accelerations are high, the law is ordinary Newton and general relativity. A host acceleration that is constant across a system is free fall. It is not an argument of $\mu_{\mathrm{std}}$. What the separations feel is the tide. Cassini's quadrupole is not a gate on $\mu_{\mathrm{std}}$. The solar-system screening chase is withdrawn. Computed Saturn numbers stay archived as out-of-domain extrapolations.
+
+\section{The relativistic home, as far as it is closed}
+The relativistic home is AeST. Two statements are proved there. The tensor speed equals the speed of light, and $2\mathcal{J}_{\mathrm{std}}'=\mu_{\mathrm{std}}$ \tier{P}. A finite scalar coupling
+\[
+\lambda_s<\frac{27+12\sqrt{6}}{5}\approx 11.28
+\]
+keeps the total law exact \tier{P}. Galaxy data fix that total law. They do not fix $\lambda_s$ \tier{D}.
+
+On the cosmic-horizon chain, $\tfrac12 N k_B T_{\mathrm{Unruh}}=Mc^2$ holds exactly, and the same chain gives $2M_{\mathrm{crit}}c^2$ \tier{P}. That identity is a bit count. It is not a derivation of $a_0$.
+
+The Standard Model structure on the record follows from one heterotic choice, an $\mathrm{SU}(5)$ line bundle plus a $\mathbb{Z}_2$ Wilson line \tier{P}. The information-tension selection rule narrows 88 models to two bundles \tier{D}. Bundle I has an exact-MSSM vacuum branch with an allowed top-mass term \tier{D}. The three-trit manifold $(\mathbb{P}^2)^3$ gives three families and a smooth exact MSSM \tier{D}. Those sentences are the particle-content rows as recorded. They are not asked to produce $\mu_{\mathrm{std}}$.
+
+The chiral band used with the two inputs is $\theta=0.70$, so $\kappa=\sqrt{0.91}$. The floor $1/\sqrt{2}$ is the rotation reading of a halved quarter turn. The conditional algebra ``$\kappa\ge 1/\sqrt{2}$ inside a $\theta$ interval'' is proved as algebra. It does not select $\theta=0.70$.
+
+The several printed ceilings are one formula read at different floors. Res Extensa \texttt{synthesis/11\_ESSENCE.md} (5 November 2026, 22 checks, exit 0) records
+\[
+\kappa^2=\theta(2-\theta).
+\]
+At $\theta=0.70$ this is $0.91$, so $\kappa=\sqrt{0.91}$. At the geometric floor $1/\sqrt{2}$ the same formula prints a ceiling near $0.956$. The gaps between those readings are irregular, so they are not generation steps. Which reading of the floor is the physical one stays open: a height on the sphere, where $1/\sqrt{2}$ is a $45^\circ$ octahedron angle, or a cap depth, where no octahedron angle gives $0.70$.
+
+\section{Five gaps}
+These five are the remainder under the two-input bar. Closing the paper does not close them.
+
+\begin{enumerate}
+\item \textbf{Which AeST branch.} The bound on $\lambda_s$ keeps the law exact. The galaxies do not choose a value inside that bound. Branch selection stays open.
+\item \textbf{The Bullet toy.} The 2026-12-13 lensing toy fails as written. It stays \tier{D} and open. Whether that failure sits inside the claim or outside it is a scope call, not a result. The unscreened hydrostatic cluster route at $R_{200}$ is already killed on the measured X-COP profiles \tier{X}.
+\item \textbf{Redshift dependence of $a_0$.} The high-redshift test on the superseded scale $1.116\times 10^{-10}$ was confounded. On the live scale the dependence is not separated from the data. The protocol fails closed to inconclusive. $a_0(z)$ stays open.
+\item \textbf{The spherical star.} For a static spherical host the center that is regular is Minkowski, and a smooth throat is excluded. The radial integral that would give $\phi(r)$ for a star of finite radius has not been carried out. The vacuum photon orbit at $3r_s/2$ is a control on Schwarzschild. It is not that integral.
+\item \textbf{Ghost-freedom of $K_B$.} The action used for the galaxy law has two pieces, the Ricci scalar and $F(Y)$. It has no Weyl-squared term. A positive $C_+$ sample does not decide whether $K_B$ is ghost-free. The linear-order assignment on the ledger is not that decision. Ghost-freedom stays open.
+\end{enumerate}
+
+Egg, the E8 families, and the Euclid dipole forecast are not part of this walk. They do not share the static host, the de Sitter tensor mode, or the map from $F_{\mathrm{std}}$ to $\mu_{\mathrm{std}}$. The Euclid figures $12.34$ percent and $123.9\sigma$ use three hand-chosen constants and a mask that is not Euclid's. They are not quoted as predictions.
+
+\section{What this paper is for}
+A reader can now see the theory in one place. The inputs are $a_0$ and $\mu_{\mathrm{std}}$. The First Rung, the rapidity postulate, the AeST speed and the $\lambda_s$ bound, the horizon bit count, and the recorded heterotic rows are what is closed around those inputs. The five gaps are the work that remains. A later ruling can move a gap. This manuscript cannot.
+
+\vfill
+\begin{center}
+\lab{Sources: CANON.md, the First Rung (2026-12-03), PEER\_REVIEW\_READINESS.md, MONOGRAPH\_NAMED\_OPENS\_2026-12-17.md}\\[2pt]
+\lab{Selector check: Hood 9f457fb9c, selector.py exit 0}
+\end{center}
+\end{document}
