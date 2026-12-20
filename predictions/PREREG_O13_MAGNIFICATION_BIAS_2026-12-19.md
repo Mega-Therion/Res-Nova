@@ -2,7 +2,7 @@
 
 **ID:** `RN-EUCLID-DR1-O13`
 **Date:** 2026-12-19
-**Status:** `PROTOCOL_FILED` (data stage awaiting Euclid DR1 public catalogs; `predictions/LOCKED_PREDICTIONS.json` remains `NOT_LOCKED` until the external forecast corpus DOI `10.5281/zenodo.24109539` is mirrored in-repo and timestamped)
+**Status:** `PROTOCOL_FILED` (data stage awaiting Euclid DR1 public catalogs; the forecast paper DOI `10.5281/zenodo.24109539` is mirrored at `predictions/mirrors/zenodo-24109539/`; `predictions/LOCKED_PREDICTIONS.json` remains `NOT_LOCKED` and `NOT_STAMPED` because that PDF is not the catalog and ots is not installed)
 **Tier:** `[O]` protocol / `[D]` numeric sensitivity receipt (`O13_MAGNIFICATION_BIAS_RECEIPT.json`)
 
 ---
@@ -35,4 +35,4 @@ The provisional `12.34%` dipole / `123.9σ` figures are **not** a locked forecas
 
 - **Falsifies P1 (`FAIL`):** Measured `|κ̂₁|` is excluded from the locked forecast `κ₁,pred` at `≥ 3σ` in the slope-difference estimator **after** passing the `s ≈ 0.4` null control.
 - **Supports follow-up (`PASS_CANDIDATE`):** `κ̂₁` agrees with `κ₁,pred` within `2σ` with `SNR ≥ 3` and `s ≈ 0.4` null control consistent with zero.
-- **Inconclusive (`INCONCLUSIVE`):** `σ(κ̂₁) > |κ₁,pred| / 3`, or the `s ≈ 0.4` null control fails at `≥ 3σ` (systematic contamination), or the external forecast corpus remains unmirrored. **Fails closed.**
+- **Inconclusive (`INCONCLUSIVE`):** `σ(κ̂₁) > |κ₁,pred| / 3`, or the `s ≈ 0.4` null control fails at `≥ 3σ` (systematic contamination), or the Euclid DR1 public catalogs are absent. A mirrored forecast paper is not those catalogs. **Fails closed.**

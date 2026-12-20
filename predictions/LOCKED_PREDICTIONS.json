@@ -2,7 +2,7 @@
   "prediction_id": "RN-EUCLID-DR1-001",
   "status": "NOT_LOCKED",
   "ots_status": "NOT_STAMPED",
-  "reason": "Res-Nova has no Euclid DR1 forecast file. The 12.34 percent dipole record is DOI 10.5281/zenodo.24109539 in another corpus and is not copied here. ots is not installed, so this file is not a Bitcoin timestamp.",
+  "reason": "The forecast paper DOI 10.5281/zenodo.24109539 is mirrored at predictions/mirrors/zenodo-24109539/shadow-ladder-euclid-dr1-predictions-paper.pdf (3114930 bytes, sha256 ce2eba6b844a651f93a822b0adeb0618a3953ef420ba1d2cc3c8e04d012cbff9, retrieved 2026-12-20T08:48:40Z). That file is the dated forecast paper, not an Euclid DR1 catalog, so forecast stays null. ots is not installed, so this file is not a Bitcoin timestamp.",
   "forecast": null,
-  "sha256": "84d222971901539cc0c484a4b8131a75b6c76c484ef51b15ea37e34dd58a5c1d"
+  "sha256": "2a9820c7cff6bc321f8496dfaf6e6359e1c2d33c7bf429aee4422986dfaf07fe"
 }
