@@ -2,10 +2,8 @@
 
 import hashlib
 import json
-import os
 from functools import lru_cache
 from multiprocessing import Pool
-from pathlib import Path
 
 import numpy as np
 from scipy.linalg import solve_banded
@@ -13,6 +11,7 @@ from scipy.optimize import nnls
 from scipy.special import ellipe, ellipk, eval_legendre, roots_legendre
 
 import sparc_mu_shape_sweep as base
+from sparc_paths import resolve_sparc_dir
 
 
 def rings(R, z, radii, widths, weights):
@@ -172,7 +171,12 @@ def summarize(data):
 
 
 if __name__ == "__main__":
-    files = sorted(Path(os.environ["SPARC_DATA_DIR"]).glob("*_rotmod.dat"))
+    sparc_dir = resolve_sparc_dir().resolve()
+    files = [
+        p.resolve()
+        for p in sorted(sparc_dir.glob("*_rotmod.dat"))
+        if p.resolve().parent == sparc_dir
+    ]
     assert len(files) == 175
     with Pool(4) as pool:
         rows = dict(item for item in pool.map(fit, files, chunksize=1) if item)
