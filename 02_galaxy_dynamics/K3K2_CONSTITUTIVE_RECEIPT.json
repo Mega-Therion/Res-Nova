@@ -1,0 +1,25 @@
+{
+ "instrument": "K3K2_CONSTITUTIVE_DERIVATION",
+ "date": "2026-12-20",
+ "status": "DERIVATION_COMPLETE_SYMPY_VERIFIED",
+ "answers": "PR #536 caveat: K3/K2 not derived from fixed K(Q)",
+ "derived_facts": {
+  "static_cubic_vertex_at_minimum": 0,
+  "first_nonlinear_derivative": "quartic, 2*K2sz/Z0^2",
+  "kinetic_coefficient": "V\"\"(Q) = -4 K2sz cosh(Z), |V\"\"| >= 4 K2sz for ALL excursions \u2014 never degenerates",
+  "instantaneous_vertex_on_background": "proportional to sinh(dq/Z0), sign-oscillating, time-average -> 0 at leading order"
+ },
+ "theory_point_on_instrument_grid": {
+  "eps": 0.0,
+  "grid_verdict_at_eps0": "BOUNDED 21/21 across kappa in [0.2,3.0], all forcing amplitudes"
+ },
+ "escape_channel_of_grid": "kinetic denominator degeneracy \u2014 STRUCTURALLY ABSENT in cosh sector",
+ "verdict_within_model_class": "survival, robust, structural",
+ "not_settled": [
+  "quartic/parametric Floquet channel (connects to PR #528 potential-driven escape)",
+  "Y-sector spatial nonlinearity (the quasistatic-slaving channel)",
+  "aether-current approximation unverified"
+ ],
+ "sympy_verification": "k3k2_constitutive_verify.py \u2014 PASS",
+ "epistemic_tag": "[D]"
+}
