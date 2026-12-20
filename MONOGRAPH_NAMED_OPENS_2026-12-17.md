@@ -87,6 +87,16 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 ---
 
 ## Ledger status
+
+**2026-12-20 cross-check [D], no promotion.** O1/O3: the pooled
+[disk test](02_galaxy_dynamics/DISK_SHAPE.md) is dominated by a few
+galaxies and cannot select a symmetry. O4: the [portal](exploration/DOME_PORTAL.md)
+is an existence example, not a selection rule. O9: the
+[radial control](02_galaxy_dynamics/CLUSTER_CURRENT.md) distinguishes
+wave transport from dust survival. O11 and O14 are untouched. The separate
+[seam calculation](exploration/SEAM_BALANCE.md) is not a fifteenth core
+problem. The two O5 headings above describe one numbered item.
+
 | # | Item | State |
 |---|---|---|
 | O1 | R′ derivation | named open (residual = constitutive boost-invariance; same wall as O3) |

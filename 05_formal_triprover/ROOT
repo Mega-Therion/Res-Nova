@@ -2,3 +2,8 @@ session "MuDualScreening" = HOL +
   options [document = false, timeout = 180]
   theories
     MuDualScreening
+
+session "ShellPortal" in "shell_portal" = HOL +
+  options [document = false, timeout = 180]
+  theories
+    ShellPortal
