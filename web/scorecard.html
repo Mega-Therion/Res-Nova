@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Res Nova — Unified Scorecard</title>
+  <link rel="stylesheet" href="tokens.css" />
+  <style>
+    body { margin: 0; padding: 2rem; background: var(--bg, #0b0d12); color: var(--fg, #e8ecf1); font-family: system-ui, sans-serif; }
+    h1 { margin: 0 0 .25rem; font-size: 1.5rem; }
+    .meta { opacity: .75; font-size: .9rem; margin-bottom: 1.25rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid rgba(255,255,255,.12); vertical-align: top; }
+    th { opacity: .8; font-weight: 600; }
+    .status-FROZEN { color: #6ee7b7; font-weight: 600; }
+    .status-PENDING_MUSE { color: #fcd34d; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Res Nova — Unified Scorecard</h1>
+  <div id="meta" class="meta">Loading UNIFIED_SCORECARD.json…</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Dataset</th><th>Metric</th><th>Res Nova</th><th>ΛCDM / NFW</th><th>MOND</th><th>Status</th><th>Receipt</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <script>
+    fetch('../UNIFIED_SCORECARD.json')
+      .then(r => r.json())
+      .then(data => {
+        const frozen = data.rows.filter(r => r.status === 'FROZEN').length;
+        document.getElementById('meta').textContent =
+          `${frozen} / ${data.rows.length} frozen · generated ${data.generated_utc}`;
+        const tbody = document.getElementById('rows');
+        for (const r of data.rows) {
+          const tr = document.createElement('tr');
+          for (const k of ['dataset', 'metric', 'res_nova', 'lcdm_or_nfw', 'mond', 'status', 'receipt']) {
+            const td = document.createElement('td');
+            td.textContent = r[k] ?? '—';
+            if (k === 'status') td.className = 'status-' + r[k];
+            tr.appendChild(td);
+          }
+          tbody.appendChild(tr);
+        }
+      })
+      .catch(err => {
+        document.getElementById('meta').textContent = 'Failed to load UNIFIED_SCORECARD.json: ' + err;
+      });
+  </script>
+</body>
+</html>
