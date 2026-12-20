@@ -56,7 +56,9 @@ def build_receipt() -> dict:
                     "slope_s": s,
                     "mag_gain_5s_minus_2": round(5.0 * s - 2.0, 4),
                     "sigma_kappa1_shot_only": None if math.isinf(sig) else sig,
-                    "min_detectable_3sigma_kappa1": None if math.isinf(sig) else 3.0 * sig,
+                    "min_detectable_3sigma_kappa1": (
+                        None if math.isinf(sig) else 3.0 * sig
+                    ),
                 }
             )
 
@@ -67,7 +69,7 @@ def build_receipt() -> dict:
             "Shot-noise-only lower bound; mask coupling (M_ll') and intrinsic clustering variance increase sigma_kappa1.",
             "s = 0.4 gives 5s - 2 = 0 exactly and serves as the pre-registered null control.",
             f"Euclid area {EUCLID_AREA_DEG2:.0f} deg^2 vs provisional mask {PROVISIONAL_MASK_DEG2:.0f} deg^2.",
-            "LOCKED_PREDICTIONS.json remains NOT_LOCKED until DOI 10.5281/zenodo.24109539 is mirrored in-repo.",
+            "LOCKED_PREDICTIONS.json remains NOT_LOCKED. DOI 10.5281/zenodo.24109539 is mirrored at predictions/mirrors/zenodo-24109539/; the file is the forecast paper, not Euclid DR1 catalogs, and ots is not installed.",
         ],
         "grid": grid,
     }

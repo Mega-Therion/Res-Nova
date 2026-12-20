@@ -1,0 +1,17 @@
+{
+  "doi": "10.5281/zenodo.24109539",
+  "record_id": 24109539,
+  "title": "The Shadow Ladder: pinch-point predictions for Euclid DR1",
+  "filename": "shadow-ladder-euclid-dr1-predictions-paper.pdf",
+  "path": "predictions/mirrors/zenodo-24109539/shadow-ladder-euclid-dr1-predictions-paper.pdf",
+  "bytes": 3114930,
+  "sha256": "ce2eba6b844a651f93a822b0adeb0618a3953ef420ba1d2cc3c8e04d012cbff9",
+  "md5": "d9476092e15242c261fbbe07c447448e",
+  "pdf_version": "1.5",
+  "retrieved_utc": "2026-12-20T08:48:40Z",
+  "source_url": "https://zenodo.org/api/records/24109539/files/shadow-ladder-euclid-dr1-predictions-paper.pdf/content",
+  "role": "Byte mirror of the dated forecast paper. Not an Euclid DR1 catalog. Not a Bitcoin timestamp.",
+  "lock_status": "NOT_LOCKED",
+  "ots_status": "NOT_STAMPED",
+  "forecast": null
+}

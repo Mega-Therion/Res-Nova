@@ -54,7 +54,7 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 ## O8 — Euclid DR1 forecast lock  `[named open — blocked on external corpus]`
 - **Statement:** freeze an in-repo, timestamped Euclid DR1 forecast (the 12.34% dipole).
 - **Mandatory disclosure (carried from Paper 5, non-removable):** the 12.34% dipole / 123.9σ figures are a provisional forecast — set by three hand-chosen constants in the mapping code, computed on a 19,438 deg² mask rather than Euclid's ~14,000 deg², with unweighted averages (area-weighting alone moves 12.34% → 16.45%), and 96% of the forecast signal sits in modes a shear survey cannot see. The figure must never be quoted without this disclosure.
-- **Evidence state:** `predictions/LOCKED_PREDICTIONS.json` self-reports NOT_LOCKED/NOT_STAMPED — the forecast lives in another corpus (Zenodo DOI 10.5281/zenodo.24109539); `ots` not installed, so no Bitcoin timestamp exists in-repo. Recorded as-is; nothing invented. Mid-2027 appointment stands.
+- **Evidence state:** the forecast paper DOI `10.5281/zenodo.24109539` is mirrored at `predictions/mirrors/zenodo-24109539/` (SHA-256 `ce2eba6b844a651f93a822b0adeb0618a3953ef420ba1d2cc3c8e04d012cbff9`, 3114930 bytes, retrieved 2026-12-20T08:48:40Z). `predictions/LOCKED_PREDICTIONS.json` stays NOT_LOCKED/NOT_STAMPED: that PDF is not an Euclid DR1 catalog, `forecast` stays null, and `ots` is not installed, so no Bitcoin timestamp exists in-repo. Nothing invented. Mid-2027 appointment stands.
 - **Closes when:** the forecast file is committed in-repo (with hash) and independently timestamped, or the prediction is withdrawn before DR1.
 
 ## O9 — Bullet Cluster / lensing falsifier  `[named open — live falsifier]`
@@ -106,7 +106,7 @@ problem. The two O5 headings above describe one numbered item.
 | O5 | Egg distinguishing prediction | protocol filed (PR #529: `exploration/harmonic_egg/PREREG_O5_EGG_EP1_EP2_2026-12-19.md`); external data comparison dispatched to Muse |
 | O6 | λ>0 stabilization | **retired / parked** — cyclic lower half retired pending structural portal derivation; upper-half SSB template retained |
 | O7 | E8 → spectrum | **rescoped** — weight-level 248 decomposition and 3-family selector `[P]` only; fermion mass/hypercharge spectrum claim withdrawn from scope |
-| O8 | Euclid lock | dispatched to Muse — mirror DOI `10.5281/zenodo.24109539` with SHA-256/timestamp |
+| O8 | Euclid lock | forecast paper mirrored with SHA-256; Bitcoin timestamp still absent; lock stays `NOT_LOCKED` |
 | O9 | Bullet Cluster | named open — live falsifier (requires `ρ_×` specification or scoping) |
 | O10 | Parked extensions | **closed by ratified scope** — 274/`α`-fineness `[O]`, MAI, Golden Thread, `Ω_Λ = ln 2`, ADCCL `κ = χ` parked `[O]` |
 | O11 | Screen sector | named open — derivation (relativistic completion, full VNT, `C` from symmetry) |

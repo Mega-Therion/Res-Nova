@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Check the prediction lock digest.
 
-The hashed payload is the object with the sha256 field removed. This
-repository has no Euclid DR1 forecast file, and the ots client is not
-installed, so the lock must not claim BITCOIN-CONFIRMED.
+The hashed payload is the object with the sha256 field removed. The
+mirrored Zenodo PDF is the dated forecast paper, not an Euclid DR1
+catalog, and the ots client is not installed, so the lock must stay
+NOT_LOCKED and must not claim BITCOIN-CONFIRMED.
 """
 
 from __future__ import annotations
