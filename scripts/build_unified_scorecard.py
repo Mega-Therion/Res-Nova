@@ -86,6 +86,14 @@ if exists("02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md"):
         "mu_std superseded (R16)", "law slot vacant; map flagged",
         "FROZEN", "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md")
 
+# --- O15 map repair stage 1: two-gate (p,kappa) feasibility map ---
+mf = load("02_galaxy_dynamics/O15_MAP_FEASIBILITY.json")
+if mf:
+    row("O15 two-gate feasibility map", "(p,kappa) family + named laws vs Cassini x SPARC",
+        "wedge {mu_rar, (1,1.75)} tied chi2~188.5k; rapidity family dead both gates",
+        "map break = route branch point", "algebraic stage; QUMOND recheck owed",
+        "FROZEN", "02_galaxy_dynamics/O15_MAP_FEASIBILITY.json")
+
 # --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:
