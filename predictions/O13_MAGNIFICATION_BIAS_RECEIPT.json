@@ -1,0 +1,132 @@
+{
+  "protocol_id": "RN-EUCLID-DR1-O13",
+  "status": "PROTOCOL_FILED_SHOT_NOISE_BASELINE",
+  "notes": [
+    "Shot-noise-only lower bound; mask coupling (M_ll') and intrinsic clustering variance increase sigma_kappa1.",
+    "s = 0.4 gives 5s - 2 = 0 exactly and serves as the pre-registered null control.",
+    "Euclid area 14000 deg^2 vs provisional mask 19438 deg^2.",
+    "LOCKED_PREDICTIONS.json remains NOT_LOCKED until DOI 10.5281/zenodo.24109539 is mirrored in-repo."
+  ],
+  "grid": [
+    {
+      "n_gal_per_deg2": 3600.0,
+      "n_gal_per_arcmin2": 1.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.2,
+      "mag_gain_5s_minus_2": -1.0,
+      "sigma_kappa1_shot_only": 0.0002439750182371333,
+      "min_detectable_3sigma_kappa1": 0.0007319250547113999
+    },
+    {
+      "n_gal_per_deg2": 3600.0,
+      "n_gal_per_arcmin2": 1.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.4,
+      "mag_gain_5s_minus_2": 0.0,
+      "sigma_kappa1_shot_only": null,
+      "min_detectable_3sigma_kappa1": null
+    },
+    {
+      "n_gal_per_deg2": 3600.0,
+      "n_gal_per_arcmin2": 1.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.6,
+      "mag_gain_5s_minus_2": 1.0,
+      "sigma_kappa1_shot_only": 0.0002439750182371333,
+      "min_detectable_3sigma_kappa1": 0.0007319250547113999
+    },
+    {
+      "n_gal_per_deg2": 3600.0,
+      "n_gal_per_arcmin2": 1.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.8,
+      "mag_gain_5s_minus_2": 2.0,
+      "sigma_kappa1_shot_only": 0.00012198750911856665,
+      "min_detectable_3sigma_kappa1": 0.00036596252735569997
+    },
+    {
+      "n_gal_per_deg2": 18000.0,
+      "n_gal_per_arcmin2": 5.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.2,
+      "mag_gain_5s_minus_2": -1.0,
+      "sigma_kappa1_shot_only": 0.0001091089451179962,
+      "min_detectable_3sigma_kappa1": 0.0003273268353539886
+    },
+    {
+      "n_gal_per_deg2": 18000.0,
+      "n_gal_per_arcmin2": 5.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.4,
+      "mag_gain_5s_minus_2": 0.0,
+      "sigma_kappa1_shot_only": null,
+      "min_detectable_3sigma_kappa1": null
+    },
+    {
+      "n_gal_per_deg2": 18000.0,
+      "n_gal_per_arcmin2": 5.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.6,
+      "mag_gain_5s_minus_2": 1.0,
+      "sigma_kappa1_shot_only": 0.0001091089451179962,
+      "min_detectable_3sigma_kappa1": 0.0003273268353539886
+    },
+    {
+      "n_gal_per_deg2": 18000.0,
+      "n_gal_per_arcmin2": 5.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.8,
+      "mag_gain_5s_minus_2": 2.0,
+      "sigma_kappa1_shot_only": 5.45544725589981e-05,
+      "min_detectable_3sigma_kappa1": 0.0001636634176769943
+    },
+    {
+      "n_gal_per_deg2": 108000.0,
+      "n_gal_per_arcmin2": 30.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.2,
+      "mag_gain_5s_minus_2": -1.0,
+      "sigma_kappa1_shot_only": 4.4543540318737394e-05,
+      "min_detectable_3sigma_kappa1": 0.00013363062095621218
+    },
+    {
+      "n_gal_per_deg2": 108000.0,
+      "n_gal_per_arcmin2": 30.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.4,
+      "mag_gain_5s_minus_2": 0.0,
+      "sigma_kappa1_shot_only": null,
+      "min_detectable_3sigma_kappa1": null
+    },
+    {
+      "n_gal_per_deg2": 108000.0,
+      "n_gal_per_arcmin2": 30.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.6,
+      "mag_gain_5s_minus_2": 1.0,
+      "sigma_kappa1_shot_only": 4.4543540318737394e-05,
+      "min_detectable_3sigma_kappa1": 0.00013363062095621218
+    },
+    {
+      "n_gal_per_deg2": 108000.0,
+      "n_gal_per_arcmin2": 30.0,
+      "area_deg2": 14000.0,
+      "f_sky": 0.3394,
+      "slope_s": 0.8,
+      "mag_gain_5s_minus_2": 2.0,
+      "sigma_kappa1_shot_only": 2.2271770159368697e-05,
+      "min_detectable_3sigma_kappa1": 6.681531047810609e-05
+    }
+  ]
+}
