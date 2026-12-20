@@ -97,6 +97,50 @@ Unverified. [O]
    emits the RAR/(1,1.75) signature. The wrong-coordinate family is closed.
 3. **Nonspherical/quadrupole EFE** still untested (standing open #3).
 
+## Addendum 2026-12-20 — the q-family scan (RY's connective-tissue intuition, machine-checked)
+
+**Instrument:** `q_family_scan.py` · **Output:** `O15_Q_FAMILY.json`
+
+**A6.1 — The two dead laws are one parameter apart.** The KK-fiber law and
+the rapidity law are endpoints of a *single* power-mean family:
+
+    mu_q(x) = x / (1 + x^q)^(1/q)
+
+q = 1 → x/(1+x) (Route A, Cassini-dead); q = 2 → x/√(1+x²) = μ_std
+(Route B, SPARC-dead). The "connective tissue" between the two derivation
+routes is a literal continuous parameter — the L^q channel-composition rule
+(q=1 additive, q=2 quadrature; the generalized-mean/Tsallis-adjacent
+structure). Two independent derivation routes landing on two points of the
+same family is evidence they are the *same* underlying composition with
+different assumed composition rules. [D]
+
+**A6.2 — Tail:** `1−μ_q ~ 1/(q·x^q)` → residual `~ x^{1−q}/q` → screens iff
+q>1 — q=1 is exactly the killed boundary. Gate-1 feasibility needs q ≳ 1.27. [D]
+
+**A6.3 — The family interior does not contain the winner.** Scan
+(`O15_Q_FAMILY.json`): the family's Gate-2 optimum sits at q≈1.10
+(χ²=188,594) *inside the Gate-1-dead region* — pressed against the killed
+endpoint from the inside, the same boundary-pressing phenomenon as κ→2⁻.
+Best *feasible* member q≈1.30 scores χ²=198,094 — loses to both survivors
+(RAR 188,542; (1,1.75) 188,508) by ~10k. The simple power mean is feasible
+but not optimal. [D]
+
+**A6.4 — Verdict on the intuition.** Structure confirmed: connective tissue
+is real and parameter-free; no endpoint survives (each fails exactly where
+the other lives). But the *minimal* two-channel combiner is ruled out as
+the successor — the data prefers richer composition objects (RAR =
+geometric series in e^{−√y}; (p,κ) = ODE flow). **The refined derivation
+spec** (per the dialectic reading): not "find a better blending exponent" —
+q must run with scale, q→q(y). Find the *composition map whose iterates /
+fixed points emit q=1 in the KK-fiber limit and q=2 in the rapidity limit
+as regime endpoints*, with the ensemble/ODE form in between. The scalar
+family scan is the zeroth-order truncation of that object. [D]
+
+**A6.5 — Owed:** whether the algebraic {mu_rar, (1,1.75)} tie survives the
+ruling-grade QUMOND+nuisance channel → `o15_wedge_qumond_recheck.py`
+(same gate definitions as `SPARC_TIER1_QUMOND_2D.json`, η=0, wedge members
+added). That datum sets whether the hunt brief carries one target or two.
+
 ## Nonclaims
 
 - Gate 2 here is the algebraic shapes-only χ² (frozen a₀, fixed ML, errV-only);
@@ -107,3 +151,4 @@ Unverified. [O]
   full ephemeris refit; margins >1 are necessary, not sufficient.
 - The wedge's 2.47× margin for (1,1.75) is thin; the EFE-refit could shift it.
 - F5 is a structural analogy, not a derivation.
+- A6.4's q→q(y) reading is a spec for the hunt, not a derived result.

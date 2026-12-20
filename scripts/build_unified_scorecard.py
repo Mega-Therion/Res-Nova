@@ -94,6 +94,21 @@ if mf:
         "map break = route branch point", "algebraic stage; QUMOND recheck owed",
         "FROZEN", "02_galaxy_dynamics/O15_MAP_FEASIBILITY.json")
 
+# --- O15 q-family addendum (power-mean family connecting both dead laws) ---
+qf = load("02_galaxy_dynamics/O15_Q_FAMILY.json")
+if qf:
+    row("O15 q-family scan", "mu_q=x/(1+x^q)^(1/q) over q in [1,2] vs both gates",
+        "connective tissue real; interior non-winning (best feasible q~1.3, 198k)",
+        "hunt: composition map, not exponent", "algebraic stage",
+        "FROZEN", "02_galaxy_dynamics/O15_Q_FAMILY.json")
+
+# --- O15 wedge QUMOND recheck (ruling-grade channel on the wedge) ---
+wq = load("02_galaxy_dynamics/O15_WEDGE_QUMOND.json")
+if wq:
+    row("O15 wedge QUMOND recheck", "{mu_rar,(1,1.75)} tie vs QUMOND+nuisance, eta=0",
+        "see O15_WEDGE_QUMOND.json", "tie survives or breaks -> hunt target count",
+        "ruling-grade channel", "FROZEN", "02_galaxy_dynamics/O15_WEDGE_QUMOND.json")
+
 # --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:
