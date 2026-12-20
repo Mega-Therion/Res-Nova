@@ -1,0 +1,8 @@
+{
+ "status": "BLOCKED_DEPENDENCY",
+ "generated_utc": "2026-12-20T03:39:54Z",
+ "blocker": "no CLASS/hi_class/AeST-CLASS binary found on PATH or via AEST_CLASS_DIR/HI_CLASS_DIR/CLASS_DIR",
+ "resolution": "install AeST-CLASS (fork of hi_class, arXiv:2106.12378); set AEST_CLASS_DIR; rerun",
+ "spec": "04_cosmology/aest_boltzmann_spec.md",
+ "honesty_note": "this is a frozen negative receipt \u2014 the pipeline was attempted and the dependency is absent; it is not a pass and not a skip"
+}
