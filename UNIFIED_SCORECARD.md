@@ -1,5 +1,5 @@
 # Unified Scorecard — Res Nova vs ΛCDM vs MOND
-generated 2026-12-20T12:37:09Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
+generated 2026-12-20T18:44:08Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
 
 | Dataset | Metric | Res Nova | ΛCDM/NFW | MOND | Status | Receipt |
 |---|---|---|---|---|---|---|
@@ -7,6 +7,7 @@ generated 2026-12-20T12:37:09Z · frozen receipts only · rule: frozen in-repo r
 | SPARC 175 (Tier-0) | median reduced chi2 (no per-galaxy fitted params) | 11.08 | n/a | 9.93 | FROZEN | 02_galaxy_dynamics/PARAMETER_LEDGER.json |
 | SPARC 175 (Tier-1) | median reduced chi2 (nuisance Yd,Yb,fd) | 3.36 (374 params) | 5.62 (cosmo c prior, 716 params) | 3.41 (374 params) | FROZEN | 02_galaxy_dynamics/PARAMETER_LEDGER.json |
 | SPARC (Tier-1 2D QUMOND) | axisymmetric QUMOND median chi2_red | see receipt | n/a | simple=see receipt | FROZEN | 02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json |
+| O15 EFE-inclusive Tier-1 refit | rival deficit vs uniform external field eta | reproduced at every eta <= 0.3, amplified ~2x at eta=0.3 | mu_std superseded (R16) | law slot vacant; map flagged | FROZEN | 02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md |
 | SPARC rotation shapes | chi2 ranking (a0 frozen, algebraic) | mu_std chi2=248557, rank 3 of 5 | n/a | rival interpolation family | FROZEN | 02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json |
 | SPARC 169 (stickiness) | density coef at median radius (vs RC100 -3.2σ) | -0.057 ± 0.039 (-1.46σ) | n/a | n/a | FROZEN | 02_galaxy_dynamics/sparc_density_stickiness_2026-12-19.json |
 | SPARC D9 profile | held-out median reduced chi2 | 2.02 at lambda_s=0 (see receipt) | n/a | n/a | FROZEN | 02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md |

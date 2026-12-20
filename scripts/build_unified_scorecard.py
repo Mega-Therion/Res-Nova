@@ -79,6 +79,13 @@ if q2d:
         f"simple={summ.get('mu_simple_median_chi2_red', 'see receipt')}",
         "FROZEN", "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json")
 
+# --- O15 EFE-inclusive Tier-1 refit (R16 trigger fired) ---
+if exists("02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md"):
+    row("O15 EFE-inclusive Tier-1 refit", "rival deficit vs uniform external field eta",
+        "reproduced at every eta <= 0.3, amplified ~2x at eta=0.3",
+        "mu_std superseded (R16)", "law slot vacant; map flagged",
+        "FROZEN", "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md")
+
 # --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:
