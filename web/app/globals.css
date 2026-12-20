@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "../tokens.css";
+
+@theme inline {
+  --color-background: var(--rn-bg-canvas);
+  --color-foreground: var(--rn-text-primary);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--rn-bg-canvas);
+  color: var(--rn-text-primary);
+}
