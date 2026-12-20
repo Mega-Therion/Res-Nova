@@ -91,18 +91,18 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 |---|---|---|
 | O1 | R′ derivation | named open (residual = constitutive boost-invariance; same wall as O3) |
 | O2 | a₀ first principles | named open (protocol locked, data stage ahead) |
-| O3 | AeST general embedding | named open (𝔽* NONEMPTY — explicit ℱ constructed+SymPy-verified; condition iii sector-corrected to dust condensate; deep-MOND ℱ_𝒴𝒴 divergence recorded) |
-| O4 | Egg Φ selection | named open (narrowed: not AeST; Higgs vs new scalar) |
-| O5 | Egg distinguishing prediction | named open (EP-1 SGWB/transition-order + EP-2 w(z) step filed, preregistered) |
-| O6 | λ>0 stabilization | named open |
-| O7 | E8 → spectrum | named open (weight-level proven only) |
-| O8 | Euclid lock | named open (external corpus) |
-| O9 | Bullet Cluster | named open (live falsifier) |
-| O10 | Parked extensions | named open by ratified scope |
-| O11 | Screen sector | named open (relativistic completion, full VNT, C from deeper principle) |
-| O12 | High-z a₀ confounders | named open (EFE/environment split, RC100 selection function, MUSE-DARK contradiction, scatter-amplitude quantification) |
-| O13 | P1 dipole live test | named open (magnification-bias protocol unfiled — P1 has no live test until it lands) |
-| O14 | Spin^c generation sector | named open (L1/L2 lockings, surplus-singlet removal, second-breaking hierarchy, CP² physical status, general Noether proof) |
+| O3 | AeST general embedding | `𝔽*` nonempty — explicit `ℱ` constructed + SymPy-verified (`exploration/F_STAR_EXPLICIT_CONSTRUCTION_2026-12-18.md`); deep-MOND `ℱ_𝒴𝒴` divergence recorded as named caveat (same wall as O1) |
+| O4 | Egg Φ selection | named open — derivation (narrowed: not AeST; Higgs vs new scalar) |
+| O5 | Egg distinguishing prediction | protocol filed (PR #529: `exploration/harmonic_egg/PREREG_O5_EGG_EP1_EP2_2026-12-19.md`); external data comparison dispatched to Muse |
+| O6 | λ>0 stabilization | **retired / parked** — cyclic lower half retired pending structural portal derivation; upper-half SSB template retained |
+| O7 | E8 → spectrum | **rescoped** — weight-level 248 decomposition and 3-family selector `[P]` only; fermion mass/hypercharge spectrum claim withdrawn from scope |
+| O8 | Euclid lock | dispatched to Muse — mirror DOI `10.5281/zenodo.24109539` with SHA-256/timestamp |
+| O9 | Bullet Cluster | named open — live falsifier (requires `ρ_×` specification or scoping) |
+| O10 | Parked extensions | **closed by ratified scope** — 274/`α`-fineness `[O]`, MAI, Golden Thread, `Ω_Λ = ln 2`, ADCCL `κ = χ` parked `[O]` |
+| O11 | Screen sector | named open — derivation (relativistic completion, full VNT, `C` from symmetry) |
+| O12 | High-z a₀ confounders | dispatched to Muse — independent high-z/low-z control run, RC100 selection function, EFE split, MUSE-DARK III reconciliation |
+| O13 | P1 dipole live test | protocol filed (PR #529: `predictions/PREREG_O13_MAGNIFICATION_BIAS_2026-12-19.md`); Euclid DR1 execution dispatched to Muse |
+| O14 | Spin^c generation sector | named open — derivation (L1/L2 lockings, surplus-singlet removal, `2+1 → 1+1+1` breaking, `CP²` physical status) |
 
 **Rule:** every item above carries its own closure condition. The monograph is complete *as a research framework* when this ledger exists and is cited — per the joint title ceiling, "unresolved conjectural extensions" is a category the document owns, not hides.
 

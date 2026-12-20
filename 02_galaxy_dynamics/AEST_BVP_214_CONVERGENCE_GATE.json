@@ -1,0 +1,144 @@
+{
+  "gate_id": "AEST-BVP-214-EXTENDED-AH-GATE",
+  "status": "PASS_DIAGNOSTIC_NEGATIVE_CROSSING_PERSISTS",
+  "M_fid_Msun": 115610609652.10439,
+  "mu_fid_Mpc_inv": 1.0,
+  "lambda_s_fid": 1.0,
+  "a_h_grid_kpc": [
+    0.5,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "all_runs_enter_negative_condensate": true,
+  "runs": [
+    {
+      "branch": "J_D9",
+      "profile": "hernquist",
+      "a_h_kpc": 0.5,
+      "first_zero_or_neg_kpc": 228.5602819219882,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "hernquist",
+      "a_h_kpc": 2.0,
+      "first_zero_or_neg_kpc": 228.41052433754862,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "hernquist",
+      "a_h_kpc": 5.0,
+      "first_zero_or_neg_kpc": 228.112246053917,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "hernquist",
+      "a_h_kpc": 10.0,
+      "first_zero_or_neg_kpc": 227.603450976447,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "plummer",
+      "a_h_kpc": 0.5,
+      "first_zero_or_neg_kpc": 228.6097094080167,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "plummer",
+      "a_h_kpc": 2.0,
+      "first_zero_or_neg_kpc": 228.64042574452623,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "plummer",
+      "a_h_kpc": 5.0,
+      "first_zero_or_neg_kpc": 228.60436616637904,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_D9",
+      "profile": "plummer",
+      "a_h_kpc": 10.0,
+      "first_zero_or_neg_kpc": 228.58843453684602,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "hernquist",
+      "a_h_kpc": 0.5,
+      "first_zero_or_neg_kpc": 229.7210707938477,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "hernquist",
+      "a_h_kpc": 2.0,
+      "first_zero_or_neg_kpc": 229.54665595944866,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "hernquist",
+      "a_h_kpc": 5.0,
+      "first_zero_or_neg_kpc": 229.16937879317226,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "hernquist",
+      "a_h_kpc": 10.0,
+      "first_zero_or_neg_kpc": 228.64331471144223,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "plummer",
+      "a_h_kpc": 0.5,
+      "first_zero_or_neg_kpc": 229.75323488783056,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "plummer",
+      "a_h_kpc": 2.0,
+      "first_zero_or_neg_kpc": 229.75563898556243,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "plummer",
+      "a_h_kpc": 5.0,
+      "first_zero_or_neg_kpc": 229.7536427805494,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    },
+    {
+      "branch": "J_total",
+      "profile": "plummer",
+      "a_h_kpc": 10.0,
+      "first_zero_or_neg_kpc": 229.73703790752919,
+      "enters_negative_condensate": true,
+      "raw_keys": null
+    }
+  ]
+}
