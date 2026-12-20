@@ -86,14 +86,15 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 
 ---
 
-## O15 — SPARC Tier-1 μ-shape deficit (`MU_SPARC_TIER1_DEFICIT`)  `[named open — anomaly under R15, falsification trigger armed]`
+## O15 — SPARC Tier-1 μ-shape deficit (`MU_SPARC_TIER1_DEFICIT`)  `[trigger fired under R16 — re-scoped: postulate→interpolation-law map break, location open]`
 
 - **Filed:** 2026-12-20 by devin, per `RULINGS.md` R15.
 - **The deficit:** in Tier-1 2D axisymmetric QUMOND with (Yd, Yb, fd, inc) marginalized, `mu_simple`, `mu_rar`, and `(1, 1.75)` each beat `mu_std` — Δχ² ∈ [−2367, −1586] across `canon_tier1_374_all_171`, `li2018_545_all_171`, `li2018_545_clean_Q12_inc30`; 95% galaxy-bootstrap CIs strictly exclude zero; 95–109 wins of 149–171. Receipts: `02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json`, `02_galaxy_dynamics/MU_STD_VS_SIMPLE_RULING_MEMO_2026-12-20.md`.
 - **Dual hypothesis:** (a) the rapidity-derived μ-shape fails in the weak-field interior; (b) the fits omit the external field — R12 places host fields outside the galaxy law — so part of the gap measures missing pipeline physics, not the μ-shape.
-- **Falsification trigger (armed by R15):** `μ_std` moves to superseded and the postulate-to-galaxy-law map is flagged for correction if EITHER EFE-inclusive Tier-1 refits reproduce the deficit, OR a single rival wins uniquely across all protocols AND its scalar-channel κ(s) is derived in-corpus.
-- **Registered obligation:** the EFE-inclusive Tier-1 refit — an obligation, not a footnote.
-- **Counter-receipt on `μ_std`'s side:** the cosh-Z scalar-channel constitutive splits `retention_1mpc` 0.166 vs ~0.12 at t = 306.6 Mpc (~3.1× drift floor), preferring the channel `μ_std` implies (`02_galaxy_dynamics/O9_MU_DISCRIMINATOR_SCOPE.md`).
+- **Resolution (2026-12-20, R16):** hypothesis (b) retired by the obligated EFE-inclusive refit. Uniform external-field suppression `S_i = 1 − μ_i(η)` across η ∈ {0.03, 0.1, 0.3, 1.0} reproduces the deficit at every physically plausible η — all three rivals' 95% CIs strictly exclude zero throughout — and at η = 0.3 **amplifies** it ~2× on the Li protocols (Δχ² to −3156/−3338/−3105, wins to 120/171). Mechanism: `μ_std` is the most EFE-sensitive law (`S_std` smallest at every η > 0) — the external field strips more of its boost than of any rival's. EFE aggravates, not rescues.
+- **Trigger outcome:** `μ_std` → superseded as adopted galaxy interpolation law; adopted-law slot **VACANT** pending an in-corpus derivation (empirical leaders not promoted); postulate→galaxy-law map flagged for correction. See `RULINGS.md` R16; receipt `02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md`.
+- **Re-scoped question:** locate the break in the postulate→interpolation-law map — either the correspondence layer (`J′ = ημ/(1−ημ)`, quasi-static sector) fails to carry the rapidity-derived shape into the fit law, or the derivation's assumptions break earlier. The cosh-Z scalar-channel result is compatible with `μ_std`'s channel (0.166 vs ~0.12, 3.1× drift floor, no ensemble CI) — it does not localize the break downstream of the map.
+- **Open:** (i) derive a successor shape in-corpus, or repair the map so `x = sinh ψ` reaches the fit law; (ii) the nonspherical/quadrupole EFE (`NONSPHERICAL_EFE_SOLVER` regime) remains untested — scalar suppression is the leading term for field galaxies, not the full EFE.
 
 ---
 
@@ -124,7 +125,7 @@ problem. The two O5 headings above describe one numbered item.
 | O12 | High-z a₀ confounders | dispatched to Muse — independent high-z/low-z control run, RC100 selection function, EFE split, MUSE-DARK III reconciliation |
 | O13 | P1 dipole live test | protocol filed (PR #529: `predictions/PREREG_O13_MAGNIFICATION_BIAS_2026-12-19.md`); Euclid DR1 execution dispatched to Muse |
 | O14 | Spin^c generation sector | named open — derivation (L1/L2 lockings, surplus-singlet removal, `2+1 → 1+1+1` breaking, `CP²` physical status) |
-| O15 | SPARC μ-shape deficit | named open — anomaly under R15 (`μ_std` retained); falsification trigger armed; EFE-inclusive Tier-1 refit obligated |
+| O15 | SPARC μ-shape deficit | trigger fired under R16 — EFE-inclusive refits reproduce (and at η=0.3 amplify) the deficit; `μ_std` superseded, law slot VACANT; re-scoped to postulate→interpolation-map break |
 
 **Rule:** every item above carries its own closure condition. The monograph is complete *as a research framework* when this ledger exists and is cited — per the joint title ceiling, "unresolved conjectural extensions" is a category the document owns, not hides.
 

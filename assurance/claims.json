@@ -140,7 +140,7 @@
       ],
       "data_artifacts": [],
       "assumptions": [
-        "Parameter totals are interpreted according to the repository’s tier definitions."
+        "Parameter totals are interpreted according to the repository\u2019s tier definitions."
       ],
       "verification_commands": [
         "python3 scripts/check_claim_consistency.py"
@@ -712,12 +712,12 @@
         "TARGET_D7_SUPPLEMENT_COUPLING_OPTIMIZATION.md Sec.3"
       ],
       "independent_witness": "TARGET_D7_SUPPLEMENT_COUPLING_OPTIMIZATION.md",
-      "limitations": "RETRACTED 2026-09-30. The 119x figure was computed with F''/F' of the retired F_dual action; it is not a live nested-field solution or Cassini pass. The old p_req=2.34 exponent threshold used the retracted 5.7e5 factor. The corrected operator-family recalculation is in TARGET_D7 §11.3 and 02_galaxy_dynamics/VAINSHTEIN_FAMILY_BOUNDS.json: under the stated unscreened-galaxy saturation, the analyzed G2 k-mouflage and G3=X^n Box(phi) power-law families remain below their operator-specific required exponent. Mercury's constant-tail precession includes e=0.205630 and is 1.54449 arcsec/cy; EPM2011's Mercury residual is -0.002±0.003 arcsec/cy, giving a +0.004 arcsec/cy positive-model +2sigma endpoint and a comparison ratio of 386.123. The Venus 0.0016 value is not used as Mercury's bound. This remains a family-level exponent comparison, not a full nested-field solution; arbitrary functions and aether-projected non-Horndeski extensions remain open. The joint Cassini x SPARC screening gate remains withdrawn.",
+      "limitations": "RETRACTED 2026-09-30. The 119x figure was computed with F''/F' of the retired F_dual action; it is not a live nested-field solution or Cassini pass. The old p_req=2.34 exponent threshold used the retracted 5.7e5 factor. The corrected operator-family recalculation is in TARGET_D7 \u00a711.3 and 02_galaxy_dynamics/VAINSHTEIN_FAMILY_BOUNDS.json: under the stated unscreened-galaxy saturation, the analyzed G2 k-mouflage and G3=X^n Box(phi) power-law families remain below their operator-specific required exponent. Mercury's constant-tail precession includes e=0.205630 and is 1.54449 arcsec/cy; EPM2011's Mercury residual is -0.002\u00b10.003 arcsec/cy, giving a +0.004 arcsec/cy positive-model +2sigma endpoint and a comparison ratio of 386.123. The Venus 0.0016 value is not used as Mercury's bound. This remains a family-level exponent comparison, not a full nested-field solution; arbitrary functions and aether-projected non-Horndeski extensions remain open. The joint Cassini x SPARC screening gate remains withdrawn.",
       "status_owner": "Res-Nova formalization maintainers",
       "quotation_type": "paraphrase",
       "source_locator": "CLAIM_EVIDENCE_LEDGER_v1.6.0_SUPPLEMENT.md#CLM-D3-03 (TARGET_D7_SUPPLEMENT_COUPLING_OPTIMIZATION.md Sec.3)",
       "falsifiability": {
-        "test": "Does either analyzed c_T=c Horndeski power-law family supply the corrected Mercury exponent requirement? TARGET_D7_COVARIANT_COMPLETION.md §11.3 and VAINSHTEIN_FAMILY_BOUNDS.json.",
+        "test": "Does either analyzed c_T=c Horndeski power-law family supply the corrected Mercury exponent requirement? TARGET_D7_COVARIANT_COMPLETION.md \u00a711.3 and VAINSHTEIN_FAMILY_BOUNDS.json.",
         "scope": "Pure G2 k-mouflage with J'(Y) proportional to Y^(m/2), and G3=X^n Box(phi) monomial operators, under the stated unscreened-galaxy saturation and Mercury precession bound. Arbitrary non-power-law functions, full nested field solutions, and non-Horndeski aether-projected operators are not covered.",
         "result": "contradicted"
       },
@@ -1098,7 +1098,7 @@
         "TARGET_D7_COVARIANT_COMPLETION.md Sec.4.2; corroborated by Milgrom arXiv:1205.1317 and Desmond arXiv:2401.04796"
       ],
       "independent_witness": "TARGET_D7_COVARIANT_COMPLETION.md",
-      "limitations": "The former statement that ã₀/r at Mercury exceeds the Cassini Q₂ bound by 5.7e5 is retracted as a dimensional/category error: ã₀/r is not the ℓ=2 tidal Q₂ coefficient. The independent, load-bearing result is Mercury's constant-tail perihelion precession, 1.54449 arcsec/cy for e=0.205630. The EPM2011 supplementary residual is -0.002±0.003 arcsec/cy; because this D7 branch predicts a positive extra advance, its +2sigma endpoint is +0.004 arcsec/cy (factor 386.123). The 0.0016 arcsec/cy figure belongs to Venus, not Mercury. This is a tracking-branch two-derivative result and an ephemeris-residual comparison; it is not a full ephemeris refit, a live mu_std Cassini pass, or a Vainshtein field solution.",
+      "limitations": "The former statement that \u00e3\u2080/r at Mercury exceeds the Cassini Q\u2082 bound by 5.7e5 is retracted as a dimensional/category error: \u00e3\u2080/r is not the \u2113=2 tidal Q\u2082 coefficient. The independent, load-bearing result is Mercury's constant-tail perihelion precession, 1.54449 arcsec/cy for e=0.205630. The EPM2011 supplementary residual is -0.002\u00b10.003 arcsec/cy; because this D7 branch predicts a positive extra advance, its +2sigma endpoint is +0.004 arcsec/cy (factor 386.123). The 0.0016 arcsec/cy figure belongs to Venus, not Mercury. This is a tracking-branch two-derivative result and an ephemeris-residual comparison; it is not a full ephemeris refit, a live mu_std Cassini pass, or a Vainshtein field solution.",
       "status_owner": "Res-Nova formalization maintainers",
       "quotation_type": "paraphrase",
       "source_locator": "CLAIM_EVIDENCE_LEDGER_v1.6.0_SUPPLEMENT.md#CLM-D7-08 (TARGET_D7_COVARIANT_COMPLETION.md Sec.4.2)",
@@ -1880,7 +1880,7 @@
     },
     {
       "id": "CLM-PR-01",
-      "wording": "POSTULATE R [O]. The live interpolating function mu_std(x) = x/sqrt(1+x^2) is ADOPTED, not derived. It is selected empirically by SPARC within the l^n family at n ~ 2 and structurally by the L^2 quadrature of the argument, and no uniqueness theorem in this corpus produces it. Convexity alone does not force n = 2.",
+      "wording": "POSTULATE R [O]. The interpolating function mu_std(x) = x/sqrt(1+x^2) was ADOPTED, not derived \u2014 selected empirically by SPARC within the l^n family at n ~ 2 and structurally by the L^2 quadrature of the argument; no uniqueness theorem in this corpus produces it. Convexity alone does not force n = 2. SUPERSEDED as adopted law under R16 (2026-12-20): the O15 EFE-inclusive Tier-1 2D QUMOND refits reproduce the mu_simple/mu_rar/(1,1.75) deficit at every physically plausible eta (95% CIs exclude zero for eta <= 0.3) and amplify it ~2x at eta = 0.3; the adopted-law slot is VACANT and the postulate-to-interpolation map is flagged for correction.",
       "state": "proposed",
       "assurance_level": "open-research-question",
       "formal_artifacts": [
@@ -1892,7 +1892,11 @@
         "02_galaxy_dynamics/JOINT_N_LIKELIHOOD.json"
       ],
       "data_artifacts": [
-        "02_galaxy_dynamics/SPARC_175_summary.json"
+        "02_galaxy_dynamics/SPARC_175_summary.json",
+        "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json",
+        "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE_0.03.json",
+        "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE_0.1.json",
+        "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE_0.3.json"
       ],
       "assumptions": [
         "mu_std is treated as irreducible parameter 2, alongside the a0 scale."
@@ -1902,15 +1906,15 @@
         "python3 scripts/validate_claim_registry.py"
       ],
       "independent_witness": "audits/2026-11-18/verify_untested_claims.py",
-      "limitations": "This is the honest replacement for the three retired uniqueness routes (CLM-12, CLM-13, CLM-D2-00..04). Those are theorems that force mu_dual = x/(1+x) and therefore exclude mu_std by construction, so they cannot be repaired. What would settle Postulate R: a covariant argument that singles out x/sqrt(1+x^2) among admissible mu without using galactic data, or a demonstration that n = 2 follows from an independent principle (causal structure, spectral action, or a symmetry of the relativistic completion). Until then n = 2 is an empirical selection and must be tagged [O]. Domain scope (2026-11-21, 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md, FRONT.md Block 3): mu_std is the galaxy axiom scored on galaxies and is not extrapolated into the solar system (ordinary GR/Newton governs the high-acceleration interior regime, OUTSIDE_GALAXIES.md).",
+      "limitations": "This is the honest replacement for the three retired uniqueness routes (CLM-12, CLM-13, CLM-D2-00..04). Those are theorems that force mu_dual = x/(1+x) and therefore exclude mu_std by construction, so they cannot be repaired. What would settle Postulate R: a covariant argument that singles out x/sqrt(1+x^2) among admissible mu without using galactic data, or a demonstration that n = 2 follows from an independent principle (causal structure, spectral action, or a symmetry of the relativistic completion). Until then n = 2 is an empirical selection and must be tagged [O]. Domain scope (2026-11-21, 02_galaxy_dynamics/GALAXY_LAW_SCOPE_2026-11-21.md, FRONT.md Block 3): mu_std is the galaxy axiom scored on galaxies and is not extrapolated into the solar system (ordinary GR/Newton governs the high-acceleration interior regime, OUTSIDE_GALAXIES.md). R16 (2026-12-20): adoption superseded \u2014 EFE aggravates rather than rescues (S_std smallest at every eta>0); law slot vacant pending in-corpus derivation or map repair.",
       "status_owner": "Res-Nova theory maintainers",
       "claim_type": "phenomenological-posit",
       "quotation_type": "paraphrase",
       "source_locator": "assurance/claims.json#CLM-PR-01 (replaces CLAIM_EVIDENCE_LEDGER.md#CLM-12..13, CLM-D2-00..04)",
       "falsifiability": {
-        "test": "galaxy likelihood over the l^n family",
-        "scope": "SPARC (JOINT_N_LIKELIHOOD.json)",
-        "result": "supported"
+        "test": "galaxy rotation-curve likelihood vs rival interpolation laws",
+        "scope": "SPARC Tier-1 2D QUMOND incl. external-field suppression (SPARC_TIER1_QUMOND_2D.json, SPARC_TIER1_QUMOND_2D_EFE_*.json, R16)",
+        "result": "contradicted"
       },
       "last_verified_commit": "da34485f1439d840cd86959f07a1b404278feca6"
     }

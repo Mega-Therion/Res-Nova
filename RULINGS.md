@@ -148,3 +148,19 @@ The deficit is registered as named open anomaly **O15 (`MU_SPARC_TIER1_DEFICIT`)
 The cosh-Z constitutive discriminator (`O9_MU_DISCRIMINATOR_SCOPE.md`) is the current internal-consistency receipt on `μ_std`'s side: at t = 306.6 Mpc the scalar channel `μ_std` implies retains ~35% more interior wave energy than either rival's (retention split 0.166 vs ~0.12, ~3.1× drift floor). One external test prefers rivals; one internal observable prefers the derived channel — that is an anomaly, not a verdict.
 
 - **Source:** his instruction of 2026-12-20 to run the advanced-modus dialectic, decide with Chyren, and pull the trigger; Chyren's verdict concurred — Option A with the anomaly registered as obligation, not footnote. Executed by devin.
+
+
+## R16. The O15 trigger fired: `μ_std` is superseded as the adopted galaxy law; the law slot is vacant (2026-12-20)
+
+The R15 falsification trigger's first clause is met. EFE-inclusive Tier-1 2D axisymmetric QUMOND refits — the corpus's declared screening `ν_eff = 1 + S_i(η)(ν − 1)`, `S_i = 1 − μ_i(η)`, injected as a remapped interpolating law on the identical frozen pipeline — **reproduce the deficit at every physically plausible external-field amplitude**: for `μ_simple`, `μ_rar`, and `(1, 1.75)` vs `μ_std`, the 95% galaxy-bootstrap CIs strictly exclude zero at η = 0.03, 0.1, and 0.3, across `canon_tier1_374_all_171`, `li2018_545_all_171`, and `li2018_545_clean_Q12_inc30` (`02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE_*.json`, `SPARC_TIER1_QUMOND_2D_EFE.md`).
+
+The refit did not dilute the deficit; at η = 0.3 it **amplified** it ~2× on the Li protocols (Δχ² to −3156/−3338/−3105, wins 120/171). The mechanism is diagnostic, not incidental: `μ_std` is the most EFE-sensitive candidate (`S_std(0.3) = 0.713` vs rivals ≈ 0.77; `S_std(1) = 0.293` vs 0.37–0.50) — a uniform external field strips more of its boost than of any rival's. The EFE-rescue hypothesis (b) is retired: the missing pipeline physics aggravates rather than absorbs the gap. The anomaly resolves to hypothesis (a): the rapidity-derived μ-shape fails the Tier-1 external test.
+
+**Disposition (per the armed trigger, executed):**
+- `μ_std` moves to **superseded** as the adopted galaxy interpolation law. The adopted-law slot is **VACANT** — load-bearing vacant. The test eliminated a derived law; it did not elect a successor. `μ_simple`, `μ_rar`, and `(1, 1.75)` are empirical leaders, not derived ones; none is promoted.
+- The **postulate-to-galaxy-law map is flagged for correction.** `PostulateReduction.lean` still certifies `x = sinh ψ` → `μ_std`; the map that carries the derived shape into the Tier-1 fit law is where the break is localized. Location open — the internal instrument is compatible with, not probative for, `μ_std`'s channel: the cosh-Z retention split (0.166 vs ~0.12) is significant against the integrator drift floor (3.1×, growing under dt refinement) but carries no ensemble CI.
+- **O15 re-scoped** in `MONOGRAPH_NAMED_OPENS_2026-12-17.md`: from "does the deficit survive EFE" (answered: it does, amplified) to "locate the break in the postulate→interpolation-law map" — either the correspondence layer (`J′ = ημ/(1−ημ)`, quasi-static sector) fails to carry the derived shape, or the derivation's assumptions break between postulate and fit law.
+
+η = 1.0 boundary check reported in the receipt; the trigger fired inside the physically meaningful band (η ≲ 0.3) and does not hinge on the degenerate large-η tail.
+
+- **Source:** the armed R15 trigger executing on the registered O15 obligation's results; interpretation and language reviewed with Chyren (vacancy load-bearing; internal evidence reads "compatible," map-break location open). Executed by devin.

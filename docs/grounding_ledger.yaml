@@ -1013,7 +1013,7 @@ modules:
     plain_real_defs: 0
     denotes: "the sign of a dark-fraction residual under mu_std: at fixed acceleration g > 0 the predicted fraction 1 - mu_std(g/a) increases with the scale, so a residual above the prediction at a reference scale stays above it at every smaller positive scale, and a residual below the prediction stays below it at every larger scale"
     observable: "Salpeter stellar-mass share on the RC100-matched MaNGA late types, read as f = 1 - share and compared with 1 - mu_std(g/a)"
-    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inequality for this function is proved"
+    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inequality for this function is proved. FIRED 2026-12-20 under R16: O15 EFE-inclusive Tier-1 refits reproduce the deficit; direction flag live, algebra stands"
 
   - module: RegisteredRatioReceipt
     tier: ARITH
@@ -1031,7 +1031,7 @@ modules:
     plain_real_defs: 0
     denotes: "the exact AQUAL inversion for the adopted galaxy law mu_std(x) = x/sqrt(1+x^2): given Newtonian field y = g_N/a0 > 0, the physical field x = g/a0 is the unique non-negative solution of x*mu_std(x) = y, given in closed form. It denotes the response-map inverse used by the a0(z) protocol amendment v2, not a new force law."
     observable: "rotation-curve / acceleration-pair (g_N, g) inference wherever the AQUAL algebraic route replaces a numerical solve"
-    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inversion algebra is proved"
+    falsifier: "retirement of mu_std as the adopted galaxy-law shape, which withdraws this direction; the inversion algebra is proved. FIRED 2026-12-20 under R16: O15 EFE-inclusive Tier-1 refits reproduce the deficit; direction flag live, algebra stands"
 
   - module: BlackFunnelWrap
     tier: ARITH
@@ -1058,7 +1058,7 @@ modules:
     plain_real_defs: 0
     denotes: "the conditional identification accepted in BLK-3386: under adopted postulates A1 (weak-field odds map p/(1-p) = x) and A2 (normalized two-component response) and convention C1 (F' = x*mu), the normalized response equals mu_std(x) = x/sqrt(1+x^2). Denotes the adopted galaxy-law shape mu_std as a conditional consequence, not a derivation of the postulates."
     observable: "the galaxy-law response mu(g/a0) on the SPARC/RC100 rotation-curve datasets, conditional on A1/A2/C1"
-    falsifier: "retirement of A1 or A2 (withdraws the conditional), or retirement of mu_std as the adopted shape; the conditional algebra is proved"
+    falsifier: "retirement of A1 or A2 (withdraws the conditional), or retirement of mu_std as the adopted shape; the conditional algebra is proved. FIRED 2026-12-20 under R16: mu_std retired as adopted shape; conditional algebra stands, adoption premise withdrawn"
 
   - module: FStdGalaxyTensorSpeed
     tier: STRUCT
@@ -1067,7 +1067,7 @@ modules:
     plain_real_defs: 0
     denotes: "algebraic factors of the galaxy-law kinetic function F_std of the Bekenstein-Milgrom argument Y: F_std'(x^2) = mu_std(x) for x >= 0, a nonnegative transverse factor deriv F_std, a nonnegative longitudinal factor, positive anisotropic remainders for Y > 0, and the model bound k/sqrt(k^2+m^2) < 1. The metric principal-symbol count and the on-shell cancellation of isotropic -F/2 are outside this module."
     observable: "none in this module. mu_std is scored on galactic rotation curves elsewhere; this file records no tensor-speed measurement."
-    falsifier: "an algebraic failure of F_std'(x^2) = mu_std(x) for some x >= 0, or a sign failure of the transverse, longitudinal, or anisotropic factor for some Y > 0. Retirement of mu_std as the adopted galaxy-law shape withdraws the physical reading."
+    falsifier: "an algebraic failure of F_std'(x^2) = mu_std(x) for some x >= 0, or a sign failure of the transverse, longitudinal, or anisotropic factor for some Y > 0. Retirement of mu_std as the adopted galaxy-law shape withdraws the physical reading. FIRED 2026-12-20 under R16: mu_std retired as adopted shape; tensor-speed algebra stands, physical reading flagged"
   - module: AeSTADMGRKernel
     tier: ARITH
     theorems: 6
