@@ -8,8 +8,13 @@ The χ-sector instability, followed into the nonlinear regime with the first exa
 mean-field integrator of the implemented AeST system, has **two distinct fates depending on scale**:
 
 1. **k ≲ 0.3 Mpc⁻¹ — the instability SATURATES, but only through the |𝒴|^{3/2} vertex.**
-   (The cubic-variant boundary scan places the saturation edge k_sat ∈ (0.3, 0.5) Mpc⁻¹:
-   k=0.5 and k=0.7 both run away even with the cubic.)
+   (The cubic-variant boundary scan places the saturation edge k_sat ∈ (0.3, 0.35) Mpc⁻¹:
+   k=0.35, 0.45, 0.5 and 0.7 all run away even with the cubic — the 0.35/0.45 runs first
+   oscillate through deep negative plunges, then a positive swing escapes containment,
+   the same escape anatomy as k=0.5. Note the edge sits only marginally above μ=0.245
+   (k_sat/μ ≈ 1.2–1.4) — the scale the corpus stability paper singles out for the cubic
+   term's boundedness, an apparently non-coincidental proximity now backed by direct
+   integration.)
    With the cubic vertex active, the runaway reverses: the displacement γ/Z₀ turns around after
    peaking at ~3.6 and the system settles into a decaying order-unity oscillation (δ ~ 1 → 0.04
    by a=0.3 at k=0.3). The GR-like interpolation (`interp`) saturates nothing — it is
@@ -104,9 +109,10 @@ endpoints, not stiff-solver artifacts. Mechanistically, the exact-in-𝒬 feedba
 scale-independent in its amplification rate while the cubic stiffening must first be *driven* to large u; at high k
 the instability is fast enough that γ/Z₀ is already 2–5 deep in the sinh amplification before
 the χ amplitude can stiffen the response. The γ-channel feedback and the χ-channel stiffening
-are a race, and k ≳ 0.5 is won by the feedback. Boundary scan (`KQ_FLRW_NONLINEAR_BOUNDARY.json`):
- k=0.5 cubic runaway at a=3.7×10⁻³, k=0.7 cubic runaway at a=2.1×10⁻³ — both with the same
- super-exponential signature; k=0.4 integration still refining at commit time.
+are a race, and k ≳ 0.35 is won by the feedback. Boundary scan (`KQ_FLRW_NONLINEAR_BOUNDARY.json`
+ + `KQ_FLRW_NONLINEAR_BOUNDARY2.json`): k=0.35 runaway a=8.7×10⁻³, k=0.45 runaway a=4.2×10⁻³,
+ k=0.5 runaway at a=3.7×10⁻³, k=0.7 runaway at a=2.1×10⁻³ — all escape-from-oscillation into
+ the super-exponential final swing; k=0.4 integration still refining at commit time.
 
 ## Where this leaves the theory
 
