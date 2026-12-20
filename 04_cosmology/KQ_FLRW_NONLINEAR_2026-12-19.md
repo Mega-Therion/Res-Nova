@@ -81,13 +81,27 @@ not solver noise.
 **The saturation mechanism where it works** (k=0.3, cubic): as χ grows, the cubic vertex
 `F_Y = (2−K_B)λ_s·u/s` grows *linearly in amplitude without bound*, unlike the saturated
 interp. Around a ≈ 9×10⁻³ the γ-feedback pushes γ/Z₀ through 2, the stiffened χ-gradient
-terms overcome the inertia feedback, γ/Z₀ **reverses sign** (peak +3.6 at a=1.4×10⁻², then
-−5.5 at a=2.3×10⁻²), and the system rings down: 140 sign reversals, δ oscillating at
-order unity, decaying to +0.04 by a=0.3. The scalar sector nonlinearly **recaptures** the
-runaway vector-scalar energy transfer.
+terms overcome the inertia feedback, and γ/Z₀ **reverses sign**. *[corrected 2026-12-19
+evening — original text said the negative excursion reached −5.5; the actual trajectory is
+wilder:]* the reversal does not settle gently — the system plunges repeatedly through the
+deep nonlinear regime, with negative γ/Z₀ excursions reaching **−10.65** at a ≈ 1.1×10⁻²,
+and oscillates there for several swings. What makes it saturation rather than merely
+deferred runaway is the **envelope**: successive swing maxima decay decisively —
+|γ/Z₀| peak per ln-a bin: 10.65 (a≈1.5×10⁻²) → 5.53 (a≈3.5×10⁻²) → 0.57 (a≈8×10⁻²) →
+0.18 (a≈0.2) — while the δ envelope falls 23 → 3.1 → 1.9 over the same range, ending at
++0.04 by a=0.3. The scalar sector nonlinearly **recaptures** the runaway vector-scalar
+energy transfer, but only after the system passes repeatedly through |γ/Z₀| ~ 10 —
+a regime where the mean-field instrument is at its limits (see non-claims).
 
-**Why cubic fails at k ≳ 0.5**: the exact-in-𝒬 feedback is scale-independent in its
-amplification rate while the cubic stiffening must first be *driven* to large u; at high k
+**Why cubic fails at k ≳ 0.5** — *[corrected anatomy]:* the high-k cubic deaths are not
+monotonic from the start. At k=0.5 the trajectory first oscillates with deep negative
+excursions (γ/Z₀ down to **−16.5**) — the cubic reversal *does* engage — but a positive
+swing then escapes containment and locks into the same monotonic super-exponential δ
+blowup as the lin/interp runs (final swing: γ/Z₀ +3.5 → +8.1 while δ accelerates
+−0.7 → −4.3×10³). At k=1 the cubic run never even oscillates (0 reversals) — straight
+monotonic blowup. The escape-into-runaway signature confirms these are physical
+endpoints, not stiff-solver artifacts. Mechanistically, the exact-in-𝒬 feedback is
+scale-independent in its amplification rate while the cubic stiffening must first be *driven* to large u; at high k
 the instability is fast enough that γ/Z₀ is already 2–5 deep in the sinh amplification before
 the χ amplitude can stiffen the response. The γ-channel feedback and the χ-channel stiffening
 are a race, and k ≳ 0.5 is won by the feedback. Boundary scan (`KQ_FLRW_NONLINEAR_BOUNDARY.json`):
@@ -138,6 +152,11 @@ Readings, in order of what the evidence now supports:
   (reversal vs monotonic blowup) precede the strong-violation regime at k where saturation
   occurs; at high k the blowup and the violation are simultaneous — one more reason the
   high-k numbers (not the classification) are instrument-limited.
+- Deep-excursion caveat (added in correction): even the saturated k=0.3 trajectory passes
+  repeatedly through |γ/Z₀| ~ 10 — coefficients amplified ~sinh(10)/cosh(10) ~ 10⁴ over
+  background — where the single-mode mean-field is maximally stressed. The *envelope
+  trend* (decaying vs escaping) is the robust output; the detailed oscillation waveform
+  in the deep regime is not trustworthy physics.
 
 ## Verification commands
 
