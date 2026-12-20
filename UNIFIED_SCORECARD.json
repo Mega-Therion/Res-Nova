@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T20:56:14Z",
+ "generated_utc": "2026-12-20T22:47:01Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -64,6 +64,15 @@
    "mond": "algebraic stage",
    "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/O15_Q_FAMILY.json"
+  },
+  {
+   "dataset": "O15 wedge QUMOND recheck",
+   "metric": "{mu_rar,(1,1.75)} tie vs QUMOND+nuisance, eta=0",
+   "res_nova": "see O15_WEDGE_QUMOND.json",
+   "lcdm_or_nfw": "tie survives or breaks -> hunt target count",
+   "mond": "ruling-grade channel",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O15_WEDGE_QUMOND.json"
   },
   {
    "dataset": "SPARC rotation shapes",
