@@ -1,0 +1,815 @@
+{
+ "generated_utc": "2026-12-20T03:32:22Z",
+ "method": "algebraic AQUAL inversion per point; a0 frozen at distance-corrected 1.1607e-10; ML fixed Yd=0.5 Yb=0.7",
+ "a0_frozen": 1.1607e-10,
+ "n_points": 3373,
+ "n_galaxy_files": 175,
+ "primary_table": {
+  "mu_std": {
+   "chi2": 248556.7205637087,
+   "chi2_red": 73.71195746254706,
+   "AIC": 248558.7205637087,
+   "BIC": 248564.84412154375,
+   "dBIC_vs_mu_std": 0.0
+  },
+  "mu_simple": {
+   "chi2": 191897.9736347173,
+   "chi2_red": 56.90924485015341,
+   "AIC": 191899.9736347173,
+   "BIC": 191906.09719255235,
+   "dBIC_vs_mu_std": -56658.7469289914
+  },
+  "mu_tanh": {
+   "chi2": 273056.61510178645,
+   "chi2_red": 80.97764386173975,
+   "AIC": 273058.61510178645,
+   "BIC": 273064.7386596215,
+   "dBIC_vs_mu_std": 24499.89453807776
+  },
+  "mu_exp": {
+   "chi2": 215619.85128759436,
+   "chi2_red": 63.94420263570414,
+   "AIC": 215621.85128759436,
+   "BIC": 215627.97484542942,
+   "dBIC_vs_mu_std": -32936.86927611433
+  },
+  "mu_logistic": {
+   "chi2": 273056.61510178645,
+   "chi2_red": 80.97764386173975,
+   "AIC": 273058.61510178645,
+   "BIC": 273064.7386596215,
+   "dBIC_vs_mu_std": 24499.89453807776
+  }
+ },
+ "ode_grid": {
+  "best": {
+   "p": 1.0,
+   "kappa": 1.75,
+   "chi2": 188507.67516002903,
+   "dchi2_vs_mu_std_point": -60049.0451593484
+  },
+  "chi2_by_pk": {
+   "p1.0_k1.0": 215619.77189015533,
+   "p1.0_k1.25": 199966.36354358314,
+   "p1.0_k1.5": 191060.21447391287,
+   "p1.0_k1.75": 188507.67516002903,
+   "p1.0_k2.0": 191897.9805631786,
+   "p1.5_k1.0": 249984.32008386092,
+   "p1.5_k1.25": 233946.68269016233,
+   "p1.5_k1.5": 220824.93670482095,
+   "p1.5_k1.75": 210493.13409919597,
+   "p1.5_k2.0": 202739.82770688017,
+   "p2.0_k1.0": 273056.90153696673,
+   "p2.0_k1.25": 260052.39886162474,
+   "p2.0_k1.5": 248556.72031937743,
+   "p2.0_k1.75": 238621.47787166305,
+   "p2.0_k2.0": 230155.24805853688,
+   "p2.5_k1.0": 287970.81345904554,
+   "p2.5_k1.25": 277706.8163461213,
+   "p2.5_k1.5": 268251.2746346415,
+   "p2.5_k1.75": 259762.33842529042,
+   "p2.5_k2.0": 252222.46404348107,
+   "p3.0_k1.0": 297877.21559738397,
+   "p3.0_k1.25": 289726.02731218725,
+   "p3.0_k1.5": 281985.2760851081,
+   "p3.0_k1.75": 274870.2644897464,
+   "p3.0_k2.0": 268410.25602046127
+  },
+  "chi2_at_mu_std_point_p2_k1.5": 248556.72031937743
+ },
+ "per_galaxy_ledger": {
+  "CamB": {
+   "points": 9,
+   "used": 9
+  },
+  "D512-2": {
+   "points": 4,
+   "used": 0,
+   "drop": "<5 rows"
+  },
+  "D564-8": {
+   "points": 6,
+   "used": 6
+  },
+  "D631-7": {
+   "points": 16,
+   "used": 16
+  },
+  "DDO064": {
+   "points": 14,
+   "used": 14
+  },
+  "DDO154": {
+   "points": 12,
+   "used": 12
+  },
+  "DDO161": {
+   "points": 31,
+   "used": 31
+  },
+  "DDO168": {
+   "points": 10,
+   "used": 10
+  },
+  "DDO170": {
+   "points": 8,
+   "used": 8
+  },
+  "ESO079-G014": {
+   "points": 15,
+   "used": 15
+  },
+  "ESO116-G012": {
+   "points": 15,
+   "used": 15
+  },
+  "ESO444-G084": {
+   "points": 7,
+   "used": 7
+  },
+  "ESO563-G021": {
+   "points": 30,
+   "used": 30
+  },
+  "F561-1": {
+   "points": 6,
+   "used": 6
+  },
+  "F563-1": {
+   "points": 17,
+   "used": 17
+  },
+  "F563-V1": {
+   "points": 6,
+   "used": 6
+  },
+  "F563-V2": {
+   "points": 10,
+   "used": 10
+  },
+  "F565-V2": {
+   "points": 7,
+   "used": 7
+  },
+  "F567-2": {
+   "points": 5,
+   "used": 5
+  },
+  "F568-1": {
+   "points": 12,
+   "used": 12
+  },
+  "F568-3": {
+   "points": 18,
+   "used": 18
+  },
+  "F568-V1": {
+   "points": 15,
+   "used": 15
+  },
+  "F571-8": {
+   "points": 13,
+   "used": 13
+  },
+  "F571-V1": {
+   "points": 7,
+   "used": 7
+  },
+  "F574-1": {
+   "points": 14,
+   "used": 14
+  },
+  "F574-2": {
+   "points": 5,
+   "used": 5
+  },
+  "F579-V1": {
+   "points": 14,
+   "used": 14
+  },
+  "F583-1": {
+   "points": 25,
+   "used": 25
+  },
+  "F583-4": {
+   "points": 12,
+   "used": 12
+  },
+  "IC2574": {
+   "points": 34,
+   "used": 34
+  },
+  "IC4202": {
+   "points": 32,
+   "used": 32
+  },
+  "KK98-251": {
+   "points": 15,
+   "used": 15
+  },
+  "NGC0024": {
+   "points": 29,
+   "used": 29
+  },
+  "NGC0055": {
+   "points": 21,
+   "used": 21
+  },
+  "NGC0100": {
+   "points": 21,
+   "used": 21
+  },
+  "NGC0247": {
+   "points": 26,
+   "used": 26
+  },
+  "NGC0289": {
+   "points": 28,
+   "used": 28
+  },
+  "NGC0300": {
+   "points": 25,
+   "used": 25
+  },
+  "NGC0801": {
+   "points": 13,
+   "used": 13
+  },
+  "NGC0891": {
+   "points": 18,
+   "used": 18
+  },
+  "NGC1003": {
+   "points": 36,
+   "used": 36
+  },
+  "NGC1090": {
+   "points": 24,
+   "used": 24
+  },
+  "NGC1705": {
+   "points": 14,
+   "used": 14
+  },
+  "NGC2366": {
+   "points": 26,
+   "used": 26
+  },
+  "NGC2403": {
+   "points": 73,
+   "used": 73
+  },
+  "NGC2683": {
+   "points": 11,
+   "used": 11
+  },
+  "NGC2841": {
+   "points": 50,
+   "used": 50
+  },
+  "NGC2903": {
+   "points": 34,
+   "used": 34
+  },
+  "NGC2915": {
+   "points": 30,
+   "used": 30
+  },
+  "NGC2955": {
+   "points": 24,
+   "used": 24
+  },
+  "NGC2976": {
+   "points": 27,
+   "used": 27
+  },
+  "NGC2998": {
+   "points": 13,
+   "used": 13
+  },
+  "NGC3109": {
+   "points": 25,
+   "used": 25
+  },
+  "NGC3198": {
+   "points": 43,
+   "used": 43
+  },
+  "NGC3521": {
+   "points": 41,
+   "used": 41
+  },
+  "NGC3726": {
+   "points": 12,
+   "used": 12
+  },
+  "NGC3741": {
+   "points": 21,
+   "used": 21
+  },
+  "NGC3769": {
+   "points": 12,
+   "used": 12
+  },
+  "NGC3877": {
+   "points": 13,
+   "used": 13
+  },
+  "NGC3893": {
+   "points": 10,
+   "used": 10
+  },
+  "NGC3917": {
+   "points": 17,
+   "used": 17
+  },
+  "NGC3949": {
+   "points": 7,
+   "used": 7
+  },
+  "NGC3953": {
+   "points": 8,
+   "used": 8
+  },
+  "NGC3972": {
+   "points": 10,
+   "used": 10
+  },
+  "NGC3992": {
+   "points": 9,
+   "used": 9
+  },
+  "NGC4010": {
+   "points": 12,
+   "used": 12
+  },
+  "NGC4013": {
+   "points": 36,
+   "used": 36
+  },
+  "NGC4051": {
+   "points": 7,
+   "used": 7
+  },
+  "NGC4068": {
+   "points": 6,
+   "used": 6
+  },
+  "NGC4085": {
+   "points": 7,
+   "used": 7
+  },
+  "NGC4088": {
+   "points": 12,
+   "used": 12
+  },
+  "NGC4100": {
+   "points": 24,
+   "used": 24
+  },
+  "NGC4138": {
+   "points": 7,
+   "used": 7
+  },
+  "NGC4157": {
+   "points": 17,
+   "used": 17
+  },
+  "NGC4183": {
+   "points": 23,
+   "used": 23
+  },
+  "NGC4214": {
+   "points": 14,
+   "used": 14
+  },
+  "NGC4217": {
+   "points": 19,
+   "used": 19
+  },
+  "NGC4389": {
+   "points": 6,
+   "used": 6
+  },
+  "NGC4559": {
+   "points": 32,
+   "used": 32
+  },
+  "NGC5005": {
+   "points": 18,
+   "used": 18
+  },
+  "NGC5033": {
+   "points": 22,
+   "used": 22
+  },
+  "NGC5055": {
+   "points": 28,
+   "used": 28
+  },
+  "NGC5371": {
+   "points": 19,
+   "used": 19
+  },
+  "NGC5585": {
+   "points": 24,
+   "used": 24
+  },
+  "NGC5907": {
+   "points": 19,
+   "used": 19
+  },
+  "NGC5985": {
+   "points": 33,
+   "used": 33
+  },
+  "NGC6015": {
+   "points": 44,
+   "used": 44
+  },
+  "NGC6195": {
+   "points": 23,
+   "used": 23
+  },
+  "NGC6503": {
+   "points": 31,
+   "used": 31
+  },
+  "NGC6674": {
+   "points": 15,
+   "used": 15
+  },
+  "NGC6789": {
+   "points": 4,
+   "used": 0,
+   "drop": "<5 rows"
+  },
+  "NGC6946": {
+   "points": 58,
+   "used": 58
+  },
+  "NGC7331": {
+   "points": 36,
+   "used": 36
+  },
+  "NGC7793": {
+   "points": 46,
+   "used": 46
+  },
+  "NGC7814": {
+   "points": 18,
+   "used": 18
+  },
+  "PGC51017": {
+   "points": 6,
+   "used": 6
+  },
+  "UGC00128": {
+   "points": 22,
+   "used": 22
+  },
+  "UGC00191": {
+   "points": 9,
+   "used": 9
+  },
+  "UGC00634": {
+   "points": 4,
+   "used": 0,
+   "drop": "<5 rows"
+  },
+  "UGC00731": {
+   "points": 12,
+   "used": 12
+  },
+  "UGC00891": {
+   "points": 5,
+   "used": 5
+  },
+  "UGC01230": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC01281": {
+   "points": 25,
+   "used": 23
+  },
+  "UGC02023": {
+   "points": 5,
+   "used": 5
+  },
+  "UGC02259": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC02455": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC02487": {
+   "points": 17,
+   "used": 17
+  },
+  "UGC02885": {
+   "points": 19,
+   "used": 19
+  },
+  "UGC02916": {
+   "points": 43,
+   "used": 43
+  },
+  "UGC02953": {
+   "points": 115,
+   "used": 115
+  },
+  "UGC03205": {
+   "points": 48,
+   "used": 48
+  },
+  "UGC03546": {
+   "points": 30,
+   "used": 30
+  },
+  "UGC03580": {
+   "points": 47,
+   "used": 47
+  },
+  "UGC04278": {
+   "points": 25,
+   "used": 25
+  },
+  "UGC04305": {
+   "points": 22,
+   "used": 22
+  },
+  "UGC04325": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC04483": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC04499": {
+   "points": 9,
+   "used": 9
+  },
+  "UGC05005": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC05253": {
+   "points": 73,
+   "used": 73
+  },
+  "UGC05414": {
+   "points": 6,
+   "used": 6
+  },
+  "UGC05716": {
+   "points": 12,
+   "used": 12
+  },
+  "UGC05721": {
+   "points": 23,
+   "used": 23
+  },
+  "UGC05750": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC05764": {
+   "points": 10,
+   "used": 10
+  },
+  "UGC05829": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC05918": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC05986": {
+   "points": 15,
+   "used": 15
+  },
+  "UGC05999": {
+   "points": 5,
+   "used": 5
+  },
+  "UGC06399": {
+   "points": 9,
+   "used": 9
+  },
+  "UGC06446": {
+   "points": 17,
+   "used": 17
+  },
+  "UGC06614": {
+   "points": 13,
+   "used": 13
+  },
+  "UGC06628": {
+   "points": 7,
+   "used": 7
+  },
+  "UGC06667": {
+   "points": 9,
+   "used": 9
+  },
+  "UGC06786": {
+   "points": 45,
+   "used": 45
+  },
+  "UGC06787": {
+   "points": 71,
+   "used": 71
+  },
+  "UGC06818": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC06917": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC06923": {
+   "points": 6,
+   "used": 6
+  },
+  "UGC06930": {
+   "points": 10,
+   "used": 10
+  },
+  "UGC06973": {
+   "points": 9,
+   "used": 9
+  },
+  "UGC06983": {
+   "points": 17,
+   "used": 17
+  },
+  "UGC07089": {
+   "points": 12,
+   "used": 12
+  },
+  "UGC07125": {
+   "points": 13,
+   "used": 13
+  },
+  "UGC07151": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC07232": {
+   "points": 4,
+   "used": 0,
+   "drop": "<5 rows"
+  },
+  "UGC07261": {
+   "points": 7,
+   "used": 7
+  },
+  "UGC07323": {
+   "points": 10,
+   "used": 10
+  },
+  "UGC07399": {
+   "points": 10,
+   "used": 10
+  },
+  "UGC07524": {
+   "points": 31,
+   "used": 31
+  },
+  "UGC07559": {
+   "points": 7,
+   "used": 7
+  },
+  "UGC07577": {
+   "points": 9,
+   "used": 9
+  },
+  "UGC07603": {
+   "points": 12,
+   "used": 12
+  },
+  "UGC07608": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC07690": {
+   "points": 7,
+   "used": 7
+  },
+  "UGC07866": {
+   "points": 7,
+   "used": 7
+  },
+  "UGC08286": {
+   "points": 17,
+   "used": 17
+  },
+  "UGC08490": {
+   "points": 30,
+   "used": 30
+  },
+  "UGC08550": {
+   "points": 11,
+   "used": 11
+  },
+  "UGC08699": {
+   "points": 41,
+   "used": 41
+  },
+  "UGC08837": {
+   "points": 8,
+   "used": 8
+  },
+  "UGC09037": {
+   "points": 22,
+   "used": 22
+  },
+  "UGC09133": {
+   "points": 68,
+   "used": 68
+  },
+  "UGC09992": {
+   "points": 5,
+   "used": 5
+  },
+  "UGC10310": {
+   "points": 7,
+   "used": 7
+  },
+  "UGC11455": {
+   "points": 36,
+   "used": 36
+  },
+  "UGC11557": {
+   "points": 12,
+   "used": 12
+  },
+  "UGC11820": {
+   "points": 10,
+   "used": 10
+  },
+  "UGC11914": {
+   "points": 65,
+   "used": 65
+  },
+  "UGC12506": {
+   "points": 31,
+   "used": 31
+  },
+  "UGC12632": {
+   "points": 15,
+   "used": 15
+  },
+  "UGC12732": {
+   "points": 16,
+   "used": 16
+  },
+  "UGCA281": {
+   "points": 7,
+   "used": 7
+  },
+  "UGCA442": {
+   "points": 8,
+   "used": 8
+  },
+  "UGCA444": {
+   "points": 36,
+   "used": 36
+  }
+ },
+ "sensitivity_float_a0": {
+  "mu_std": {
+   "chi2_min": 220650.08465800033,
+   "a0_best": 1.5025641025641026e-10
+  },
+  "mu_simple": {
+   "chi2_min": 185691.3941959371,
+   "a0_best": 1.0102564102564102e-10
+  },
+  "mu_tanh": {
+   "chi2_min": 234689.2112531443,
+   "a0_best": 1.5846153846153846e-10
+  },
+  "mu_exp": {
+   "chi2_min": 206936.79008159818,
+   "a0_best": 1.3384615384615384e-10
+  },
+  "mu_logistic": {
+   "chi2_min": 234689.2112531443,
+   "a0_best": 1.5846153846153846e-10
+  }
+ },
+ "nonclaims": [
+  "algebraic RAR inversion, not a full QUMOND PDE solve",
+  "ML fixed; no per-galaxy distance/inclination nuisance refit",
+  "rotation-curve shape information only \u2014 no lensing, no clusters"
+ ],
+ "spec_note": "mu_logistic as specified (2/(1+exp(-2x))-1) is algebraically identical to tanh(x); the duplicate rows are the spec's, recorded honestly",
+ "caveat_chi2red": "chi2_red ~ 57-80 across ALL models: statistical errV-only errors are far below the algebraic-inversion noise floor; absolute chi2 meaningless, only relative Delta-chi2/Delta-BIC informative, and even those are dominated by systematics rather than shape truth \u2014 this sweep is a shapes-only first pass, not a full QUMOND solve"
+}
