@@ -1,7 +1,6 @@
 {
   "doi": "10.5281/zenodo.24109539",
   "record_id": 24109539,
-  "concept_doi": "10.5281/zenodo.24109538",
   "concept_record_id": 24109538,
   "zenodo_api_revision": 4,
   "zenodo_file_id": "a5b3eb16-8873-4fb6-8736-2370692f30a9",
@@ -20,5 +19,5 @@
   "lock_status": "NOT_LOCKED",
   "ots_status": "NOT_STAMPED",
   "forecast": null,
-  "zenodo_version_policy": "The sha256 seals the bytes retrieved at retrieved_utc from record 24109539 (API revision 4, file id a5b3eb16-8873-4fb6-8736-2370692f30a9). Those bytes and this path are immutable. Concept DOI 10.5281/zenodo.24109538 may gain a later record. A later file is a new path and a new receipt, never an overwrite of this PDF or this sha256."
+  "zenodo_version_policy": "The sha256 seals the bytes retrieved at retrieved_utc from record 24109539 (API revision 4, file id a5b3eb16-8873-4fb6-8736-2370692f30a9). Those bytes and this path are immutable. Concept record 24109538 may gain a later record. A later file is a new path and a new receipt, never an overwrite of this PDF or this sha256."
 }
