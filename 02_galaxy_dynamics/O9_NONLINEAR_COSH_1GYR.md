@@ -27,4 +27,5 @@ Upgrades `o9_coupled_instrument_a.py` with:
 
 - Every tested point retains **9.7%–56.7%** of its initial `r ≤ 1 Mpc` wave energy at **1 Gyr** (vs `< 10⁻⁶` in the massless fixed-aether baseline `cluster_current.py`), with zero overshoot and global energy drift `≤ 4.3e-3`.
 - Higher nonlinear `cosh Z` amplitude **increases** retention monotonically at every `K_2` because `K_QQ = 2 K_2 cosh Z` suppresses the local sound speed inside the packet core.
+- **Failure mode of the 9.7% floor** (autopsy, `O9_RETENTION_FLOOR_AUTOPSY.md`): outward radial transport on the frozen lapse — the lost interior energy is recovered in outer shells (≥113%), fractional loss is maximal in the core cells (Spearman −1.0 vs radius), and `e_in(t)` decays near-monotonically. It is not a boundary-stencil artifact and not an unstructured cascade; the floor is set by the linear dispersion speed `c_u = sqrt(α / (4 K_2))`.
 - **What stays open:** this still evolves on a **frozen** cluster lapse (`N(r)` fixed, no live metric backreaction or merger dynamics).
