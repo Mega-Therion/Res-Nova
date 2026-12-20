@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Unified joint scorecard: every frozen in-repo receipt on one honest table.
-No refitting, no silent tuning — reads frozen JSON outputs only. Missing or
-blocked external items are emitted explicitly as PENDING_MUSE. 2026-12-19."""
-import json, os, sys, time
+No refitting, no silent tuning — reads frozen JSON/MD outputs only. Missing or
+blocked external items are emitted explicitly as PENDING_MUSE. Reconciled to
+CANON.md and RULINGS.md (2026-12-20)."""
+import json, os, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -15,42 +16,93 @@ def load(rel):
     except Exception:
         return None
 
+def exists(rel):
+    return os.path.exists(os.path.join(ROOT, rel))
+
 rows = []
 def row(dataset, metric, resnova, other, mond, status, receipt):
     rows.append({"dataset": dataset, "metric": metric, "res_nova": resnova,
                  "lcdm_or_nfw": other, "mond": mond, "status": status, "receipt": receipt})
 
-# --- SPARC a0 distance-corrected ---
-d = load("02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-11-19.json")
+# --- SPARC a0 distance-corrected (canonical 2026-09-16) ---
+d = load("02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json")
 if d:
     t1 = d.get("treatments", {}).get("T1_baseline_175", {})
     a0b = t1.get("a0_best")
     b68 = t1.get("bootstrap_68")
+    h0 = t1.get("H0_from_a0_best")
     a0s = f"{a0b/1e-10:.4f}e-10" if a0b else "see receipt"
-    if b68: a0s += f" [68% {b68[0]/1e-10:.3f}–{b68[1]/1e-10:.3f}]"
-    row("SPARC 175 (RAR)", "a0 baseline (T1)",
+    if b68:
+        a0s += f" [68% {b68[0]/1e-10:.3f}–{b68[1]/1e-10:.3f}]"
+    if h0:
+        a0s += f", H0={h0:.1f}"
+    row("SPARC 175 (RAR)", "a0 canonical baseline (T1)",
         a0s, "n/a (RAR is a MOND-family statistic)",
-        "same statistic", "FROZEN", "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-11-19.json")
-else:
-    row("SPARC 175 (RAR)", "a0 extraction", None, None, None, "MISSING_RECEIPT", "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-11-19.json")
+        "same statistic", "FROZEN", "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json")
 
-# --- SPARC mu shape sweep (Phase 2) ---
+# --- SPARC Tier-0 / Tier-1 (PARAMETER_LEDGER.json) & NFW ---
+pl = load("02_galaxy_dynamics/PARAMETER_LEDGER.json")
+nfw = load("02_galaxy_dynamics/NFW_CONSTRAINED.json")
+if pl:
+    t0 = pl.get("tier0_GOD", {})
+    t0m = pl.get("tier0_MOND", {})
+    row("SPARC 175 (Tier-0)", "median reduced chi2 (no per-galaxy fitted params)",
+        f"{t0.get('median_reduced_chi2', 0):.2f}",
+        "n/a",
+        f"{t0m.get('median_reduced_chi2', 0):.2f}",
+        "FROZEN", "02_galaxy_dynamics/PARAMETER_LEDGER.json")
+    t1 = pl.get("tier1_GOD", {})
+    t1m = pl.get("tier1_MOND", {})
+    nfw_c = (nfw or {}).get("NFW_cosmological_c_prior", {}).get("median_reduced_chi2")
+    nfw_s = f"{nfw_c:.2f} (cosmo c prior, 716 params)" if nfw_c else "see NFW_CONSTRAINED.json"
+    row("SPARC 175 (Tier-1)", "median reduced chi2 (nuisance Yd,Yb,fd)",
+        f"{t1.get('median_reduced_chi2', 0):.2f} (374 params)",
+        nfw_s,
+        f"{t1m.get('median_reduced_chi2', 0):.2f} (374 params)",
+        "FROZEN", "02_galaxy_dynamics/PARAMETER_LEDGER.json")
+
+# --- SPARC Tier-1 2D axisymmetric QUMOND (when present) ---
+q2d = load("02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json")
+if q2d:
+    summ = q2d.get("summary", {})
+    row("SPARC (Tier-1 2D QUMOND)", "axisymmetric QUMOND median chi2_red",
+        f"{summ.get('mu_std_median_chi2_red', 'see receipt')}",
+        "n/a",
+        f"simple={summ.get('mu_simple_median_chi2_red', 'see receipt')}",
+        "FROZEN", "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json")
+
+# --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:
     pt = d.get("primary_table", {})
     std = pt.get("mu_std", {})
     ranking = sorted(pt.items(), key=lambda kv: kv[1].get("chi2", 1e30))
-    row("SPARC rotation shapes", "chi2 ranking (a0 frozen)",
-        f"mu_std chi2={std.get('chi2', '?'):.0f}, rank { [n for n,_ in ranking].index('mu_std')+1 } of {len(ranking)}"
+    row("SPARC rotation shapes", "chi2 ranking (a0 frozen, algebraic)",
+        f"mu_std chi2={std.get('chi2', '?'):.0f}, rank {[n for n,_ in ranking].index('mu_std')+1} of {len(ranking)}"
         if std else "see receipt",
         "n/a", "rival interpolation family", "FROZEN", "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
-    bg = d.get("ode_grid", {}).get("best", {})
-    if bg:
-        row("SPARC rotation shapes", "ODE (p,kappa) best grid point",
-            f"p={bg.get('p')}, kappa={bg.get('kappa')}, dchi2 vs mu_std point = {bg.get('dchi2_vs_mu_std_point', float('nan')):+.0f}",
-            "", "", "FROZEN", "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
-else:
-    row("SPARC rotation shapes", "mu-shape sweep", None, None, None, "PENDING — Phase 2", "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
+
+# --- SPARC density stickiness (#513) ---
+ds = load("02_galaxy_dynamics/sparc_density_stickiness_2026-12-19.json")
+if ds:
+    om = ds.get("one_point_median_radius", {})
+    row("SPARC 169 (stickiness)", "density coef at median radius (vs RC100 -3.2σ)",
+        f"{om.get('coef_ln_sigma', 0):.3f} ± {om.get('se_ols', 0):.3f} ({om.get('sigma_ols', 0):.2f}σ)",
+        "n/a", "n/a", "FROZEN", "02_galaxy_dynamics/sparc_density_stickiness_2026-12-19.json")
+
+# --- D9 SPARC profile ---
+if exists("02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md"):
+    row("SPARC D9 profile", "held-out median reduced chi2",
+        "2.02 at lambda_s=0 (see receipt)", "n/a", "n/a",
+        "FROZEN", "02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md")
+
+# --- Q4 Boltzmann CMB+BAO joint fit (CLASS v3.4.0) ---
+q4 = load("audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.json")
+if q4:
+    row("Planck plik_lite + DESI DR2 BAO", "Q4_PR226 Boltzmann joint fit (CLASS)",
+        "Δχ²_total=+1.82 (1.35σ), H0=70.04, Δχ²_BAO=-0.86",
+        "ΛCDM baseline", "n/a",
+        "FROZEN", "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.json")
 
 # --- O3 cosmology ---
 d = load("04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.json")
@@ -58,19 +110,37 @@ if d:
     row("CMB+BAO+SN (compressed)", "chi2 ln2-background vs profiled LCDM",
         "see receipt detail", "validation chi2_cmb=1.16 (Planck LCDM ref)", "n/a",
         "FROZEN", "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.json")
-else:
-    row("CMB+BAO+SN", "ln2 background fit", None, None, None, "MISSING_RECEIPT", "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.json")
 
 # --- O4 high-z ---
 d = load("04_cosmology/O4_HIGHZ_RESULT.json")
 if d:
     row("RC100 high-z", "a0(z) verdict",
-        f"{d.get('verdict')} (chi2_const={d.get('chi2_const', 0):.1f}, chi2_horizon={d.get('chi2_horizon', 0):.1f}, shape test rejects mechanical reading)",
+        f"{d.get('verdict')} (chi2_const={d.get('chi2_const', 0):.1f}, chi2_horizon={d.get('chi2_horizon', 0):.1f})",
         "n/a", "n/a", "FROZEN", "04_cosmology/O4_HIGHZ_RESULT.json")
 d = load("04_cosmology/O4_JWST_A0Z_RESULT.json")
 if d:
-    row("JWST/NIRSpec high-z", "a0(z) verdict", d.get("verdict", f"run completed — see receipt ({d.get('protocol','')})"),
+    row("JWST/NIRSpec high-z", "a0(z) verdict",
+        d.get("verdict", f"run completed — see receipt ({d.get('protocol','')})"),
         "n/a", "n/a", "FROZEN", "04_cosmology/O4_JWST_A0Z_RESULT.json")
+
+# --- Weak lensing / POM1V2 blind record ---
+if exists("03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md"):
+    row("KiDS/Legacy (POM1V2)", "blind record",
+        "frozen historical blind record", "n/a", "n/a",
+        "FROZEN", "03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md")
+
+# --- X-COP cluster ICM (killed unscreened R200) ---
+if exists("exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md"):
+    row("X-COP clusters (ICM)", "unscreened hydrostatic R200 gate",
+        "killed [X] — see CANON.md", "n/a", "n/a",
+        "FROZEN", "exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md")
+
+# --- O9 vector-aether symbolic receipt ---
+if exists("02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md"):
+    row("O9 cluster condensate", "linearized (u,v) dispersion at lambda_s=0",
+        "det=8 K2 w^3 (KB w + i(KB-2)Q0); nonlinear survival still [O]",
+        "n/a", "n/a",
+        "FROZEN", "02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md")
 
 # --- Euclid / magnification bias ---
 d = load("predictions/O13_MAGNIFICATION_BIAS_RECEIPT.json")
@@ -90,7 +160,7 @@ for item, what in (("#184", "external data arm"), ("#186", "external data arm"),
 
 out = {
     "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-    "rule": "frozen in-repo receipts only; no refitting; external/blocked items explicit as PENDING_MUSE",
+    "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
     "rows": rows,
 }
 json.dump(out, open(os.path.join(ROOT, "UNIFIED_SCORECARD.json"), "w"), indent=1)

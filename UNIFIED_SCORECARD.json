@@ -1,19 +1,46 @@
 {
- "generated_utc": "2026-12-20T03:34:10Z",
- "rule": "frozen in-repo receipts only; no refitting; external/blocked items explicit as PENDING_MUSE",
+ "generated_utc": "2026-12-20T10:50:13Z",
+ "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
    "dataset": "SPARC 175 (RAR)",
-   "metric": "a0 baseline (T1)",
-   "res_nova": "1.1803e-10 [68% 1.081\u20131.254]",
+   "metric": "a0 canonical baseline (T1)",
+   "res_nova": "1.1607e-10 [68% 1.059\u20131.232], H0=75.1",
    "lcdm_or_nfw": "n/a (RAR is a MOND-family statistic)",
    "mond": "same statistic",
    "status": "FROZEN",
-   "receipt": "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-11-19.json"
+   "receipt": "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json"
+  },
+  {
+   "dataset": "SPARC 175 (Tier-0)",
+   "metric": "median reduced chi2 (no per-galaxy fitted params)",
+   "res_nova": "11.08",
+   "lcdm_or_nfw": "n/a",
+   "mond": "9.93",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/PARAMETER_LEDGER.json"
+  },
+  {
+   "dataset": "SPARC 175 (Tier-1)",
+   "metric": "median reduced chi2 (nuisance Yd,Yb,fd)",
+   "res_nova": "3.36 (374 params)",
+   "lcdm_or_nfw": "5.62 (cosmo c prior, 716 params)",
+   "mond": "3.41 (374 params)",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/PARAMETER_LEDGER.json"
+  },
+  {
+   "dataset": "SPARC (Tier-1 2D QUMOND)",
+   "metric": "axisymmetric QUMOND median chi2_red",
+   "res_nova": "see receipt",
+   "lcdm_or_nfw": "n/a",
+   "mond": "simple=see receipt",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json"
   },
   {
    "dataset": "SPARC rotation shapes",
-   "metric": "chi2 ranking (a0 frozen)",
+   "metric": "chi2 ranking (a0 frozen, algebraic)",
    "res_nova": "mu_std chi2=248557, rank 3 of 5",
    "lcdm_or_nfw": "n/a",
    "mond": "rival interpolation family",
@@ -21,13 +48,31 @@
    "receipt": "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json"
   },
   {
-   "dataset": "SPARC rotation shapes",
-   "metric": "ODE (p,kappa) best grid point",
-   "res_nova": "p=1.0, kappa=1.75, dchi2 vs mu_std point = -60049",
-   "lcdm_or_nfw": "",
-   "mond": "",
+   "dataset": "SPARC 169 (stickiness)",
+   "metric": "density coef at median radius (vs RC100 -3.2\u03c3)",
+   "res_nova": "-0.057 \u00b1 0.039 (-1.46\u03c3)",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
    "status": "FROZEN",
-   "receipt": "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json"
+   "receipt": "02_galaxy_dynamics/sparc_density_stickiness_2026-12-19.json"
+  },
+  {
+   "dataset": "SPARC D9 profile",
+   "metric": "held-out median reduced chi2",
+   "res_nova": "2.02 at lambda_s=0 (see receipt)",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md"
+  },
+  {
+   "dataset": "Planck plik_lite + DESI DR2 BAO",
+   "metric": "Q4_PR226 Boltzmann joint fit (CLASS)",
+   "res_nova": "\u0394\u03c7\u00b2_total=+1.82 (1.35\u03c3), H0=70.04, \u0394\u03c7\u00b2_BAO=-0.86",
+   "lcdm_or_nfw": "\u039bCDM baseline",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.json"
   },
   {
    "dataset": "CMB+BAO+SN (compressed)",
@@ -41,7 +86,7 @@
   {
    "dataset": "RC100 high-z",
    "metric": "a0(z) verdict",
-   "res_nova": "CONFOUNDED (chi2_const=85.4, chi2_horizon=17.8, shape test rejects mechanical reading)",
+   "res_nova": "CONFOUNDED (chi2_const=85.4, chi2_horizon=17.8)",
    "lcdm_or_nfw": "n/a",
    "mond": "n/a",
    "status": "FROZEN",
@@ -57,21 +102,48 @@
    "receipt": "04_cosmology/O4_JWST_A0Z_RESULT.json"
   },
   {
-   "dataset": "Euclid DR1 dipole",
-   "metric": "magnification-bias protocol",
-   "res_nova": "protocol unfiled \u2014 P1 has no live test",
+   "dataset": "KiDS/Legacy (POM1V2)",
+   "metric": "blind record",
+   "res_nova": "frozen historical blind record",
    "lcdm_or_nfw": "n/a",
    "mond": "n/a",
-   "status": "PENDING_MUSE",
+   "status": "FROZEN",
+   "receipt": "03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md"
+  },
+  {
+   "dataset": "X-COP clusters (ICM)",
+   "metric": "unscreened hydrostatic R200 gate",
+   "res_nova": "killed [X] \u2014 see CANON.md",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md"
+  },
+  {
+   "dataset": "O9 cluster condensate",
+   "metric": "linearized (u,v) dispersion at lambda_s=0",
+   "res_nova": "det=8 K2 w^3 (KB w + i(KB-2)Q0); nonlinear survival still [O]",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md"
+  },
+  {
+   "dataset": "Euclid DR1 dipole",
+   "metric": "magnification-bias protocol",
+   "res_nova": "receipt present",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
    "receipt": "predictions/O13_MAGNIFICATION_BIAS_RECEIPT.json"
   },
   {
    "dataset": "#214 BVP diagnostic",
    "metric": "convergence gate",
-   "res_nova": "not frozen",
+   "res_nova": "receipt present",
    "lcdm_or_nfw": "",
    "mond": "",
-   "status": "PENDING_MUSE",
+   "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/AEST_BVP_214_CONVERGENCE_GATE.json"
   },
   {

@@ -27,8 +27,8 @@ Full specification: `COMMON_ACTION_SPEC_2026-12-17.md` (Phase-B contract, BLK-33
 | ℱ(𝒴,𝒬) | free function of two scalars; explicit 𝔽* member constructed | constitutive input | F* construction |
 | K_B | aether coupling; c_T=c + PPN α₁=−2K_B ⇒ \|K_B\| ≲ 5×10⁻⁵ | constrained [P bound cited] | D8 tensor-speed chain |
 | λ_s | scalar-tracking slope, galactic normalization | model parameter [C] | cluster/BVP machinery |
-| **a₀** | **1.1803×10⁻¹⁰ m/s²** baseline T1, 68% [1.081–1.254] — **empirical input, not derived** | [INPUT] | `02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-11-19.json` |
-| μ_std(x) = x/√(1+x²) | galaxy interpolation — **adopted constitutive input**; NOT preferred by SPARC shapes under algebraic inversion (see §3, row G2) | [INPUT] | `02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json` |
+| **a₀** | **1.1607×10⁻¹⁰ m/s²** baseline T1, 68% [1.059–1.232], implies H₀ = 75.1 km s⁻¹ Mpc⁻¹ — **empirical input, not derived** | [A] | `02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json` (`CANON.md`) |
+| μ_std(x) = x/√(1+x²) | galaxy interpolation — **adopted constitutive input** (R2); NOT preferred by SPARC shapes under algebraic inversion (see §3, row G2) | [A] | `02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json`, `RULINGS.md` R2 |
 | ã₀ = (1+λ_s)a₀ | tracking scale | derived [D] | action spec |
 | G̃ = (1−K_B/2)Ĝ | bare vs quasistatic Newton constant | derived [D] | action spec |
 | a₀ = cH₀/(2π) | numerical coincidence live, NOT a derivation — KMS cancellation returned a = cH; R′-1/R′-2 derivation routes all dead (O1 wall) | [O] exactly one axiom deep | named-opens ledger |
@@ -39,20 +39,24 @@ Full specification: `COMMON_ACTION_SPEC_2026-12-17.md` (Phase-B contract, BLK-33
 
 | # | Dataset | Result | Tag | Frozen receipt |
 |---|---|---|---|---|
-| G1 | SPARC 175 RAR | a₀ = 1.1803e-10 [1.081–1.254] baseline T1 | [D] | A0_DISTANCE_CORRECTED_2026-11-19.json |
+| G1 | SPARC 175 RAR | a₀ = 1.1607e-10 [1.059–1.232] baseline T1, H₀ = 75.1 | [D] | A0_DISTANCE_CORRECTED_2026-09-16.json (`CANON.md`) |
+| G1b | SPARC Tier-0 / Tier-1 | Tier-0 median χ²_red = 11.08 (no per-galaxy fitted); Tier-1 1D median = 3.36 (374 nuisance) vs MOND 3.41, NFW cosmo-c 5.62 (716 params); D9 held-out = 2.02 at λ_s=0 | [D] | PARAMETER_LEDGER.json, NFW_CONSTRAINED.json, D9_SPARC_PROFILE_2026-12-01.md |
+| G1c | SPARC Tier-1 2D QUMOND | axisymmetric QUMOND (`canon_tier1_374`, 171 gal): `mu_std` med χ²_red = 3.695 vs `mu_simple` 3.378 (Δχ² = −2367.4, 104/171 wins, 95% CI [−4138.0, −877.5]); `li2018_545_clean_Q12_inc30` (149 gal): `mu_std` 2.347 vs `mu_simple` 2.261 (Δχ² = −1586.0, 95/149 wins, 95% CI [−3216.5, −282.2]) | [D] | SPARC_TIER1_QUMOND_2D.json |
+| G1d | SPARC 169 stickiness | median-radius density coef −0.057 ± 0.039 (−1.46σ; no SPARC detection vs RC100 −3.2σ) | [D] | sparc_density_stickiness_2026-12-19.json (PR #513) |
 | G2 | SPARC rotation shapes | **μ_std NOT preferred**: χ²(mu_std)=248557 vs mu_simple 191898, mu_exp 215620; ODE grid best (p,κ)=(1.0,1.75), Δχ²=−60049; χ²_red~57–80 ⇒ systematics-dominated, relative values only | [D] | SPARC_MU_SHAPE_SWEEP.json (PR #531) |
+| C0 | Q4 Boltzmann CMB+BAO (CLASS) | 626-bin Planck `plik_lite_v22_TTTEEE` + DESI DR2 BAO on `Q4_PR226_running_lam_with_CDM`: Δχ²_total = +1.82 (1.35σ), H₀ = 70.04, Δχ²_BAO = −0.86 | [D] | audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.json |
 | C1 | CMB+BAO+SN compressed | ln² background fit run complete; Planck validation R=1.7496, l_A=301.55, χ²_cmb=1.16 | [D] | O3_LN2_CMB_BAO_SN_2026-11-25.json |
 | C2 | AeST background fit | joint-allowed window: w₀ ~ 3×10⁻⁸–10⁻⁷, μ⁻¹ ~ 1–1.8 Mpc, r ~ 10⁻³–3×10⁻³; scalar occupies CDM slot | [D] | KQ_AEST_BACKGROUND_FIT_2026-12-19.md |
 | H1 | RC100 high-z a₀(z) | **CONFOUNDED** — χ²_const=85.4 vs χ²_horizon=17.8, Δχ²=67.6 (8.2σ), shape test rejects mechanical reading | [D] | O4_HIGHZ_RESULT.json |
 | H2 | JWST/NIRSpec a₀(z) | run completed — verdict in receipt; 2-bin shape statistic consistent with both readings | [D] | O4_JWST_A0Z_RESULT.json |
-| L1 | KiDS/GAMA weak lensing | protocol active, data arm pending (POM1V2 blind receipt historical) | [O] | protocol PR #529 |
+| L1 | KiDS/GAMA weak lensing | POM1V2 blind record frozen; protocol PR #529 active, new data arm pending | [O] | POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md, protocol PR #529 |
 | L2 | Euclid DR1 dipole | **protocol unfiled — no live test**; the 12.34% forecast number is WITHHELD pending exact mask/area-weighting/estimator in-repo | [O] | PENDING_MUSE |
-| B1 | Bullet Cluster | baryon-only sector fails algebraically (structure, not artifact); sole in-action carrier = oscillating condensate IF it survives clustered; survival undecided — merger sim unlicensed | [O] | BULLET_RHO_X_DECISION.md (PRs #530, #533) |
+| B1 | Bullet Cluster | baryon-only sector fails algebraically (structure, not artifact); unscreened hydrostatic R₂₀₀ killed [X] (`GATE2_XCOP_MEASURED_ICM.md`); linearized (u,v) dispersion checked [D] (`O9_VECTOR_AETHER_WELL_2026-12-20.md`); nonlinear condensate survival undecided — merger sim unlicensed | [O] | BULLET_RHO_X_DECISION.md (PRs #530, #533) |
 | N1 | #214 BVP diagnostic | convergence gate not frozen | [O] | PENDING_MUSE |
 | X1 | #184 / #186 / #187 | external data arms | [O] | PENDING_MUSE |
 | Q1 | K(Q) nonlinear stability | condensate perturbations: saturation boundary k_sat ∈ (0.3, 0.35) Mpc⁻¹, k_sat/μ ≈ 1.2–1.4; high-k escape-from-oscillation; envelope decay confirmed at k=0.3 (10.65→5.53→0.57→0.18) | [D] | PR #528 |
 | Q2 | FLRW scalar dispersion | no expansion renormalization at a>0.1 (merged) | [D] | #517 |
-| F1 | Lean 4 formalization | SZ standard-embedding slice, weak-field condensate, vector-shell coincidence — machine-checked | [P] | lean CI gate (verify_all_proofs.sh) |
+| F1 | Lean 4 formalization | SZ standard-embedding slice, weak-field condensate, vector-shell coincidence, `FirstRungOrder.lean` (R10), `SMGaugeFromSU5.lean` / `AGLPIndex.lean` / `MuTermDiscreteSymmetry.lean` (`CANON.md` Line 9) — machine-checked | [P] | lean CI gate (verify_all_proofs.sh), `06_unification_and_spin/sm_from_itt_2026-12-01/` |
 
 Aggregate view: `UNIFIED_SCORECARD.md` — generated from frozen receipts only, no refitting (PR #532).
 
@@ -97,7 +101,7 @@ calculation; its threshold is not a measured cluster boundary.
 | O1/O3 wall | constitutive boost-invariance: four derivation routes dead, residual = one named symmetry axiom; does finite-λs dual-channel regulate lim_{𝒴→0} ℱ_𝒴𝒴=∞ while preserving μ_std in the galactic band | axiom either proved or accepted as the theory's one input |
 | O4 | does S_m uniquely select SM Higgs (crossover caveat) or require singlet-extended BSM scalar for sharp first-order transition | potential/transition order derived from action first |
 | O9 | condensate survival in deep wells (Instrument A, PR #533) | pre-registered KILL/SURVIVE criteria |
-| O11 | covariant completion of tidal screen; C=0.579125 or C_P/C_F/1/√3 from symmetry | derivation, not fit |
+| O11 | covariant completion of tidal screen; withdrawn under `RULINGS.md` R1/R12 (Cassini/solar-system screening is not a gate on μ_std) | [X] withdrawn |
 | O14 | halted pending 3+10 removal mechanism | removal mechanism or scope-down |
 
 Everything else is closed, rescoped, parked, protocol-filed, or dispatched externally.
