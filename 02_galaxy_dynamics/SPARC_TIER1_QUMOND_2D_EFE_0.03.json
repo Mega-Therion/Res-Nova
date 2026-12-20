@@ -1,0 +1,353 @@
+{
+  "benchmark": "SPARC_TIER1_2D_AXISYMMETRIC_QUMOND",
+  "separation_notice": "Strictly Tier-1 (nuisance-marginalized) track. Never merge or conflate with Tier-0 zero-parameter statistics (Strict-135 vs Nuisance-175 Separation Protocol).",
+  "a0_canon_m_s2": 1.1607e-10,
+  "thickness_h": 0.15,
+  "quadrature_n": 48,
+  "manifest_verification": {
+    "manifest_path": "VERIFICATION_RUN_001/02_sparc_strict_135/RAW_DATA_MANIFEST.sha256",
+    "manifest_sha256": "e78c1d6883a7843ca69a6a6f23ebad228e4a362c4861e9cd81a01c43fae9a4e7",
+    "manifest_sha256_matches_2026_11_19_receipt": true,
+    "expected_files": 175,
+    "actual_files": 175,
+    "missing_files": [],
+    "extra_files": [],
+    "sha256_mismatches": []
+  },
+  "spherical_1d_tier1_controls": {
+    "mu_std_horizon_a0_median_red_chi2": 3.3600671420816277,
+    "mu_std_canon_a0_median_red_chi2": 3.406488022411002,
+    "mu_std_canon_a0_total_chi2_with_priors": 18123.51534386822
+  },
+  "canon_tier1_374_all_171": {
+    "n_galaxies": 171,
+    "n_points": 3375,
+    "n_nuisance_parameters": 374,
+    "models": {
+      "mu_std": {
+        "total_chi2": 20204.18185327635,
+        "median_reduced_chi2": 3.6273854458860177,
+        "mean_reduced_chi2": 6.625597237136349,
+        "aggregate_chi2_per_point": 5.986424252822622,
+        "galaxies_under_red_1": 27,
+        "galaxies_under_red_2": 42,
+        "median_Upsilon_disk": 0.6514274695558778
+      },
+      "mu_simple": {
+        "total_chi2": 17963.056481459338,
+        "median_reduced_chi2": 3.2745821164972564,
+        "mean_reduced_chi2": 6.041799124046811,
+        "aggregate_chi2_per_point": 5.322387105617581,
+        "galaxies_under_red_1": 27,
+        "galaxies_under_red_2": 52,
+        "median_Upsilon_disk": 0.5641033645477501
+      },
+      "mu_rar": {
+        "total_chi2": 18055.065041689646,
+        "median_reduced_chi2": 3.3163822893995265,
+        "mean_reduced_chi2": 6.0855046244122795,
+        "aggregate_chi2_per_point": 5.349648901241377,
+        "galaxies_under_red_1": 27,
+        "galaxies_under_red_2": 52,
+        "median_Upsilon_disk": 0.5750132773622935
+      },
+      "mu_exp": {
+        "total_chi2": 19296.638138425376,
+        "median_reduced_chi2": 3.3680190245918773,
+        "mean_reduced_chi2": 6.426822502992807,
+        "aggregate_chi2_per_point": 5.717522411385296,
+        "galaxies_under_red_1": 26,
+        "galaxies_under_red_2": 48,
+        "median_Upsilon_disk": 0.6348342405658625
+      },
+      "1,1.75": {
+        "total_chi2": 18113.131249237285,
+        "median_reduced_chi2": 3.292033231329646,
+        "mean_reduced_chi2": 6.0955090248928805,
+        "aggregate_chi2_per_point": 5.366853703477714,
+        "galaxies_under_red_1": 28,
+        "galaxies_under_red_2": 52,
+        "median_Upsilon_disk": 0.579084284758282
+      }
+    },
+    "pairwise_vs_mu_std": {
+      "mu_simple_minus_mu_std": {
+        "delta_total_chi2": -2241.1253718170105,
+        "median_galaxy_delta_chi2": -3.1084681658432416,
+        "median_galaxy_delta_reduced_chi2": -0.201271292407049,
+        "rival_wins_galaxies": 105,
+        "mu_std_wins_galaxies": 66,
+        "bootstrap_95ci_total_chi2": [
+          -3892.4426432627197,
+          -2192.9173100581042,
+          -843.3583182174156
+        ],
+        "delta_without_top3_rival_leverage": -1168.6655330722767
+      },
+      "mu_rar_minus_mu_std": {
+        "delta_total_chi2": -2149.116811586703,
+        "median_galaxy_delta_chi2": -2.8047970281911603,
+        "median_galaxy_delta_reduced_chi2": -0.19739085974392845,
+        "rival_wins_galaxies": 107,
+        "mu_std_wins_galaxies": 64,
+        "bootstrap_95ci_total_chi2": [
+          -3842.9772554785745,
+          -2107.5356389699973,
+          -746.3916552836131
+        ],
+        "delta_without_top3_rival_leverage": -1094.1744361166443
+      },
+      "mu_exp_minus_mu_std": {
+        "delta_total_chi2": -907.5437148509725,
+        "median_galaxy_delta_chi2": -0.7702441365448891,
+        "median_galaxy_delta_reduced_chi2": -0.060216375523723276,
+        "rival_wins_galaxies": 103,
+        "mu_std_wins_galaxies": 68,
+        "bootstrap_95ci_total_chi2": [
+          -1903.8265554347188,
+          -877.7945311749952,
+          -83.8287970027342
+        ],
+        "delta_without_top3_rival_leverage": -328.04414976876774
+      },
+      "1,1.75_minus_mu_std": {
+        "delta_total_chi2": -2091.0506040390646,
+        "median_galaxy_delta_chi2": -2.609613743346385,
+        "median_galaxy_delta_reduced_chi2": -0.1804180738507264,
+        "rival_wins_galaxies": 109,
+        "mu_std_wins_galaxies": 62,
+        "bootstrap_95ci_total_chi2": [
+          -3654.706452621273,
+          -2055.7408825889197,
+          -790.4549531940407
+        ],
+        "delta_without_top3_rival_leverage": -1095.9398479707431
+      }
+    }
+  },
+  "li2018_545_all_171": {
+    "n_galaxies": 171,
+    "n_points": 3375,
+    "n_nuisance_parameters": 545,
+    "models": {
+      "mu_std": {
+        "total_chi2": 17845.780891485203,
+        "median_reduced_chi2": 2.2688953949602424,
+        "mean_reduced_chi2": 4.6601311026511825,
+        "aggregate_chi2_per_point": 5.287638782662283,
+        "galaxies_under_red_1": 40,
+        "galaxies_under_red_2": 71,
+        "median_Upsilon_disk": 0.6236869145108329
+      },
+      "mu_simple": {
+        "total_chi2": 16352.562191448042,
+        "median_reduced_chi2": 2.143701562734111,
+        "mean_reduced_chi2": 4.354056960271539,
+        "aggregate_chi2_per_point": 4.845203612280901,
+        "galaxies_under_red_1": 42,
+        "galaxies_under_red_2": 84,
+        "median_Upsilon_disk": 0.5513104065522576
+      },
+      "mu_rar": {
+        "total_chi2": 16310.955481224093,
+        "median_reduced_chi2": 2.1533032920684856,
+        "mean_reduced_chi2": 4.368824966535087,
+        "aggregate_chi2_per_point": 4.832875698140472,
+        "galaxies_under_red_1": 42,
+        "galaxies_under_red_2": 83,
+        "median_Upsilon_disk": 0.5682904614065403
+      },
+      "mu_exp": {
+        "total_chi2": 16999.953023346126,
+        "median_reduced_chi2": 2.2951497683696136,
+        "mean_reduced_chi2": 4.521097628428959,
+        "aggregate_chi2_per_point": 5.037023118028482,
+        "galaxies_under_red_1": 39,
+        "galaxies_under_red_2": 77,
+        "median_Upsilon_disk": 0.6214607818788948
+      },
+      "1,1.75": {
+        "total_chi2": 16348.006472948202,
+        "median_reduced_chi2": 2.166245542909494,
+        "mean_reduced_chi2": 4.36812819989578,
+        "aggregate_chi2_per_point": 4.84385376976243,
+        "galaxies_under_red_1": 42,
+        "galaxies_under_red_2": 84,
+        "median_Upsilon_disk": 0.572227208760948
+      }
+    },
+    "pairwise_vs_mu_std": {
+      "mu_simple_minus_mu_std": {
+        "delta_total_chi2": -1493.2187000371628,
+        "median_galaxy_delta_chi2": -1.3216484248941693,
+        "median_galaxy_delta_reduced_chi2": -0.08128145717905177,
+        "rival_wins_galaxies": 109,
+        "mu_std_wins_galaxies": 62,
+        "bootstrap_95ci_total_chi2": [
+          -3034.5429020232054,
+          -1437.6603875158494,
+          -267.6903811715015
+        ],
+        "delta_without_top3_rival_leverage": -558.7048235599789
+      },
+      "mu_rar_minus_mu_std": {
+        "delta_total_chi2": -1534.825410261111,
+        "median_galaxy_delta_chi2": -1.7137046826874371,
+        "median_galaxy_delta_reduced_chi2": -0.09019498329933873,
+        "rival_wins_galaxies": 107,
+        "mu_std_wins_galaxies": 64,
+        "bootstrap_95ci_total_chi2": [
+          -3130.3966851200767,
+          -1483.19262734958,
+          -276.5802866636674
+        ],
+        "delta_without_top3_rival_leverage": -589.5926758769663
+      },
+      "mu_exp_minus_mu_std": {
+        "delta_total_chi2": -845.8278681390786,
+        "median_galaxy_delta_chi2": -0.40852068827584276,
+        "median_galaxy_delta_reduced_chi2": -0.029420106422782144,
+        "rival_wins_galaxies": 103,
+        "mu_std_wins_galaxies": 68,
+        "bootstrap_95ci_total_chi2": [
+          -1807.4024890288026,
+          -813.6885025562849,
+          -76.50315360944211
+        ],
+        "delta_without_top3_rival_leverage": -267.04053307782067
+      },
+      "1,1.75_minus_mu_std": {
+        "delta_total_chi2": -1497.7744185370016,
+        "median_galaxy_delta_chi2": -1.5963005402938606,
+        "median_galaxy_delta_reduced_chi2": -0.09281442368311676,
+        "rival_wins_galaxies": 110,
+        "mu_std_wins_galaxies": 61,
+        "bootstrap_95ci_total_chi2": [
+          -2963.4859950577397,
+          -1451.4689969038857,
+          -328.8272310161448
+        ],
+        "delta_without_top3_rival_leverage": -616.1019914736753
+      }
+    }
+  },
+  "li2018_545_clean_Q12_inc30": {
+    "n_galaxies": 149,
+    "n_points": 3152,
+    "n_nuisance_parameters": 478,
+    "models": {
+      "mu_std": {
+        "total_chi2": 17073.44330392182,
+        "median_reduced_chi2": 2.310083349223742,
+        "mean_reduced_chi2": 4.7834571591731665,
+        "aggregate_chi2_per_point": 5.41670155581276,
+        "galaxies_under_red_1": 35,
+        "galaxies_under_red_2": 60,
+        "median_Upsilon_disk": 0.6678356765967514
+      },
+      "mu_simple": {
+        "total_chi2": 15613.99449745717,
+        "median_reduced_chi2": 2.286122118114047,
+        "mean_reduced_chi2": 4.437192548274266,
+        "aggregate_chi2_per_point": 4.953678457315092,
+        "galaxies_under_red_1": 38,
+        "galaxies_under_red_2": 71,
+        "median_Upsilon_disk": 0.555140611040779
+      },
+      "mu_rar": {
+        "total_chi2": 15580.710770826587,
+        "median_reduced_chi2": 2.2297031206575295,
+        "mean_reduced_chi2": 4.461379260833738,
+        "aggregate_chi2_per_point": 4.943118899373917,
+        "galaxies_under_red_1": 38,
+        "galaxies_under_red_2": 70,
+        "median_Upsilon_disk": 0.5797325695975419
+      },
+      "mu_exp": {
+        "total_chi2": 16264.758154224453,
+        "median_reduced_chi2": 2.338651838965503,
+        "mean_reduced_chi2": 4.644116624192107,
+        "aggregate_chi2_per_point": 5.160139008319941,
+        "galaxies_under_red_1": 35,
+        "galaxies_under_red_2": 66,
+        "median_Upsilon_disk": 0.650481744318848
+      },
+      "1,1.75": {
+        "total_chi2": 15612.682282930185,
+        "median_reduced_chi2": 2.223129487192924,
+        "mean_reduced_chi2": 4.458656396538063,
+        "aggregate_chi2_per_point": 4.953262145599678,
+        "galaxies_under_red_1": 38,
+        "galaxies_under_red_2": 71,
+        "median_Upsilon_disk": 0.5772869747991434
+      }
+    },
+    "pairwise_vs_mu_std": {
+      "mu_simple_minus_mu_std": {
+        "delta_total_chi2": -1459.4488064646503,
+        "median_galaxy_delta_chi2": -1.8356718980958195,
+        "median_galaxy_delta_reduced_chi2": -0.10138298632607395,
+        "rival_wins_galaxies": 95,
+        "mu_std_wins_galaxies": 54,
+        "bootstrap_95ci_total_chi2": [
+          -2972.464604753873,
+          -1403.6378374786805,
+          -240.76992552961326
+        ],
+        "delta_without_top3_rival_leverage": -524.9349299874659
+      },
+      "mu_rar_minus_mu_std": {
+        "delta_total_chi2": -1492.732533095234,
+        "median_galaxy_delta_chi2": -2.153647283585677,
+        "median_galaxy_delta_reduced_chi2": -0.1142043779967239,
+        "rival_wins_galaxies": 93,
+        "mu_std_wins_galaxies": 56,
+        "bootstrap_95ci_total_chi2": [
+          -3059.1079479144664,
+          -1446.6534667559463,
+          -233.8836064528705
+        ],
+        "delta_without_top3_rival_leverage": -547.4997987110894
+      },
+      "mu_exp_minus_mu_std": {
+        "delta_total_chi2": -808.6851496973666,
+        "median_galaxy_delta_chi2": -0.4608961430304541,
+        "median_galaxy_delta_reduced_chi2": -0.02948575143635357,
+        "rival_wins_galaxies": 89,
+        "mu_std_wins_galaxies": 60,
+        "bootstrap_95ci_total_chi2": [
+          -1780.8769551087175,
+          -771.0987860191337,
+          -20.66024007179877
+        ],
+        "delta_without_top3_rival_leverage": -229.89781463610848
+      },
+      "1,1.75_minus_mu_std": {
+        "delta_total_chi2": -1460.7610209916352,
+        "median_galaxy_delta_chi2": -1.9206637603922125,
+        "median_galaxy_delta_reduced_chi2": -0.09962638644073096,
+        "rival_wins_galaxies": 96,
+        "mu_std_wins_galaxies": 53,
+        "bootstrap_95ci_total_chi2": [
+          -2941.6502878543083,
+          -1417.5161920150827,
+          -303.67021592386914
+        ],
+        "delta_without_top3_rival_leverage": -579.0885939283089
+      }
+    }
+  },
+  "efe": {
+    "eta": 0.03,
+    "screening_form": "nu_eff = 1 + S_i (nu - 1),  S_i = 1 - mu_i(eta)  per candidate law",
+    "S_per_model": {
+      "mu_std": 0.970013490894329,
+      "mu_simple": 0.970873786407767,
+      "mu_rar": 0.9708717132523309,
+      "mu_exp": 0.9704455335485082,
+      "1,1.75": 0.9707681821470692
+    },
+    "scope": "scalar suppression (uniform external field); nonspherical quadrupole EFE out of scope",
+    "obligation": "O15 / R15 registered refit"
+  }
+}

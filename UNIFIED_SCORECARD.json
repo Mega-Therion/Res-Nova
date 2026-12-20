@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T12:37:09Z",
+ "generated_utc": "2026-12-20T18:44:08Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -37,6 +37,15 @@
    "mond": "simple=see receipt",
    "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json"
+  },
+  {
+   "dataset": "O15 EFE-inclusive Tier-1 refit",
+   "metric": "rival deficit vs uniform external field eta",
+   "res_nova": "reproduced at every eta <= 0.3, amplified ~2x at eta=0.3",
+   "lcdm_or_nfw": "mu_std superseded (R16)",
+   "mond": "law slot vacant; map flagged",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D_EFE.md"
   },
   {
    "dataset": "SPARC rotation shapes",
