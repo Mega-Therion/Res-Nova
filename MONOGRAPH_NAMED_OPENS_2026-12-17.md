@@ -86,6 +86,17 @@ A "named open" is closed-loop epistemics: the problem is stated, the evidence st
 
 ---
 
+## O15 — SPARC Tier-1 μ-shape deficit (`MU_SPARC_TIER1_DEFICIT`)  `[named open — anomaly under R15, falsification trigger armed]`
+
+- **Filed:** 2026-12-20 by devin, per `RULINGS.md` R15.
+- **The deficit:** in Tier-1 2D axisymmetric QUMOND with (Yd, Yb, fd, inc) marginalized, `mu_simple`, `mu_rar`, and `(1, 1.75)` each beat `mu_std` — Δχ² ∈ [−2367, −1586] across `canon_tier1_374_all_171`, `li2018_545_all_171`, `li2018_545_clean_Q12_inc30`; 95% galaxy-bootstrap CIs strictly exclude zero; 95–109 wins of 149–171. Receipts: `02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json`, `02_galaxy_dynamics/MU_STD_VS_SIMPLE_RULING_MEMO_2026-12-20.md`.
+- **Dual hypothesis:** (a) the rapidity-derived μ-shape fails in the weak-field interior; (b) the fits omit the external field — R12 places host fields outside the galaxy law — so part of the gap measures missing pipeline physics, not the μ-shape.
+- **Falsification trigger (armed by R15):** `μ_std` moves to superseded and the postulate-to-galaxy-law map is flagged for correction if EITHER EFE-inclusive Tier-1 refits reproduce the deficit, OR a single rival wins uniquely across all protocols AND its scalar-channel κ(s) is derived in-corpus.
+- **Registered obligation:** the EFE-inclusive Tier-1 refit — an obligation, not a footnote.
+- **Counter-receipt on `μ_std`'s side:** the cosh-Z scalar-channel constitutive splits `retention_1mpc` 0.166 vs ~0.12 at t = 306.6 Mpc (~3.1× drift floor), preferring the channel `μ_std` implies (`02_galaxy_dynamics/O9_MU_DISCRIMINATOR_SCOPE.md`).
+
+---
+
 ## Ledger status
 
 **2026-12-20 cross-check [D], no promotion.** O1/O3: the pooled
@@ -113,6 +124,7 @@ problem. The two O5 headings above describe one numbered item.
 | O12 | High-z a₀ confounders | dispatched to Muse — independent high-z/low-z control run, RC100 selection function, EFE split, MUSE-DARK III reconciliation |
 | O13 | P1 dipole live test | protocol filed (PR #529: `predictions/PREREG_O13_MAGNIFICATION_BIAS_2026-12-19.md`); Euclid DR1 execution dispatched to Muse |
 | O14 | Spin^c generation sector | named open — derivation (L1/L2 lockings, surplus-singlet removal, `2+1 → 1+1+1` breaking, `CP²` physical status) |
+| O15 | SPARC μ-shape deficit | named open — anomaly under R15 (`μ_std` retained); falsification trigger armed; EFE-inclusive Tier-1 refit obligated |
 
 **Rule:** every item above carries its own closure condition. The monograph is complete *as a research framework* when this ledger exists and is cited — per the joint title ceiling, "unresolved conjectural extensions" is a category the document owns, not hides.
 

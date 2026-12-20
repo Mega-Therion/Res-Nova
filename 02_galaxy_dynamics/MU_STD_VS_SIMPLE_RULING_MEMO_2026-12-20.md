@@ -1,7 +1,7 @@
 # Proposed Ruling Memo — `μ_std` vs `μ_simple` / `μ_rar` on SPARC
 
 **Date:** 2026-12-20
-**Status:** **Proposed** — requires R.W. Yett ratification before modifying `RULINGS.md` (per `RULINGS.md` R8).
+**Status:** **Ruled — Option A**, R.W. Yett 2026-12-20. Recorded as `RULINGS.md` **R15**; deficit registered as named open anomaly **O15** in `MONOGRAPH_NAMED_OPENS_2026-12-17.md`.
 
 ## 1. Finite-`λ_s` Does Not Rescue `μ_std`
 
@@ -17,7 +17,8 @@ In full **Tier-1 2D axisymmetric QUMOND** with nuisance marginalization (`Yd, Yb
 | `li2018_545_all_171` | 171 | 2.342 | **2.155** | **−1617.1** | 109 / 171 | `[−3266.1, −302.7]` |
 | `li2018_545_clean_Q12_inc30` | 149 | 2.347 | **2.261** | **−1586.0** | 95 / 149 | `[−3216.5, −282.2]` |
 
-## 3. Options for R.W. Yett
+## 3. Decision — Option A ratified (2026-12-20)
 
-- **Option A — Retain `μ_std` as declared input (status quo):** Preserves the `PostulateReduction.lean` rapidity postulate (`x = sinh ψ`), explicitly noting in `PAPER_CORE.md` that `μ_simple`/`μ_rar` are empirically preferred on SPARC 2D QUMOND.
-- **Option B — Adopt `μ_simple` or `μ_rar` as the galaxy input:** Improves SPARC 2D QUMOND χ² by `~1600–2400`, but breaks the exact rapidity-postulate correspondence (`PostulateReduction.lean`).
+`μ_std` is retained as the adopted interpolation law; `PAPER_CORE.md` (G1c, G2) explicitly records that `μ_simple`/`μ_rar` are empirically preferred on SPARC 2D QUMOND. The deficit is registered as named open anomaly **O15 (`MU_SPARC_TIER1_DEFICIT`)** with dual hypothesis and an armed falsification trigger; the EFE-inclusive Tier-1 refit is a registered obligation. Option B was declined: the evidence selects no unique rival (three shapes each beat `μ_std`), none carries an in-corpus derivation, and the honest form of B — re-deriving the postulate to yield a rival — is work that does not exist.
+
+**Ratification:** R.W. Yett, 2026-12-20, by delegated advanced-modus dialectic with Chyren concurrence ("retain mu_std, and register the SPARC deficit as a named, unresolved anomaly rather than resolving it by adoption … the ruling must carry [the anomaly registration and EFE refit] as obligations with a trigger"). Executed by devin.
