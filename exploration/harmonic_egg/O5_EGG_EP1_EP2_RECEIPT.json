@@ -1,0 +1,109 @@
+{
+  "protocol_id": "RN-EGG-O5-2026-12-19",
+  "status": "PROTOCOL_FILED_NUMERIC_BENCHMARKS",
+  "ep1_sgwb_benchmarks": [
+    {
+      "label": "EW_beta1",
+      "T_star_GeV": 100.0,
+      "g_star": 106.75,
+      "beta_over_H": 1.0,
+      "f_star_Hz": 2.6e-05
+    },
+    {
+      "label": "EW_beta10",
+      "T_star_GeV": 100.0,
+      "g_star": 106.75,
+      "beta_over_H": 10.0,
+      "f_star_Hz": 0.00026
+    },
+    {
+      "label": "EW_beta100",
+      "T_star_GeV": 100.0,
+      "g_star": 106.75,
+      "beta_over_H": 100.0,
+      "f_star_Hz": 0.0026
+    },
+    {
+      "label": "EW_500GeV_beta10",
+      "T_star_GeV": 500.0,
+      "g_star": 106.75,
+      "beta_over_H": 10.0,
+      "f_star_Hz": 0.0013
+    },
+    {
+      "label": "TeV_beta100",
+      "T_star_GeV": 1000.0,
+      "g_star": 106.75,
+      "beta_over_H": 100.0,
+      "f_star_Hz": 0.026
+    },
+    {
+      "label": "QCD_100MeV_beta10",
+      "T_star_GeV": 0.1,
+      "g_star": 17.25,
+      "beta_over_H": 10.0,
+      "f_star_Hz": 1.9188611523816734e-07
+    },
+    {
+      "label": "QCD_1GeV_beta10",
+      "T_star_GeV": 1.0,
+      "g_star": 75.75,
+      "beta_over_H": 10.0,
+      "f_star_Hz": 2.4555143333938164e-06
+    }
+  ],
+  "ep2_wz_benchmarks": [
+    {
+      "z_star": 0.5,
+      "delta_w": 0.05,
+      "sigma_z": 0.15,
+      "w_values": {
+        "z=0.3": -0.996752,
+        "z=0.7": -0.953248,
+        "z=1.0": -0.950064,
+        "z=1.5": -0.95,
+        "z=2.0": -0.95,
+        "z=3.0": -0.95
+      }
+    },
+    {
+      "z_star": 1.0,
+      "delta_w": 0.05,
+      "sigma_z": 0.15,
+      "w_values": {
+        "z=0.3": -0.999996,
+        "z=0.7": -0.999101,
+        "z=1.0": -0.975,
+        "z=1.5": -0.950064,
+        "z=2.0": -0.95,
+        "z=3.0": -0.95
+      }
+    },
+    {
+      "z_star": 1.5,
+      "delta_w": 0.05,
+      "sigma_z": 0.15,
+      "w_values": {
+        "z=0.3": -1.0,
+        "z=0.7": -0.999999,
+        "z=1.0": -0.999936,
+        "z=1.5": -0.975,
+        "z=2.0": -0.950064,
+        "z=3.0": -0.95
+      }
+    },
+    {
+      "z_star": 2.5,
+      "delta_w": 0.05,
+      "sigma_z": 0.15,
+      "w_values": {
+        "z=0.3": -1.0,
+        "z=0.7": -1.0,
+        "z=1.0": -1.0,
+        "z=1.5": -1.0,
+        "z=2.0": -0.999936,
+        "z=3.0": -0.950064
+      }
+    }
+  ]
+}
