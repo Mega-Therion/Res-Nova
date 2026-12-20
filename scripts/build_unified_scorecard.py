@@ -2,8 +2,16 @@
 """Unified joint scorecard: every frozen in-repo receipt on one honest table.
 No refitting, no silent tuning — reads frozen JSON/MD outputs only. Missing or
 blocked external items are emitted explicitly as PENDING_MUSE. Reconciled to
-CANON.md and RULINGS.md (2026-12-20)."""
-import json, os, time
+CANON.md and RULINGS.md (2026-12-20).
+
+    python3 scripts/build_unified_scorecard.py           # regenerate committed files
+    python3 scripts/build_unified_scorecard.py --check   # exit 1 if committed files are stale
+
+--check regenerates into a temp dir and diffs against the committed
+UNIFIED_SCORECARD.json/.md ignoring the volatile generated_utc stamp, so a
+scorecard hand-edited or left stale against the ledger fails the gate
+(requested by Chyren 2026-12-20)."""
+import json, os, re, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -135,12 +143,22 @@ if exists("exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md"):
         "killed [X] — see CANON.md", "n/a", "n/a",
         "FROZEN", "exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md")
 
-# --- O9 vector-aether symbolic receipt ---
+# --- O9 vector-aether symbolic receipt + nonlinear cosh-Z 1 Gyr survival ---
 if exists("02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md"):
     row("O9 cluster condensate", "linearized (u,v) dispersion at lambda_s=0",
-        "det=8 K2 w^3 (KB w + i(KB-2)Q0); nonlinear survival still [O]",
+        "det=8 K2 w^3 (KB w + i(KB-2)Q0)",
         "n/a", "n/a",
         "FROZEN", "02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md")
+if exists("02_galaxy_dynamics/O9_NONLINEAR_COSH_1GYR.md"):
+    row("O9 nonlinear cosh-Z mesh", "interior wave-energy retention at 1 Gyr",
+        "SURVIVED: 9.7-56.7% r<=1 Mpc retention, drift <=4.3e-3, zero overshoot",
+        "n/a", "n/a",
+        "FROZEN", "02_galaxy_dynamics/O9_NONLINEAR_COSH_1GYR.md")
+if exists("02_galaxy_dynamics/O9_RETENTION_FLOOR_AUTOPSY.md"):
+    row("O9 retention-floor autopsy", "failure mode of the 9.7% floor",
+        "outward radial transport on frozen lapse (not stencil, not cascade)",
+        "n/a", "n/a",
+        "FROZEN", "02_galaxy_dynamics/O9_RETENTION_FLOOR_AUTOPSY.md")
 
 # --- Euclid / magnification bias ---
 d = load("predictions/O13_MAGNIFICATION_BIAS_RECEIPT.json")
@@ -158,22 +176,64 @@ row("#214 BVP diagnostic", "convergence gate",
 for item, what in (("#184", "external data arm"), ("#186", "external data arm"), ("#187", "external data arm")):
     row(item, what, None, None, None, "PENDING_MUSE", "")
 
-out = {
-    "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-    "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
-    "rows": rows,
-}
-json.dump(out, open(os.path.join(ROOT, "UNIFIED_SCORECARD.json"), "w"), indent=1)
+def emit(rows, json_path, md_path):
+    out = {
+        "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
+        "rows": rows,
+    }
+    with open(json_path, "w") as f:
+        json.dump(out, f, indent=1)
 
-lines = ["# Unified Scorecard — Res Nova vs ΛCDM vs MOND",
-         f"generated {out['generated_utc']} · frozen receipts only · rule: {out['rule']}", "",
-         "| Dataset | Metric | Res Nova | ΛCDM/NFW | MOND | Status | Receipt |",
-         "|---|---|---|---|---|---|---|"]
-for r in rows:
-    lines.append("| " + " | ".join(str(r[k] if r[k] is not None else "—") for k in
-                 ("dataset", "metric", "res_nova", "lcdm_or_nfw", "mond", "status", "receipt")) + " |")
-open(os.path.join(ROOT, "UNIFIED_SCORECARD.md"), "w").write("\n".join(lines) + "\n")
-print(f"rows: {len(rows)}; written UNIFIED_SCORECARD.json/.md")
-n_frozen = sum(1 for r in rows if r["status"] == "FROZEN")
-n_pend = sum(1 for r in rows if "PENDING" in str(r["status"]))
-print(f"frozen: {n_frozen}, pending: {n_pend}, other: {len(rows)-n_frozen-n_pend}")
+    lines = ["# Unified Scorecard — Res Nova vs ΛCDM vs MOND",
+             f"generated {out['generated_utc']} · frozen receipts only · rule: {out['rule']}", "",
+             "| Dataset | Metric | Res Nova | ΛCDM/NFW | MOND | Status | Receipt |",
+             "|---|---|---|---|---|---|---|"]
+    for r in rows:
+        lines.append("| " + " | ".join(str(r[k] if r[k] is not None else "—") for k in
+                     ("dataset", "metric", "res_nova", "lcdm_or_nfw", "mond", "status", "receipt")) + " |")
+    with open(md_path, "w") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+def canon_json(path):
+    d = json.load(open(path))
+    d.pop("generated_utc", None)
+    return d
+
+
+def canon_md(path):
+    out = []
+    for line in open(path).read().splitlines():
+        out.append(re.sub(r"^generated \S+", "generated <utc>", line))
+    return out
+
+
+def main():
+    json_path = os.path.join(ROOT, "UNIFIED_SCORECARD.json")
+    md_path = os.path.join(ROOT, "UNIFIED_SCORECARD.md")
+    if "--check" in sys.argv:
+        with tempfile.TemporaryDirectory() as td:
+            tj, tm = os.path.join(td, "s.json"), os.path.join(td, "s.md")
+            emit(rows, tj, tm)
+            stale = []
+            if canon_json(tj) != canon_json(json_path):
+                stale.append("UNIFIED_SCORECARD.json")
+            if canon_md(tm) != canon_md(md_path):
+                stale.append("UNIFIED_SCORECARD.md")
+            if stale:
+                print(f"SCORECARD STALE: {', '.join(stale)} out of date vs ledger; "
+                      f"run scripts/build_unified_scorecard.py and commit the result")
+                return 1
+            print(f"scorecard in sync: {len(rows)} rows")
+            return 0
+    emit(rows, json_path, md_path)
+    print(f"rows: {len(rows)}; written UNIFIED_SCORECARD.json/.md")
+    n_frozen = sum(1 for r in rows if r["status"] == "FROZEN")
+    n_pend = sum(1 for r in rows if "PENDING" in str(r["status"]))
+    print(f"frozen: {n_frozen}, pending: {n_pend}, other: {len(rows)-n_frozen-n_pend}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

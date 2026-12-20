@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T10:50:13Z",
+ "generated_utc": "2026-12-20T12:37:09Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -122,11 +122,29 @@
   {
    "dataset": "O9 cluster condensate",
    "metric": "linearized (u,v) dispersion at lambda_s=0",
-   "res_nova": "det=8 K2 w^3 (KB w + i(KB-2)Q0); nonlinear survival still [O]",
+   "res_nova": "det=8 K2 w^3 (KB w + i(KB-2)Q0)",
    "lcdm_or_nfw": "n/a",
    "mond": "n/a",
    "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md"
+  },
+  {
+   "dataset": "O9 nonlinear cosh-Z mesh",
+   "metric": "interior wave-energy retention at 1 Gyr",
+   "res_nova": "SURVIVED: 9.7-56.7% r<=1 Mpc retention, drift <=4.3e-3, zero overshoot",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O9_NONLINEAR_COSH_1GYR.md"
+  },
+  {
+   "dataset": "O9 retention-floor autopsy",
+   "metric": "failure mode of the 9.7% floor",
+   "res_nova": "outward radial transport on frozen lapse (not stencil, not cascade)",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O9_RETENTION_FLOOR_AUTOPSY.md"
   },
   {
    "dataset": "Euclid DR1 dipole",
