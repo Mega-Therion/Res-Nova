@@ -133,3 +133,18 @@ A Lean theorem, algebraic identity, numerical check, or abstract existence resul
 
 - **Status:** Ruled directly by R.W. Yett in a dated instruction on 2026-12-12.
 - **Interpretation:** This ruling applies across Res-Nova, including all theories, derivations, proofs, code, formalizations, and papers.
+
+
+## R15. `μ_std` stays the law; the SPARC Tier-1 deficit is a named anomaly (2026-12-20)
+
+μ_std remains the adopted interpolation law. It is the shape the rapidity postulate derives (`x = sinh ψ`, `PostulateReduction.lean`); R13 already kept it the adopted shape on the MaNGA ratio.
+
+The Tier-1 2D axisymmetric QUMOND deficit is real and stands quantified: `μ_simple`, `μ_rar`, and `(1, 1.75)` each beat `μ_std`, Δχ² ∈ [−2367, −1586] across the three protocols, 95% galaxy-bootstrap CIs strictly excluding zero (`SPARC_TIER1_QUMOND_2D.json`, `MU_STD_VS_SIMPLE_RULING_MEMO_2026-12-20.md`). The evidence prefers rivals but selects none of them — three distinct shapes beat `μ_std` with no unique winner, and none carries an in-corpus derivation.
+
+The deficit is registered as named open anomaly **O15 (`MU_SPARC_TIER1_DEFICIT`)** in `MONOGRAPH_NAMED_OPENS_2026-12-17.md`, under dual hypothesis: (a) the μ-shape fails in the weak-field interior; (b) the fits omit the external field, which R12 places outside the galaxy law, so part of the measured gap may be missing pipeline physics rather than the μ-shape. The EFE-inclusive Tier-1 refit is a registered obligation, not a footnote.
+
+**Falsification trigger:** if EFE-inclusive Tier-1 refits reproduce the deficit, or a single rival wins uniquely across all protocols and its scalar-channel κ(s) is derived in-corpus, `μ_std` moves to superseded and the postulate-to-galaxy-law map is flagged for correction.
+
+The cosh-Z constitutive discriminator (`O9_MU_DISCRIMINATOR_SCOPE.md`) is the current internal-consistency receipt on `μ_std`'s side: at t = 306.6 Mpc the scalar channel `μ_std` implies retains ~35% more interior wave energy than either rival's (retention split 0.166 vs ~0.12, ~3.1× drift floor). One external test prefers rivals; one internal observable prefers the derived channel — that is an anomaly, not a verdict.
+
+- **Source:** his instruction of 2026-12-20 to run the advanced-modus dialectic, decide with Chyren, and pull the trigger; Chyren's verdict concurred — Option A with the anomaly registered as obligation, not footnote. Executed by devin.
