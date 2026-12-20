@@ -1,0 +1,100 @@
+{
+ "generated_utc": "2026-12-20T20:50:38Z",
+ "family": "mu_q(x) = x/(1+x^q)^(1/q); q=1 = KK-fiber x/(1+x), q=2 = mu_std",
+ "x_merc": 341000000.0,
+ "gate1_bound": 0.005179736869367036,
+ "n_files": 175,
+ "n_points": 3373,
+ "rows": [
+  {
+   "q": 1.0,
+   "resid_frac_at_x_merc": 1.0,
+   "gate1_pass": false,
+   "chi2": 191897.9737758639
+  },
+  {
+   "q": 1.05,
+   "resid_frac_at_x_merc": 0.3565931382337651,
+   "gate1_pass": false,
+   "chi2": 189111.9900864464
+  },
+  {
+   "q": 1.1,
+   "resid_frac_at_x_merc": 0.1274476632041219,
+   "gate1_pass": false,
+   "chi2": 188594.28489985497
+  },
+  {
+   "q": 1.15,
+   "resid_frac_at_x_merc": 0.045644557670268066,
+   "gate1_pass": false,
+   "chi2": 189655.57107902277
+  },
+  {
+   "q": 1.2,
+   "resid_frac_at_x_merc": 0.016378264413326293,
+   "gate1_pass": false,
+   "chi2": 191808.27833369345
+  },
+  {
+   "q": 1.25,
+   "resid_frac_at_x_merc": 0.005887099719618182,
+   "gate1_pass": false,
+   "chi2": 194704.40107807884
+  },
+  {
+   "q": 1.3,
+   "resid_frac_at_x_merc": 0.002119484934922552,
+   "gate1_pass": true,
+   "chi2": 198093.8124288585
+  },
+  {
+   "q": 1.4,
+   "resid_frac_at_x_merc": 0.00027591176076976847,
+   "gate1_pass": true,
+   "chi2": 205679.6656362939
+  },
+  {
+   "q": 1.5,
+   "resid_frac_at_x_merc": 3.610202407159215e-05,
+   "gate1_pass": true,
+   "chi2": 213639.68661973547
+  },
+  {
+   "q": 1.6,
+   "resid_frac_at_x_merc": 4.74490356126536e-06,
+   "gate1_pass": true,
+   "chi2": 221490.770449064
+  },
+  {
+   "q": 1.7,
+   "resid_frac_at_x_merc": 6.26070172342031e-07,
+   "gate1_pass": true,
+   "chi2": 228988.5792075001
+  },
+  {
+   "q": 1.8,
+   "resid_frac_at_x_merc": 8.289417081828014e-08,
+   "gate1_pass": true,
+   "chi2": 236019.6981673513
+  },
+  {
+   "q": 1.9,
+   "resid_frac_at_x_merc": 1.1009496505676668e-08,
+   "gate1_pass": true,
+   "chi2": 242542.95174224867
+  },
+  {
+   "q": 2.0,
+   "resid_frac_at_x_merc": 1.4662756598240468e-09,
+   "gate1_pass": true,
+   "chi2": 248556.72043990556
+  }
+ ],
+ "references": {
+  "mu_rar": 188542,
+  "pk_1_1.75": 188508,
+  "x_over_1plusx": 191898,
+  "mu_std": 248557
+ }
+}

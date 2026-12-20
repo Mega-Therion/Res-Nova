@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T20:27:33Z",
+ "generated_utc": "2026-12-20T20:56:14Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -55,6 +55,15 @@
    "mond": "algebraic stage; QUMOND recheck owed",
    "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/O15_MAP_FEASIBILITY.json"
+  },
+  {
+   "dataset": "O15 q-family scan",
+   "metric": "mu_q=x/(1+x^q)^(1/q) over q in [1,2] vs both gates",
+   "res_nova": "connective tissue real; interior non-winning (best feasible q~1.3, 198k)",
+   "lcdm_or_nfw": "hunt: composition map, not exponent",
+   "mond": "algebraic stage",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O15_Q_FAMILY.json"
   },
   {
    "dataset": "SPARC rotation shapes",
