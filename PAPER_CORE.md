@@ -51,7 +51,7 @@ Full specification: `COMMON_ACTION_SPEC_2026-12-17.md` (Phase-B contract, BLK-33
 | N1 | #214 BVP diagnostic | convergence gate not frozen | [O] | PENDING_MUSE |
 | X1 | #184 / #186 / #187 | external data arms | [O] | PENDING_MUSE |
 | Q1 | K(Q) nonlinear stability | condensate perturbations: saturation boundary k_sat ∈ (0.3, 0.35) Mpc⁻¹, k_sat/μ ≈ 1.2–1.4; high-k escape-from-oscillation; envelope decay confirmed at k=0.3 (10.65→5.53→0.57→0.18) | [D] | PR #528 |
-| Q2 | FLRW scalar dispersion | no expansion renormalization at a>0.1 (merged) | [P/D] | #517 |
+| Q2 | FLRW scalar dispersion | no expansion renormalization at a>0.1 (merged) | [D] | #517 |
 | F1 | Lean 4 formalization | SZ standard-embedding slice, weak-field condensate, vector-shell coincidence — machine-checked | [P] | lean CI gate (verify_all_proofs.sh) |
 
 Aggregate view: `UNIFIED_SCORECARD.md` — generated from frozen receipts only, no refitting (PR #532).
