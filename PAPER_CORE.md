@@ -58,6 +58,16 @@ Aggregate view: `UNIFIED_SCORECARD.md` — generated from frozen receipts only, 
 
 ## 4. What the evidence table means, honestly read
 
+**Disk and cluster follow-up [D], 2026-12-20.** G2 is algebraic. In the
+isolated QUMOND reconstruction (`02_galaxy_dynamics/DISK_SHAPE.md`),
+simple beats standard in pooled χ² (173923 vs 253066), but in only
+85/171 contributing galaxies. The galaxy bootstrap spans zero. B1 stays
+open: fixed-aether wave energy disperses, and external periodic driving
+can excite a resonance even with positive kinetic coefficient
+(`02_galaxy_dynamics/CLUSTER_CURRENT.md`). Neither tests survival of a
+self-consistent oscillating dust state. Q1 is a separate FLRW mean-field
+calculation; its threshold is not a measured cluster boundary.
+
 **The empirical core that survives contact with frozen data:**
 - The RAR exists and a₀ is measured (G1) — but this is a MOND-family statistic, not a discriminant for AeST over MOND.
 - The CMB/BAO/SN background fits with the scalar in the CDM slot (C1, C2) — necessary, not sufficient.
@@ -93,6 +103,11 @@ Aggregate view: `UNIFIED_SCORECARD.md` — generated from frozen receipts only, 
 Everything else is closed, rescoped, parked, protocol-filed, or dispatched externally.
 
 ## 7. Non-claims
+
+The conditional singlet benchmark (`exploration/DOME_PORTAL.md`) realizes
+the signed mass and mixing as inputs, not predictions. The aligned-shell
+stress obstruction (`exploration/SEAM_BALANCE.md`) is conditional on
+one-sided junction data. Neither extension is part of the baseline.
 
 - Nothing here is a claim of correctness over ΛCDM or MOND. The scorecard rows compare against frozen receipts; several rows are PENDING.
 - a₀ and μ_std are inputs. The RAR is reproduced by construction of the constitutive choice; the discriminative content of the theory lives in rows C1–B1, most of which are open or confounded.
