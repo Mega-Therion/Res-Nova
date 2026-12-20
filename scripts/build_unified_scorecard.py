@@ -46,7 +46,7 @@ nfw = load("02_galaxy_dynamics/NFW_CONSTRAINED.json")
 if pl:
     t0 = pl.get("tier0_GOD", {})
     t0m = pl.get("tier0_MOND", {})
-    row("SPARC 175 (Tier-0)", "median reduced chi2 (0 free params)",
+    row("SPARC 175 (Tier-0)", "median reduced chi2 (no per-galaxy fitted params)",
         f"{t0.get('median_reduced_chi2', 0):.2f}",
         "n/a",
         f"{t0m.get('median_reduced_chi2', 0):.2f}",

@@ -1,10 +1,10 @@
 # Unified Scorecard — Res Nova vs ΛCDM vs MOND
-generated 2026-12-20T10:02:41Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
+generated 2026-12-20T10:50:13Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
 
 | Dataset | Metric | Res Nova | ΛCDM/NFW | MOND | Status | Receipt |
 |---|---|---|---|---|---|---|
 | SPARC 175 (RAR) | a0 canonical baseline (T1) | 1.1607e-10 [68% 1.059–1.232], H0=75.1 | n/a (RAR is a MOND-family statistic) | same statistic | FROZEN | 02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json |
-| SPARC 175 (Tier-0) | median reduced chi2 (0 free params) | 11.08 | n/a | 9.93 | FROZEN | 02_galaxy_dynamics/PARAMETER_LEDGER.json |
+| SPARC 175 (Tier-0) | median reduced chi2 (no per-galaxy fitted params) | 11.08 | n/a | 9.93 | FROZEN | 02_galaxy_dynamics/PARAMETER_LEDGER.json |
 | SPARC 175 (Tier-1) | median reduced chi2 (nuisance Yd,Yb,fd) | 3.36 (374 params) | 5.62 (cosmo c prior, 716 params) | 3.41 (374 params) | FROZEN | 02_galaxy_dynamics/PARAMETER_LEDGER.json |
 | SPARC (Tier-1 2D QUMOND) | axisymmetric QUMOND median chi2_red | see receipt | n/a | simple=see receipt | FROZEN | 02_galaxy_dynamics/SPARC_TIER1_QUMOND_2D.json |
 | SPARC rotation shapes | chi2 ranking (a0 frozen, algebraic) | mu_std chi2=248557, rank 3 of 5 | n/a | rival interpolation family | FROZEN | 02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json |

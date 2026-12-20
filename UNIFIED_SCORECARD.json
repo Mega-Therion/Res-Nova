@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T10:02:41Z",
+ "generated_utc": "2026-12-20T10:50:13Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "dataset": "SPARC 175 (Tier-0)",
-   "metric": "median reduced chi2 (0 free params)",
+   "metric": "median reduced chi2 (no per-galaxy fitted params)",
    "res_nova": "11.08",
    "lcdm_or_nfw": "n/a",
    "mond": "9.93",

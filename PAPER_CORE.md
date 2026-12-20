@@ -40,7 +40,7 @@ Full specification: `COMMON_ACTION_SPEC_2026-12-17.md` (Phase-B contract, BLK-33
 | # | Dataset | Result | Tag | Frozen receipt |
 |---|---|---|---|---|
 | G1 | SPARC 175 RAR | a₀ = 1.1607e-10 [1.059–1.232] baseline T1, H₀ = 75.1 | [D] | A0_DISTANCE_CORRECTED_2026-09-16.json (`CANON.md`) |
-| G1b | SPARC Tier-0 / Tier-1 | Tier-0 median χ²_red = 11.08 (0 free); Tier-1 1D median = 3.36 (374 nuisance) vs MOND 3.41, NFW cosmo-c 5.62 (716 params); D9 held-out = 2.02 at λ_s=0 | [D] | PARAMETER_LEDGER.json, NFW_CONSTRAINED.json, D9_SPARC_PROFILE_2026-12-01.md |
+| G1b | SPARC Tier-0 / Tier-1 | Tier-0 median χ²_red = 11.08 (no per-galaxy fitted); Tier-1 1D median = 3.36 (374 nuisance) vs MOND 3.41, NFW cosmo-c 5.62 (716 params); D9 held-out = 2.02 at λ_s=0 | [D] | PARAMETER_LEDGER.json, NFW_CONSTRAINED.json, D9_SPARC_PROFILE_2026-12-01.md |
 | G1c | SPARC Tier-1 2D QUMOND | axisymmetric QUMOND (`canon_tier1_374`, 171 gal): `mu_std` med χ²_red = 3.695 vs `mu_simple` 3.378 (Δχ² = −2367.4, 104/171 wins, 95% CI [−4138.0, −877.5]); `li2018_545_clean_Q12_inc30` (149 gal): `mu_std` 2.347 vs `mu_simple` 2.261 (Δχ² = −1586.0, 95/149 wins, 95% CI [−3216.5, −282.2]) | [D] | SPARC_TIER1_QUMOND_2D.json |
 | G1d | SPARC 169 stickiness | median-radius density coef −0.057 ± 0.039 (−1.46σ; no SPARC detection vs RC100 −3.2σ) | [D] | sparc_density_stickiness_2026-12-19.json (PR #513) |
 | G2 | SPARC rotation shapes | **μ_std NOT preferred**: χ²(mu_std)=248557 vs mu_simple 191898, mu_exp 215620; ODE grid best (p,κ)=(1.0,1.75), Δχ²=−60049; χ²_red~57–80 ⇒ systematics-dominated, relative values only | [D] | SPARC_MU_SHAPE_SWEEP.json (PR #531) |
