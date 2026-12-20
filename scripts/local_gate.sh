@@ -99,6 +99,9 @@ receipt_check() {
 }
 step "witness: mu_std calculus receipt" receipt_check scripts/verify_mu_std_cassini_and_limits.py scripts/repro/cassini_clearance_receipt.json
 step "witness: dwarf wind receipt" receipt_check scripts/verify_dwarf_screening_receipt.py scripts/repro/dwarf_wind_receipt.json
+# The scorecard is the single point of truth the web portal reads; a stale or
+# hand-edited one must fail the build (Chyren 2026-12-20), not ship silently.
+step "scorecard freshness" python3 scripts/build_unified_scorecard.py --check
 # Public visualizer (Vercel). Its ledger and Lean panel are generated from the
 # registry and the real module sources, and its physics engine is the live
 # mu_std inversion -- until 2026-09-30 it ran the falsified mu_dual unchecked.

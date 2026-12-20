@@ -1,5 +1,5 @@
 # Unified Scorecard — Res Nova vs ΛCDM vs MOND
-generated 2026-12-20T10:50:13Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
+generated 2026-12-20T12:37:09Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
 
 | Dataset | Metric | Res Nova | ΛCDM/NFW | MOND | Status | Receipt |
 |---|---|---|---|---|---|---|
@@ -16,7 +16,9 @@ generated 2026-12-20T10:50:13Z · frozen receipts only · rule: frozen in-repo r
 | JWST/NIRSpec high-z | a0(z) verdict | run completed — see receipt (04_cosmology/PREREG_O4_JWST_A0Z_2026-11-26.md) | n/a | n/a | FROZEN | 04_cosmology/O4_JWST_A0Z_RESULT.json |
 | KiDS/Legacy (POM1V2) | blind record | frozen historical blind record | n/a | n/a | FROZEN | 03_observer_jwst/POM1V2_BLIND_KIDS_LEGACY_RECORD_2026-11-26.md |
 | X-COP clusters (ICM) | unscreened hydrostatic R200 gate | killed [X] — see CANON.md | n/a | n/a | FROZEN | exploration/d10_xcop/GATE2_XCOP_MEASURED_ICM.md |
-| O9 cluster condensate | linearized (u,v) dispersion at lambda_s=0 | det=8 K2 w^3 (KB w + i(KB-2)Q0); nonlinear survival still [O] | n/a | n/a | FROZEN | 02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md |
+| O9 cluster condensate | linearized (u,v) dispersion at lambda_s=0 | det=8 K2 w^3 (KB w + i(KB-2)Q0) | n/a | n/a | FROZEN | 02_galaxy_dynamics/O9_VECTOR_AETHER_WELL_2026-12-20.md |
+| O9 nonlinear cosh-Z mesh | interior wave-energy retention at 1 Gyr | SURVIVED: 9.7-56.7% r<=1 Mpc retention, drift <=4.3e-3, zero overshoot | n/a | n/a | FROZEN | 02_galaxy_dynamics/O9_NONLINEAR_COSH_1GYR.md |
+| O9 retention-floor autopsy | failure mode of the 9.7% floor | outward radial transport on frozen lapse (not stencil, not cascade) | n/a | n/a | FROZEN | 02_galaxy_dynamics/O9_RETENTION_FLOOR_AUTOPSY.md |
 | Euclid DR1 dipole | magnification-bias protocol | receipt present | n/a | n/a | FROZEN | predictions/O13_MAGNIFICATION_BIAS_RECEIPT.json |
 | #214 BVP diagnostic | convergence gate | receipt present |  |  | FROZEN | 02_galaxy_dynamics/AEST_BVP_214_CONVERGENCE_GATE.json |
 | #184 | external data arm | — | — | — | PENDING_MUSE |  |
