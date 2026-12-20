@@ -424,6 +424,7 @@ TARGETS=(
   AqualExactInversion.lean
   EggMexicanHat.lean
   BlackFunnelWrap.lean
+  AeSTH3P2GaugeFixedPositivity.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------

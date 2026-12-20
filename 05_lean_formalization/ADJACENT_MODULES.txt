@@ -1137,3 +1137,12 @@ AeSTHHCubicStructure.lean        # T8.9: {H[N],H[M]} computed from the live
                                  # form in covariant momentum; sector weights
                                  # 4*c_kin*c_grad. Dirac-program bookkeeping,
                                  # not a manuscript physics claim.
+AeSTH3P2GaugeFixedPositivity.lean # T8.10 (H3-P2): gauge-fixed Dirac reduction
+                                  # of the live quadratic lattice Hamiltonian:
+                                  # compensated {C_Psi=0, D=0} counterexample
+                                  # when khronon clock phi_s is unfixed
+                                  # (S_comp = -67/19 at SZ) + full first-class
+                                  # Dirac gauge-fixed positivity (hPhys >= 0,
+                                  # periodic ring telescoping, strict k!=0
+                                  # mode dispersion omega^2 > 0). Dirac-program
+                                  # bookkeeping, not a manuscript physics claim.
