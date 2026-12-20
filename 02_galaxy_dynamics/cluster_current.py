@@ -88,7 +88,8 @@ def evolve(dx, k, depth, duration=Gyr):
 
     init = energy()
     initial = init[inside].sum()
-    err = peak = 0.0
+    err = 0.0
+    peak = float(abs(np.arcsinh(ref + p)).max())
     pressure_sum = energy_sum = 0.0
     history = {}
     check = {round(t / dt): t for t in (1, 2, 4, 8, 16, 64, duration) if t <= duration}
