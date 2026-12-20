@@ -1,0 +1,105 @@
+{
+ "generated_utc": "2026-12-20T03:34:10Z",
+ "rule": "frozen in-repo receipts only; no refitting; external/blocked items explicit as PENDING_MUSE",
+ "rows": [
+  {
+   "dataset": "SPARC 175 (RAR)",
+   "metric": "a0 baseline (T1)",
+   "res_nova": "1.1803e-10 [68% 1.081\u20131.254]",
+   "lcdm_or_nfw": "n/a (RAR is a MOND-family statistic)",
+   "mond": "same statistic",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-11-19.json"
+  },
+  {
+   "dataset": "SPARC rotation shapes",
+   "metric": "chi2 ranking (a0 frozen)",
+   "res_nova": "mu_std chi2=248557, rank 3 of 5",
+   "lcdm_or_nfw": "n/a",
+   "mond": "rival interpolation family",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json"
+  },
+  {
+   "dataset": "SPARC rotation shapes",
+   "metric": "ODE (p,kappa) best grid point",
+   "res_nova": "p=1.0, kappa=1.75, dchi2 vs mu_std point = -60049",
+   "lcdm_or_nfw": "",
+   "mond": "",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json"
+  },
+  {
+   "dataset": "CMB+BAO+SN (compressed)",
+   "metric": "chi2 ln2-background vs profiled LCDM",
+   "res_nova": "see receipt detail",
+   "lcdm_or_nfw": "validation chi2_cmb=1.16 (Planck LCDM ref)",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "04_cosmology/O3_LN2_CMB_BAO_SN_2026-11-25.json"
+  },
+  {
+   "dataset": "RC100 high-z",
+   "metric": "a0(z) verdict",
+   "res_nova": "CONFOUNDED (chi2_const=85.4, chi2_horizon=17.8, shape test rejects mechanical reading)",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "04_cosmology/O4_HIGHZ_RESULT.json"
+  },
+  {
+   "dataset": "JWST/NIRSpec high-z",
+   "metric": "a0(z) verdict",
+   "res_nova": "run completed \u2014 see receipt (04_cosmology/PREREG_O4_JWST_A0Z_2026-11-26.md)",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "FROZEN",
+   "receipt": "04_cosmology/O4_JWST_A0Z_RESULT.json"
+  },
+  {
+   "dataset": "Euclid DR1 dipole",
+   "metric": "magnification-bias protocol",
+   "res_nova": "protocol unfiled \u2014 P1 has no live test",
+   "lcdm_or_nfw": "n/a",
+   "mond": "n/a",
+   "status": "PENDING_MUSE",
+   "receipt": "predictions/O13_MAGNIFICATION_BIAS_RECEIPT.json"
+  },
+  {
+   "dataset": "#214 BVP diagnostic",
+   "metric": "convergence gate",
+   "res_nova": "not frozen",
+   "lcdm_or_nfw": "",
+   "mond": "",
+   "status": "PENDING_MUSE",
+   "receipt": "02_galaxy_dynamics/AEST_BVP_214_CONVERGENCE_GATE.json"
+  },
+  {
+   "dataset": "#184",
+   "metric": "external data arm",
+   "res_nova": null,
+   "lcdm_or_nfw": null,
+   "mond": null,
+   "status": "PENDING_MUSE",
+   "receipt": ""
+  },
+  {
+   "dataset": "#186",
+   "metric": "external data arm",
+   "res_nova": null,
+   "lcdm_or_nfw": null,
+   "mond": null,
+   "status": "PENDING_MUSE",
+   "receipt": ""
+  },
+  {
+   "dataset": "#187",
+   "metric": "external data arm",
+   "res_nova": null,
+   "lcdm_or_nfw": null,
+   "mond": null,
+   "status": "PENDING_MUSE",
+   "receipt": ""
+  }
+ ]
+}
