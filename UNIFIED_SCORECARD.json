@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T22:47:01Z",
+ "generated_utc": "2026-12-20T23:58:08Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -73,6 +73,15 @@
    "mond": "ruling-grade channel",
    "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/O15_WEDGE_QUMOND.json"
+  },
+  {
+   "dataset": "O15 running-kernel scan",
+   "metric": "nu=sum prod K_j orbit sums: 4 running-kernel families",
+   "res_nova": "winners all spend the BTFR pole; pole-preserving best ~ties RAR",
+   "lcdm_or_nfw": "const kernel K=e^-sqrt(y) is the fixed point; ignition-attenuation signal",
+   "mond": "algebraic stage; QUMOND+nuisance owed",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O15_RUNNING_KERNEL.json"
   },
   {
    "dataset": "SPARC rotation shapes",
