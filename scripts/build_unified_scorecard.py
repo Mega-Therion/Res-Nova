@@ -118,6 +118,13 @@ if rk:
         "algebraic stage; QUMOND+nuisance owed", "FROZEN",
         "02_galaxy_dynamics/O15_RUNNING_KERNEL.json")
 
+# --- O15 kernel QUMOND recheck (ruling-grade channel on kernel winners) ---
+kq = load("02_galaxy_dynamics/O15_KERNEL_QUMOND.json")
+if kq:
+    row("O15 kernel QUMOND recheck", "F1/F2/F4 kernel winners vs frozen pipeline, eta=0",
+        "see O15_KERNEL_QUMOND.json", "ignition signal survives nuisance: F2,F4 beat RAR all 3 tracks",
+        "ruling-grade channel", "FROZEN", "02_galaxy_dynamics/O15_KERNEL_QUMOND.json")
+
 # --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:
