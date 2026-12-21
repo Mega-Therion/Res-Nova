@@ -109,6 +109,15 @@ if wq:
         "see O15_WEDGE_QUMOND.json", "tie survives or breaks -> hunt target count",
         "ruling-grade channel", "FROZEN", "02_galaxy_dynamics/O15_WEDGE_QUMOND.json")
 
+# --- O15 running-kernel resolvent scan (derivation-hunt stage 2) ---
+rk = load("02_galaxy_dynamics/O15_RUNNING_KERNEL.json")
+if rk:
+    row("O15 running-kernel scan", "nu=sum prod K_j orbit sums: 4 running-kernel families",
+        "winners all spend the BTFR pole; pole-preserving best ~ties RAR",
+        "const kernel K=e^-sqrt(y) is the fixed point; ignition-attenuation signal",
+        "algebraic stage; QUMOND+nuisance owed", "FROZEN",
+        "02_galaxy_dynamics/O15_RUNNING_KERNEL.json")
+
 # --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:

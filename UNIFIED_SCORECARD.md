@@ -1,5 +1,5 @@
 # Unified Scorecard — Res Nova vs ΛCDM vs MOND
-generated 2026-12-20T22:47:01Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
+generated 2026-12-20T23:58:08Z · frozen receipts only · rule: frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE
 
 | Dataset | Metric | Res Nova | ΛCDM/NFW | MOND | Status | Receipt |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@ generated 2026-12-20T22:47:01Z · frozen receipts only · rule: frozen in-repo r
 | O15 two-gate feasibility map | (p,kappa) family + named laws vs Cassini x SPARC | wedge {mu_rar, (1,1.75)} tied chi2~188.5k; rapidity family dead both gates | map break = route branch point | algebraic stage; QUMOND recheck owed | FROZEN | 02_galaxy_dynamics/O15_MAP_FEASIBILITY.json |
 | O15 q-family scan | mu_q=x/(1+x^q)^(1/q) over q in [1,2] vs both gates | connective tissue real; interior non-winning (best feasible q~1.3, 198k) | hunt: composition map, not exponent | algebraic stage | FROZEN | 02_galaxy_dynamics/O15_Q_FAMILY.json |
 | O15 wedge QUMOND recheck | {mu_rar,(1,1.75)} tie vs QUMOND+nuisance, eta=0 | see O15_WEDGE_QUMOND.json | tie survives or breaks -> hunt target count | ruling-grade channel | FROZEN | 02_galaxy_dynamics/O15_WEDGE_QUMOND.json |
+| O15 running-kernel scan | nu=sum prod K_j orbit sums: 4 running-kernel families | winners all spend the BTFR pole; pole-preserving best ~ties RAR | const kernel K=e^-sqrt(y) is the fixed point; ignition-attenuation signal | algebraic stage; QUMOND+nuisance owed | FROZEN | 02_galaxy_dynamics/O15_RUNNING_KERNEL.json |
 | SPARC rotation shapes | chi2 ranking (a0 frozen, algebraic) | mu_std chi2=248557, rank 3 of 5 | n/a | rival interpolation family | FROZEN | 02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json |
 | SPARC 169 (stickiness) | density coef at median radius (vs RC100 -3.2σ) | -0.057 ± 0.039 (-1.46σ) | n/a | n/a | FROZEN | 02_galaxy_dynamics/sparc_density_stickiness_2026-12-19.json |
 | SPARC D9 profile | held-out median reduced chi2 | 2.02 at lambda_s=0 (see receipt) | n/a | n/a | FROZEN | 02_galaxy_dynamics/D9_SPARC_PROFILE_2026-12-01.md |
