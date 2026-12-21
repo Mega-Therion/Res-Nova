@@ -1,0 +1,124 @@
+{
+ "generated_utc": "2026-12-21T02:03:58.454670Z",
+ "members": {
+  "control_rar": {
+   "chi2": 188542.2612237197,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 1.0000500008333197
+  },
+  "lambda_0.5": {
+   "chi2": 702034.9419927362,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.1350034917607181,
+   "chi2_renorm": 44298775.92345081
+  },
+  "lambda_1.0": {
+   "chi2": 342205.23095038626,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.5045227629405562,
+   "chi2_renorm": 1223717.057865776
+  },
+  "lambda_1.5": {
+   "chi2": 223062.86244766158,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.7277332665244275,
+   "chi2_renorm": 342469.8384889622
+  },
+  "lambda_2.0": {
+   "chi2": 191249.76685516647,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.846455098173191,
+   "chi2_renorm": 228403.56732299217
+  },
+  "lambda_2.5": {
+   "chi2": 184401.72502185247,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.9112359810419334,
+   "chi2_renorm": 202234.58494927885
+  },
+  "lambda_3.0": {
+   "chi2": 184117.52361731452,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.9477873609538618,
+   "chi2_renorm": 194170.66476268775
+  },
+  "lambda_4.0": {
+   "chi2": 186286.04036206906,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.9813998680862092,
+   "chi2_renorm": 189873.89541728876
+  },
+  "lambda_6.0": {
+   "chi2": 188197.00817506865,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 0.9975652293030287,
+   "chi2_renorm": 188673.22347977947
+  },
+  "lambda_10.0": {
+   "chi2": 188535.82859645953,
+   "gate1": {
+    "residual_frac_at_x_merc": 3.406839781507862e-07,
+    "bound": 0.005179693942244341,
+    "margin_factor": 15203.808439596816,
+    "asymp_exponent_fit": 1.0000000000000033,
+    "pass": true
+   },
+   "pole": 1.0000046011126718,
+   "chi2_renorm": 188534.92617794094
+  }
+ }
+}

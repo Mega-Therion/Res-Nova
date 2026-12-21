@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T01:38:38Z",
+ "generated_utc": "2026-12-21T03:25:52Z",
  "rule": "frozen in-repo receipts only; no refitting; reconciled to CANON.md and RULINGS.md; external/blocked items explicit as PENDING_MUSE",
  "rows": [
   {
@@ -91,6 +91,15 @@
    "mond": "ruling-grade channel",
    "status": "FROZEN",
    "receipt": "02_galaxy_dynamics/O15_KERNEL_QUMOND.json"
+  },
+  {
+   "dataset": "O15 capacity-relaxation QUMOND",
+   "metric": "K_j=e^-sqrt(y)(1-e^{-lambda j}), lam*~2.5-3",
+   "res_nova": "both lam beat RAR all 3 tracks; lam=2.5 best-ever li2018_545 (-1719.6)",
+   "lcdm_or_nfw": "ignition mechanism named: finite-rate capacity response",
+   "mond": "ruling-grade channel",
+   "status": "FROZEN",
+   "receipt": "02_galaxy_dynamics/O15_RELAXATION_QUMOND.json"
   },
   {
    "dataset": "SPARC rotation shapes",

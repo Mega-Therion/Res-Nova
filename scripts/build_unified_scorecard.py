@@ -125,6 +125,14 @@ if kq:
         "see O15_KERNEL_QUMOND.json", "ignition signal survives nuisance: F2,F4 beat RAR all 3 tracks",
         "ruling-grade channel", "FROZEN", "02_galaxy_dynamics/O15_KERNEL_QUMOND.json")
 
+# --- O15 capacity-relaxation mechanism (first corpus-derived kernel) ---
+cr = load("02_galaxy_dynamics/O15_RELAXATION_QUMOND.json")
+if cr:
+    row("O15 capacity-relaxation QUMOND", "K_j=e^-sqrt(y)(1-e^{-lambda j}), lam*~2.5-3",
+        "both lam beat RAR all 3 tracks; lam=2.5 best-ever li2018_545 (-1719.6)",
+        "ignition mechanism named: finite-rate capacity response",
+        "ruling-grade channel", "FROZEN", "02_galaxy_dynamics/O15_RELAXATION_QUMOND.json")
+
 # --- SPARC mu shape sweep (Phase 2, algebraic) ---
 d = load("02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json")
 if d:
