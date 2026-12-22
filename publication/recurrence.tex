@@ -1,0 +1,108 @@
+\section{Evolutionary recurrence: what survives a cycle?}
+\label{sec:recurrence}
+
+Strike a vibrating plate twice. Its sand pattern can return even if
+the first strike changed the plate's temperature and shifted its
+resonances. The useful question is not whether the second photograph
+looks familiar. It is whether the first strike helps predict the next
+response after we have matched everything visible in the photograph.
+
+\subsection{From harmonic shape to feedback}
+Fourier synthesis represents a sound by rotating complex amplitudes;
+it does not require matter to travel in circles. Chladni figures reveal
+nodal sets of plate modes. A plasma adds feedback: currents change
+fields that guide subsequent particle motion. Charged motion under a
+Lorentz force is not generally a spacetime geodesic. The examples
+motivate, but do not derive, the following reduced model.
+
+Let $g$ specify geometry and boundary conditions, $M$ an internal
+record, and $L$ the linearized mode operator at fixed $(g,M)$.
+For a discrete spectrum write
+\begin{align}
+ L(g,M)\psi_j &= \omega_j^2\psi_j,\qquad
+ \Psi=\sum_j a_j\psi_j,\\
+ \dot M &= R(\Psi,g,M),\qquad \dot g=G(\Psi,g,M).
+\end{align}
+The hypothesis is that modes modify their own future constraints
+through $M$. This is not a replacement metric field equation.
+A physical completion must specify $R,G$, mode dynamics, symmetries
+and the energy exchanged with the record.
+
+The projection $(\cos\theta,\sin\theta,b\theta)$ onto its first two
+coordinates closes every turn; the lift advances by $2\pi b$.
+That is the helix analogy. A real record can also decay or saturate.
+Holonomy requires a transport rule; a lap counter alone is not one.
+As in Zeno's dichotomy, subdividing one traversal creates no new
+physical events. If the weights in Sec.~\ref{sec:depth} merely sample
+a continuous relaxation at spacing $h$, then $q=e^{-\gamma h}$ for
+rate $\gamma>0$. Since $0<P\le1-e^{-\gamma h}$, refinement drives
+$P$ to zero. A nonzero prediction therefore needs physical return
+events, a mode index, or a different continuum prescription.
+
+\subsection{An exact static countermodel}
+Consider independent bosonic modes of angular frequencies $j\omega$,
+one per positive integer, at temperature $T>0$. Subtract the vacuum
+energy and set $\beta=1/(k_BT)$, $\lambda=\beta\hbar\omega$.
+Summing over occupations $m$ gives
+\begin{equation}
+ Z_n=\prod_{j=1}^n\sum_{m=0}^\infty q^{jm}
+     =P_n^{-1},\qquad Z_\infty=P^{-1}.
+\end{equation}
+Thus $P_n$ is the equilibrium probability that the first $n$ modes
+are all empty. More strongly, let $N$ be the index of the first
+occupied mode, with $N=\infty$ for the vacuum. Then
+$\Pr(N>n)=P_n$. Summing the nonnegative geometric terms gives
+\begin{equation}
+ (1-z)F(z)=1-\mathbb E[z^N],\qquad z^\infty=0,\quad 0<z<1 .
+\end{equation}
+This reproduces the \emph{whole} return curve in a static ensemble
+without any sequential learning. The deep-limit residue is the vacuum
+probability. A fit to this curve alone cannot decide whether its
+integer labels count modes or physical returns.
+
+Here $-\log P=\log Z_\infty$ is vacuum surprisal, not thermal
+entropy: $S/k_B=\log Z_\infty+\beta\langle E\rangle$.
+In standard notation $P=e^{\lambda/24}\eta(i\lambda/2\pi)$ by the
+Dedekind eta product (NIST DLMF, Sec.~23.15). The $2\pi$ in this
+convention does not derive an acceleration scale. If the bath is
+independently identified with the de Sitter temperature
+$\hbar H/(2\pi k_B)$ (Gibbons and Hawking, Phys.\ Rev.\ D
+15, 2738, 1977), the exploratory rates require
+$\omega/H=\lambda/(2\pi)=0.398$ to $0.477$ approximately.
+This is an inverse target, not a predicted eigenfrequency. Generic
+plate and plasma spectra need not be harmonic or nondegenerate.
+
+\subsection{A test that distinguishes a record from a clock}
+At a fixed phase crossing, let a dimensionless record obey
+$M_{k+1}=qM_k+(1-q)u_k$, where $u_k$ is a controlled dimensionless
+drive. Compare histories $(1,0)$ and $(0,1)$ from the same initial
+condition at equal elapsed time. They deliver the same summed drive
+but leave records differing by $-(1-q)^2$ in that order. After $m$
+identical further drives the difference is $-q^m(1-q)^2$.
+For a probe response $Y=Y_0+cM$ this predicts a signed contrast
+$-c q^m(1-q)^2$. Estimate $c,q$ on separate calibration runs.
+Randomize order, match temperature, phase, speed and final drive,
+and vary elapsed time independently of turn count. Compare held-out
+contrasts against a static response and ordinary time relaxation.
+If time alone explains the decay, a return-specific memory is not
+required. The probe model is a proposal, not a SPARC observation.
+
+\subsection{What it would mean for the universe to learn}
+The inside-out conjecture is that transient subsystems continually
+alter the constraints encountered by their successors. Local loss of
+usable energy can coexist with persistent records in the environment.
+Neither indefinite usable work nor a complete recoverable archive
+follows. Global unitary evolution preserves von Neumann entropy while
+subsystem entropies can grow; it need not preserve locally accessible
+records. A Boltzmann brain is a fluctuation, not a learning rule.
+
+The image of a quantum program compiling itself describes feedback
+between configurations and effective rules. To go beyond the analogy,
+identify a physical encoding, an update channel and a readout.
+For learning, require that updating the record improves prediction on
+new histories relative to a frozen record. Active inference further
+requires a generative model, preferences and actions that affect
+observations (Friston, Nature Reviews Neuroscience 11, 127--138,
+2010). Variational free energy is not identified here with the
+oscillator Helmholtz free energy. These distinctions leave a testable
+claim about memory without assuming cosmic agency or consciousness.

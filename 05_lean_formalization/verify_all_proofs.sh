@@ -424,6 +424,8 @@ TARGETS=(
   AqualExactInversion.lean
   EggMexicanHat.lean
   BlackFunnelWrap.lean
+  EvolutionaryRecurrence.lean
+  ITActionOrbitResummation.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------

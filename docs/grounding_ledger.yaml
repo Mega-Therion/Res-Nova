@@ -2085,3 +2085,20 @@ modules:
     observable: "the sealed coefficient/diagnostic named in the module — the finite-dim proxy value it pins against its cited source"
     falsifier: "a term-level mismatch with the pinned source (BSZ arXiv:2307.15126 Appendix B / the live D7 action / the referenced bridge obligation), or a violation of the sealed sign/ratio/count statement"
 
+  - module: EvolutionaryRecurrence
+    tier: ARITH
+    theorems: 8
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the dimensionless probe-record algebra of the manuscript's 'Evolutionary recurrence' section: affine record update M' = q*M + (1-q)*u and the two-ordering contrast -q^m*(1-q)^2 predicted for a controlled drive-history probe; proves the algebra only, not that any physical system obeys the update"
+    observable: "the signed two-ordering record contrast -q^m*(1-q)^2 in a controlled probe delivering equal summed drive in different orderings (predicted, not yet measured)"
+    falsifier: "a controlled probe where equal-summed-drive histories in different orderings leave identical records within stated uncertainty, or a measured contrast inconsistent with the -q^m*(1-q)^2 form"
+
+  - module: ITActionOrbitResummation
+    tier: ARITH
+    theorems: 3
+    structures: 0
+    plain_real_defs: 0
+    denotes: "the algebraic obstruction between orbit (q-Pochhammer) and fixed-point resummations of the O15 capacity-relaxation kernel: constant-ratio obstruction, gap identity q(1-q)^2, and strict positivity of the second-order discrepancy for 0<q<1; proves inequivalence of the two readings, not which describes galaxies"
+    observable: "the second-order resummation discrepancy q(1-q)^2 as a diagnostic separating orbit vs fixed-point kernel readings in the SPARC/rotation-curve fits"
+    falsifier: "a fit showing the depth-dependent orbit factors are numerically indistinguishable from a constant-ratio resummation at the precision of the data, or evidence the kernel is not the adopted law (R16: adopted-law slot vacant)"

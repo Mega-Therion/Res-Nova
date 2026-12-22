@@ -16,7 +16,7 @@
 
 ## The theory in eleven lines
 
-1. **The galaxy law.** μ_std(x) = x/√(1+x²), with x = |∇Φ|/a₀ and F_std′ = x·μ_std. It governs the low-acceleration regime and is scored on galaxies. Its shape is an adopted input [A] — **superseded as the adopted law under R16 (2026-12-20):** the O15 EFE-inclusive Tier-1 refits reproduce the deficit at every physical η; the adopted-law slot is VACANT pending an in-corpus derivation, and the postulate→law map is flagged for correction. Retained here as the shape `PostulateReduction.lean` derives.
+1. **The galaxy law.** μ_std(x) = x/√(1+x²), with x = |∇Φ|/a₀ and F_std′ = x·μ_std. It was tested in the low-acceleration regime. Its shape was an adopted input [A] — **superseded as the adopted law under R16 (2026-12-20):** the O15 EFE-inclusive Tier-1 refits reproduce the deficit at every physical η; the adopted-law slot is VACANT pending an in-corpus derivation, and the postulate→law map is flagged for correction. Retained here as the shape `PostulateReduction.lean` derives.
 2. **The high-acceleration regime** is Newtonian gravity and GR. Cassini Q₂ is not a gate on μ_std, and μ_std is neither said to fail it nor to clear it (R1). A host acceleration that is constant across a system is free fall and is not an argument of μ_std; separations there feel the tide (R12).
 3. **One postulate.** Fisher angle = slope angle ⇔ celerity x = sinh ψ ⇔ the rapidity postulate [P] (`PostulateReduction.lean`). In field form it is the equilibrium of the chirality field s = tanh ψ, with potential V = ½(ψ − tanh ψ) [P] (`PostulateRAnalyticNoGo.lean`).
 4. **A temperature ratio.** μ_std(a/a_H) = T_Minkowski/T_deSitter. The algebra is [P]; the physical identification is [O].
@@ -30,7 +30,7 @@
    - ITT's selection rule, a "two hands" Z₂ that forbids μ, narrows 88 models to two bundles [D].
    - Bundle I has an exact-MSSM vacuum branch with an allowed top mass term [D].
    - The three-trit manifold (P²)³ gives three families and a smooth exact MSSM [D].
-10. **Inputs.** The theory carries two: the scale a₀ and the shape μ_std (R2). The chiral band is θ = 0.70, κ = √0.91 (R3). The shape input is superseded as adopted law under R16 (2026-12-20) — flagged, pending derivation or map repair.
+10. **Inputs.** The historical R2 baseline carried two: the scale a₀ and the shape μ_std (R2). The chiral band is θ = 0.70, κ = √0.91 (R3). The shape input is superseded as adopted law under R16 (2026-12-20) — flagged, pending derivation or map repair.
 11. **The floor of the ladder.** A held trit stores order: at equal internal energy it carries k_B T ln2 τ(p) more free energy than its resolved mixture [P] (`FirstRungOrder.lean`; R10). I.T.T. names the theory; the band is the chiral band (R11).
 
 ## Canonical numbers (checked by `scripts/check_canon.py`)

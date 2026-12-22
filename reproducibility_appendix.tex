@@ -1,7 +1,7 @@
 \section*{Appendix A: Lean~4 Source Inventory and\\ Verification Provenance}
 \label{app:lean_theorems}
 
-The tracked Lean~4 sources under \texttt{05\_lean\_formalization/} comprise \textbf{152 modules} that belong to this paper,
+The tracked Lean~4 sources under \texttt{05\_lean\_formalization/} comprise \textbf{154 modules} that belong to this paper,
 enumerated in Table~\ref{tab:lean_modules}. This appendix records the headline declarations per
 module and the provenance of the verification run; it adds no claim beyond that table.
 
@@ -47,7 +47,9 @@ Table~\ref{tab:lean_modules}; this table lists declaration names only.}
 \texttt{SkordisZlosnikEmbedding.lean} & \texttt{sz\_aqual\_reduction}, \texttt{dJ\_dY\_pos}, \texttt{sz\_tensor\_speed\_luminal}, \texttt{sz\_weak\_field\_lensing} \\
 \texttt{SZStdEmbedding.lean} & \texttt{hasDerivAt\_Fstd}, \texttt{Fstd\_deriv\_eq}, \texttt{hasDerivAt\_Jstd}, \texttt{Jstd\_deriv\_pos} \\
 \texttt{TensorSpeed.lean} & \texttt{c\_T\_sq\_at\_zero}, \texttt{maxwellian\_c13\_vanishes}, \texttt{foster\_jacobson\_alpha\_1\_eval}, \texttt{speed\_ratio\_unity\_iff}, \texttt{gw170817\_deviation\_of\_pos} \\
-\texttt{YettParadigm.lean} & \texttt{ramanujan\_yett\_spectral\_gap\_pos}, \texttt{adccl\_trajectory\_bounded}, \texttt{chiral\_phase\_stable} \\ \midrule
+\texttt{YettParadigm.lean} & \texttt{ramanujan\_yett\_spectral\_gap\_pos}, \texttt{adccl\_trajectory\_bounded}, \texttt{chiral\_phase\_stable} \\
+\texttt{EvolutionaryRecurrence.lean} & \texttt{two\_return\_contrast}, \texttt{common\_tail\_scales}, \texttt{probe\_contrast}, \texttt{probe\_contrast\_nonzero}, \texttt{orbit\_gap\_identity}, \texttt{second\_order\_discrepancy\_pos} \\
+\texttt{ITActionOrbitResummation.lean} & \texttt{constant\_ratio\_obstruction}, \texttt{orbit\_gap\_identity}, \texttt{second\_order\_discrepancy\_pos} \\ \midrule
 \multicolumn{2}{@{}l}{\emph{Assumption declarations --- not physics results}} \\ \midrule
 \texttt{AXIOMS\_V2.lean} & Typeclasses \texttt{Axiom\_A1}--\texttt{A5}; \texttt{derived\_simple\_mu\_bounds}, \texttt{deep\_mond\_baryonic\_scaling} \\ \midrule
 \multicolumn{2}{@{}l}{\emph{Diagnostic helpers --- no proof content}} \\ \midrule

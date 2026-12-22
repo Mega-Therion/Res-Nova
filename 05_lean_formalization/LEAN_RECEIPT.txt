@@ -9,7 +9,7 @@ package: batteries d60e6444e6fd881dfa077ff36e96de75753afa28
 package: importGraph 18a90119a5d316358fde6c86e0ca24e59212e32c
 package: plausible b1c4a69a7e247ab7df20460212001673d74f08c0
 package: proofwidgets b1436dc749e722c9920036b52cdc43b3451d0b69
-targets-verified: 391
+targets-verified: 393
 target: AGLPIndex.lean
 target: AQUALFirstVariation.lean
 target: AQUALFluxAdditivity.lean
@@ -233,6 +233,7 @@ target: EggMexicanHat.lean
 target: EisensteinDeltaCoefficients.lean
 target: EquipartitionRestEnergy.lean
 target: EuclidWeakLensingTheory.lean
+target: EvolutionaryRecurrence.lean
 target: ExchangeStep.lean
 target: ExpanderQuantumChannel.lean
 target: ExpanderTomographyBridge.lean
@@ -272,6 +273,7 @@ target: HorizonScale.lean
 target: HostParent.lean
 target: HyperchargeMatch.lean
 target: ITActionClosure.lean
+target: ITActionOrbitResummation.lean
 target: ITTProgramLemmas.lean
 target: ITT_Definitions.lean
 target: ITT_Lensing.lean
@@ -401,7 +403,7 @@ target: YettParadigm.lean
 target: ZetaRoundTripWall.lean
 target: ax_GenerationIndex.lean
 target: yang_mills_sovereign.lean
-axiom-footprints: 1127
+axiom-footprints: 1136
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_le_sq_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: AQUALFirstVariation.lean 'MasterEquation.AQUAL.F_std_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -897,6 +899,12 @@ axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.snr_area_scaling_i
 axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.tidalScreen_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.tidalScreen_zero_tide' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: EuclidWeakLensingTheory.lean 'EuclidWeakLensingTheory.weylPotential_unit_slip' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EvolutionaryRecurrence.lean 'EvolutionaryRecurrence.common_tail_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EvolutionaryRecurrence.lean 'EvolutionaryRecurrence.orbit_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EvolutionaryRecurrence.lean 'EvolutionaryRecurrence.probe_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EvolutionaryRecurrence.lean 'EvolutionaryRecurrence.probe_contrast_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EvolutionaryRecurrence.lean 'EvolutionaryRecurrence.second_order_discrepancy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: EvolutionaryRecurrence.lean 'EvolutionaryRecurrence.two_return_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ExpanderQuantumChannel.lean 'ResNova.ExpanderQuantumChannel.bistochastic_preserves_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ExpanderQuantumChannel.lean 'ResNova.ExpanderQuantumChannel.bistochastic_preserves_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ExpanderQuantumChannel.lean 'ResNova.ExpanderQuantumChannel.l2_mixing_decay_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1024,6 +1032,9 @@ axioms: HorizonScale.lean 'ResNova.HorizonScale.paper15_slip_tenfold_shift' depe
 axioms: HorizonScale.lean 'ResNova.HorizonScale.pinned_euclid_fiber_invariants_ne_11143' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HorizonScale.lean 'ResNova.HorizonScale.two_pi_divisor_not_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: HorizonScale.lean 'ResNova.HorizonScale.verlinde_entropic_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: ITActionOrbitResummation.lean 'ITActionOrbitResummation.constant_ratio_obstruction' does not depend on any axioms
+axioms: ITActionOrbitResummation.lean 'ITActionOrbitResummation.orbit_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms: ITActionOrbitResummation.lean 'ITActionOrbitResummation.second_order_discrepancy_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ITT_Definitions.lean 'ITTDefinitions.disformal_ge_base' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ITT_Definitions.lean 'ITTDefinitions.disformal_neg_ell' depends on axioms: [propext, Classical.choice, Quot.sound]
 axioms: ITT_Definitions.lean 'ITTDefinitions.gradient_vanishes_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,54 @@
+\section{Return depth versus acceleration scale}
+\label{sec:depth}
+The following diagnostic tests a candidate, not an adopted replacement.
+Write $y=g_b/a_*$ for baryonic acceleration in units of
+$a_*=1.1607\times10^{-10}\,{\rm m\,s^{-2}}$. Set $q=e^{-\lambda}$
+for dimensionless relaxation rate $\lambda>0$ per return. Let
+$P_0=1$, $P_n=\prod_{j=1}^n(1-q^j)$ and
+$F(z)=\sum_{n\ge0}P_nz^n$ for $0<z<1$.
+The proposed boost is $F(e^{-\sqrt y})$. This is a constitutive
+hypothesis, not a measurement of dynamical memory.
+
+Subtracting successive coefficients yields
+$(1-z)F(z)=1-qzF(qz)$. A constant multiplier in $F=1+rzF$
+would require $r=P_1$, but $P_2-P_1^2=q(1-q)^2>0$.
+This excludes that closure only. The product limit $P$ is positive
+since $-\log(1-q^j)\le 2q^j$ eventually. Bounding one minus the tail
+product by the sum of its deficits gives
+\begin{equation}
+0\le F(z)-P/(1-z)\le q/[(1-q)(1-qz)] .
+\end{equation}
+Thus the deep-limit coefficient is $P$, while $F(0)=1$.
+For isolated spherical circular motion this gives
+$v_\infty^4=GM a_* P^2$. Matching the RAR asymptote requires
+evaluating the boost at $P^2 y$ instead of $y$, not dividing it by
+$P$, which would change the Newtonian limit.
+
+\begin{table}[ht]
+\caption{Candidate minus RAR total penalized $\chi^2$ in the
+axisymmetric QUMOND fit. Intervals are for the matched column.
+Negative favors the candidate.}
+\begin{tabular}{lrrrr}
+Track & $\lambda$ & Fixed & Matched & 95\% interval\\ \hline
+Canonical &2.5&$-207.5$&$-67.5$&$[-155,20]$\\
+Canonical &3.0&$-154.1$&$-40.2$&$[-90,10]$\\
+Li all &2.5&$-79.0$&$-1.1$&$[-81,79]$\\
+Li all &3.0&$-76.1$&$-2.6$&$[-48,43]$\\
+Li clean &2.5&$-61.2$&$-1.5$&$[-80,79]$\\
+Li clean &3.0&$-65.0$&$-2.8$&$[-48,43]$
+\end{tabular}
+\end{table}
+
+We refit nuisance parameters with the same disk solver and zero
+external field throughout. The canonical and Li-style tracks use
+171 galaxies; the quality and inclination cut retains 149.
+We resampled paired galaxy differences 20,000 times (percentile
+intervals, seed 20261220). The tracks overlap and the rates were
+selected on these data. These are exploratory comparisons, not
+independent confirmations. Every interval, including those at fixed
+scale, includes zero. Matching sharply reduces the aggregate advantage,
+especially with Li-style nuisance freedom; this neither establishes
+equivalence nor selects a replacement under R16.
+The fitter and contrasts are reproduced by
+\path{02_galaxy_dynamics/o15_scale_control.py} with the SPARC data
+directory as its argument.
