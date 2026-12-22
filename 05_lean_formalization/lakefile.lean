@@ -779,6 +779,11 @@ lean_lib «ResNovaFormal» where
     `yang_mills_sovereign,
     `SovereignGovernor,
     `GoldenThreadPolicy,
+    -- Evolutionary recurrence probe algebra + IT-action orbit resummation
+    -- obstruction (2026-12-22); manuscript Sec. "Evolutionary recurrence"
+    -- and the O15 capacity-relaxation mechanism algebra.
+    `EvolutionaryRecurrence,
+    `ITActionOrbitResummation,
   ]
 
 /-!
