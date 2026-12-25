@@ -805,6 +805,11 @@ ThreeBridges.lean                # imported physics module; build-tested 2026-12
 SON_Casimir.lean                 # imported physics module; build-tested 2026-12-01
 GeometrodynamicaFormal.lean      # imported physics module; build-tested 2026-12-01
 ThetaFixedPoint.lean             # imported physics module; build-tested 2026-12-01
+ThetaDressingGeometry.lean       # ADDED 2026-12-25. Exact trig fixed-point form of theta = ln2 + c*kappa(theta)
+                                 # under gate/kappa: cos phi + c sin phi = 1 - ln2, unique principal
+                                 # solution dressedAngle for c >= 0, requiredCoupling closed form.
+                                 # Proves the real-analytic content only; does NOT identify c with
+                                 # alpha_fs or any electromagnetic angle increment ([O] stands).
 ChiralMirror.lean                # imported physics module; build-tested 2026-12-01
 TriScaleDynamicalFractal.lean    # imported physics module; build-tested 2026-12-01
 
