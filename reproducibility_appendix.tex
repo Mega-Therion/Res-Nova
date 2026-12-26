@@ -65,11 +65,12 @@ $V_{\text{obs},i}$, and observational uncertainties $\sigma_{V,i}$, the model ve
 \begin{equation}
 \begin{aligned}
 V_{\text{model}}(R_i) &= V_{\text{bar}}(R_i) \\
-&\quad \times \left[ \frac{1}{2} + \sqrt{\frac{1}{4} + \frac{a_0}{g_{\text{bar}}(R_i)}} \right]^{1/2},
+&\quad \times \left[ \frac{1}{2} + \sqrt{\frac{1}{4} + \frac{a_0^2}{g_{\text{bar}}(R_i)^2}} \right]^{1/2},
 \end{aligned}
 \end{equation}
 where $g_{\text{bar}}(R_i) = V_{\text{bar}}(R_i)^2 / R_i$, with
 $V_{\text{bar}}^2(R) = |V_{\text{gas}}|V_{\text{gas}} + \Upsilon_{\text{disk}} |V_{\text{disk}}|V_{\text{disk}} + \Upsilon_{\text{bulge}} |V_{\text{bulge}}|V_{\text{bulge}}$.
+The squared ratio inside the radical, $a_0^2/g_{\text{bar}}(R_i)^2$, is the form belonging to the reference interpolation $\mu_{\text{std}}$, matching Eq.~\eqref{eq:g_predict}. Earlier printings of this appendix used $a_0/g_{\text{bar}}(R_i)$, which is the root for the retired $\mu_{\text{dual}}$ $\mathbf{[X]}$, not for $\mu_{\text{std}}$.
 
 \subsection*{Per-galaxy metric}
 \begin{equation}
