@@ -120,7 +120,7 @@ see \texttt{02\_galaxy\_dynamics/SPARC\_DATA.md} for the official source and the
 manifest.
 
 \begin{verbatim}
-# 1. Lean 4 formal suite (all 128 declared targets)
+# 1. Lean 4 formal suite (393 gated roots; 154 manuscript modules)
 cd 05_lean_formalization
 lake exe cache get          # fresh-clone path (see O6)
 ./verify_all_proofs.sh      # exits 0 only if every target elaborates cleanly
@@ -132,10 +132,10 @@ python3 a0_measure.py
 python3 parameter_ledger.py
 
 # 3. Manuscript PDF
-pdflatex -interaction=nonstopmode final_manuscript.tex
-bibtex   final_manuscript
-pdflatex -interaction=nonstopmode final_manuscript.tex
-pdflatex -interaction=nonstopmode final_manuscript.tex
+pdflatex -interaction=nonstopmode res_nova_manuscript.tex
+bibtex   res_nova_manuscript
+pdflatex -interaction=nonstopmode res_nova_manuscript.tex
+pdflatex -interaction=nonstopmode res_nova_manuscript.tex
 \end{verbatim}
 
 \section*{Appendix E: Artifact Manifests}
