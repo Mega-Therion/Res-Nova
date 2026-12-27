@@ -1,4 +1,5 @@
 import Mathlib.Data.Real.Basic
+import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
@@ -114,5 +115,46 @@ theorem c4_req_bounds : (0.45 : ℝ) < c4_req ∧ c4_req < (0.46 : ℝ) := by
   · rw [div_lt_iff₀ hpos]
     unfold dressing_O2_gap dressing_deficit dressing_target leading_O2 A_req eps_star
     norm_num
+
+/-- Sign-obstruction No-Go (Born-Infeld factor): `1 / √(1 + ε*²) > dressing_target`.
+Because `1 / √(1 + ε²)` is convex (`c4 = -3/8 < 0`), it strictly overshoots `dressing_target`
+and cannot close the A6 amplitude gap. -/
+theorem bi_factor_overshoots_target :
+    dressing_target < 1 / Real.sqrt (1 + eps_star ^ 2) := by
+  have h1 : (0 : ℝ) < 1 + eps_star ^ 2 := by
+    unfold eps_star
+    norm_num
+  have hsq : (0 : ℝ) < Real.sqrt (1 + eps_star ^ 2) := Real.sqrt_pos.mpr h1
+  rw [lt_div_iff₀ hsq]
+  have hdt : (0 : ℝ) < dressing_target := by
+    unfold dressing_target A_req
+    norm_num
+  have hlt : dressing_target ^ 2 * (1 + eps_star ^ 2) < 1 := by
+    unfold dressing_target A_req eps_star
+    norm_num
+  nlinarith [Real.sq_sqrt (le_of_lt h1), sq_nonneg (dressing_target * Real.sqrt (1 + eps_star ^ 2) - 1)]
+
+/-- Sign-obstruction No-Go (constitutive `mu_std` dressing):
+`1 - (1/2) * ε* * (ε* / √(1 + ε*²)) > dressing_target`.
+Because `mu_std(ε)` has `c4 = -1/4 < 0`, it strictly overshoots `dressing_target`. -/
+theorem mu_std_dressing_overshoots_target :
+    dressing_target < 1 - (1 / 2 : ℝ) * eps_star * (eps_star / Real.sqrt (1 + eps_star ^ 2)) := by
+  have h1 : (1 : ℝ) ≤ 1 + eps_star ^ 2 := by
+    unfold eps_star
+    norm_num
+  have hsq_ge : (1 : ℝ) ≤ Real.sqrt (1 + eps_star ^ 2) := by
+    calc (1 : ℝ) = Real.sqrt 1 := Real.sqrt_one.symm
+      _ ≤ Real.sqrt (1 + eps_star ^ 2) := Real.sqrt_le_sqrt h1
+  have hsq_pos : (0 : ℝ) < Real.sqrt (1 + eps_star ^ 2) := by linarith
+  have hdiv : eps_star ^ 2 / Real.sqrt (1 + eps_star ^ 2) ≤ eps_star ^ 2 := by
+    rw [div_le_iff₀ hsq_pos]
+    have he2 : (0 : ℝ) ≤ eps_star ^ 2 := sq_nonneg _
+    nlinarith
+  have hgap : dressing_target < 1 - eps_star ^ 2 / 2 := by
+    unfold dressing_target A_req eps_star
+    norm_num
+  have hrew : (1 / 2 : ℝ) * eps_star * (eps_star / Real.sqrt (1 + eps_star ^ 2)) =
+      (eps_star ^ 2 / Real.sqrt (1 + eps_star ^ 2)) / 2 := by ring
+  linarith
 
 end ResNova.DressedKernelExt
