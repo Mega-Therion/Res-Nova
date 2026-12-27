@@ -786,6 +786,7 @@ lean_lib «ResNovaFormal» where
     `EvolutionaryRecurrence,
     `ITActionOrbitResummation,
     `AeSTH3P2GaugeFixedPositivity,
+    `DressedKernelExt,
   ]
 
 /-!

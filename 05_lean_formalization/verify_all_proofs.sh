@@ -428,6 +428,7 @@ TARGETS=(
   EvolutionaryRecurrence.lean
   ITActionOrbitResummation.lean
   AeSTH3P2GaugeFixedPositivity.lean
+  DressedKernelExt.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------
