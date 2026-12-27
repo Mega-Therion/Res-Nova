@@ -1151,3 +1151,9 @@ AeSTH3P2GaugeFixedPositivity.lean # T8.10 (H3-P2): gauge-fixed Dirac reduction
                                   # periodic ring telescoping, strict k!=0
                                   # mode dispersion omega^2 > 0). Dirac-program
                                   # bookkeeping, not a manuscript physics claim.
+DressedKernelExt.lean            # ADDED 2026-12-27. A6 dressing-target identities: exact eps*,
+                                 # A_req, dressing_target values; c4* in (0.45, 0.46) required
+                                 # concave quartic; sign-obstruction No-Go theorems for the
+                                 # Born-Infeld factor 1/sqrt(1+eps*^2) and mu_std constitutive
+                                 # dressing (both strictly overshoot dressing_target). Machine-
+                                 # checked arithmetic only; physical identification stays [O].
