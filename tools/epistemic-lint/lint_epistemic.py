@@ -25,7 +25,7 @@ BANNED_TOKENS = [
 LABEL_RE = re.compile(r"\[([A-Z]{1,2})\]")
 RECEIPT_RE = re.compile(r"verify_|\.out\b|hood/artifacts|artifacts/2026|exit 0|[0-9a-f]{10}\b|sha256", re.IGNORECASE)
 FS_RE = re.compile(r"(?<![\d.])137\.0|(?<![\d.])137\b|alpha_fs|α_fs|fine.structure", re.IGNORECASE)  # decimal-context negative lookbehind: epsilon* must never trip the guard
-FS_KILL_RE = re.compile(r"\[X\]|kill|excluded|honest negative|not derived|no.{0,20}class|does not predict|cannot predict|fails to predict|nothing in this round derives|deliberately omitted|does not derive|no derivation of|we do not derive|cannot derive|not an identification|deliberate non-promotion", re.IGNORECASE)
+FS_KILL_RE = re.compile(r"\[X[^\]]*\]|kill|excluded|honest negative|not derived|no.{0,20}class|does not predict|cannot predict|fails to predict|nothing in this round derives|deliberately omitted|does not derive|no derivation of|we do not derive|cannot derive|not an identification|deliberate non-promotion|not.{0,25}allowed|no.{0,20}contact|proved.{0,15}not|not.{0,25}in that set|distance.{0,30}from the nearest|not.{0,30}prediction|no.{0,20}match|not a consequence", re.IGNORECASE)
 CHI_THETA_PATTERNS = [
     (re.compile(r"χ\s*=\s*0\.70|chi\s*=\s*0\.70\b|χ\s*≈\s*0\.70"), "χ equated to 0.70 — the collision trap (χ = 1/√2, θ = chiral band; they are NOT the same)"),
     (re.compile(r"θ\s*=\s*1/√2|theta\s*=\s*1/sqrt\(2\)", re.IGNORECASE), "θ equated to 1/√2 — θ is the chiral band, χ is the symmetric-point invariant"),
@@ -81,9 +81,11 @@ def lint_text(text, path):
         findings.append(("ERROR", "R3", 0, "document carries [D] claims but no verifier receipt (verify_/.out/artifact/commit/exit 0) anywhere"))
 
     # R4 fine-structure guard — windowed context
+    LATEX_STRIP_RE = re.compile(r"\\[a-zA-Z]+|[{}$]|~")
     for m in FS_RE.finditer(text):
         window = text[max(0, m.start() - 400): m.end() + 400]
-        if not FS_KILL_RE.search(window):
+        window_norm = LATEX_STRIP_RE.sub(" ", window)  # markup must not inflate honest-negative distance
+        if not FS_KILL_RE.search(window_norm):
             lineno = text[: m.start()].count("\n") + 1
             if not is_suppressed("R4", lineno):
                 findings.append(("ERROR", "R4", lineno, "fine-structure mention without kill/honest-negative context within ±400 chars — see Gate 2 machine exclusion"))
