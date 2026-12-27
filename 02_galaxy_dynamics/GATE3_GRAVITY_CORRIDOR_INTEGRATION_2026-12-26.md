@@ -99,7 +99,7 @@ the exact allowed interval at bound `d=10^-15` is
 1.999999999999997\times10^{-15}.
 \]
 
-Thus `B=0` identically, or a real screen/structural reason that `u_{\rm dis}` vanishes in every relevant epoch, is required. The symbol is written `u_{\rm dis}` here to avoid collision with the Novus Gate 1 length ratio `u=r_0/R`.
+Thus `B=0` identically, or a real screen/structural reason keeping `u_{\rm dis}` inside this interval in every relevant epoch, is required. The symbol is written `u_{\rm dis}` here to avoid collision with the Novus Gate 1 length ratio `u=r_0/R`.
 
 ## 4. Cluster residual corridor and Yukawa no-go `[D]`; mechanism `[O]`
 
