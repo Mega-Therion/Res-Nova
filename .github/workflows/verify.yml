@@ -118,3 +118,15 @@ jobs:
       - name: ModelIdentity sabotage gate
         run: cd 05_lean_formalization && bash sabotage_model_identity.sh
 
+  lint-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # the armor proof-tests itself first: a broken gate must never silently green-light
+      - run: cd tools/epistemic-lint && python3 verify_lint_gate.py
+      # then the Gate-3 canon integration document must pass with zero ERRORs
+      - run: python3 tools/epistemic-lint/lint_epistemic.py 02_galaxy_dynamics/GATE3_GRAVITY_CORRIDOR_INTEGRATION_2026-12-26.md
