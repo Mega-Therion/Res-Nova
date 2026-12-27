@@ -59,7 +59,7 @@ concurrency:
 jobs:
   fresh-clone-repro:
     name: Fresh-clone Lean reproduction and receipt
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
     # The cache and gate steps carry their own timeouts, and those add up to
     # less than this. A stall then FAILS its step, which alerts. Hitting the
     # job timeout would only cancel the run, and a cancelled run raises no issue.

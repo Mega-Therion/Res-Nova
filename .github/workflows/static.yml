@@ -26,7 +26,7 @@ jobs:
   # ("Found 0 artifact(s)", 2026-11-24/25 runs 45312377851, 45568288016, 45585566087, 45594082755).
   # A job boundary gives the artifact time to register, as in GitHub's own Pages templates.
   build:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -43,7 +43,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64]
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
