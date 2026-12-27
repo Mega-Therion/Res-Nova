@@ -1,7 +1,7 @@
 # PAPER_CORE — Res Nova canonical referee entry point
-**Date:** 2026-12-20 · supersedes all dated audits as the entry document · archaeology deliberately excluded — every number below links a frozen receipt
+**Date:** 2026-12-26 · supersedes all dated audits as the entry document · archaeology deliberately excluded — every number below links a frozen receipt
 
-**Epistemic tags:** [P] machine-proved/formal · [D] derived in-repo with frozen receipt · [C] cited classical input · [O] open · [X] killed/retired
+**Epistemic tags:** [P] machine-proved/formal · [D] derived in-repo with frozen receipt · [E] empirical/data-establishing receipt · [C] cited classical input · [A] axiom/assumed input · [O] open · [X] killed/retired
 
 ---
 
@@ -27,13 +27,13 @@ Full specification: `COMMON_ACTION_SPEC_2026-12-17.md` (Phase-B contract, BLK-33
 | ℱ(𝒴,𝒬) | free function of two scalars; explicit 𝔽* member constructed | constitutive input | F* construction |
 | K_B | aether coupling; c_T=c + PPN α₁=−2K_B ⇒ \|K_B\| ≲ 5×10⁻⁵ | constrained [P bound cited] | D8 tensor-speed chain |
 | λ_s | scalar-tracking slope, galactic normalization | model parameter [C] | cluster/BVP machinery |
-| **a₀** | **1.1607×10⁻¹⁰ m/s²** baseline T1, 68% [1.059–1.232], implies H₀ = 75.1 km s⁻¹ Mpc⁻¹ — **empirical input, not derived** | [A] | `02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json` (`CANON.md`) |
-| μ_std(x) = x/√(1+x²) | galaxy interpolation — **adopted constitutive input** (R2); NOT preferred by SPARC shapes under algebraic inversion (see §3, row G2) | [A] | `02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json`, `RULINGS.md` R2 |
+| **a₀** | **1.1607×10⁻¹⁰ m/s²** baseline T1, 68% [1.059–1.232], implies H₀ = 75.1 km s⁻¹ Mpc⁻¹ — **empirical input, not derived** | [E] | `02_galaxy_dynamics/A0_DISTANCE_CORRECTED_2026-09-16.json` (`CANON.md`) |
+| μ_std(x) = x/√(1+x²) | galaxy interpolation — **historical/conditional reference only**; adopted status withdrawn under R16, law slot VACANT; NOT preferred by SPARC shapes under algebraic inversion (see §3, row G2) | [X] as adopted law; [A] only as explicit reference input | `02_galaxy_dynamics/SPARC_MU_SHAPE_SWEEP.json`, `RULINGS.md` R16 |
 | ã₀ = (1+λ_s)a₀ | tracking scale | derived [D] | action spec |
 | G̃ = (1−K_B/2)Ĝ | bare vs quasistatic Newton constant | derived [D] | action spec |
 | a₀ = cH₀/(2π) | numerical coincidence live, NOT a derivation — KMS cancellation returned a = cH; R′-1/R′-2 derivation routes all dead (O1 wall) | [O] exactly one axiom deep | named-opens ledger |
 
-**Methodological ruling (2026-12-19, zig/zag correction):** μ_std and a₀ are effective-theory inputs. No further derivation attempts from substrate geometry unless the single named boost-invariance axiom itself is attacked.
+**Methodological ruling (2026-12-19, zig/zag correction; post-R16 reading):** a₀ is an empirical effective-theory input; μ_std is retained only as a reference input for comparisons after R16, not as an adopted law. No further derivation attempts from substrate geometry unless the single named boost-invariance axiom itself is attacked.
 
 ## 3. Complete evidence table
 
@@ -44,6 +44,7 @@ Full specification: `COMMON_ACTION_SPEC_2026-12-17.md` (Phase-B contract, BLK-33
 | G1c | SPARC Tier-1 2D QUMOND | axisymmetric QUMOND (`canon_tier1_374`, 171 gal): `mu_std` med χ²_red = 3.695 vs `mu_simple` 3.378 (Δχ² = −2367.4, 104/171 wins, 95% CI [−4138.0, −877.5]); `li2018_545_clean_Q12_inc30` (149 gal): `mu_std` 2.347 vs `mu_simple` 2.261 (Δχ² = −1586.0, 95/149 wins, 95% CI [−3216.5, −282.2]); **R16 (2026-12-20): O15 trigger fired** — EFE-inclusive refits reproduce the deficit at every physical η ≤ 0.3 and amplify ~2× at η = 0.3 (`S_std` smallest ⇒ EFE aggravates, not rescues); `μ_std` **superseded**, adopted-law slot vacant, postulate→interpolation map flagged | [D] | SPARC_TIER1_QUMOND_2D.json, SPARC_TIER1_QUMOND_2D_EFE_*.json |
 | G1d | SPARC 169 stickiness | median-radius density coef −0.057 ± 0.039 (−1.46σ; no SPARC detection vs RC100 −3.2σ) | [D] | sparc_density_stickiness_2026-12-19.json (PR #513) |
 | G2 | SPARC rotation shapes | **μ_std NOT preferred**: χ²(mu_std)=248557 vs mu_simple 191898, mu_exp 215620; ODE grid best (p,κ)=(1.0,1.75), Δχ²=−60049; χ²_red~57–80 ⇒ systematics-dominated, relative values only | [D] | SPARC_MU_SHAPE_SWEEP.json (PR #531) |
+| G3 | 2026-12-26 gravity corridor | all tested families unit asymptotic BTFR coefficient; naive `1/x` Saturn tail fails ephemeris corridor by 184.163708906109×, `1/x^2` passes monopole arithmetic by 5.896874570962×10³; exact GW170817 disformal window −2.000000000000003×10⁻¹⁵ < u_dis < 1.999999999999997×10⁻¹⁵; one monotonic Yukawa cannot reach required cluster contrast | [D] corridor arithmetic / [O] realization | `02_galaxy_dynamics/GATE3_GRAVITY_CORRIDOR_INTEGRATION_2026-12-26.md`; Hood artifact `2026-12-26__devin__gate3-gravity-corridor` 108/108 PASS |
 | C0 | Q4 Boltzmann CMB+BAO (CLASS) | 626-bin Planck `plik_lite_v22_TTTEEE` + DESI DR2 BAO on `Q4_PR226_running_lam_with_CDM`: Δχ²_total = +1.82 (1.35σ), H₀ = 70.04, Δχ²_BAO = −0.86 | [D] | audits/2026-11-21/Q4_BOLTZMANN_CMB_PK_FIT.json |
 | C1 | CMB+BAO+SN compressed | ln² background fit run complete; Planck validation R=1.7496, l_A=301.55, χ²_cmb=1.16 | [D] | O3_LN2_CMB_BAO_SN_2026-11-25.json |
 | C2 | AeST background fit | joint-allowed window: w₀ ~ 3×10⁻⁸–10⁻⁷, μ⁻¹ ~ 1–1.8 Mpc, r ~ 10⁻³–3×10⁻³; scalar occupies CDM slot | [D] | KQ_AEST_BACKGROUND_FIT_2026-12-19.md |
@@ -101,10 +102,12 @@ calculation; its threshold is not a measured cluster boundary.
 | O1/O3 wall | constitutive boost-invariance: four derivation routes dead, residual = one named symmetry axiom; does finite-λs dual-channel regulate lim_{𝒴→0} ℱ_𝒴𝒴=∞ while preserving μ_std in the galactic band | axiom either proved or accepted as the theory's one input |
 | O4 | does S_m uniquely select SM Higgs (crossover caveat) or require singlet-extended BSM scalar for sharp first-order transition | potential/transition order derived from action first |
 | O9 | condensate survival in deep wells (Instrument A, PR #533) | pre-registered KILL/SURVIVE criteria |
-| O11 | covariant completion of tidal screen; withdrawn under `RULINGS.md` R1/R12 (Cassini/solar-system screening is not a gate on μ_std) | [X] withdrawn |
+| O11 | covariant environmental screening inside the Gate 3 corridor; Cassini/solar-system screening remains not a direct gate on the low-acceleration galaxy law under R1/R12, but any claimed covariant high-acceleration sector must clear it | covariant action, environmental invariant, full PPN/lensing/ephemeris solution |
 | O14 | halted pending 3+10 removal mechanism | removal mechanism or scope-down |
 
 Everything else is closed, rescoped, parked, protocol-filed, or dispatched externally.
+
+**Gate 3 corridor sharpening (2026-12-26).** The corridor neither fills the vacant law slot nor revives μ_std. It fixes necessary boundary arithmetic for any future covariant completion: unit asymptotic BTFR normalization is common to the tested families; a `1/x` high-acceleration tail fails the stated Saturn ephemeris corridor; tensor luminality needs structural restrictions rather than Planck-suppression optimism; and a single monotonic Yukawa scalar cannot produce the required environmental contrast. The active form of O11 is therefore covariant environmental screening inside that corridor, not the withdrawn claim that Cassini directly gates the galaxy law.
 
 ## 7. Non-claims
 
@@ -114,5 +117,5 @@ stress obstruction (`exploration/SEAM_BALANCE.md`) is conditional on
 one-sided junction data. Neither extension is part of the baseline.
 
 - Nothing here is a claim of correctness over ΛCDM or MOND. The scorecard rows compare against frozen receipts; several rows are PENDING.
-- a₀ and μ_std are inputs. The RAR is reproduced by construction of the constitutive choice; the discriminative content of the theory lives in rows C1–B1, most of which are open or confounded.
+- a₀ is an empirical input; μ_std is now only a historical/conditional reference after R16, not an adopted law. The RAR is reproduced by construction of the constitutive choice; the discriminative content of the theory lives in rows C1–B1, most of which are open or confounded.
 - No archaeology: for the historical audit trail see the dated documents; this file is the entry point and the whole entry point.
