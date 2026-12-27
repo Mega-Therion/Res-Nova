@@ -136,7 +136,7 @@ RETIRED = [
     # extrapolation, not-a-gate, E-16, withdrawn or superseded.
     ("mu_std fails Cassini claim",
      re.compile(r"(?:\bfails?\b|\bfailing\b|exclud\w*|exclusion|conflict)[^\n]{0,60}cassini|"
-                r"cassini[^\n]{0,80}(?:exclud\w*|\bfails?\b|conflict)|"
+                r"cassini[^\n]{0,80}(?:exclud\w*|(?<!pass/)(?<!pass-)(?<!pass–)\bfails?\b|conflict)|"
                 r"\+\s?8\.7\s*(?:σ|\\sigma|sigma)", re.I),
      "scope ruling 2026-11-21 (E-16): Cassini Q2 is an out-of-domain solar-system measurement, "
      "not a gate on mu_std; see CANON.md and RULINGS.md R1"),
@@ -515,6 +515,8 @@ def self_test() -> int:
         ("Substituted void mean: 141.9991× (this is the input being checked, not an output)", False),
         ("$v_{yett} = v_{newton} \\times T(r)$", True),
         ("$v = v_N\\sqrt{\\tau}$ with $\\tau = 1 + 2/\\chi$", False),
+        # "pass/fail" is an ordering contrast, not a Cassini failure claim (2026-12-27).
+        ("all Cassini margins are larger; no pass/fail ordering changes", False),
     ]
     fails = 0
     for text, should_hit in cases:
