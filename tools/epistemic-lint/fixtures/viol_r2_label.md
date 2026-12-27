@@ -1,2 +1,2 @@
 # violation: invalid label
-This result [Q] is important.
+This result [S] is important.
