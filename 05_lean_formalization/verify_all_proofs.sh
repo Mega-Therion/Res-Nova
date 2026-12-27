@@ -427,6 +427,7 @@ TARGETS=(
   BlackFunnelWrap.lean
   EvolutionaryRecurrence.lean
   ITActionOrbitResummation.lean
+  AeSTH3P2GaugeFixedPositivity.lean
 )
 
 # --- Invariant: TARGETS must equal the lakefile roots -----------------------

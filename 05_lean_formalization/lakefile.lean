@@ -785,6 +785,7 @@ lean_lib «ResNovaFormal» where
     -- and the O15 capacity-relaxation mechanism algebra.
     `EvolutionaryRecurrence,
     `ITActionOrbitResummation,
+    `AeSTH3P2GaugeFixedPositivity,
   ]
 
 /-!
