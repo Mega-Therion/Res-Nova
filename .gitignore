@@ -73,3 +73,7 @@ exploration/d7_stage2/cache_branch/
 
 # Agent scratch dirs (probes, downloaded datasets)
 zn_scratch/
+
+# Next.js generated build output
+web/.next/
+web/next-env.d.ts

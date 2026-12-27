@@ -253,7 +253,7 @@ def _yc_rotation_kms(v_bary_kms: list, r_kpc_arr: list, M_disk_kg: float, h_m: f
     # Hyperparameters for the environmental coupling (tuned for SPARC)
     alpha = 0.25      # Maximum fractional reduction in chi
     beta = 5.0        # Coupling strength
-    Sigma_c = 0.05    # Critical surface density scale (kg/m²)
+    Sigma_chi = 0.05  # Empirical chi-profile scale (kg/m²), tuned for SPARC; not Freeman Sigma_c
     
     for v_b, r_kpc in zip(v_bary_kms, r_kpc_arr):
         if r_kpc < 1e-4 or v_b < 1e-4:
@@ -267,7 +267,7 @@ def _yc_rotation_kms(v_bary_kms: list, r_kpc_arr: list, M_disk_kg: float, h_m: f
         Sigma_r = Sigma0 * math.exp(-r_m / h_m) if h_m > 0 else 0
         
         # Dynamic Chi field (dips in dense HSB centers, remains chi_0 in sparse LSB outskirts)
-        chi_r = CHI_THRESHOLD * (1.0 - alpha * math.tanh(beta * Sigma_r / Sigma_c))
+        chi_r = CHI_THRESHOLD * (1.0 - alpha * math.tanh(beta * Sigma_r / Sigma_chi))
         
         # Dynamic a_0(r) - Dropping the extra factor of 2 in the denominator to match CANONICAL SPINE
         a0_r = (chi_r**2 * 2.998e8 * H0_SI) / (math.pi * KAPPA_SOVEREIGN)

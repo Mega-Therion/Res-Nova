@@ -54,6 +54,7 @@ TARGETS=(
   SON_Casimir.lean \
   GeometrodynamicaFormal.lean \
   ThetaFixedPoint.lean \
+  ThetaDressingGeometry.lean \
   ChiralMirror.lean \
   TriScaleDynamicalFractal.lean \
   AQUALWeakForm.lean \

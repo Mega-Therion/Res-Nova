@@ -176,6 +176,9 @@ theorem verlinde_entropic_cancellation (hbar c H kB : ℝ)
 def freeman_surface_density (a0 G : ℝ) : ℝ :=
   a0 / (2 * Real.pi * G)
 
+/- Namespace: this Freeman `Σ_c` is distinct from the tuned environmental-profile
+   `Σ_χ` and from the microscopic gauge-gap bridge `Σ_Δ` in older dossier material. -/
+
 /-- Freeman relation equivalence: Σ₀ = a₀ / (2 * π * G) ↔ a₀ = 2 * π * G * Σ₀. -/
 theorem freeman_surface_density_relation (a0 G : ℝ) (hG : G > 0) (h_pi : Real.pi > 0) :
     freeman_surface_density a0 G * (2 * Real.pi * G) = a0 := by

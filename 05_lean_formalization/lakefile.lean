@@ -629,6 +629,7 @@ lean_lib «ResNovaFormal» where
     `SON_Casimir,
     `GeometrodynamicaFormal,
     `ThetaFixedPoint,
+    `ThetaDressingGeometry,
     `ChiralMirror,
     `TriScaleDynamicalFractal,
     -- SM-from-ITT program items 1-4, 6, 7 (2026-12-01).
