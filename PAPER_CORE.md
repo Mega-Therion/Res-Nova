@@ -107,7 +107,7 @@ calculation; its threshold is not a measured cluster boundary.
 
 Everything else is closed, rescoped, parked, protocol-filed, or dispatched externally.
 
-**Gate 3 corridor sharpening (2026-12-26).** The corridor neither fills the vacant law slot nor revives μ_std. It fixes necessary boundary arithmetic for any future covariant completion: unit asymptotic BTFR normalization is common to the tested families; a `1/x` high-acceleration tail fails the stated Saturn ephemeris corridor; tensor luminality needs structural restrictions rather than Planck-suppression optimism; and a single monotonic Yukawa scalar cannot produce the required environmental contrast. The active form of O11 is therefore covariant environmental screening inside that corridor, not the withdrawn claim that Cassini directly gates the galaxy law.
+**Gate 3 corridor sharpening (2026-12-26).** The corridor neither fills the vacant law slot nor revives μ_std. It fixes necessary boundary arithmetic for any future covariant completion: unit asymptotic BTFR normalization is common to the tested families; a `1/x` high-acceleration tail fails the stated Saturn ephemeris corridor; tensor luminality needs structural cancellation or screening rather than Planck-suppression optimism; and a single monotonic Yukawa scalar cannot produce the required environmental contrast. The active form of O11 is therefore covariant environmental screening inside that corridor, not the withdrawn claim that Cassini directly gates the galaxy law.
 
 ## 7. Non-claims
 

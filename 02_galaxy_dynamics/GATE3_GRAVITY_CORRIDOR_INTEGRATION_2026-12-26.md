@@ -76,7 +76,13 @@ For Horndeski tensor factors `\mathcal G_T` and `\mathcal F_T`, exact luminality
 G_{4,X}=0,\qquad G_5=0
 \]
 
-(with the weaker constant-`G_5` case noted in the artifact). Planck suppression of a nonzero derivative coupling is not sufficient by itself: the artifact's controlled counterexample with `q=2XG_{4,X}/G_4=10^-12` violates the GW170817 bound by about `500×`.
+(with the weaker constant-`G_5` case noted in the artifact). These are **sufficient structural routes, not necessary conditions**. For nonzero background `X` and nonzero tensor kinetic factor `\mathcal G_T`, direct equality of the tensor coefficients requires
+
+\[
+2G_{4,X}+(H\dot\phi-\ddot\phi)G_{5,X}-2G_{5,\phi}=0,
+\]
+
+so cancellations involving nonzero derivative couplings are mathematically possible; for example, when `G_{5,X}=0`, exact cancellation occurs at `G_{4,X}=G_{5,\phi}`. The corridor consequence is therefore not that nonzero couplings are logically impossible. It is that luminality must be enforced structurally, by cancellation, or by screening; smallness alone is not a mechanism. Planck suppression of an uncancelled nonzero derivative coupling is not sufficient by itself: the artifact's controlled counterexample with `q=2XG_{4,X}/G_4=10^-12` violates the GW170817 bound by about `500×`.
 
 For a disformal relation
 
@@ -127,7 +133,7 @@ is only an arithmetic existence witness: exactly `24/25=0.96` at 1 Mpc, exactly 
 1. No interpolation family is promoted. The adopted-law slot remains **VACANT** under R16.
 2. `a_0` remains an empirical input `[E]`, not a derived quantity.
 3. A naive single-function `1/x` high-acceleration tail is incompatible with the stated Saturn ephemeris corridor; `1/x^2` or faster tails pass that monopole arithmetic by the tabulated margins. This is boundary arithmetic for a covariant sector, not a direct galaxy-law ruling.
-4. Tensor luminality requires structural restrictions, not merely small dimensionless couplings.
+4. Tensor luminality requires structural cancellation or screening, not merely small dimensionless couplings; the listed restrictions are sufficient routes, not necessary conditions.
 5. Cluster closure requires sharply activated environmental screening with contrast floors 96 (galaxy ceiling) and `9.6×10^7` (Saturn); one monotonic Yukawa scalar is exactly insufficient.
 6. The remaining frontier is completion and validation of the covariant candidate's screening sector: environmental invariant, quasistatic weak-field limit, full lensing/PPN potentials, external-field solution, ephemeris refit, cosmological background, and cluster realization. The artifact phrases this as an unidentified covariant action because it is corridor-only and cross-program; inside Res-Nova the AeST candidate exists mathematically, but the physical screening completion remains `[O]`.
 
