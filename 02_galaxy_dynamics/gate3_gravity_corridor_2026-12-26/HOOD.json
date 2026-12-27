@@ -1,0 +1,31 @@
+{
+ "artifact": "2026-12-26__devin__gate3-gravity-corridor",
+ "agent": "devin_cli (gate3 background subagent, verified and filed by main thread)",
+ "date": "2026-12-26",
+ "title": "Gate 3 gravity corridor: exact BTFR deep limits; Saturn ephemeris kills n=1 tail (184x over) while n=2 passes by 5897x; GW170817 structural luminality conditions with exact +/-2e-15 disformal window; exact no-go for single-Yukawa cluster repair (96x contrast impossible)",
+ "status": "[D] corridor arithmetic 108/108 PASS exit 0 (final version superseding initial 103/103 snapshot); covariant action and physical screening realization remain [O]; galaxy-law slot stays VACANT",
+ "files": [
+  {
+   "name": "verify_gate3_gravity.py",
+   "sha256": "b68e900b25e947519db9f32b285209df0bae2282d3d210fa4a82863a26df5441"
+  },
+  {
+   "name": "GATE3_GRAVITY_CORRIDOR.md"
+  },
+  {
+   "name": "verify_gate3_gravity.out"
+  }
+ ],
+ "key_results": {
+  "btfr": "exact deep-MOND limit mu -> x with unit coefficient for all families; finite-x corrections exact",
+  "saturn": "x_Saturn = 542995.146; n=1 delta = 1.84e-6 FAILS ephemeris by 184.16x; n=2 delta = 1.70e-12 passes by 5897x; necessary corridor arithmetic not validation",
+  "gw170817": "c_T = c structurally iff G_{4,X} = 0 and G_5 = 0 or disformal B = 0; exact window |u = 2BX/A| < 2e-15; Planck suppression alone unsafe (u=1e-12 violates 500x)",
+  "clusters": "exact no-go: single positive Yukawa cannot reach required 96x cluster/galaxy contrast (C_Y(z) <= 1 for all z, massless limit no rescue); nonlinear mass-to-force ambiguity registered (sqrt(1.96)-1 = 0.4 acceleration fraction, still requires contrast 40 > 1); steep activation profile arithmetic witness exists but is not a theory"
+ },
+ "honest_open": "covariant action unidentified; full PPN metric, external-field effect, ephemeris refit, lensing all [O]; a0 remains empirical input; slot stays VACANT per R16",
+ "builds_on": [
+  "res-nova RULINGS R1/R12/R16",
+  "novus kill-criteria charter PR #3"
+ ],
+ "supersession_note": "initial filing captured a mid-flight 103/103 snapshot; final verifier adds nonlinear mass-to-force ambiguity analysis and 5 additional cluster checks (clusters 29/29); updated transparently 2026-12-26"
+}

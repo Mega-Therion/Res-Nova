@@ -9,6 +9,8 @@
 
 Source artifact: `/home/mega/Chyren/hood/artifacts/2026-12-26__devin__gate3-gravity-corridor/`.
 
+Portable in-repo mirror: `02_galaxy_dynamics/gate3_gravity_corridor_2026-12-26/`. Its `GATE3_GRAVITY_CORRIDOR.md`, `HOOD.json`, `verify_gate3_gravity.py`, and `verify_gate3_gravity.out` are byte-identical copies of the artifact files. Clean-checkout reproduction command: `python3 02_galaxy_dynamics/gate3_gravity_corridor_2026-12-26/verify_gate3_gravity.py`; the integration-lane run of that mirrored file exited `0`, printed **108/108 PASS**, and byte-matched the mirrored `.out` receipt.
+
 - Verifier: `verify_gate3_gravity.py`, stdlib-only Python.
 - Verifier SHA-256: `b68e900b25e947519db9f32b285209df0bae2282d3d210fa4a82863a26df5441`.
 - Artifact receipt: exit `0`, **108/108 checks PASS**.
