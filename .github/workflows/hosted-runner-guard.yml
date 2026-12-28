@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 # Zero-spend invariant (BLK-4269): no workflow may select GitHub-hosted
 # runners. This guard scans every workflow file and fails on hosted labels.
 permissions:
