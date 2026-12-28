@@ -1,0 +1,23 @@
+{
+  "heroId": "HERO-06",
+  "repo": "Mega-Therion/Res-Nova",
+  "title": "New Matter / First Form",
+  "visibleName": "RES NOVA",
+  "SEAL_APPROVED": false,
+  "fallbackMode": "geometric",
+  "stagedOnly": true,
+  "readmeWired": false,
+  "block": "BLK-4382",
+  "leg": "G2",
+  "pickup": "BLK-4389",
+  "sha256": {
+    "hero-dark.svg": "e612e84653754c3d965b92e9a2b91955659dc3c763115611e2db462509d07612",
+    "hero-light.svg": "84412d0414421df36007ae721a9554400bfcc459bdc7a48506485bb2b4ab28b2"
+  },
+  "bytes": {
+    "hero-dark.svg": 1710,
+    "hero-light.svg": 1711
+  },
+  "paletteNote": "Dark palette is taken from assets/visual-aesthetics/REPO_VISUAL_IDENTITIES_STYLE_GUIDE.md: field #080D10, gold #B9A77A, cyan #6FA7B4, silver #71808A, mineral #A7A39A. Light ground and light line colors are derived companions, not a recovered Batch-1 light sheet. Signature form in that guide is a faceted polyhedron with orbital curves; this staged plate uses that form quietly and makes no scientific claim.",
+  "auditBefore": "Root README already embeds assets/readme_hero_banner.svg (single dark banner). No docs/assets/hero-light.svg or hero-dark.svg pair. Existing banner left unchanged."
+}
