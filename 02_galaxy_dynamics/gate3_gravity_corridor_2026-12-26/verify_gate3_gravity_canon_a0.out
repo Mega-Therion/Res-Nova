@@ -1,0 +1,135 @@
+GATE 3 GRAVITY CORRIDOR VERIFIER
+stdlib-only; all inequalities evaluated fresh in this process
+PASS A low-a/BTFR | simple exact x/mu identity        x/mu=1.000100000000000e+00, closed=1.000100000000000e+00
+PASS A low-a/BTFR | simple deep-MOND series           err/(C x^p)=1.000000000000, C=1, p=1
+PASS A low-a/BTFR | simple x*mu monotone root branch  x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | simple inversion residual         x=1.000000500000125e-06, |x mu(x)/y-1|=4.441e-16
+PASS A low-a/BTFR | simple v^4/(GMa0)=x/mu            relerr=4.441e-16, v^4/(GMa0)=1.000001000000500e+00
+PASS A low-a/BTFR | simple deep BTFR limit            y=1e-12: v_f^4/(G M a0)-1=+1.000000499518094e-06, tol=2.0e-06
+PASS A low-a/BTFR | std exact x/mu identity           x/mu=1.000000005000000e+00, closed=1.000000005000000e+00
+PASS A low-a/BTFR | std deep-MOND series              err/(C x^p)=0.999999997500, C=0.5, p=2
+PASS A low-a/BTFR | std x*mu monotone root branch     x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | std inversion residual            x=1.000000000000250e-06, |x mu(x)/y-1|=2.220e-16
+PASS A low-a/BTFR | std v^4/(GMa0)=x/mu               relerr=0.000e+00, v^4/(GMa0)=1.000000000000500e+00
+PASS A low-a/BTFR | std deep BTFR limit               y=1e-12: v_f^4/(G M a0)-1=+5.000444502911705e-13, tol=2.0e-12
+PASS A low-a/BTFR | exp exact x/mu identity           x/mu=1.000050000833333e+00, closed=1.000050000833333e+00
+PASS A low-a/BTFR | exp deep-MOND series              err/(C x^p)=1.000016666666, C=0.5, p=1
+PASS A low-a/BTFR | exp x*mu monotone root branch     x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | exp inversion residual            x=1.000000250000073e-06, |x mu(x)/y-1|=2.220e-16
+PASS A low-a/BTFR | exp v^4/(GMa0)=x/mu               relerr=0.000e+00, v^4/(GMa0)=1.000000500000208e+00
+PASS A low-a/BTFR | exp deep BTFR limit               y=1e-12: v_f^4/(G M a0)-1=+5.000002083477284e-07, tol=1.0e-06
+PASS A low-a/BTFR | n1 exact x/mu identity            x/mu=1.000100000000000e+00, closed=1.000100000000000e+00
+PASS A low-a/BTFR | n1 deep-MOND series               err/(C x^p)=1.000000000000, C=1, p=1
+PASS A low-a/BTFR | n1 x*mu monotone root branch      x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | n1 inversion residual             x=1.000000500000125e-06, |x mu(x)/y-1|=4.441e-16
+PASS A low-a/BTFR | n1 v^4/(GMa0)=x/mu                relerr=4.441e-16, v^4/(GMa0)=1.000001000000500e+00
+PASS A low-a/BTFR | n1 deep BTFR limit                y=1e-12: v_f^4/(G M a0)-1=+1.000000499518094e-06, tol=2.0e-06
+PASS A low-a/BTFR | n2 exact x/mu identity            x/mu=1.000000005000000e+00, closed=1.000000005000000e+00
+PASS A low-a/BTFR | n2 deep-MOND series               err/(C x^p)=0.999999997500, C=0.5, p=2
+PASS A low-a/BTFR | n2 x*mu monotone root branch      x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | n2 inversion residual             x=1.000000000000250e-06, |x mu(x)/y-1|=2.220e-16
+PASS A low-a/BTFR | n2 v^4/(GMa0)=x/mu                relerr=0.000e+00, v^4/(GMa0)=1.000000000000500e+00
+PASS A low-a/BTFR | n2 deep BTFR limit                y=1e-12: v_f^4/(G M a0)-1=+5.000444502911705e-13, tol=2.0e-12
+PASS A low-a/BTFR | n3 exact x/mu identity            x/mu=1.000000000000333e+00, closed=1.000000000000333e+00
+PASS A low-a/BTFR | n3 deep-MOND series               err/(C x^p)=1.000000000000, C=0.333333, p=3
+PASS A low-a/BTFR | n3 x*mu monotone root branch      x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | n3 inversion residual             x=9.999999999999997e-07, |x mu(x)/y-1|=4.441e-16
+PASS A low-a/BTFR | n3 v^4/(GMa0)=x/mu                relerr=4.441e-16, v^4/(GMa0)=9.999999999999996e-01
+PASS A low-a/BTFR | n3 deep BTFR limit                y=1e-12: v_f^4/(G M a0)-1=-4.440892098500626e-16, tol=5.0e-12
+PASS A low-a/BTFR | n4 exact x/mu identity            x/mu=1.000000000000000e+00, closed=1.000000000000000e+00
+PASS A low-a/BTFR | n4 deep-MOND series               err/(C x^p)=1.000000000000, C=0.25, p=4
+PASS A low-a/BTFR | n4 x*mu monotone root branch      x*mu increased over 5 positive grid points
+PASS A low-a/BTFR | n4 inversion residual             x=9.999999999999997e-07, |x mu(x)/y-1|=4.441e-16
+PASS A low-a/BTFR | n4 v^4/(GMa0)=x/mu                relerr=4.441e-16, v^4/(GMa0)=9.999999999999996e-01
+PASS A low-a/BTFR | n4 deep BTFR limit                y=1e-12: v_f^4/(G M a0)-1=-4.440892098500626e-16, tol=5.0e-12
+PASS B Saturn/PPN | input scale reproduction          g_N=6.515941751649819e-05 m/s^2, x=561380.352515707607
+PASS B Saturn/PPN | n1 high-x exact transform         direct=3.333333333333333e-01, exact=3.333333333333333e-01
+PASS B Saturn/PPN | n2 high-x exact transform         direct=5.409255338945994e-02, exact=5.409255338945977e-02
+PASS B Saturn/PPN | n3 high-x exact transform         direct=1.219632395855418e-02, exact=1.219632395855417e-02
+PASS B Saturn/PPN | n4 high-x exact transform         direct=3.072232811521344e-03, exact=3.072232811521274e-03
+PASS B Saturn/PPN | exp high-x exact transform        direct=5.239569649125596e-02, exact=1/(e^x-1)=5.239569649125595e-02
+PASS B Saturn/PPN | n=1 delta exactly 1/x             delta=1.781323474394341e-06, 1/x=1.781323474394341e-06
+PASS B Saturn/PPN | n=1 numerical scale               delta=1.781323474394341e-06
+PASS B Saturn/PPN | n=2 numerical scale               delta=1.586556660212904e-12
+PASS B Saturn/PPN | n=2 equals mu_std                 direct mu_std delta at x=3: 5.409255338945981e-02; exact n=2 transform: 5.409255338945977e-02
+PASS B Saturn/PPN | n1 asymptotic control             delta=1.781323474394341e-06, x^-n/n=1.781323474394341e-06
+PASS B Saturn/PPN | n2 asymptotic control             delta=1.586556660212904e-12, x^-n/n=1.586556660214163e-12
+PASS B Saturn/PPN | n3 asymptotic control             delta=1.884113748197449e-18, x^-n/n=1.884113748197449e-18
+PASS B Saturn/PPN | n4 asymptotic control             delta=2.517162036069918e-24, x^-n/n=2.517162036069918e-24
+PASS B Saturn/PPN | n=1 Cassini proxy margin          margin=6.455885553931x, gamma_eff=3.562640602573345e-06
+PASS B Saturn/PPN | n=1 Saturn ephemeris failure      bound/delta=0.005613803525; violation factor=178.132347439434x
+PASS B Saturn/PPN | n2 ephemeris >3 orders margin     margin=6.302958003818e+03x, delta=1.586556660212904e-12
+PASS B Saturn/PPN | n2 Cassini proxy wide margin      margin=7.248401704402e+06x, gamma_eff=3.173113320420774e-12
+PASS B Saturn/PPN | n3 ephemeris >3 orders margin     margin=5.307535179109e+09x, delta=1.884113748197449e-18
+PASS B Saturn/PPN | n3 Cassini proxy wide margin      margin=6.103665455975e+12x, gamma_eff=3.768227496394898e-18
+PASS B Saturn/PPN | n4 ephemeris >3 orders margin     margin=3.972727959783e+15x, delta=2.517162036069918e-24
+PASS B Saturn/PPN | n4 Cassini proxy wide margin      margin=4.568637153751e+18x, gamma_eff=5.034324072139835e-24
+PASS B Saturn/PPN | exp ephemeris enormous margin     delta=1/(e^x-1), log10(delta) in [-243804.389346,-243804.088316); log10 ephemeris margin > 243796.088316
+PASS B Saturn/PPN | exp mathematically nonzero        not zero: log10(delta) approximately -243804.389346
+PASS C GW170817 | Horndeski luminal structural condition G4X=0,G5=0 => F_T/G_T-1=0.000e+00
+PASS C GW170817 | constant-G5 sufficient condition    G5 constant => all G5 derivatives zero; c_T^2=1.00000000000000000
+PASS C GW170817 | nonzero G4X violates gate           q=2XG4X/G4=1e-12 gives |c_T/c-1|=5.000000000003750e-13 (500.0x bound)
+PASS C GW170817 | disformal B=0 luminal identity      u=B phidot^2/A=0 => c_T/c-1=0 exactly
+PASS C GW170817 | disformal exact positive window     u_max=(2d+d^2)/(1+d)^2=1.999999999999997e-15
+PASS C GW170817 | disformal exact negative window     u_min=(-2d+d^2)/(1-d)^2=-2.000000000000003e-15
+PASS C GW170817 | disformal endpoint consistency      endpoint deviations: -1.000e-15, +1.000e-15
+PASS C GW170817 | disformal u=1e-16 gate              |c_T/c-1|=5.000000000000001e-17, pass=True
+PASS C GW170817 | disformal u=1e-12 gate              |c_T/c-1|=5.000000000003750e-13, pass=False
+PASS C GW170817 | disformal u=1e-06 gate              |c_T/c-1|=5.000003750003124e-07, pass=False
+PASS C GW170817 | disformal u=1e-01 gate              |c_T/c-1|=5.409255338945979e-02, pass=False
+PASS C GW170817 | Planck-suppressed B tuning threshold if |B|=1/Mpl^2,A=1: |dotphi|/Mpl^2 < 4.472135955000e-08
+PASS C GW170817 | order-one disformal degeneracy witness u=1 makes the effective tensor time kinetic coefficient singular
+PASS D clusters | input scale ratios                  r_cl/r_gal=100.000000000000, r_cl/r_Saturn=2.162104887286e+10
+PASS D clusters | required screening contrasts        S(1 Mpc)/S(10 kpc)>=96.000000000000, S(1 Mpc)/S(Saturn)>=9.600000000000e+07
+PASS D clusters | nonlinear mass-force conversion x=1 n=2 reference: extra fraction=0.626828101299533, inversion residual=0.000e+00
+PASS D clusters | nonlinear mass-force conversion x=2 n=2 reference: extra fraction=0.818159124484126, inversion residual=2.220e-16
+PASS D clusters | nonlinear mass-force conversion x=3 n=2 reference: extra fraction=0.888171849778383, inversion residual=0.000e+00
+PASS D clusters | deep-MOND mass-force conversion     deep limit sqrt(R)-1=0.400000000000000
+PASS D clusters | Yukawa no-go independent of nonlinear normalization lowest alternative fraction 0.400 still requires contrast 40.000000>1
+PASS D clusters | Yukawa log-contrast initial slope   L'(0)=-99+100-1=0.0
+PASS D clusters | Yukawa concavity z=0e+00            -9999-19800z=-9999.000000
+PASS D clusters | Yukawa concavity z=1e-06            -9999-19800z=-9999.019800
+PASS D clusters | Yukawa concavity z=1e-03            -9999-19800z=-10018.800000
+PASS D clusters | Yukawa concavity z=1e-01            -9999-19800z=-11979.000000
+PASS D clusters | Yukawa concavity z=1e+00            -9999-19800z=-29799.000000
+PASS D clusters | Yukawa concavity z=1e+01            -9999-19800z=-207999.000000
+PASS D clusters | Yukawa concavity z=1e+02            -9999-19800z=-1989999.000000
+PASS D clusters | Yukawa maximum contrast             max sampled C_Y=1.000000000000; exact z=0 maximum is 1
+PASS D clusters | Yukawa contrast decreasing z=1e-06  C_Y=9.999999950008334e-01
+PASS D clusters | Yukawa contrast decreasing z=1e-03  C_Y=9.953216571687348e-01
+PASS D clusters | Yukawa contrast decreasing z=1e-01  C_Y=5.017468205617531e-04
+PASS D clusters | Yukawa contrast decreasing z=1e+00  C_Y=5.106668537682765e-42
+PASS D clusters | Yukawa contrast decreasing z=1e+01  C_Y=0.000000000000000e+00
+PASS D clusters | Yukawa contrast decreasing z=1e+02  C_Y=0.000000000000000e+00
+PASS D clusters | single Yukawa cannot close cluster residual required contrast 96.0; massless-limit maximum 1.0; shortfall 96.0x
+PASS D clusters | logistic witness amplitude exact rational A=606/625=0.9696
+PASS D clusters | logistic witness cluster exact closure epsilon(1 Mpc)=0.960000000000000
+PASS D clusters | logistic witness galaxy suppression epsilon(10 kpc)=0.009600000000000
+PASS D clusters | logistic witness Saturn suppression epsilon(Saturn)=2.074144885206415e-19, margin=4.821263968262e+10x
+PASS D clusters | logistic witness exact contrast     shape contrast S_cl/S_gal=100.000000000000
+PASS D clusters | geometric-logistic minimum steepness k_min=2 ln(96)/ln(100)=1.982271233039568
+
+GROUP COUNTS
+A low-a/BTFR: 42/42
+B Saturn/PPN: 24/24
+C GW170817: 13/13
+D clusters: 29/29
+
+KEY NUMBERS
+x_Saturn = 561380.352515707607381
+n=1: delta=1.781323474394341e-06, gamma_eff=3.562640602573345e-06, Cassini margin=6.455885553931e+00x, ephemeris margin=5.613803525157e-03x
+n=2: delta=1.586556660212904e-12, gamma_eff=3.173113320420774e-12, Cassini margin=7.248401704402e+06x, ephemeris margin=6.302958003818e+03x
+n=3: delta=1.884113748197449e-18, gamma_eff=3.768227496394898e-18, Cassini margin=6.103665455975e+12x, ephemeris margin=5.307535179109e+09x
+n=4: delta=2.517162036069918e-24, gamma_eff=5.034324072139835e-24, Cassini margin=4.568637153751e+18x, ephemeris margin=3.972727959783e+15x
+exp: delta=1/(e^x-1), approximate log10(delta)=-243804.389346
+GW disformal window: -2.000000000000003e-15 < u < 1.999999999999997e-15
+Cluster contrasts required: galaxy 96.0, Saturn 9.6e+07; Yukawa max 1.0
+Witness epsilons: cluster 0.960000000000, galaxy 0.009600000000, Saturn 2.074144885206415e-19
+
+SUMMARY: 108/108 checks passed; 0 failed
+VERDICT: corridor arithmetic PASS; covariant action and physical screening realization remain open
+
+CANONICAL a_0 = 1.1607e-10 m s^-2
+CANONICAL x_Saturn = 561380.352515707607381
+CANONICAL n=1 ephemeris failure factor = 178.132347439434x
+CANONICAL n=2 ephemeris pass margin = 6.302958003818e+03x

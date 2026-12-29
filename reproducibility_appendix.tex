@@ -1,7 +1,7 @@
 \section*{Appendix A: Lean~4 Source Inventory and\\ Verification Provenance}
 \label{app:lean_theorems}
 
-The tracked Lean~4 sources under \texttt{05\_lean\_formalization/} comprise \textbf{154 modules} that belong to this paper,
+The tracked Lean~4 sources under \texttt{05\_lean\_formalization/} comprise \textbf{155 modules} that belong to this paper,
 enumerated in Table~\ref{tab:lean_modules}. This appendix records the headline declarations per
 module and the provenance of the verification run; it adds no claim beyond that table.
 
@@ -121,7 +121,7 @@ see \texttt{02\_galaxy\_dynamics/SPARC\_DATA.md} for the official source and the
 manifest.
 
 \begin{verbatim}
-# 1. Lean 4 formal suite (393 gated roots; 154 manuscript modules)
+# 1. Lean 4 formal suite (393 gated roots; 155 manuscript modules)
 cd 05_lean_formalization
 lake exe cache get          # fresh-clone path (see O6)
 ./verify_all_proofs.sh      # exits 0 only if every target elaborates cleanly

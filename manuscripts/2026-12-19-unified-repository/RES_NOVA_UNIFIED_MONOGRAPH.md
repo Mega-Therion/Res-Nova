@@ -1,9 +1,18 @@
 # Res Nova: unified monograph of the live repository
 
-**Draft date:** 2026-12-19.
-**Source tree:** `/home/mega/Chyren/res-nova` at `8283081740cd6dff6217d8c835c76ea245ebc2c0` (2026-12-19 12:39 −0600; subject line *K(Q): early-era instability adjudicated — survives two-species + radiation*). Working tree porcelain was empty when this draft was written.
+**Draft date:** 2026-12-28.
+**Source tree:** `/home/mega/Chyren/res-nova`, branch `devin/flagship-unification-20261228`, based at `73107a85f5c1811b4a78a0474023b94e9cd1ce38`; the status updates below are uncommitted working-tree changes.
 **Author of the research:** R. W. Yett, ORCID 0009-0001-1303-7190. This draft is a synthesis of files in that tree. It is not a new derivation, not a Lean run, and not a Zenodo deposit.
 **Governing rule used here.** `res_nova_manuscript.tex` says that where it and `CURRENT_STATE_READ_THIS_FIRST.md` disagree, the ledger governs. `docs/EPISTEMIC_TIER_LEGEND.md` says that where any local legend disagrees, the legend wins. Both rules are applied below. Conflicts that this draft actually met are listed in the last section rather than smoothed over.
+
+---
+
+## Current unification status
+
+- **Galaxy law (R16):** \(\mu_{\mathrm{std}}\) is superseded as the adopted galaxy law; the adopted-law slot is **VACANT**. No successor is promoted.
+- **O15:** `02_galaxy_dynamics/O15_RELAXATION_QUMOND.json` is the capacity-relaxation QUMOND receipt at canonical \(a_0\); it records the tested relaxation kernels without filling the adopted-law slot.
+- **Gate 3:** the original \(1.2\times10^{-10}\,\mathrm{m\,s^{-2}}\) receipt remains paired with the canonical \(1.1607\times10^{-10}\,\mathrm{m\,s^{-2}}\) follow-up. The latter records \(x_{\rm Sat}=561380.3525157076\), an \(n=1\) ephemeris failure factor \(178.132347439434\times\), and an \(n=2\) pass margin \(6.302958003818\times10^3\).
+- **A6 dressing:** `05_lean_formalization/DressedKernelExt.lean` (PRs #570, #573) machine-checks the A6 dressing-target identities, \(O(\varepsilon_*^4)\) bounds, and Born–Infeld / \(\mu_{\mathrm{std}}\) sign-obstruction No-Go theorems \([P]\); deriving \(A_{\mathrm{req}}\) or \(\varepsilon_*\) from an action remains \([O]\).
 
 ---
 
@@ -26,15 +35,15 @@ The same legend also defines `[E]` (a measurement or a comparison against a name
 
 ## 2. Live baseline
 
-### 2.1 The galaxy law and the two irreducible inputs
+### 2.1 The galaxy-law status and the two irreducible inputs
 
-The live galactic interpolant is
+The former live galactic interpolant,
 
 \[
 \mu_{\mathrm{std}}(x)=\frac{x}{\sqrt{1+x^2}},\qquad x=\frac{|\nabla\Phi|}{a_0}.
 \]
 
-`FRONT.md` Block 3 adopts this shape as an axiom `[A]` for the low-acceleration outer disk and the rotation-curve scale, scored on galaxy catalogs. The action does not force it: `02_galaxy_dynamics/q3_action_forces_mu.json` closed that route on 2026-10-31. The second irreducible input is the acceleration scale. The repository’s own sentence, in `README.md`, is that the theory is not parameter-free: it declares the \(a_0\) scale and the choice of interpolating function.
+is superseded as the adopted galaxy law under R16; the adopted-law slot is vacant, and no successor is promoted. The O15 capacity-relaxation QUMOND comparison is recorded in `02_galaxy_dynamics/O15_RELAXATION_QUMOND.json`. The action does not force \(\mu_{\mathrm{std}}\): `02_galaxy_dynamics/q3_action_forces_mu.json` closed that route on 2026-10-31. The acceleration scale remains an empirical input; no interpolation shape is currently selected.
 
 The constitutive primitive recorded in the current-state correction of 2026-09-30 is
 
@@ -409,4 +418,3 @@ Re-run on 2026-12-19 of `verify_ngc4550_bg_falsifier.py` from that folder, exit 
 - Jeans correction `k_AD = 2.0 ± 0.5`: `v_{c,+} = 151.79 ± 7.19` km/s, `v_{c,-} = 152.22 ± 11.17` km/s, `f_Bg = -0.0028 ± 0.0791`, 95% CL upper bound `f_Bg < 0.1523`, `|B_g| < 2.497×10^{-16}` s^{-1}. `f_Bg ≥ 0.50` excluded at 6.35 sigma.
 
 The script's inputs are the published kinematics it cites: Rubin, Graham & Kenney (1992), Rix, Franx, Fisher & Illingworth (1992), and Johnston et al. (2013) at about 3 kpc. The verdict filed with the artifact is `[X]` for a time-reversal-odd Lorentz acceleration as a *dominant* dark-matter or MOND replacement. It does not falsify `μ_std`. It says the galactic phenomenology has to come from a time-reversal-even acceleration, with `B_g` at most a sub-15% odd correction on this measurement (`f_Bg < 0.1523` at 95% CL). This addendum did not refit SPARC and did not change `a_0`.
-

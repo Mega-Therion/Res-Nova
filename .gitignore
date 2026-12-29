@@ -2,6 +2,7 @@
 *.aux
 *.log
 *.out
+!02_galaxy_dynamics/gate3_gravity_corridor_2026-12-26/verify_gate3_gravity_canon_a0.out
 *.toc
 *.fls
 *.fdb_latexmk
