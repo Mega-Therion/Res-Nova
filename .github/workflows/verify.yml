@@ -100,7 +100,11 @@ jobs:
     needs: lean-changes
     if: needs.lean-changes.outputs.lean == 'true'
     runs-on: [self-hosted, Linux, X64]
-    timeout-minutes: 30
+    # 30 min was insufficient: the Mathlib cache upload to GH Actions cache is
+    # ~2.7 GB at ~2 MB/s on this host and consumed the whole budget mid-upload
+    # (jobs 162216697709 and the earlier run both died in the cache step, not
+    # in the proof gate).
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - name: Set up Lean toolchain and fetch Mathlib cache (no local build/test/lint)
