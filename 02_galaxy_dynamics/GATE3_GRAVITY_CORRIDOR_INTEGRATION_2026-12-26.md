@@ -3,7 +3,7 @@
 **Status:** corridor arithmetic `[D]`; covariant realization and screening mechanism `[O]`; `a_0` empirical input `[E]`.
 **Authority boundary:** this note does not fill the adopted galaxy-law slot. R16 leaves that slot **VACANT**. Under R1/R12, the Saturn/ephemeris arithmetic below gates a claimed high-acceleration or covariant solar-system sector; it is not, by itself, a kill of a low-acceleration galaxy interpolation law.
 
-**Input normalization:** the artifact uses the rounded empirical input `a_0=1.2×10^-10 m s^-2`, not the canonical T1 extraction `1.1607×10^-10 m s^-2`. The exact margins below are therefore conditional on the artifact input. This integration deliberately does not silently recompute them at the canonical extraction; that follow-up must rerun the corridor verifier and record its own receipt.
+**Input normalization:** the immutable artifact and byte-identical mirror use the rounded empirical input `a_0=1.2×10^-10 m s^-2`. A separate companion rerun now records the canonical T1 extraction `a_0=1.1607×10^-10 m s^-2`; each receipt's Saturn values below are conditional on its stated input, and the mirror files remain unchanged.
 
 ## Receipt
 
@@ -18,6 +18,14 @@ Portable in-repo mirror: `02_galaxy_dynamics/gate3_gravity_corridor_2026-12-26/`
 - Independent integration-lane rerun on a disposable copy before filing: exit `0`, **108/108 checks PASS**.
 
 This is a Python machine-checked derivation, not a Lean `[P]` receipt.
+
+## Canonical-a0 follow-up receipt
+
+- Input: canonical T1 extraction `a_0=1.1607×10^-10 m s^-2` `[E]`.
+- Companion: `gate3_gravity_corridor_2026-12-26/verify_gate3_gravity_canon_a0.py`, which replays the unchanged verifier source with the canonical input and input-specific scale guards.
+- Output: `gate3_gravity_corridor_2026-12-26/verify_gate3_gravity_canon_a0.out`; command exit `0`, **108/108 checks PASS**.
+- Exact recorded Saturn values: `x_Saturn=561380.352515707607381`; `n=1` has `delta=1.781323474394341×10^-6`, ephemeris pass margin `5.613803525157×10^-3×`, hence fails by `178.132347439434×`; `n=2` has `delta=1.586556660212904×10^-12` and ephemeris pass margin `6.302958003818×10^3×`.
+- Scope is unchanged: isolated-Sun corridor arithmetic only, not a covariant screening or full solar-system validation.
 
 ## 1. Low-acceleration/BTFR boundary `[D]`
 
