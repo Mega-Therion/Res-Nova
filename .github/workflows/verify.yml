@@ -30,11 +30,12 @@ jobs:
           # On a depth-1 clone that returns HEAD's date for EVERY path, so the gate
           # reported "physics changed today" on every push (2026-10-08).
           fetch-depth: 0
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-          cache: pip
-          cache-dependency-path: requirements.txt
+      # setup-python cannot provision for Linuxmint 22.3; the runner ships
+      # python3.12, so build a venv on it instead.
+      - name: Python venv (system python3)
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
       - name: install pinned dependencies
         run: pip install -r requirements.txt
       # CI runs exactly what contributors run. Before 2026-09-30 this job
