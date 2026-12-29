@@ -48,6 +48,14 @@ noncomputable def dressing_O2_gap : ℝ := dressing_deficit - leading_O2
 /-- Quartic `O(ε*⁴)` completion coefficient required to absorb `dressing_O2_gap`. -/
 noncomputable def c4_req : ℝ := dressing_O2_gap / eps_star ^ 4
 
+/-- Rational concave dressing that extends the leading quadratic suppression. -/
+noncomputable def rational_concave_dressing (α ε : ℝ) : ℝ :=
+  1 - ε ^ 2 / (2 * (1 - α * ε ^ 2))
+
+/-- Rational-dressing parameter that closes the A6 target at `eps_star`. -/
+noncomputable def alpha_req : ℝ :=
+  (2 * c4_req) / (1 + 2 * c4_req * eps_star ^ 2)
+
 /-- Exact decimal value of the dressing target `4 · A_req`. -/
 theorem dressing_target_eq : dressing_target = 0.990391859014056 := by
   unfold dressing_target A_req
@@ -115,6 +123,57 @@ theorem c4_req_bounds : (0.45 : ℝ) < c4_req ∧ c4_req < (0.46 : ℝ) := by
   · rw [div_lt_iff₀ hpos]
     unfold dressing_O2_gap dressing_deficit dressing_target leading_O2 A_req eps_star
     norm_num
+
+/-- A dressing at or above its quadratic truncation overshoots the A6 target. -/
+theorem any_convex_over_quadratic_overshoots (D : ℝ)
+    (hD : 1 - eps_star ^ 2 / 2 ≤ D) :
+    dressing_target < D := by
+  have htarget : dressing_target < 1 - eps_star ^ 2 / 2 := by
+    unfold dressing_target A_req eps_star
+    norm_num
+  linarith
+
+/-- In the expansion `1 - ε²/2 - c₄ ε⁴`, any nonpositive `c₄` overshoots. -/
+theorem nonpositive_quartic_correction_overshoots (c4 : ℝ) (hc4 : c4 ≤ 0) :
+    dressing_target < 1 - eps_star ^ 2 / 2 - c4 * eps_star ^ 4 := by
+  apply any_convex_over_quadratic_overshoots
+  have hfourth : 0 ≤ eps_star ^ 4 := by
+    calc
+      0 ≤ (eps_star ^ 2) ^ 2 := sq_nonneg _
+      _ = eps_star ^ 4 := by ring
+  nlinarith
+
+/-- R14: [P] algebraic closure of the rational concave dressing; [O] physical
+identification of `α`, which is not derived from an action. -/
+theorem rational_concave_dressing_closure :
+    rational_concave_dressing alpha_req eps_star = dressing_target := by
+  have hc4 : 0 < c4_req := by
+    linarith [c4_req_bounds.1]
+  have he2 : 0 ≤ eps_star ^ 2 := sq_nonneg _
+  have hden_pos : 0 < 1 + 2 * c4_req * eps_star ^ 2 := by
+    nlinarith
+  have hden : 1 + 2 * c4_req * eps_star ^ 2 ≠ 0 := ne_of_gt hden_pos
+  have hinner :
+      1 - alpha_req * eps_star ^ 2 =
+        1 / (1 + 2 * c4_req * eps_star ^ 2) := by
+    unfold alpha_req
+    field_simp [hden]
+    <;> ring
+  unfold rational_concave_dressing
+  rw [hinner]
+  calc
+    1 - eps_star ^ 2 / (2 * (1 / (1 + 2 * c4_req * eps_star ^ 2))) =
+        1 - eps_star ^ 2 * (1 + 2 * c4_req * eps_star ^ 2) / 2 := by
+          field_simp [hden]
+          <;> ring
+    _ = 1 - (eps_star ^ 2 / 2 + c4_req * eps_star ^ 4) := by ring
+    _ = dressing_target := quartic_completion_exact
+
+/-- Tight hundredth-wide numerical enclosure for the required rational parameter. -/
+theorem alpha_req_bounds : (0.89 : ℝ) < alpha_req ∧ alpha_req < 0.90 := by
+  unfold alpha_req c4_req dressing_O2_gap dressing_deficit leading_O2
+    dressing_target A_req eps_star
+  norm_num
 
 /-- Sign-obstruction No-Go (Born-Infeld factor): `1 / √(1 + ε*²) > dressing_target`.
 Because `1 / √(1 + ε²)` is convex (`c4 = -3/8 < 0`), it strictly overshoots `dressing_target`
