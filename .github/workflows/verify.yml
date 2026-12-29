@@ -123,9 +123,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+      # system python3 on the self-hosted runner (3.12): setup-python cannot
+      # provision for Linuxmint 22.3, and both lint steps pass on 3.12.
       # the armor proof-tests itself first: a broken gate must never silently green-light
       - run: cd tools/epistemic-lint && python3 verify_lint_gate.py
       # then the Gate-3 canon integration document must pass with zero ERRORs
