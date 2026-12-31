@@ -116,6 +116,20 @@ jobs:
           test: false
           lint: false
           use-mathlib-cache: true
+      # actions/checkout wipes untracked files every run, so .lake/build was
+      # rebuilt from cold each time — on this host the full gate exceeds the
+      # 120-min job timeout (run 52443814822 died at ~29% of the module
+      # closure). The job always lands on the same self-hosted host, so point
+      # .lake/build at a directory outside the workdir that survives runs.
+      # Oleans are keyed to source content and toolchain, so stale entries are
+      # simply rebuilt; the gate's checks are unchanged.
+      - name: Warm persistent proof-build cache (self-hosted runner)
+        run: |
+          set -euo pipefail
+          CACHEDIR="${RESNOVA_LAKE_BUILD_CACHE:-$HOME/.cache/res-nova-lake-build}"
+          mkdir -p "$CACHEDIR" 05_lean_formalization/.lake
+          rm -rf 05_lean_formalization/.lake/build
+          ln -s "$CACHEDIR" 05_lean_formalization/.lake/build
       - name: Run the full proof verification gate
         run: cd 05_lean_formalization && bash verify_all_proofs.sh
       # Each ModelIdentity field must be load-bearing: mutate it in a throwaway copy
