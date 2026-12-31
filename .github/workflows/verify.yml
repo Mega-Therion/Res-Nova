@@ -169,6 +169,14 @@ jobs:
           restore-keys: |
             lake-build-${{ hashFiles('05_lean_formalization/lean-toolchain', '05_lean_formalization/lake-manifest.json') }}-
             lake-build-
+      # sabotage_model_identity.sh requires ModelIdentityBindings.olean to
+      # already exist and never builds it. The restored cache may hold only a
+      # partial shard slice (all legs share one save key; first finisher
+      # wins), so build the prerequisite deterministically here. Mathlib
+      # oleans come from use-mathlib-cache; this builds only the project
+      # import closure of ModelIdentityBindings.
+      - name: Build ModelIdentityBindings prerequisite
+        run: cd 05_lean_formalization && "$HOME/.elan/bin/lake" build ModelIdentityBindings
       - name: ModelIdentity sabotage gate
         run: cd 05_lean_formalization && bash sabotage_model_identity.sh
 
