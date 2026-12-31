@@ -143,13 +143,13 @@ jobs:
 
   # Each ModelIdentity field must be load-bearing: mutate it in a throwaway
   # copy and require ModelIdentityBindings to stop compiling (added 2026-11-17).
-  # Stays on the self-hosted runner, where the persistent .lake/build keeps it
-  # to minutes instead of paying a cold Mathlib fetch on a hosted leg.
+  # Runs on ubuntu-latest reusing the same lake-build cache as lean-gate
+  # (self-hosted timed out at 60m on job 163816859445).
   sabotage-gate:
     needs: lean-changes
     if: needs.lean-changes.outputs.lean == 'true'
-    runs-on: [self-hosted, Linux, X64]
-    timeout-minutes: 60
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Set up Lean toolchain and fetch Mathlib cache (no local build/test/lint)
@@ -161,18 +161,14 @@ jobs:
           test: false
           lint: false
           use-mathlib-cache: true
-      # actions/checkout wipes untracked files every run, so .lake/build was
-      # rebuilt from cold each time. The job always lands on the same
-      # self-hosted host, so point .lake/build at a directory outside the
-      # workdir that survives runs. Oleans are keyed to source content and
-      # toolchain, so stale entries are simply rebuilt.
-      - name: Warm persistent proof-build cache (self-hosted runner)
-        run: |
-          set -euo pipefail
-          CACHEDIR="${RESNOVA_LAKE_BUILD_CACHE:-$HOME/.cache/res-nova-lake-build}"
-          mkdir -p "$CACHEDIR" 05_lean_formalization/.lake
-          rm -rf 05_lean_formalization/.lake/build
-          ln -s "$CACHEDIR" 05_lean_formalization/.lake/build
+      - name: Restore proof-build cache
+        uses: actions/cache@v4
+        with:
+          path: 05_lean_formalization/.lake/build
+          key: lake-build-${{ hashFiles('05_lean_formalization/lean-toolchain', '05_lean_formalization/lake-manifest.json') }}-${{ github.sha }}
+          restore-keys: |
+            lake-build-${{ hashFiles('05_lean_formalization/lean-toolchain', '05_lean_formalization/lake-manifest.json') }}-
+            lake-build-
       - name: ModelIdentity sabotage gate
         run: cd 05_lean_formalization && bash sabotage_model_identity.sh
 
