@@ -2102,3 +2102,12 @@ modules:
     denotes: "the algebraic obstruction between orbit (q-Pochhammer) and fixed-point resummations of the O15 capacity-relaxation kernel: constant-ratio obstruction, gap identity q(1-q)^2, and strict positivity of the second-order discrepancy for 0<q<1; proves inequivalence of the two readings, not which describes galaxies"
     observable: "the second-order resummation discrepancy q(1-q)^2 as a diagnostic separating orbit vs fixed-point kernel readings in the SPARC/rotation-curve fits"
     falsifier: "a fit showing the depth-dependent orbit factors are numerically indistinguishable from a constant-ratio resummation at the precision of the data, or evidence the kernel is not the adopted law (R16: adopted-law slot vacant)"
+
+  - module: DressedKernelExt
+    tier: ARITH
+    theorems: 15
+    structures: 0
+    plain_real_defs: 8
+    denotes: "the A6 per-site susceptibility dressing algebra: dressing_target = 4*A_req, the O(eps*^4) coefficient bounds, sign-obstruction No-Gos for convex dressings (Born-Infeld factor, mu_std, and any c4 <= 0 quartic correction) that overshoot the target, and the exact rational concave-dressing closure D(eps) = 1 - eps^2/(2(1-alpha*eps^2)) at alpha_req in (0.89, 0.90); proves the algebra of the dressing slot, not a physical derivation of A_req, eps_star, or alpha from an action"
+    observable: "the A6 amplitude-closure deficit and its dressed-kernel resolution inside the Gate-1/Gate-3 susceptibility arithmetic"
+    falsifier: "a dressing proposal reaching the A6 target with c4 <= 0 (closed class by No-Go), or a derivation of alpha_req from the action that lands outside (0.89, 0.90)"

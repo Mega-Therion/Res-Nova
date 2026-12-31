@@ -488,52 +488,100 @@ if [ "$drift" -ne 0 ]; then
   echo; echo "RESULT: FAIL (target list drift — fix before trusting any result)"; exit 1
 fi
 
+# --- sharding --------------------------------------------------------------
+# The full gate is ~396 targets and hours of serial re-elaboration — beyond any
+# single GitHub job's 360-min ceiling, which is why lean-gate runs as a matrix.
+# CI sets GATE_SHARD_INDEX (0-based) and GATE_SHARD_TOTAL; locally both default
+# to 0/1 and the behaviour is unchanged. Sharding selects every Nth entry of
+# TARGETS so heavy files spread across shards instead of clustering.
+GATE_SHARD_INDEX="${GATE_SHARD_INDEX:-0}"
+GATE_SHARD_TOTAL="${GATE_SHARD_TOTAL:-1}"
+_SHARD_TARGETS=()
+for ((i=0; i<${#TARGETS[@]}; i++)); do
+  if (( i % GATE_SHARD_TOTAL == GATE_SHARD_INDEX )); then
+    _SHARD_TARGETS+=("${TARGETS[i]}")
+  fi
+done
+if [ "$GATE_SHARD_TOTAL" -gt 1 ]; then
+  echo "[gate] shard $GATE_SHARD_INDEX/$GATE_SHARD_TOTAL: ${#_SHARD_TARGETS[@]} of ${#TARGETS[@]} targets"
+fi
+
 # Dependencies must exist as oleans before per-file elaboration: PrintAxioms.lean
-# imports CovariantCompletion.
+# imports CovariantCompletion. Unsharded runs build the whole library; a shard
+# builds only its targets' import closure — every module is still built, just
+# by whichever shard owns its root.
 echo "building library (required for cross-module imports)…"
-if ! "$LAKE" build; then
+if [ "$GATE_SHARD_TOTAL" -gt 1 ]; then
+  _mods=()
+  for t in "${_SHARD_TARGETS[@]}"; do
+    _m=${t%.lean}; _mods+=("${_m//\//.}")
+  done
+  if ! "$LAKE" build "${_mods[@]}"; then
+    echo "FAIL  lake build returned non-zero; per-target results would be unreliable"
+    echo; echo "RESULT: FAIL"; exit 1
+  fi
+elif ! "$LAKE" build; then
   echo "FAIL  lake build returned non-zero; per-target results would be unreliable"
   echo; echo "RESULT: FAIL"; exit 1
 fi
 
 declare -i fail=0 ok=0
-for f in "${TARGETS[@]}"; do
+
+# Per-target checks run concurrently. Serial re-elaboration summed every
+# file's elaboration time — several hours on the self-hosted runner and the
+# reason lean-gate outlived its 120-min budget even with a warm .lake/build
+# (run 52884312522 died here). Each worker writes the identical verdict block
+# to a private file; output is then replayed in declared-target order, so the
+# transcript and the checks themselves are unchanged. Result filenames flatten
+# path separators: ChyrenLogic/Basic.lean -> ChyrenLogic__Basic.lean.result,
+# else the write into this flat directory fails and the target is miscounted.
+# Override with GATE_JOBS=<n>; default 4 keeps headroom on the shared 8-core host.
+GATE_JOBS="${GATE_JOBS:-4}"
+_gate_dir=$(mktemp -d)
+trap 'rm -rf "$_gate_dir"' EXIT
+
+_verify_one() {
+  f="$1"
   out="$("$LAKE" env lean "$f" 2>&1)"
-  status=$?                      # authoritative: Lean's own exit status
+  status=$?                    # authoritative: Lean's own exit status
+  {
+    if [ "$status" -ne 0 ]; then
+      echo "FAIL  $f — lean exited $status"
+      grep -i "error" <<<"$out" | head -3 | sed 's/^/        /'
+    # Lean 4 emits: declaration uses `sorry`  (BACKTICKS, not single quotes).
+    # The old pattern used single quotes and never matched, so sorries passed
+    # straight through this gate. Match either quoting style.
+    elif grep -qE "uses [\x27\x60]sorry[\x27\x60]" <<<"$out"; then
+      echo "FAIL  $f — contains sorry"
+    # `#print axioms` lines list dependencies; anything outside the standard
+    # three means an unproven assumption is propping the result up. Note that
+    # a file with no `#print axioms` line passes this check trivially.
+    elif grep 'depends on axioms' <<<"$out" \
+         | grep -oP '(?<=\[).*(?=\])' | tr ',' '\n' | sed 's/ //g' \
+         | grep -vE "^($STD_AXIOMS)$" | grep -q .; then
+      echo "FAIL  $f — non-standard axiom dependency"
+      grep 'depends on axioms' <<<"$out" | sed 's/^/        /'
+    elif grep -qE '^\s*axiom\s' "$f"; then
+      echo "FAIL  $f — declares a custom axiom"
+    else
+      echo "OK    $f"
+    fi
+  } > "$_gate_dir/${f//\//__}.result"
+}
+export -f _verify_one
+export LAKE STD_AXIOMS _gate_dir
 
-  if [ "$status" -ne 0 ]; then
-    echo "FAIL  $f — lean exited $status"
-    grep -i "error" <<<"$out" | head -3 | sed 's/^/        /'
-    fail=1; continue
-  fi
-  # Lean 4 emits: declaration uses `sorry`  (BACKTICKS, not single quotes).
-  # The old pattern used single quotes and never matched, so sorries passed
-  # straight through this gate. Match either quoting style.
-  if grep -qE "uses [\x27\x60]sorry[\x27\x60]" <<<"$out"; then
-    echo "FAIL  $f — contains sorry"
-    fail=1; continue
-  fi
-  # `#print axioms` lines list dependencies; anything outside the standard three
-  # means an unproven assumption is propping the result up. Note that a file with
-  # no `#print axioms` line passes this check trivially.
-  if grep 'depends on axioms' <<<"$out" \
-       | grep -oP '(?<=\[).*(?=\])' | tr ',' '\n' | sed 's/ //g' \
-       | grep -vE "^($STD_AXIOMS)$" | grep -q .; then
-    echo "FAIL  $f — non-standard axiom dependency"
-    grep 'depends on axioms' <<<"$out" | sed 's/^/        /'
-    fail=1; continue
-  fi
-  if grep -qE '^\s*axiom\s' "$f"; then
-    echo "FAIL  $f — declares a custom axiom"
-    fail=1; continue
-  fi
+if [ "${#_SHARD_TARGETS[@]}" -gt 0 ]; then
+  printf '%s\n' "${_SHARD_TARGETS[@]}" | xargs -P "$GATE_JOBS" -n1 bash -c '_verify_one "$1"' _
+fi
 
-  echo "OK    $f"
-  ok=$((ok+1))
+for f in "${_SHARD_TARGETS[@]}"; do
+  cat "$_gate_dir/${f//\//__}.result"
+  if grep -q '^OK' "$_gate_dir/${f//\//__}.result"; then ok=$((ok+1)); else fail=1; fi
 done
 
 echo
-echo "verified: $ok / ${#TARGETS[@]} target(s)"
+echo "verified: $ok / ${#_SHARD_TARGETS[@]} target(s)"
 if [ "$fail" -eq 0 ]; then
   echo "RESULT: PASS"
   echo "NOTE: this certifies elaboration, absence of sorry, and a standard axiom"
