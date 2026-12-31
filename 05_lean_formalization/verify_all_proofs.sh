@@ -497,39 +497,54 @@ if ! "$LAKE" build; then
 fi
 
 declare -i fail=0 ok=0
-for f in "${TARGETS[@]}"; do
+
+# Per-target checks run concurrently. Serial re-elaboration summed every
+# file's elaboration time — several hours on the self-hosted runner and the
+# reason lean-gate outlived its 120-min budget even with a warm .lake/build
+# (run 52884312522 died here). Each worker writes the identical verdict block
+# to a private file; output is then replayed in declared-target order, so the
+# transcript and the checks themselves are unchanged. Override with
+# GATE_JOBS=<n>; default 4 keeps headroom on the shared 8-core host.
+GATE_JOBS="${GATE_JOBS:-4}"
+_gate_dir=$(mktemp -d)
+trap 'rm -rf "$_gate_dir"' EXIT
+
+_verify_one() {
+  f="$1"
   out="$("$LAKE" env lean "$f" 2>&1)"
-  status=$?                      # authoritative: Lean's own exit status
+  status=$?                    # authoritative: Lean's own exit status
+  {
+    if [ "$status" -ne 0 ]; then
+      echo "FAIL  $f — lean exited $status"
+      grep -i "error" <<<"$out" | head -3 | sed 's/^/        /'
+    # Lean 4 emits: declaration uses `sorry`  (BACKTICKS, not single quotes).
+    # The old pattern used single quotes and never matched, so sorries passed
+    # straight through this gate. Match either quoting style.
+    elif grep -qE "uses [\x27\x60]sorry[\x27\x60]" <<<"$out"; then
+      echo "FAIL  $f — contains sorry"
+    # `#print axioms` lines list dependencies; anything outside the standard
+    # three means an unproven assumption is propping the result up. Note that
+    # a file with no `#print axioms` line passes this check trivially.
+    elif grep 'depends on axioms' <<<"$out" \
+         | grep -oP '(?<=\[).*(?=\])' | tr ',' '\n' | sed 's/ //g' \
+         | grep -vE "^($STD_AXIOMS)$" | grep -q .; then
+      echo "FAIL  $f — non-standard axiom dependency"
+      grep 'depends on axioms' <<<"$out" | sed 's/^/        /'
+    elif grep -qE '^\s*axiom\s' "$f"; then
+      echo "FAIL  $f — declares a custom axiom"
+    else
+      echo "OK    $f"
+    fi
+  } > "$_gate_dir/$f.result"
+}
+export -f _verify_one
+export LAKE STD_AXIOMS _gate_dir
 
-  if [ "$status" -ne 0 ]; then
-    echo "FAIL  $f — lean exited $status"
-    grep -i "error" <<<"$out" | head -3 | sed 's/^/        /'
-    fail=1; continue
-  fi
-  # Lean 4 emits: declaration uses `sorry`  (BACKTICKS, not single quotes).
-  # The old pattern used single quotes and never matched, so sorries passed
-  # straight through this gate. Match either quoting style.
-  if grep -qE "uses [\x27\x60]sorry[\x27\x60]" <<<"$out"; then
-    echo "FAIL  $f — contains sorry"
-    fail=1; continue
-  fi
-  # `#print axioms` lines list dependencies; anything outside the standard three
-  # means an unproven assumption is propping the result up. Note that a file with
-  # no `#print axioms` line passes this check trivially.
-  if grep 'depends on axioms' <<<"$out" \
-       | grep -oP '(?<=\[).*(?=\])' | tr ',' '\n' | sed 's/ //g' \
-       | grep -vE "^($STD_AXIOMS)$" | grep -q .; then
-    echo "FAIL  $f — non-standard axiom dependency"
-    grep 'depends on axioms' <<<"$out" | sed 's/^/        /'
-    fail=1; continue
-  fi
-  if grep -qE '^\s*axiom\s' "$f"; then
-    echo "FAIL  $f — declares a custom axiom"
-    fail=1; continue
-  fi
+printf '%s\n' "${TARGETS[@]}" | xargs -P "$GATE_JOBS" -n1 bash -c '_verify_one "$1"' _
 
-  echo "OK    $f"
-  ok=$((ok+1))
+for f in "${TARGETS[@]}"; do
+  cat "$_gate_dir/$f.result"
+  if grep -q '^OK' "$_gate_dir/$f.result"; then ok=$((ok+1)); else fail=1; fi
 done
 
 echo
