@@ -30,6 +30,9 @@
     "access_right": "open",
     "communities": [
       {
+        "identifier": "chyren-ai"
+      },
+      {
         "identifier": "gravity-and-cosmology"
       },
       {
