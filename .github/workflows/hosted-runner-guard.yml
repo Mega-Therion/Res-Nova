@@ -1,0 +1,27 @@
+name: hosted-runner-guard
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Zero-spend invariant (BLK-4269): no workflow may select GitHub-hosted
+# runners. This guard scans every workflow file and fails on hosted labels.
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    name: No GitHub-hosted runs-on labels
+    runs-on: [self-hosted, Linux, X64]
+    steps:
+      - uses: actions/checkout@v4
+      - name: guard self-test (fail-closed canary)
+        run: python3 scripts/test_hosted_runner_guard.py
+      - name: scan workflows
+        run: |
+          python3 -c "import yaml" 2>/dev/null || pip install --user pyyaml
+          python3 scripts/check_hosted_runners.py
