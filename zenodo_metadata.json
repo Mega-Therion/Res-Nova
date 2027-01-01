@@ -29,10 +29,13 @@
     "license": "cc-by-4.0",
     "access_right": "open",
     "communities": [
-    {
-      "identifier": "chyren-ai"
-    }
-  ],
+      {
+        "identifier": "chyren-ai"
+      },
+      {
+        "identifier": "non-standard_cosmology_and_astrophysics"
+      }
+    ],
     "version": "1.9.0"
   }
 }

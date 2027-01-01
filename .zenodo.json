@@ -26,6 +26,9 @@
   "communities": [
     {
       "identifier": "chyren-ai"
+    },
+    {
+      "identifier": "non-standard_cosmology_and_astrophysics"
     }
   ],
   "version": "1.9.0",
