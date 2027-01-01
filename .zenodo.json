@@ -26,12 +26,6 @@
   "communities": [
     {
       "identifier": "chyren-ai"
-    },
-    {
-      "identifier": "gravity-and-cosmology"
-    },
-    {
-      "identifier": "cmblensing"
     }
   ],
   "version": "1.9.0",
