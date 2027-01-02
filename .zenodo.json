@@ -5,7 +5,7 @@
     {
       "name": "Yett, R.W.",
       "orcid": "0009-0001-1303-7190",
-      "affiliation": "Arkansas"
+      "affiliation": "Independent Research, Arkansas"
     }
   ],
   "keywords": [
@@ -20,18 +20,27 @@
     "formal verification",
     "modified gravity"
   ],
-  "license": "CC-BY-4.0",
+  "license": "cc-by-4.0",
   "upload_type": "publication",
-  "publication_type": "article",
+  "publication_type": "preprint",
   "communities": [
     {
       "identifier": "chyren-ai"
     },
     {
-      "identifier": "gravity-and-cosmology"
+      "identifier": "wm2"
     },
     {
-      "identifier": "cmblensing"
+      "identifier": "advancedtheoreticalphysicsandmathematics"
+    },
+    {
+      "identifier": "tp-a-m-c"
+    },
+    {
+      "identifier": "fbt-framework"
+    },
+    {
+      "identifier": "non-standard_cosmology_and_astrophysics"
     }
   ],
   "version": "1.9.0",
